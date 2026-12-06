@@ -26,6 +26,9 @@ assert lesson_sample(1, 1, 1).startswith("Bienvenido al módulo uno")
 
 with tempfile.TemporaryDirectory() as td:
     os.environ["DB_PATH"] = str(Path(td) / "smoke.db")
+    os.environ["LESSON_AUDIO_DIR"] = str(Path(td) / "lesson_audio_private")
+    os.environ["AUDIO_PIPELINE_TOKEN"] = "test-audio-pipeline-token"
+    os.environ["GITHUB_TTS_DISPATCH_TOKEN"] = ""
     os.environ["SECRET_KEY"] = "smoke-test-secret-key-which-is-long-enough-123456"
     os.environ["ADMIN_EMAILS"] = "admin@example.com"
     os.environ["APP_URL"] = "http://testserver"
@@ -93,6 +96,24 @@ with tempfile.TemporaryDirectory() as td:
         assert 'form="cmsForm" formaction="/admin/editor/guardar" name="intent" value="publish"' in editor_page.text
         import re, json, hmac, hashlib
         csrf = re.search(r'name="csrf" value="([^"]+)"', editor_page.text).group(1)
+        # Audio de lección guardado fuera de /media: administración puede cargarlo,
+        # alumnos autorizados lo reciben por endpoint con control de acceso.
+        fake_mp3 = b"ID3test-audio"
+        audio_upload = client.post("/admin/audio/1/1/1", headers={"Origin": "http://testserver"},
+                                   data={"csrf": csrf}, files={"audio": ("clase.mp3", fake_mp3, "audio/mpeg")})
+        assert audio_upload.status_code == 200 and audio_upload.json()["size_bytes"] == len(fake_mp3)
+        protected_audio = client.get("/api/audio/1/1/1")
+        assert protected_audio.status_code == 200 and protected_audio.content == fake_mp3
+        assert protected_audio.headers["cache-control"] == "private, no-store"
+        assert protected_audio.headers["content-type"].startswith("audio/mpeg")
+        assert client.get("/media/m01/l01/step01.mp3").status_code == 404
+        assert client.get("/internal/audio-pipeline/source/1/1").status_code == 404
+        pipeline_headers = {"Authorization": "Bearer test-audio-pipeline-token"}
+        source_response = client.get("/internal/audio-pipeline/source/1/1", headers=pipeline_headers)
+        assert source_response.status_code == 200 and source_response.json()["steps"][0]["say"].startswith("Bienvenido")
+        pipeline_upload = client.post("/internal/audio-pipeline/audio/1/1/1", headers={
+            **pipeline_headers, "Content-Type": "audio/mpeg"}, content=fake_mp3)
+        assert pipeline_upload.status_code == 200
         save = client.post("/admin/editor/guardar", headers={"Origin": "http://testserver"}, data={
             "csrf": csrf, "hero_title": "Landing de prueba", "hero_subtitle": "Descripción de prueba",
             "hero_cta": "Entrar", "announcement": "Aviso", "about_title": "Presentación",
@@ -146,6 +167,7 @@ with tempfile.TemporaryDirectory() as td:
                 "password":"ClaveSegura123", "password2":"ClaveSegura123", "terms":"on"
             }, follow_redirects=False)
             assert student_reg.status_code == 303
+            assert student.get("/api/audio/1/1/1").status_code == 403
             subscribe_page = student.get("/suscribirse")
             assert subscribe_page.status_code == 200 and "Los pagos se están habilitando" in subscribe_page.text
             assert "Completar mi compra" in subscribe_page.text and "Mi curso" not in subscribe_page.text

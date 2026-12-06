@@ -21,6 +21,12 @@ services:
         value: /data/uploads
       - key: SUPPORT_UPLOAD_DIR
         value: /data/support_uploads
+      - key: LESSON_AUDIO_DIR
+        value: /data/lesson_audio
+      - key: AUDIO_PIPELINE_TOKEN
+        sync: false
+      - key: GITHUB_TTS_DISPATCH_TOKEN
+        sync: false
       - key: ENVIRONMENT
         value: production
       - key: DEV_MODE

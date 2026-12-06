@@ -1,0 +1,147 @@
+name: Generate private lesson audio
+
+on:
+  pull_request:
+    branches: [main]
+  repository_dispatch:
+    types: [generate_lesson_audio]
+  workflow_dispatch:
+    inputs:
+      module:
+        description: Course module number
+        required: true
+        default: "1"
+        type: string
+      lesson:
+        description: Lesson number within the module
+        required: true
+        default: "1"
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lesson-audio-${{ github.event.client_payload.module || inputs.module || '1' }}-${{ github.event.client_payload.lesson || inputs.lesson || '1' }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    name: Validate private audio storage
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out this branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install app test dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Compile and run regression tests
+        run: |
+          python -m py_compile app/main.py tools/generate_lesson_audio.py
+          python tests/smoke_check.py
+          python tests/verify_flujos.py
+          python tests/verify_diagnostico.py
+          python tests/verify_alumni.py
+          python tests/verify_stripe_renovacion.py
+
+  generate-and-store:
+    if: github.event_name != 'pull_request'
+    name: Generate and store private lesson audio
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      LESSON_MODULE: ${{ github.event.client_payload.module || inputs.module || '1' }}
+      LESSON_NUMBER: ${{ github.event.client_payload.lesson || inputs.lesson || '1' }}
+      RENDER_APP_URL: ${{ vars.RENDER_APP_URL }}
+      AUDIO_PIPELINE_TOKEN: ${{ secrets.AUDIO_PIPELINE_TOKEN }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+    steps:
+      - name: Check out this branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Fetch NAGI reference from main
+        shell: bash
+        run: |
+          git fetch --no-tags --depth=1 origin main
+          git show "FETCH_HEAD:Nagi-2026-12-06-09-06-Un-arreglo-de-pago-[emphasis]-NUNCA-debe-ser-la.mp3" > "$RUNNER_TEMP/nagi-reference.mp3"
+          test -s "$RUNNER_TEMP/nagi-reference.mp3"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: tools/requirements-pocket-tts-preview.txt
+
+      - name: Install isolated CPU dependencies
+        run: >-
+          python -m pip install --extra-index-url
+          https://download.pytorch.org/whl/cpu
+          -r tools/requirements-pocket-tts-preview.txt
+
+      - name: Ensure MP3 encoder is available
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+
+      - name: Fetch lesson text from the private Render app
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "$AUDIO_PIPELINE_TOKEN" ] || [ -z "$RENDER_APP_URL" ]; then
+            echo "Configure the AUDIO_PIPELINE_TOKEN secret and RENDER_APP_URL Actions variable."
+            exit 1
+          fi
+          if ! [[ "$LESSON_MODULE" =~ ^[0-9]+$ ]] || ! [[ "$LESSON_NUMBER" =~ ^[0-9]+$ ]]; then
+            echo "Invalid module or lesson number."
+            exit 1
+          fi
+          base="${RENDER_APP_URL%/}"
+          curl --fail --silent --show-error --max-time 60 \
+            -H "Authorization: Bearer $AUDIO_PIPELINE_TOKEN" \
+            "$base/internal/audio-pipeline/source/$LESSON_MODULE/$LESSON_NUMBER" \
+            -o "$RUNNER_TEMP/lesson.json"
+          test -s "$RUNNER_TEMP/lesson.json"
+
+      - name: Generate MP3 clips with NAGI
+        run: >-
+          python tools/generate_lesson_audio.py
+          --lesson-json "$RUNNER_TEMP/lesson.json"
+          --voice-audio "$RUNNER_TEMP/nagi-reference.mp3"
+          --output-dir "$RUNNER_TEMP/lesson-audio"
+
+      - name: Send MP3 clips to private Render storage
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="${RENDER_APP_URL%/}"
+          count=0
+          for file in "$RUNNER_TEMP"/lesson-audio/step*.mp3; do
+            [ -f "$file" ] || continue
+            name="${file##*/step}"
+            step="${name%.mp3}"
+            step=$((10#$step))
+            curl --fail --silent --show-error --max-time 120 \
+              -X POST \
+              -H "Authorization: Bearer $AUDIO_PIPELINE_TOKEN" \
+              -H "Content-Type: audio/mpeg" \
+              --data-binary "@$file" \
+              "$base/internal/audio-pipeline/audio/$LESSON_MODULE/$LESSON_NUMBER/$step" \
+              -o /dev/null
+            count=$((count + 1))
+          done
+          if [ "$count" -eq 0 ]; then
+            echo "No MP3 clips were generated."
+            exit 1
+          fi
+          echo "Stored $count private audio clips for lesson $LESSON_MODULE-$LESSON_NUMBER."

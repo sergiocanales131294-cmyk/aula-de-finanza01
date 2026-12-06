@@ -7,6 +7,8 @@
   </div>
   <a class="btn ghost" href="/admin/contenido">← Gestión de contenido</a>
 </div>
+{% if audio_status == 'encolado' %}<p class="note" role="status">Lección guardada. La generación de audio en español quedó en cola.</p>
+{% elif audio_status == 'pendiente' %}<p class="note" role="status">Lección guardada. El audio se regenerará cuando la automatización esté configurada.</p>{% endif %}
 
 <div class="card">
   <b>Contenido de la lección (JSON)</b>

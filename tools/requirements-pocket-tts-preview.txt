@@ -1,0 +1,4 @@
+# Dependencies for isolated GitHub Actions/local generation only; never install in the web service.
+pocket-tts==4.0.1
+scipy
+soundfile
