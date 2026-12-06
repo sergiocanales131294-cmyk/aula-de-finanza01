@@ -48,6 +48,7 @@ with tempfile.TemporaryDirectory() as td:
         assert admin_home.status_code == 200 and "Centro de operaciones" in admin_home.text
         admin_nav = admin_home.text.split("<nav class=\"top\">", 1)[1].split("</nav>", 1)[0]
         assert 'href="/admin/panel#usuarios"' in admin_nav and 'href="/admin/panel#pagos"' in admin_nav
+        assert 'href="/admin/panel#soporte"' in admin_nav
         assert 'href="/muestra"' not in admin_nav and "Panel admin" not in admin_nav
         editor_page = client.get("/admin/editor")
         assert editor_page.status_code == 200 and "sectionsBuilder" in editor_page.text

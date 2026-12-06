@@ -161,6 +161,28 @@ CREATE TABLE IF NOT EXISTS payout_requests (
 CREATE INDEX IF NOT EXISTS idx_payouts_user ON payout_requests(user_id);
 CREATE INDEX IF NOT EXISTS idx_payouts_status ON payout_requests(status);
 
+-- Bandeja de soporte: un hilo por estudiante, con mensajes bidireccionales.
+CREATE TABLE IF NOT EXISTS support_threads (
+    id INTEGER PRIMARY KEY,
+    user_id INTEGER NOT NULL UNIQUE,
+    subject TEXT NOT NULL,
+    status TEXT NOT NULL DEFAULT 'abierto',
+    created_at TEXT NOT NULL,
+    updated_at TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS support_messages (
+    id INTEGER PRIMARY KEY,
+    thread_id INTEGER NOT NULL,
+    sender_id INTEGER NOT NULL,
+    sender_role TEXT NOT NULL CHECK(sender_role IN ('student','admin')),
+    body TEXT NOT NULL,
+    created_at TEXT NOT NULL,
+    read_at TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_support_threads_updated ON support_threads(updated_at);
+CREATE INDEX IF NOT EXISTS idx_support_messages_thread ON support_messages(thread_id,id);
+CREATE INDEX IF NOT EXISTS idx_support_messages_unread ON support_messages(sender_role,read_at);
+
 -- Registro de auditoría de acciones administrativas.
 CREATE TABLE IF NOT EXISTS audit_log (
     id INTEGER PRIMARY KEY,

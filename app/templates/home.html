@@ -301,7 +301,7 @@
 <div><b style="font-size:1.05rem">Aula de Finanzas</b><p class="note" style="max-width:300px;margin:.6rem 0 0">Tu espacio de aprendizaje financiero. Continúa cuando quieras; tu avance queda guardado.</p></div>
 <div><h4>Mi aprendizaje</h4><a href="/curso">Ir a mi curso</a><a href="/panel">Ver mi progreso</a>{% if refok or completed %}<a href="/referidos">Mi espacio de referidos</a>{% endif %}</div>
 <div><h4>Información</h4><a href="/terminos">Términos y condiciones</a><a href="/privacidad">Política de privacidad</a><a href="/verificar">Verificar certificado</a></div>
-<div><h4>¿Necesitas ayuda?</h4>{% if contact %}<a href="mailto:{{ contact }}">Escribir a soporte</a>{% else %}<span class="note">Consulta los términos y la política de privacidad.</span>{% endif %}<span class="note" style="margin-top:.35rem">Sesión: {{ user.name }}</span></div>
+<div><h4>¿Necesitas ayuda?</h4><a href="/soporte">Enviar un mensaje a soporte</a>{% if contact %}<a href="mailto:{{ contact }}">Correo de soporte</a>{% endif %}<span class="note" style="margin-top:.35rem">Sesión: {{ user.name }}</span></div>
 </div>
 <div class="legal">Contenido educativo. No constituye asesoría legal, fiscal, contable ni de inversión. Las leyes varían por país: consulta a un profesional con licencia en el tuyo. Los certificados acreditan finalización del curso y no son títulos oficiales. No se garantizan resultados económicos.</div>
 </div></footer>

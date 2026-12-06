@@ -481,8 +481,15 @@ def record_payment(uid, invoice_id, subscription_id, variant, kind, amount, curr
 
 def render(request, name, **ctx):
     u = current_user(request)
+    support_unread = 0
+    if is_admin(u):
+        try:
+            with get_db() as c:
+                support_unread = c.execute("SELECT COUNT(*) FROM support_messages WHERE sender_role='student' AND read_at IS NULL").fetchone()[0]
+        except sqlite3.OperationalError:
+            pass
     return tpl.TemplateResponse(request, name, {
-        "user": u, "price": PRICE, "alumni_price": ALUMNI_PRICE, "dev": DEV, "asset_v": asset_v(),
+        "user": u, "support_unread": support_unread, "price": PRICE, "alumni_price": ALUMNI_PRICE, "dev": DEV, "asset_v": asset_v(),
         "ref_text": f"{REF_FIXED:g} USD" if REF_FIXED > 0 else f"{REF_PCT:g}%",
         "ref_when": ("por la primera suscripción de cada persona que se registre con tu enlace" if REF_MONTHS == 1
                      else f"por cada uno de los primeros {REF_MONTHS} pagos de cada persona que se registre con tu enlace"),
@@ -933,6 +940,95 @@ def dashboard(request: Request):
     return render(request, "curso.html", mods=mods, n=LESSONS_PER_MODULE,
                   all_done=all(x["done"] for x in mods), admin=adm, has_final_cert=bool(u["course_completed_at"]))
 
+def support_csrf(request: Request):
+    token = request.session.get("support_csrf")
+    if not token:
+        token = secrets.token_urlsafe(32)
+        request.session["support_csrf"] = token
+    return token
+
+def check_support_csrf(request: Request, token: str):
+    expected = request.session.get("support_csrf", "")
+    if not expected or not token or not hmac.compare_digest(expected, token):
+        raise HTTPException(403, "Formulario vencido. Recarga la página e inténtalo de nuevo.")
+
+@app.get("/soporte")
+def student_support(request: Request):
+    u = current_user(request)
+    if not u: return RedirectResponse("/login", 303)
+    if is_admin(u): return RedirectResponse("/admin/panel#soporte", 303)
+    with get_db() as c:
+        thread = c.execute("SELECT * FROM support_threads WHERE user_id=?", (u["id"],)).fetchone()
+        messages = []
+        if thread:
+            c.execute("UPDATE support_messages SET read_at=? WHERE thread_id=? AND sender_role='admin' AND read_at IS NULL",
+                      (now(), thread["id"]))
+            messages = c.execute("SELECT * FROM support_messages WHERE thread_id=? ORDER BY id", (thread["id"],)).fetchall()
+    return render(request, "soporte.html", thread=thread, messages=messages,
+                  support_token=support_csrf(request), sent=request.query_params.get("enviado") == "1")
+
+@app.post("/soporte")
+def student_support_send(request: Request, body: str = Form(""), subject: str = Form(""),
+                         csrf: str = Form(...)):
+    u = current_user(request)
+    if not u: return RedirectResponse("/login", 303)
+    if is_admin(u): return RedirectResponse("/admin/panel#soporte", 303)
+    check_support_csrf(request, csrf)
+    body = body.strip()
+    subject = subject.strip()[:120]
+    if not body or len(body) > 5000:
+        raise HTTPException(400, "Escribe un mensaje de hasta 5,000 caracteres.")
+    with get_db() as c:
+        thread = c.execute("SELECT id FROM support_threads WHERE user_id=?", (u["id"],)).fetchone()
+        if thread:
+            thread_id = thread["id"]
+            c.execute("UPDATE support_threads SET status='abierto',updated_at=? WHERE id=?", (now(), thread_id))
+        else:
+            if not subject: raise HTTPException(400, "Escribe un asunto para tu primer mensaje.")
+            cur = c.execute("INSERT INTO support_threads(user_id,subject,status,created_at,updated_at) VALUES(?,?,'abierto',?,?)",
+                            (u["id"], subject, now(), now()))
+            thread_id = cur.lastrowid
+        c.execute("INSERT INTO support_messages(thread_id,sender_id,sender_role,body,created_at) VALUES(?,?,'student',?,?)",
+                  (thread_id, u["id"], body, now()))
+    return RedirectResponse("/soporte?enviado=1", 303)
+
+@app.get("/admin/soporte/{thread_id}")
+def admin_support_thread(request: Request, thread_id: int):
+    u = current_user(request)
+    if not admin_only(u): return RedirectResponse("/login", 303)
+    with get_db() as c:
+        thread = c.execute("""SELECT t.*,us.name AS user_name,us.email AS user_email
+                              FROM support_threads t JOIN users us ON us.id=t.user_id WHERE t.id=?""", (thread_id,)).fetchone()
+        if not thread: raise HTTPException(404, "Conversación no encontrada.")
+        c.execute("UPDATE support_messages SET read_at=? WHERE thread_id=? AND sender_role='student' AND read_at IS NULL",
+                  (now(), thread_id))
+        messages = c.execute("SELECT * FROM support_messages WHERE thread_id=? ORDER BY id", (thread_id,)).fetchall()
+    return render(request, "admin_soporte.html", thread=thread, messages=messages,
+                  support_token=support_csrf(request))
+
+@app.post("/admin/soporte/{thread_id}")
+def admin_support_action(request: Request, thread_id: int, body: str = Form(""),
+                         action: str = Form("reply"), csrf: str = Form(...)):
+    u = current_user(request)
+    if not admin_only(u): raise HTTPException(403)
+    check_support_csrf(request, csrf)
+    with get_db() as c:
+        thread = c.execute("SELECT * FROM support_threads WHERE id=?", (thread_id,)).fetchone()
+        if not thread: raise HTTPException(404, "Conversación no encontrada.")
+        if action == "close":
+            c.execute("UPDATE support_threads SET status='cerrado',updated_at=? WHERE id=?", (now(), thread_id))
+        elif action == "reply":
+            body = body.strip()
+            if not body or len(body) > 5000:
+                raise HTTPException(400, "Escribe una respuesta de hasta 5,000 caracteres.")
+            c.execute("INSERT INTO support_messages(thread_id,sender_id,sender_role,body,created_at) VALUES(?,?,'admin',?,?)",
+                      (thread_id, u["id"], body, now()))
+            c.execute("UPDATE support_threads SET status='respondido',updated_at=? WHERE id=?", (now(), thread_id))
+        else:
+            raise HTTPException(400, "Acción de soporte no válida.")
+    audit(u["email"], "responder_soporte" if action == "reply" else "cerrar_soporte", thread_id)
+    return RedirectResponse(f"/admin/soporte/{thread_id}", 303)
+
 @app.get("/panel")
 def student_panel(request: Request):
     """Panel personal del estudiante: progreso real, resultados, certificados,
@@ -1372,6 +1468,12 @@ def admin_panel(request: Request):
         audit_rows = c.execute("SELECT * FROM audit_log ORDER BY id DESC LIMIT 30").fetchall()
         recent_payments = c.execute("""SELECT p.*, us.name AS user_name, us.email AS user_email FROM payments p
                                        LEFT JOIN users us ON us.id=p.user_id ORDER BY p.id DESC LIMIT 20""").fetchall()
+        support_threads = c.execute("""SELECT t.*,us.name AS user_name,us.email AS user_email,
+            (SELECT body FROM support_messages sm WHERE sm.thread_id=t.id ORDER BY sm.id DESC LIMIT 1) AS last_body,
+            (SELECT sender_role FROM support_messages sm WHERE sm.thread_id=t.id ORDER BY sm.id DESC LIMIT 1) AS last_sender,
+            (SELECT COUNT(*) FROM support_messages sm WHERE sm.thread_id=t.id AND sm.sender_role='student' AND sm.read_at IS NULL) AS unread
+            FROM support_threads t JOIN users us ON us.id=t.user_id
+            ORDER BY unread DESC,t.updated_at DESC LIMIT 100""").fetchall()
         since30 = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat(timespec="seconds")
         stats = {
             "users": c.execute("SELECT COUNT(*) FROM users").fetchone()[0],
@@ -1400,7 +1502,8 @@ def admin_panel(request: Request):
                   charts=charts, payouts=payouts, affiliates=affiliates, audit_rows=audit_rows,
                   q=q, status_f=status_f, modules_count=len(CURSO), public_base_hint=public_base(request),
                   owner_notify=OWNER_NOTIFY, diagnostics=config_diagnostics(request),
-                  recent_payments=recent_payments, stripe_test=request.session.pop("stripe_test", None),
+                  recent_payments=recent_payments, support_threads=support_threads,
+                  stripe_test=request.session.pop("stripe_test", None),
                   lessons_total=len(CURSO) * LESSONS_PER_MODULE, lessons_published=published_lessons)
 
 @app.post("/admin/stripe/probar")
