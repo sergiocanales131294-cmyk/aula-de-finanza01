@@ -515,6 +515,8 @@ def home(request: Request):
     # El botón principal manda a COMPRAR si aún no hay acceso activo (no al aula):
     # sin sesión -> registro; registrado sin pago -> página de compra; con pago -> aula.
     u = current_user(request)
+    if is_admin(u):
+        return RedirectResponse("/admin/panel", 303)
     if u and is_active(u):
         cta, cta_label = "/curso", "Ir a mi curso"
     elif u:
@@ -615,7 +617,9 @@ def login(request: Request, email: str = Form(...), password: str = Form(...)):
     with get_db() as c:
         c.execute("DELETE FROM auth_attempts WHERE ip_hash=?", (auth_attempt_key(request),))
     request.session.clear(); request.session["uid"] = u["id"]
-    # Sin pago confirmado no se entra al aula: directo a completar la compra.
+    # La administración aterriza en su centro de control; los estudiantes
+    # entran al curso o completan la compra según su acceso.
+    if is_admin(u): return RedirectResponse("/admin/panel", 303)
     return RedirectResponse("/curso" if is_active(u) else "/suscribirse", 303)
 
 @app.post("/salir")
@@ -627,8 +631,9 @@ def subscribe(request: Request):
     u = current_user(request)
     if not u: return RedirectResponse("/registro", 303)
     adm = is_admin(u)
-    # El administrador puede abrir la página de compra para revisarla aunque ya tenga acceso.
-    if is_active(u) and not adm: return RedirectResponse("/curso", 303)
+    # Los administradores no deben entrar al checkout como si fueran estudiantes.
+    if adm: return RedirectResponse("/admin/panel", 303)
+    if is_active(u): return RedirectResponse("/curso", 303)
     return render(request, "suscribirse.html", modules=CURSO, n=LESSONS_PER_MODULE,
                   completed=course_complete(u), alumni_ok=bool(STRIPE_ALUMNI_PRICE),
                   adm=adm, public_base_hint=public_base(request),
@@ -934,6 +939,7 @@ def student_panel(request: Request):
     pagos y estado de suscripción calculados desde la base de datos."""
     u, redir = gate(request)
     if redir: return redir
+    if is_admin(u): return RedirectResponse("/admin/panel", 303)
     done = done_keys(u["id"])
     total = len(CURSO) * LESSONS_PER_MODULE
     approved = len(done)

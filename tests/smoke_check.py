@@ -41,7 +41,14 @@ with tempfile.TemporaryDirectory() as td:
             "password": "ClaveSegura123", "password2": "ClaveSegura123", "terms": "on"
         }, follow_redirects=False)
         assert reg.status_code == 303
-        assert client.get("/admin/panel").status_code == 200
+        assert client.get("/", follow_redirects=False).headers["location"] == "/admin/panel"
+        assert client.get("/suscribirse", follow_redirects=False).headers["location"] == "/admin/panel"
+        assert client.get("/panel", follow_redirects=False).headers["location"] == "/admin/panel"
+        admin_home = client.get("/admin/panel")
+        assert admin_home.status_code == 200 and "Centro de operaciones" in admin_home.text
+        admin_nav = admin_home.text.split("<nav class=\"top\">", 1)[1].split("</nav>", 1)[0]
+        assert 'href="/admin/panel#usuarios"' in admin_nav and 'href="/admin/panel#pagos"' in admin_nav
+        assert 'href="/muestra"' not in admin_nav and "Panel admin" not in admin_nav
         editor_page = client.get("/admin/editor")
         assert editor_page.status_code == 200 and "sectionsBuilder" in editor_page.text
         import re, json, hmac, hashlib
@@ -54,7 +61,10 @@ with tempfile.TemporaryDirectory() as td:
         }, follow_redirects=False)
         assert save.status_code == 303
         pub = client.post("/admin/editor/publicar", headers={"Origin": "http://testserver"}, data={"csrf": csrf}, follow_redirects=False)
-        assert pub.status_code == 303 and "Sección de prueba" in client.get("/").text
+        assert pub.status_code == 303
+        assert client.get("/", follow_redirects=False).headers["location"] == "/admin/panel"
+        with TestClient(app) as visitor:
+            assert "Sección de prueba" in visitor.get("/").text
         from PIL import Image
         from io import BytesIO
         img_buf = BytesIO(); Image.new("RGB", (12, 12), (200, 150, 80)).save(img_buf, format="PNG")

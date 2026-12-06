@@ -1,13 +1,46 @@
 {% extends "base.html" %}{% block title %}Panel de administración{% endblock %}
 {% block wrapcls %}wrap wide{% endblock %}
 {% block body %}
-<div class="panel-head">
+<style>
+.admin-console{padding-bottom:2rem}
+.admin-hero{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.65fr);gap:1.5rem;align-items:stretch;margin:1.25rem 0 1rem;padding:clamp(1.35rem,3vw,2.2rem);border:1px solid rgba(198,155,69,.3);border-radius:22px;background:radial-gradient(650px 300px at 100% 0%,rgba(198,155,69,.17),transparent 70%),linear-gradient(135deg,#101b2e,#0b1323 75%);box-shadow:0 24px 60px -38px rgba(0,0,0,.9)}
+.admin-hero:after{content:"";position:absolute;width:210px;height:210px;border:1px solid rgba(198,155,69,.13);border-radius:50%;right:26%;top:-155px;box-shadow:0 0 0 28px rgba(198,155,69,.025),0 0 0 56px rgba(198,155,69,.02);pointer-events:none}
+.admin-hero .hero-kicker{display:flex;align-items:center;gap:.55rem;color:#9bd7bd;font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.admin-hero .hero-kicker i{width:8px;height:8px;border-radius:99px;background:#54c99a;box-shadow:0 0 0 5px rgba(84,201,154,.13)}
+.admin-hero h1{font:600 clamp(1.9rem,4vw,2.75rem)/1.08 Fraunces,Georgia,serif;margin:.8rem 0 .7rem;letter-spacing:-.025em}
+.admin-hero .hero-copy{max-width:620px;color:var(--mute);line-height:1.6;margin:0}
+.admin-hero-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.35rem}
+.admin-hero-actions a{display:inline-flex;align-items:center;gap:.45rem;text-decoration:none}
+.admin-hero .hero-side{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:.7rem;align-content:center}
+.admin-hero .hero-metric{padding:1rem;border-radius:14px;border:1px solid rgba(160,180,210,.15);background:rgba(5,11,22,.42);min-height:94px}
+.admin-hero .hero-metric:first-child{grid-column:1/-1}
+.admin-hero .hero-metric small{display:block;color:var(--mute);font-size:.78rem;margin-bottom:.38rem}
+.admin-hero .hero-metric strong{font:600 clamp(1.15rem,2.2vw,1.65rem) Fraunces,Georgia,serif;color:#f1cb78}
+.admin-hero .hero-metric span{font-size:.77rem;color:var(--mute);margin-left:.25rem}
+.admin-section-nav{display:flex;gap:.45rem;overflow-x:auto;white-space:nowrap;margin:0 0 1.1rem;padding:.15rem .05rem .5rem;scrollbar-width:thin}
+.admin-section-nav a{flex:none;padding:.5rem .8rem;border:1px solid var(--line);border-radius:999px;color:var(--mute);text-decoration:none;font-size:.84rem;font-weight:700;background:rgba(15,24,40,.7)}
+.admin-section-nav a:hover{border-color:var(--gold);color:var(--ink)}
+.admin-console .card>b{font-size:1.05rem;letter-spacing:.01em}
+@media(max-width:760px){.admin-hero{grid-template-columns:1fr}.admin-hero .hero-side{grid-template-columns:1fr 1fr}.admin-hero .hero-metric:first-child{grid-column:1/-1}}
+</style>
+<div class="admin-console">
+<section class="admin-hero">
   <div>
-    <span class="eyebrow">Administración</span>
-    <h1 style="margin:.2rem 0 .3rem">Panel de control</h1>
-    <p class="note" style="margin:0">Vista restringida. Todas las métricas provienen de la base de datos en tiempo real.</p>
+    <div class="hero-kicker"><i></i> Centro de operaciones · Administrador</div>
+    <h1>Buen día, {{ user.name.split(' ')[0] }}.</h1>
+    <p class="hero-copy">Aquí tienes el pulso de Aula de Finanzas: estudiantes, suscripciones, ingresos, referidos y tareas pendientes. Los indicadores se actualizan con los datos actuales de la plataforma.</p>
+    <div class="admin-hero-actions"><a class="btn" href="#usuarios">Gestionar estudiantes&nbsp; →</a><a class="btn ghost" href="#pagos">Revisar pagos</a><a class="btn ghost" href="/admin/contenido">Editar contenido</a></div>
   </div>
-  <span class="badge gold">Administrador</span>
+  <div class="hero-side" aria-label="Indicadores destacados">
+    <div class="hero-metric"><small>Ingresos confirmados · acumulado</small><strong>{{ '%.2f'|format(stats.income / 100) }} USD</strong><span>{{ stats.payments }} pagos</span></div>
+    <div class="hero-metric"><small>Acceso activo</small><strong>{{ stats.active }}</strong><span>suscripciones</span></div>
+    <div class="hero-metric"><small>Por atender</small><strong>{{ stats.payouts_pending }}</strong><span>retiros</span></div>
+  </div>
+</section>
+<nav class="admin-section-nav" aria-label="Secciones del centro de operaciones"><a href="#pagos">Pagos</a><a href="#usuarios">Estudiantes</a><a href="#retiros">Retiros</a><a href="#afiliados">Afiliados</a><a href="#comisiones">Comisiones</a><a href="#auditoria">Auditoría</a><a href="/admin/contenido">Contenido</a><a href="/admin/editor">Editor CMS</a></nav>
+<div class="panel-head">
+  <div><span class="eyebrow">Vista en tiempo real</span><h2 style="margin:.2rem 0 .3rem">Indicadores generales</h2><p class="note" style="margin:0">Operación, estudiantes y finanzas en una sola vista.</p></div>
+  <span class="badge gold">Panel privado</span>
 </div>
 
 <div class="card">
@@ -170,11 +203,12 @@
   </tbody></table></div>
 </div>
 
-<div class="card">
+<div class="card" id="auditoria">
   <b>Auditoría reciente</b>
   {% if audit_rows %}<div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
   <thead><tr><th>Fecha</th><th>Admin</th><th>Acción</th><th>Objetivo</th><th>Detalle</th></tr></thead>
   <tbody>{% for a in audit_rows %}<tr><td>{{ (a.at or '')[:16]|replace('T',' ') }}</td><td>{{ a.admin_email }}</td><td>{{ a.action }}</td><td>{{ a.target }}</td><td>{{ a.detail }}</td></tr>{% endfor %}</tbody></table></div>
   {% else %}<p class="note">Sin acciones registradas todavía.</p>{% endif %}
+</div>
 </div>
 {% endblock %}
