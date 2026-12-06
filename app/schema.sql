@@ -182,6 +182,15 @@ CREATE TABLE IF NOT EXISTS support_messages (
 CREATE INDEX IF NOT EXISTS idx_support_threads_updated ON support_threads(updated_at);
 CREATE INDEX IF NOT EXISTS idx_support_messages_thread ON support_messages(thread_id,id);
 CREATE INDEX IF NOT EXISTS idx_support_messages_unread ON support_messages(sender_role,read_at);
+CREATE TABLE IF NOT EXISTS support_attachments (
+    id INTEGER PRIMARY KEY,
+    message_id INTEGER NOT NULL,
+    storage_key TEXT NOT NULL UNIQUE,
+    original_name TEXT NOT NULL,
+    size_bytes INTEGER NOT NULL DEFAULT 0,
+    created_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_support_attachments_message ON support_attachments(message_id);
 
 -- Registro de auditoría de acciones administrativas.
 CREATE TABLE IF NOT EXISTS audit_log (
