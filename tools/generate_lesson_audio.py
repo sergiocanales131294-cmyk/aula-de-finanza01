@@ -11,12 +11,6 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-DIO_REFERENCE_TRANSCRIPT = (
-    "Bienvenido al módulo uno, Finanzas personales. "
-    "En esta primera clase vamos a construir la base sobre la que se apoya todo el curso. "
-    "Más adelante hablaremos de inversiones, de negocios digitales, de sociedades y de impuestos, "
-    "pero nada de eso funciona si no entiendes cómo se mueve tu dinero todos los días."
-)
 MODEL_ID = "Qwen/Qwen3-TTS-12Hz-0.6B-Base"
 
 
@@ -34,9 +28,9 @@ def batches(items: list[tuple[int, int, str]], size: int):
 
 
 def token_budget(text: str) -> int:
-    """Bound worst-case autoregressive decoding without clipping ordinary speech."""
+    """Allow roughly 2–3x normal Spanish speech duration, with a hard safety cap."""
     word_count = max(1, len(text.split()))
-    return min(1024, max(192, word_count * 32))
+    return min(512, max(96, word_count * 12))
 
 
 def main() -> int:
@@ -98,8 +92,7 @@ def main() -> int:
     print("Qwen model loaded; preparing the DIO voice reference.", flush=True)
     voice_prompt = model.create_voice_clone_prompt(
         ref_audio=str(args.voice_audio),
-        ref_text=DIO_REFERENCE_TRANSCRIPT,
-        x_vector_only_mode=False,
+        x_vector_only_mode=True,
     )
 
     batch_list = list(batches(phrases, args.batch_size))

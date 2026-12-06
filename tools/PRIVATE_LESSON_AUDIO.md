@@ -5,7 +5,8 @@ Render tiene un disco persistente de 1 GB montado en `/data`. El audio completo 
 ## Voz y sincronización
 
 - La voz de referencia es **DIO**, tomada del archivo de muestra disponible en la rama principal.
-- La generación usa Qwen3-TTS Base (0.6B), modelo abierto con soporte para español y clonación desde muestra de voz. Corre aislado en GitHub Actions; no usa una API comercial.
+- La generación usa Qwen3-TTS Base (0.6B), modelo abierto con soporte para español. Extrae la identidad de DIO de la muestra con el modo de *speaker embedding* (sin forzar una transcripción de referencia); corre aislado en GitHub Actions y no usa una API comercial.
+- El decodificador limita tokens en función de las palabras de cada oración y genera clips en lotes pequeños; así se evitan ciclos abiertos excesivos en el runner CPU sin cortar el audio normal.
 - Se genera un clip por oración, sin separar cada coma en otro archivo; el reproductor muestra la oración correspondiente mientras suena para reducir cortes y pausas artificiales.
 - El audio completo del curso permanece privado. Si un clip falta o no se puede reproducir, se conserva la voz española del dispositivo como respaldo automático.
 

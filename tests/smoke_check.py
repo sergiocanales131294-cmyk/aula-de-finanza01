@@ -28,9 +28,9 @@ assert split_sentences("Primera frase. Otra más, y sigue! ¿Una pregunta? Sí."
 assert list(batches([(1, 1, "A."), (1, 2, "B."), (2, 1, "C.")], 2)) == [
     [(1, 1, "A."), (1, 2, "B.")], [(2, 1, "C.")]
 ]
-assert token_budget("Uno.") == 192
-assert token_budget("una dos tres cuatro cinco seis siete ocho nueve diez once doce") == 384
-assert token_budget("palabra " * 40) == 1024
+assert token_budget("Uno.") == 96
+assert token_budget("uno dos tres cuatro cinco seis siete ocho nueve diez once doce") == 144
+assert token_budget("palabra " * 40) == 480
 try:
     list(batches([], 0))
     raise AssertionError("A zero-sized inference batch must be rejected.")
