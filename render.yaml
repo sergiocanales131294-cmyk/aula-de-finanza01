@@ -23,6 +23,14 @@ services:
         value: /data/support_uploads
       - key: LESSON_AUDIO_DIR
         value: /data/lesson_audio
+      - key: R2_ACCOUNT_ID
+        sync: false
+      - key: R2_ACCESS_KEY_ID
+        sync: false
+      - key: R2_SECRET_ACCESS_KEY
+        sync: false
+      - key: R2_BUCKET_NAME
+        sync: false
       - key: AUDIO_PIPELINE_TOKEN
         sync: false
       - key: GITHUB_TTS_DISPATCH_TOKEN
