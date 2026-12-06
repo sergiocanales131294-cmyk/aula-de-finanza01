@@ -23,11 +23,14 @@ class LandingStructureCheck(HTMLParser):
                 break
 assert first_sentences("Una frase. Dos! Tres?", 2) == "Una frase. Dos!"
 assert lesson_sample(1, 1, 1).startswith("Bienvenido al módulo uno")
-from tools.generate_lesson_audio import batches, split_sentences
+from tools.generate_lesson_audio import batches, split_sentences, token_budget
 assert split_sentences("Primera frase. Otra más, y sigue! ¿Una pregunta? Sí.") == ["Primera frase.", "Otra más, y sigue!", "¿Una pregunta?", "Sí."]
 assert list(batches([(1, 1, "A."), (1, 2, "B."), (2, 1, "C.")], 2)) == [
     [(1, 1, "A."), (1, 2, "B.")], [(2, 1, "C.")]
 ]
+assert token_budget("Uno.") == 192
+assert token_budget("una dos tres cuatro cinco seis siete ocho nueve diez once doce") == 384
+assert token_budget("palabra " * 40) == 1024
 try:
     list(batches([], 0))
     raise AssertionError("A zero-sized inference batch must be rejected.")

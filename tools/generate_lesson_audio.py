@@ -33,6 +33,12 @@ def batches(items: list[tuple[int, int, str]], size: int):
         yield items[start:start + size]
 
 
+def token_budget(text: str) -> int:
+    """Bound worst-case autoregressive decoding without clipping ordinary speech."""
+    word_count = max(1, len(text.split()))
+    return min(1024, max(192, word_count * 32))
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--lesson-json", required=True, type=Path)
@@ -100,15 +106,18 @@ def main() -> int:
     with tempfile.TemporaryDirectory(prefix="aula-qwen-tts-") as temp_dir:
         temp = Path(temp_dir)
         for batch_number, batch in enumerate(batch_list, start=1):
+            max_tokens = max(token_budget(text) for _, _, text in batch)
             print(
                 f"Generating batch {batch_number}/{len(batch_list)} "
-                f"(steps {batch[0][0]}–{batch[-1][0]}, {len(batch)} sentence(s)).",
+                f"(steps {batch[0][0]}–{batch[-1][0]}, {len(batch)} sentence(s), "
+                f"max_new_tokens={max_tokens}).",
                 flush=True,
             )
             waveforms, sample_rate = model.generate_voice_clone(
                 text=[text for _, _, text in batch],
                 language=["Spanish"] * len(batch),
                 voice_clone_prompt=voice_prompt,
+                max_new_tokens=max_tokens,
             )
             if len(waveforms) != len(batch):
                 raise RuntimeError(
