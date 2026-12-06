@@ -30,12 +30,18 @@ var titles=steps.map(function(s,i){if(s.title)return s.title;var d=document.crea
 function talk(on){var a=$("avatar");a.classList.toggle("talk",on)}
 function halt(){clearTimeout(timer);run++;try{speechSynthesis.cancel()}catch(e){}talk(false)}
 
-/* voces */
-function loadVoices(){voices=speechSynthesis.getVoices().filter(function(v){return /^es/i.test(v.lang)});vsel.innerHTML="";
- voices.forEach(function(v,i){var o=document.createElement("option");o.value=i;o.textContent=v.name;vsel.appendChild(o)});
+/* voces: solo ofrece voces españolas identificadas como masculinas. */
+var maleVoiceDetected=false;
+function normalizedName(v){return (v.name||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()}
+function isFemaleVoice(v){return /female|femin|mujer|helena|sabina|dalia|laura|monica|elvira|zira|paulina|sofia/.test(normalizedName(v))}
+function isMaleVoice(v){var n=normalizedName(v);if(isFemaleVoice(v))return false;
+ return /(^|[^a-z])(male|mascul|hombre|pablo|jorge|alvaro|raul|enrique|diego|carlos|antonio|juan|andres|sergio|miguel|david|manuel|roberto|joel|leonardo)([^a-z]|$)/.test(n)}
+function loadVoices(){var all=speechSynthesis.getVoices().filter(function(v){return /^es/i.test(v.lang)});voices=all.filter(isMaleVoice);maleVoiceDetected=voices.length>0;vsel.innerHTML="";
+ voices.forEach(function(v,i){var o=document.createElement("option");o.value=i;o.textContent=v.name+" · masculina";vsel.appendChild(o)});
+ if(!voices.length){var none=document.createElement("option");none.value="";none.textContent="No se detectó voz masculina española";vsel.appendChild(none);vsel.disabled=true;return}vsel.disabled=false;
  var sv=null;try{sv=localStorage.getItem("voz")}catch(e){}voices.forEach(function(v,i){if(v.name===sv)vsel.value=i})}
 if("speechSynthesis" in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
-vsel.onchange=function(){try{localStorage.setItem("voz",voices[vsel.value].name)}catch(e){}};
+vsel.onchange=function(){var v=voices[vsel.value];if(v)try{localStorage.setItem("voz",v.name)}catch(e){}};
 
 /* progreso guardado en el servidor */
 function save(done){if(PREVIEW)return;var b=JSON.stringify({step:si,sent:sk,reach:reach,done:!!done});
@@ -71,10 +77,11 @@ function mark(){var n=parts.length;$("cap").textContent=parts[sk];
  if(Date.now()-lastSave>5000)save(false)}
 
 function speak(my){if(my!==run)return;
+ if("speechSynthesis" in window&&!voices.length){talk(false);$("status").textContent="No se encontró una voz masculina en español en este dispositivo. Instala una voz masculina y recarga la clase.";return}
  if(sk>=parts.length){talk(false);timer=setTimeout(function(){next(my)},600);return}
  mark();
  if(!("speechSynthesis" in window)){talk(true);timer=setTimeout(function(){if(my!==run)return;talk(false);sk++;speak(my)},Math.max(2500,parts[sk].length*65));return}
- var u=new SpeechSynthesisUtterance(parts[sk]),v=voices[vsel.value];if(v){u.voice=v;u.lang=v.lang}else u.lang="es-ES";u.rate=parseFloat(rsel.value);
+ var u=new SpeechSynthesisUtterance(parts[sk]),v=voices[vsel.value];if(v){u.voice=v;u.lang=v.lang}else u.lang="es-ES";u.rate=parseFloat(rsel.value);u.pitch=maleVoiceDetected?0.94:0.78;
  u.onstart=function(){if(my===run)talk(true)};u.onend=function(){if(my===run){sk++;speak(my)}};u.onerror=function(){if(my===run){sk++;speak(my)}};speechSynthesis.speak(u)}
 function next(my){if(my!==run)return;si++;if(si>=steps.length){si=steps.length-1;finish();return}
  reach=Math.max(reach,si);sk=0;showStep();save(false);speak(my)}
