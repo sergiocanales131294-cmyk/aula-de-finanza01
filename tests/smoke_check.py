@@ -23,7 +23,7 @@ class LandingStructureCheck(HTMLParser):
                 break
 assert first_sentences("Una frase. Dos! Tres?", 2) == "Una frase. Dos!"
 assert lesson_sample(1, 1, 1).startswith("Bienvenido al módulo uno")
-from tools.generate_lesson_audio import batches, split_sentences, token_budget
+from tools.generate_lesson_audio import batches, clip_name, parse_steps, split_sentences, step_specs, token_budget
 assert split_sentences("Primera frase. Otra más, y sigue! ¿Una pregunta? Sí.") == ["Primera frase.", "Otra más, y sigue!", "¿Una pregunta?", "Sí."]
 assert list(batches([(1, 1, "A."), (1, 2, "B."), (2, 1, "C.")], 2)) == [
     [(1, 1, "A."), (1, 2, "B.")], [(2, 1, "C.")]
@@ -31,9 +31,21 @@ assert list(batches([(1, 1, "A."), (1, 2, "B."), (2, 1, "C.")], 2)) == [
 assert token_budget("Uno.") == 96
 assert token_budget("uno dos tres cuatro cinco seis siete ocho nueve diez once doce") == 144
 assert token_budget("palabra " * 40) == 480
+assert parse_steps(None) is None and parse_steps("all") is None
+assert parse_steps("3") == [3] and parse_steps("1-3") == [1, 2, 3]
+assert parse_steps("1,4,7-9") == [1, 4, 7, 8, 9]
+assert step_specs(12, 4) == ["1-3", "4-6", "7-9", "10-12"]
+assert step_specs(12, 2) == ["1-6", "7-12"]
+assert step_specs(3, 4) == ["1", "2", "3"]
+assert clip_name(2, 3) == "step02_phrase03.mp3"
 try:
     list(batches([], 0))
     raise AssertionError("A zero-sized inference batch must be rejected.")
+except ValueError:
+    pass
+try:
+    parse_steps("0")
+    raise AssertionError("Step numbers start at one.")
 except ValueError:
     pass
 
@@ -83,13 +95,16 @@ with tempfile.TemporaryDirectory() as td:
         assert "Ver el texto de este paso" not in sample.text
         assert "Piper" not in sample.text and "s3-pro" not in sample.text
         lesson_js = client.get("/static/lesson.js").text
-        assert "SpeechSynthesisUtterance" in lesson_js and "voiceKind" in lesson_js and "localService!==false" in lesson_js
+        # El reproductor usa DIO y NO debe caer a la voz del navegador (ver lesson.js fallback).
+        assert "voiceKind" in lesson_js and "localService!==false" in lesson_js
+        assert "SpeechSynthesisUtterance" not in lesson_js and "speechSynthesis.speak" not in lesson_js
         assert "function updateInstructor" in lesson_js and 'voiceKind(voice)==="female"' in lesson_js
         assert "/static/instructor-femenina.png" in sample.text
         assert "voiceTest" in lesson_js and "vozNavegador" in lesson_js
         assert '"/api/audio/preview/"+(si+1)+"/"+(sk+1)' in lesson_js
         assert '"/api/audio/"+M+"/"+L+"/"+(si+1)+"/"+(sk+1)' in lesson_js
-        assert "audioUnavailableKey=audioKey" in lesson_js and "window.speechSynthesis.speak(utterance)" in lesson_js
+        assert "audioUnavailableKey=audioKey" in lesson_js
+        assert "No se usará la voz del navegador" in lesson_js
         assert "piper_entry.js" not in lesson_js and 'id="voiceConfirm"' not in sample.text
         assert "El navegador móvil no informa" not in lesson_js and "suena masculina" not in lesson_js
         assert client.get("/leccion/1/1", follow_redirects=False).status_code == 303
@@ -137,6 +152,24 @@ with tempfile.TemporaryDirectory() as td:
         phrase_upload = client.post("/internal/audio-pipeline/audio/1/1/1/1", headers={
             **pipeline_headers, "Content-Type": "audio/mpeg"}, content=fake_mp3)
         assert phrase_upload.status_code == 200
+        # Progreso visible y reanudable: el pipeline consulta qué clips ya existen.
+        clips_before = client.get("/internal/audio-pipeline/clips/1/1", headers=pipeline_headers)
+        assert clips_before.status_code == 200 and clips_before.json()["storage"] == "local"
+        assert {"step01_phrase01.mp3", "step01.mp3"} <= set(clips_before.json()["clips"])
+        source_payload = source_response.json()
+        assert len(source_payload["expected_clips"]) > 50
+        assert source_payload["expected_clips"][0] == "step01_phrase01.mp3"
+        assert client.get("/internal/audio-pipeline/clips/1/1").status_code == 404
+        assert client.get("/healthz").json()["audio_storage"] == "local"
+        # R2 a medias no debe caer en silencio al disco local: se reporta como incompleto.
+        os.environ["R2_BUCKET_NAME"] = "bucket-sin-credenciales"
+        try:
+            assert client.get("/healthz").json()["audio_storage"] == "incomplete"
+            assert client.get("/internal/audio-pipeline/clips/1/1",
+                              headers=pipeline_headers).status_code == 503
+        finally:
+            os.environ.pop("R2_BUCKET_NAME")
+        assert client.get("/healthz").json()["audio_storage"] == "local"
         source_lesson = main_module.lesson_data(1, 1)
         expected_phrase_count = 0
         for step_number, step_data in enumerate(source_lesson["steps"], start=1):
