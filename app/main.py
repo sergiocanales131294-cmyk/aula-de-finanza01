@@ -613,7 +613,7 @@ def healthz():
     try:
         with get_db() as c:
             c.execute("SELECT 1").fetchone()
-        return {"status": "ok", "database": "ok"}
+        return {"status": "ok", "database": "ok", "audio_storage": _r2_status()}
     except sqlite3.Error:
         return JSONResponse({"status": "degraded", "database": "error"}, status_code=503)
 
@@ -1278,8 +1278,21 @@ def _lesson_audio_phrase_path(m: int, l: int, step: int, phrase: int) -> Path:
 def _audio_object_key(m: int, l: int, filename: str) -> str:
     return f"lesson-audio/m{m:02d}/l{l:02d}/{filename}"
 
+def _r2_vars() -> dict:
+    return {name: (os.getenv(name) or "").strip() for name in
+            ("R2_ACCOUNT_ID", "R2_ENDPOINT_URL", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_BUCKET_NAME")}
+
+def _r2_status() -> str:
+    """'r2' si está completo, 'incomplete' si hay variables a medias, 'local' si no hay ninguna."""
+    values = _r2_vars()
+    endpoint = values["R2_ENDPOINT_URL"] or values["R2_ACCOUNT_ID"]
+    required = (endpoint, values["R2_ACCESS_KEY_ID"], values["R2_SECRET_ACCESS_KEY"], values["R2_BUCKET_NAME"])
+    if all(required):
+        return "r2"
+    return "incomplete" if any(required) else "local"
+
 def _r2_is_configured() -> bool:
-    return any(os.getenv(name) for name in ("R2_ACCOUNT_ID", "R2_ENDPOINT_URL", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_BUCKET_NAME"))
+    return _r2_status() != "local"
 
 def _r2_client():
     required = ("R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_BUCKET_NAME")
@@ -1289,11 +1302,14 @@ def _r2_client():
     if not endpoint and account_id:
         endpoint = f"https://{account_id}.r2.cloudflarestorage.com"
     if missing or not endpoint:
-        raise RuntimeError("Cloudflare R2 incompleto: configura R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY y R2_BUCKET_NAME.")
+        raise RuntimeError("Cloudflare R2 incompleto: configura R2_ACCOUNT_ID (o R2_ENDPOINT_URL), R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY y R2_BUCKET_NAME.")
     import boto3
+    from botocore.config import Config
     return boto3.client("s3", endpoint_url=endpoint,
         aws_access_key_id=os.environ["R2_ACCESS_KEY_ID"],
-        aws_secret_access_key=os.environ["R2_SECRET_ACCESS_KEY"], region_name="auto")
+        aws_secret_access_key=os.environ["R2_SECRET_ACCESS_KEY"], region_name="auto",
+        config=Config(signature_version="s3v4", retries={"max_attempts": 3, "mode": "standard"},
+                      connect_timeout=10, read_timeout=60))
 
 def _save_lesson_audio(m: int, l: int, filename: str, raw: bytes) -> None:
     if _r2_is_configured():
@@ -1390,8 +1406,25 @@ def audio_pipeline_source(request: Request, m: int, l: int):
     if not _audio_pipeline_authorized(request): raise HTTPException(404)
     data = lesson_data(m, l)
     if not data: raise HTTPException(404, "Lección no disponible.")
-    return JSONResponse({"module": m, "lesson": l,
-                         "steps": [{"say": str(step.get("say", ""))} for step in data["steps"]]},
+    steps = data["steps"]
+    expected = [f"step{s:02d}_phrase{p:02d}.mp3"
+                for s, step in enumerate(steps, start=1)
+                for p, _ in enumerate(_lesson_audio_phrases(step.get("say", "")), start=1)]
+    return JSONResponse({"module": m, "lesson": l, "expected_clips": expected,
+                         "steps": [{"say": str(step.get("say", ""))} for step in steps]},
+                        headers={"Cache-Control": "no-store"})
+
+@app.get("/internal/audio-pipeline/clips/{m}/{l}")
+def audio_pipeline_clips(request: Request, m: int, l: int):
+    """Clips ya guardados: permite reanudar una generación interrumpida sin repetir trabajo."""
+    if not _audio_pipeline_authorized(request): raise HTTPException(404)
+    if not lesson_data(m, l): raise HTTPException(404, "Lección no disponible.")
+    try:
+        existing = sorted(_list_lesson_audio(m, l))
+    except Exception as exc:
+        audit("system", "audio_storage_read_failed", f"{m}-{l}", type(exc).__name__)
+        raise HTTPException(503, "No se pudo listar el almacenamiento de audio.")
+    return JSONResponse({"module": m, "lesson": l, "clips": existing, "storage": _r2_status()},
                         headers={"Cache-Control": "no-store"})
 
 async def _store_pipeline_audio(request: Request, m: int, l: int, step: int, phrase: int | None):

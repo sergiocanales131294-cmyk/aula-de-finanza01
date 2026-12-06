@@ -17,6 +17,16 @@ on:
         required: true
         default: "1"
         type: string
+      steps:
+        description: 'Pasos a generar ("all", "3", "1-4", "1,4,7-9"); vacío = todos'
+        required: false
+        default: "all"
+        type: string
+      shards:
+        description: Número de jobs en paralelo (1-4)
+        required: false
+        default: "2"
+        type: string
 
 permissions:
   contents: read
@@ -24,6 +34,12 @@ permissions:
 concurrency:
   group: lesson-audio-${{ github.event.client_payload.module || inputs.module || '1' }}-${{ github.event.client_payload.lesson || inputs.lesson || '1' }}
   cancel-in-progress: false
+
+env:
+  LESSON_MODULE: ${{ github.event.client_payload.module || github.event.inputs.module || '1' }}
+  LESSON_NUMBER: ${{ github.event.client_payload.lesson || github.event.inputs.lesson || '1' }}
+  LESSON_STEPS: ${{ github.event.client_payload.steps || github.event.inputs.steps || 'all' }}
+  LESSON_SHARDS: ${{ github.event.client_payload.shards || github.event.inputs.shards || '2' }}
 
 jobs:
   validate:
@@ -48,14 +64,19 @@ jobs:
           python tests/verify_alumni.py
           python tests/verify_stripe_renovacion.py
 
-  generate-and-store:
+  generate:
     if: github.event_name != 'pull_request'
-    name: Generate and store private lesson audio
+    name: Generate clips (shard ${{ matrix.shard }}/${{ strategy.job-total }})
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        # Se generan 4 shards y cada job se queda con su rango de pasos; cuando el
+        # número de shards es menor, los rangos se reparten en bloques contiguos.
+        shard: [1, 2, 3, 4]
     env:
-      LESSON_MODULE: ${{ github.event.client_payload.module || inputs.module || '1' }}
-      LESSON_NUMBER: ${{ github.event.client_payload.lesson || inputs.lesson || '1' }}
       RENDER_APP_URL: ${{ vars.RENDER_APP_URL }}
       AUDIO_PIPELINE_TOKEN: ${{ secrets.AUDIO_PIPELINE_TOKEN }}
       HF_HUB_DISABLE_TELEMETRY: "1"
@@ -63,6 +84,8 @@ jobs:
       PYTHONUNBUFFERED: "1"
       OMP_NUM_THREADS: "4"
       MKL_NUM_THREADS: "4"
+      # Se detiene de forma ordenada antes del límite del job para no perder el lote en curso.
+      TIME_BUDGET_SECONDS: "6300"
     steps:
       - name: Check out this branch
         uses: actions/checkout@v4
@@ -100,12 +123,12 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if [ -z "$AUDIO_PIPELINE_TOKEN" ] || [ -z "$RENDER_APP_URL" ]; then
-            echo "Configure the AUDIO_PIPELINE_TOKEN secret and RENDER_APP_URL Actions variable."
+          if [ -z "${AUDIO_PIPELINE_TOKEN:-}" ] || [ -z "${RENDER_APP_URL:-}" ]; then
+            echo "::error::Configura el secreto AUDIO_PIPELINE_TOKEN y la variable RENDER_APP_URL."
             exit 1
           fi
           if ! [[ "$LESSON_MODULE" =~ ^[0-9]+$ ]] || ! [[ "$LESSON_NUMBER" =~ ^[0-9]+$ ]]; then
-            echo "Invalid module or lesson number."
+            echo "::error::Módulo o clase inválidos."
             exit 1
           fi
           base="${RENDER_APP_URL%/}"
@@ -114,47 +137,130 @@ jobs:
             "$base/internal/audio-pipeline/source/$LESSON_MODULE/$LESSON_NUMBER" \
             -o "$RUNNER_TEMP/lesson.json"
           test -s "$RUNNER_TEMP/lesson.json"
+          # Diagnóstico visible: dónde se está guardando el audio (r2 / local / incomplete).
+          curl --fail --silent --show-error --max-time 60 \
+            -H "Authorization: Bearer $AUDIO_PIPELINE_TOKEN" \
+            "$base/internal/audio-pipeline/clips/$LESSON_MODULE/$LESSON_NUMBER" \
+            -o "$RUNNER_TEMP/clips-before.json"
+          python - "$RUNNER_TEMP/lesson.json" "$RUNNER_TEMP/clips-before.json" <<'PY'
+          import json, os, sys
+          lesson = json.load(open(sys.argv[1], encoding="utf-8"))
+          clips = json.load(open(sys.argv[2], encoding="utf-8"))
+          expected, have = len(lesson.get("expected_clips", [])), len(clips.get("clips", []))
+          print(f"Pasos: {len(lesson['steps'])} | clips esperados: {expected} | ya guardados: {have} | "
+                f"almacenamiento: {clips.get('storage')}")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as fh:
+              fh.write(f"- Clips esperados: **{expected}**, ya guardados al iniciar: **{have}** "
+                       f"(almacenamiento: `{clips.get('storage')}`)\n")
+          PY
 
-      - name: Generate batched sentence clips with Qwen and DIO reference
-        run: >-
-          python -u tools/generate_lesson_audio.py
-          --lesson-json "$RUNNER_TEMP/lesson.json"
-          --voice-audio "$RUNNER_TEMP/dio-reference.mp3"
-          --output-dir "$RUNNER_TEMP/lesson-audio"
-          --batch-size 2
+      - name: Select this shard's steps
+        id: shard
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - "$RUNNER_TEMP/lesson.json" "$LESSON_SHARDS" "${{ matrix.shard }}" "$LESSON_STEPS" <<'PY' >> "$GITHUB_OUTPUT"
+          import json, sys
+          sys.path.insert(0, ".")
+          from tools.generate_lesson_audio import parse_steps, step_specs
+          lesson = json.load(open(sys.argv[1], encoding="utf-8"))
+          shards = max(1, min(4, int(sys.argv[2] or 1)))
+          shard = int(sys.argv[3])
+          blocks = step_specs(len(lesson["steps"]), shards)[:shards]
+          if shard > len(blocks):
+              print("plan=")
+              print("skip=true")
+          else:
+              spec = blocks[shard - 1]
+              selected = parse_steps(spec) or []
+              joined = ",".join(str(n) for n in selected)
+              if sys.argv[4] and sys.argv[4] != "all":
+                  # Intersección con la selección manual del usuario.
+                  wanted = set(parse_steps(sys.argv[4]) or [])
+                  joined = ",".join(str(n) for n in selected if n in wanted)
+              print(f"plan={joined}")
+              print(f"skip={'true' if not joined else 'false'}")
+          PY
+          echo "Pasos de este job: ${{ steps.shard.outputs.plan }}"
 
-      - name: Send sentence clips to private Render storage
+      - name: Generate and upload sentence clips
+        if: steps.shard.outputs.skip != 'true'
+        shell: bash
+        run: |
+          set -o pipefail
+          status=0
+          python -u tools/generate_lesson_audio.py \
+            --lesson-json "$RUNNER_TEMP/lesson.json" \
+            --voice-audio "$RUNNER_TEMP/dio-reference.mp3" \
+            --output-dir "$RUNNER_TEMP/lesson-audio" \
+            --batch-size 2 \
+            --steps "${{ steps.shard.outputs.plan }}" \
+            --upload-base-url "${RENDER_APP_URL%/}" \
+            --upload-token "$AUDIO_PIPELINE_TOKEN" \
+            --skip-existing \
+            --time-budget-seconds "$TIME_BUDGET_SECONDS" 2>&1 | tee "$RUNNER_TEMP/generate.log" || status=$?
+          if [ "$status" -eq 3 ]; then
+            echo "::warning::Se agotó el tiempo de este job con clips pendientes; se reanudan en la próxima ejecución."
+          elif [ "$status" -ne 0 ]; then
+            exit "$status"
+          fi
+          python - "$RUNNER_TEMP/generate.log" "$RUNNER_TEMP/lesson-audio" <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import pathlib, sys
+          log = pathlib.Path(sys.argv[1]).read_text(encoding="utf-8", errors="replace")
+          lines = [line for line in log.splitlines() if line.startswith(("Completed batch", "Ya guardados", "PARCIAL", "LOAD", "Loading"))]
+          folder = pathlib.Path(sys.argv[2])
+          produced = len(list(folder.glob("step*_phrase*.mp3"))) if folder.is_dir() else 0
+          print(f"**Shard `${{ matrix.shard }}`**: {produced} clip(s) generados en esta ejecución.")
+          for line in lines[-6:]:
+              print(f"- {line}")
+          PY
+
+  finalize:
+    if: github.event_name != 'pull_request'
+    name: Verify and publish the lesson audio
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      RENDER_APP_URL: ${{ vars.RENDER_APP_URL }}
+      AUDIO_PIPELINE_TOKEN: ${{ secrets.AUDIO_PIPELINE_TOKEN }}
+    steps:
+      - name: Check out this branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Count stored clips and finish the lesson
         shell: bash
         run: |
           set -euo pipefail
           base="${RENDER_APP_URL%/}"
-          count=0
-          for file in "$RUNNER_TEMP"/lesson-audio/step*_phrase*.mp3; do
-            [ -f "$file" ] || continue
-            name="${file##*/}"
-            if [[ "$name" =~ ^step([0-9]+)_phrase([0-9]+)\.mp3$ ]]; then
-              step=$((10#${BASH_REMATCH[1]}))
-              phrase=$((10#${BASH_REMATCH[2]}))
-            else
-              echo "Unexpected generated clip name: $name"
-              exit 1
-            fi
-            curl --fail --silent --show-error --max-time 120 \
-              -X POST \
-              -H "Authorization: Bearer $AUDIO_PIPELINE_TOKEN" \
-              -H "Content-Type: audio/mpeg" \
-              --data-binary "@$file" \
-              "$base/internal/audio-pipeline/audio/$LESSON_MODULE/$LESSON_NUMBER/$step/$phrase" \
-              -o /dev/null
-            count=$((count + 1))
-          done
-          if [ "$count" -eq 0 ]; then
-            echo "No MP3 sentence clips were generated."
-            exit 1
+          auth=(-H "Authorization: Bearer $AUDIO_PIPELINE_TOKEN")
+          curl --fail --silent --show-error --max-time 60 "${auth[@]}" \
+            "$base/internal/audio-pipeline/source/$LESSON_MODULE/$LESSON_NUMBER" -o "$RUNNER_TEMP/lesson.json"
+          curl --fail --silent --show-error --max-time 60 "${auth[@]}" \
+            "$base/internal/audio-pipeline/clips/$LESSON_MODULE/$LESSON_NUMBER" -o "$RUNNER_TEMP/clips.json"
+          python - "$RUNNER_TEMP/lesson.json" "$RUNNER_TEMP/clips.json" <<'PY'
+          import json, os, sys
+          expected = json.load(open(sys.argv[1], encoding="utf-8"))["expected_clips"]
+          data = json.load(open(sys.argv[2], encoding="utf-8"))
+          have = set(data["clips"])
+          missing = [name for name in expected if name not in have]
+          print(f"Almacenamiento: {data['storage']} | completos: {len(expected)-len(missing)}/{len(expected)}")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as fh:
+              fh.write(f"- Completos: **{len(expected)-len(missing)}/{len(expected)}** "
+                       f"(almacenamiento: `{data['storage']}`)\n")
+              if missing:
+                  fh.write(f"- Faltan {len(missing)} clips, p. ej. `{missing[0]}`. "
+                           "Vuelve a ejecutar el workflow: los ya generados se omiten.\n")
+          with open(os.environ["RUNNER_TEMP"] + "/missing.txt", "w", encoding="utf-8") as fh:
+              fh.write(str(len(missing)))
+          PY
+          MISSING_CLIPS="$(cat "$RUNNER_TEMP/missing.txt")"
+          if [ "$MISSING_CLIPS" -eq 0 ]; then
+            curl --fail --silent --show-error --max-time 120 -X POST "${auth[@]}" \
+              "$base/internal/audio-pipeline/complete/$LESSON_MODULE/$LESSON_NUMBER" -o /dev/null
+            echo "Lección $LESSON_MODULE-$LESSON_NUMBER verificada y publicada."
+          else
+            echo "::warning::Faltan $MISSING_CLIPS clips. Ejecuta de nuevo «Generate private lesson audio» para continuar donde quedó."
           fi
-          curl --fail --silent --show-error --max-time 60 \
-            -X POST \
-            -H "Authorization: Bearer $AUDIO_PIPELINE_TOKEN" \
-            "$base/internal/audio-pipeline/complete/$LESSON_MODULE/$LESSON_NUMBER" \
-            -o /dev/null
-          echo "Stored and verified $count DIO sentence clips for lesson $LESSON_MODULE-$LESSON_NUMBER."
