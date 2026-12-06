@@ -2035,7 +2035,6 @@ def admin_lesson_save(request: Request, m: int, l: int, content_json: str = Form
                      updated_at=excluded.updated_at, updated_by=excluded.updated_by""",
                   (f"{m}-{l}", json.dumps(data, ensure_ascii=False), now(), u["email"]))
     audit(u["email"], "editar_leccion", f"{m}-{l}")
-    _clear_lesson_audio(m, l)
     queued = _queue_lesson_audio(m, l)
     return RedirectResponse(f"/admin/contenido/{m}/{l}?audio={'encolado' if queued else 'pendiente'}", 303)
 
@@ -2049,7 +2048,6 @@ def admin_lesson_toggle(request: Request, m: int, l: int):
                      ON CONFLICT(key) DO UPDATE SET published=excluded.published, updated_at=excluded.updated_at, updated_by=excluded.updated_by""",
                   (f"{m}-{l}", new_pub, now(), u["email"]))
     audit(u["email"], "publicar_leccion" if new_pub else "despublicar_leccion", f"{m}-{l}")
-    _clear_lesson_audio(m, l)
     queued = _queue_lesson_audio(m, l) if new_pub else False
     return RedirectResponse(f"/admin/contenido/{m}/{l}?audio={'encolado' if queued else 'pendiente'}", 303)
 
