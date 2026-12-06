@@ -68,6 +68,7 @@ with tempfile.TemporaryDirectory() as td:
         assert "Bienvenida y objetivos" in sample.text and "Gastos fijos, variables y discrecionales" not in sample.text
         assert 'id="voiceSel"' in sample.text and 'id="voiceSel" aria-label="Voz de respaldo del navegador" hidden' in sample.text
         assert 'class="voice-primary"' in sample.text and "DIO" in sample.text and "Respaldo automático del dispositivo" in sample.text
+        assert 'id="voiceTest" type="button">Probar DIO</button>' in sample.text
         assert "Ver el texto de este paso" not in sample.text
         assert "Piper" not in sample.text and "s3-pro" not in sample.text
         lesson_js = client.get("/static/lesson.js").text
