@@ -2,7 +2,7 @@
 {% if preview %}<p class="note"><a href="/">← Volver al inicio</a> · Clase de muestra gratuita</p>{% else %}<p class="note"><a href="/curso">← Mi curso</a> · Módulo {{ m }}: {{ mod.title }} · Clase {{ l }}</p>{% endif %}
 <div class="lhead"><div><h1>{{ lesson.title }}</h1><p class="note" style="margin:0">Objetivo: {{ lesson.objective }}</p></div>
 <div class="chips">{% if preview %}<span>Avance gratuito</span><span>4 pasos</span>{% else %}<span>⏱ {{ ((lesson.steps|map(attribute='say')|join(' ')).split()|length / 145)|round|int }} min</span><span>{{ lesson.steps|length }} pasos</span>{% endif %}</div></div>
-<div id="lesson" data-m="{{ m }}" data-l="{{ l }}" data-preview="{{ 1 if preview else 0 }}" data-assets="{{ asset_v }}">
+<div id="lesson" data-m="{{ m }}" data-l="{{ l }}" data-preview="{{ 1 if preview else 0 }}">
 {% if lesson.video_url %}
 <video id="vid" controls preload="metadata" style="width:100%;border-radius:10px;background:#000;margin-top:1rem" src="{{ lesson.video_url }}"></video>
 <p class="note" id="status"></p>
@@ -22,14 +22,13 @@
 <button class="btn ghost" id="nextBtn" disabled title="Siguiente paso">Siguiente ⏭</button>
 <button class="btn ghost" id="repBtn" disabled title="Repetir la frase actual">↺ Repetir frase</button>
 <span class="sp"></span>
-<select id="voiceSel" aria-label="Voz neuronal masculina">
-<option value="es_MX-ald-medium">Ald · Latinoamérica (varón)</option>
-<option value="es_ES-davefx-medium">Davefx · España (varón)</option>
+<select id="voiceSel" aria-label="Voz masculina del navegador">
+<option value="">Buscando voces del navegador…</option>
 </select>
 <select id="rateSel" aria-label="Velocidad"><option value="0.85">Lenta</option><option value="0.95" selected>Normal</option><option value="1.1">Rápida</option></select>
 </div>
 <p class="note" id="status" style="margin:.6rem 0 0"></p>
-<p class="note voice-note" id="voiceNotice" aria-live="polite">Piper no cobra por uso y procesa el texto en este dispositivo. En la primera voz se descargan el motor (aprox. 28 MB) y el modelo (aprox. 60 MB); quedan guardados en este navegador. Cada voz adicional descarga su propio modelo.</p>
+<p class="note voice-note" id="voiceNotice" aria-live="polite">Usa las voces masculinas en español que ya estén disponibles en tu dispositivo. No se descargan modelos ni se envía el texto a un servicio externo. La disponibilidad y calidad dependen del navegador y del sistema.</p>
 </div>
 <aside class="idx card"><h3>Contenido de la clase</h3><ol id="idx"></ol></aside>
 </div>
