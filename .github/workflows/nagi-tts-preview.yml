@@ -60,7 +60,7 @@ jobs:
           fi
           python tools/pocket_tts_nagi_preview.py \
             --voice-audio "$RUNNER_TEMP/nagi-reference.mp3" \
-            --sentences "$PREVIEW_SENTENCES" \
+            --sentences "${PREVIEW_SENTENCES:-2}" \
             --output "$RUNNER_TEMP/nagi-spanish-preview.wav"
 
       - name: Publish preview as a downloadable workflow artifact
