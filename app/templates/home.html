@@ -90,11 +90,54 @@
 .lp.ft{padding:3rem 0 2rem;border-top:1px solid var(--line)}.lp.ft .g{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
 .lp.ft h4{margin:0 0 .7rem;font-size:.9rem}.lp.ft a{display:block;color:var(--mute);text-decoration:none;padding:.2rem 0;font-size:.92rem}.lp.ft a:hover{color:var(--acc)}
 .lp.ft .legal{margin-top:2rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--mute);font-size:.82rem;line-height:1.55}
+.student-dash{min-height:70vh;padding:3.5rem 0 5rem;background:radial-gradient(800px 420px at 85% 0%,color-mix(in srgb,var(--acc) 13%,transparent),transparent)}
+.student-dash .welcome{display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:stretch}
+.student-dash .welcome-copy,.student-dash .progress-card,.student-dash .quick-card{border:1px solid var(--line);background:var(--panel);border-radius:20px;padding:clamp(1.4rem,3vw,2.2rem)}
+.student-dash .welcome-copy{background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 13%,var(--panel)),var(--panel) 70%)}
+.student-dash .eyebrow{display:inline-flex;gap:.5rem;align-items:center;color:var(--ok);font-size:.82rem;font-weight:700;letter-spacing:.04em;margin-bottom:1rem}
+.student-dash h1{font-size:clamp(2.1rem,4.5vw,3.3rem);line-height:1.08;margin:0 0 1rem}
+.student-dash .welcome-copy p{max-width:580px;color:var(--mute);font-size:1.08rem;line-height:1.65;margin:0}
+.student-dash .welcome-copy .ctas{margin:1.6rem 0 0}
+.student-dash .progress-card{display:flex;flex-direction:column;justify-content:center}
+.student-dash .progress-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1.3rem}
+.student-dash .progress-top strong{font:600 2rem Fraunces,Georgia,serif;color:var(--acc)}
+.student-dash .progress-track{height:12px;border-radius:999px;background:var(--bg);overflow:hidden;border:1px solid var(--line)}
+.student-dash .progress-track span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--acc),var(--ok));transition:width .3s}
+.student-dash .progress-note{color:var(--mute);font-size:.9rem;margin:.9rem 0 0}
+.student-dash .quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.2rem}
+.student-dash .quick-card{display:flex;flex-direction:column;gap:.55rem;text-decoration:none;color:inherit;transition:transform .18s,border-color .18s}
+.student-dash .quick-card:hover{transform:translateY(-3px);border-color:var(--acc)}
+.student-dash .quick-card .ib{margin-bottom:.3rem}.student-dash .quick-card strong{font-size:1rem}.student-dash .quick-card span:last-child{color:var(--mute);font-size:.9rem;line-height:1.45}
+.student-dash .dash-heading{margin:2.5rem 0 .3rem;font:600 1.5rem Fraunces,Georgia,serif}
+@media(max-width:760px){.student-dash .welcome{grid-template-columns:1fr}.student-dash .quick-grid{grid-template-columns:1fr}.student-dash{padding:2rem 0 3rem}}
 @media(max-width:900px){.lp .lph .g,.lp .about,.lp .ref,.lp .faq2{grid-template-columns:1fr;gap:1.6rem}.lp .g3{grid-template-columns:1fr 1fr}.lp .steps{grid-template-columns:1fr 1fr}.lp .ref{padding:1.6rem}.lp.ft .g{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.lp .g3,.lp .g2,.lp .steps{grid-template-columns:1fr}.lp .stats{grid-template-columns:1fr 1fr}.lp .stats div:nth-child(2){border-right:0}.lp .stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}.lp .mod2 ol{columns:1;padding-left:2.2rem}.lp .mod2 .m{display:none}.lp .s{padding:3rem 0}}
 </style>
 <div class="lp">
-
+{% if active and not adm %}
+{% set progress_pct = (done_count * 100 / total_lessons)|round|int if total_lessons else 0 %}
+<main class="student-dash"><div class="c">
+<div class="welcome">
+<section class="welcome-copy">
+<div class="eyebrow">{{ ico('check') }} Tu acceso está activo</div>
+<h1>¡Qué bueno verte de nuevo!</h1>
+<p>Tu aprendizaje sigue aquí, justo donde lo dejaste. Avanza a tu ritmo y convierte cada clase en una decisión financiera más consciente.</p>
+<div class="ctas"><a class="btn lg" href="/curso">{{ ico('play') }} Ir a mi curso</a></div>
+</section>
+<section class="progress-card" aria-label="Tu progreso en el curso">
+<div class="progress-top"><div><span class="tag">Tu recorrido</span><h2 style="margin:0;font-size:1.45rem">Vas avanzando</h2></div><strong>{{ progress_pct }}%</strong></div>
+<div class="progress-track" role="progressbar" aria-valuenow="{{ progress_pct }}" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del curso"><span style="width:{{ progress_pct }}%"></span></div>
+<p class="progress-note"><b>{{ done_count }}</b> de {{ total_lessons }} clases completadas. Tu progreso se guarda automáticamente.</p>
+</section>
+</div>
+<h2 class="dash-heading">Tu espacio de aprendizaje</h2>
+<div class="quick-grid">
+<a class="quick-card" href="/curso"><span class="ib">{{ ico('book') }}</span><strong>Continuar aprendiendo</strong><span>Retoma tus módulos, clases y evaluaciones.</span></a>
+<a class="quick-card" href="/panel"><span class="ib">{{ ico('chart') }}</span><strong>Mi progreso</strong><span>Consulta tu avance y los logros que has desbloqueado.</span></a>
+{% if completed %}<a class="quick-card" href="/referidos"><span class="ib">{{ ico('users') }}</span><strong>Comparte el curso</strong><span>Ya puedes acceder a tu espacio de referidos.</span></a>{% else %}<a class="quick-card" href="/curso"><span class="ib">{{ ico('target') }}</span><strong>Un paso a la vez</strong><span>Completa tus clases para desbloquear nuevos logros.</span></a>{% endif %}
+</div>
+</div></main>
+{% else %}
 <header class="lph"><div class="c">
 <div class="g">
 <div>
@@ -249,6 +292,7 @@
 
 <section class="cta"><h2>Empieza por ordenar tu dinero</h2><p>Es la base de todo lo demás. Da el primer paso hoy.</p>
 <a class="btn inv lg" href="{{ cta }}">{{ cta_label }}</a>{% if preview %} <a class="btn line lg" href="/muestra">Ver clase de muestra gratis</a>{% endif %}</section>
+{% endif %}
 </div>
 {% endblock %}
 {% block footer %}<footer class="lp ft"><div class="c"><div class="g">
