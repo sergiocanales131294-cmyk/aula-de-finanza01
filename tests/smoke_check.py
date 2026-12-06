@@ -71,6 +71,8 @@ with tempfile.TemporaryDirectory() as td:
         assert "function updateInstructor" in lesson_js and 'voiceKind(voice)==="female"' in lesson_js
         assert "/static/instructor-femenina.png" in sample.text
         assert "voiceTest" in lesson_js and "vozNavegador" in lesson_js
+        assert 'new Audio("/api/audio/"+M+"/"+L+"/"+(si+1))' in lesson_js
+        assert "audioUnavailableStep=si" in lesson_js and "window.speechSynthesis.speak(utterance)" in lesson_js
         assert "piper_entry.js" not in lesson_js and 'id="voiceConfirm"' not in sample.text
         assert "El navegador móvil no informa" not in lesson_js and "suena masculina" not in lesson_js
         assert client.get("/leccion/1/1", follow_redirects=False).status_code == 303

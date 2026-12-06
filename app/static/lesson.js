@@ -23,13 +23,14 @@ function loadQuiz(){fetch("/api/examen/"+M+"/"+L).then(function(r){if(!r.ok)thro
 if($("vid")){$("vid").onended=function(){$("status").textContent="Clase terminada. Responde el examen.";loadQuiz()};return}
 
 var run=0,si=0,sk=0,reach=0,paused=false,started=false,finished=false,timer=null,lastSave=0,parts=[],items=[],itemCues=[];
+var currentAudio=null,audioAttemptedStep=-1,audioUnavailableStep=-1,audioResumeTime=0;
 var nativeVoices=[];
 var vsel=$("voiceSel"),rsel=$("rateSel"),mainBtn=$("mainBtn"),prevBtn=$("prevBtn"),nextBtn=$("nextBtn"),repBtn=$("repBtn"),ol=$("idx");
 var titles=steps.map(function(s,i){if(s.title)return s.title;var d=document.createElement("div");d.innerHTML=s.board;var b=d.querySelector(".big");return b?b.textContent:"Paso "+(i+1)});
 
 /* avatar */
 function talk(on){var a=$("avatar");a.classList.toggle("talk",on)}
-function halt(){clearTimeout(timer);run++;if(window.speechSynthesis)window.speechSynthesis.cancel();talk(false)}
+function halt(){clearTimeout(timer);run++;if(currentAudio){try{audioResumeTime=currentAudio.currentTime||audioResumeTime;currentAudio.pause()}catch(e){}currentAudio=null}audioAttemptedStep=-1;if(window.speechSynthesis)window.speechSynthesis.cancel();talk(false)}
 
 /* Clasifica las voces españolas disponibles para sincronizar el avatar con la voz elegida. */
 function voiceKind(v){var name=((v.name||"")+" "+(v.voiceURI||"")).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase(),gender=String(v.gender||"").toLowerCase();
@@ -49,11 +50,11 @@ function refreshNativeVoices(){if(!vsel)return;if(!window.speechSynthesis){vsel.
  function rank(v){return voiceKind(v)==="male"?0:voiceKind(v)==="female"?1:2}
  nativeVoices.sort(function(a,b){return rank(a)-rank(b)});vsel.innerHTML="";
  if(!nativeVoices.length){var empty=document.createElement("option");empty.value="";empty.textContent="No hay voz en español";vsel.appendChild(empty);vsel.disabled=true;
-  $("voiceNotice").textContent="Instala una voz española en los ajustes de voz del teléfono para usarla aquí.";$("voiceTest").hidden=true;return}
+  $("voiceNotice").textContent="El curso reproducirá su audio cuando esté disponible; para el respaldo, instala una voz española en el teléfono.";$("voiceTest").hidden=true;return}
  vsel.disabled=false;var placeholder=document.createElement("option");placeholder.value="";placeholder.textContent="Elige una voz";vsel.appendChild(placeholder);
  nativeVoices.forEach(function(v,i){var o=document.createElement("option");o.value=String(i);var kind=voiceKind(v);o.textContent=v.name+" · "+v.lang+(kind==="male"?" (masculina)":kind==="female"?" (femenina)":"");vsel.appendChild(o)});
  var idx=nativeVoices.findIndex(function(v){return v.voiceURI===previous});if(idx<0)idx=nativeVoices.findIndex(function(v){return voiceKind(v)==="male"});if(idx<0)idx=nativeVoices.findIndex(function(v){return voiceKind(v)==="female"});if(idx<0&&nativeVoices.length)idx=0;vsel.value=idx>=0?String(idx):"";
- $("voiceNotice").textContent="Selecciona una voz y pulsa «Probar voz» para escucharla.";updateVoiceTest();updateInstructor(chosenVoice());
+ $("voiceNotice").textContent="Se usa el audio de la clase cuando está disponible; la voz elegida es el respaldo.";updateVoiceTest();updateInstructor(chosenVoice());
 }
 refreshNativeVoices();if(window.speechSynthesis)window.speechSynthesis.addEventListener?window.speechSynthesis.addEventListener("voiceschanged",refreshNativeVoices):window.speechSynthesis.onvoiceschanged=refreshNativeVoices;
 vsel.onchange=function(){var v=chosenVoice();if(v)try{localStorage.setItem("vozNavegador",v.voiceURI)}catch(e){}updateVoiceTest();updateInstructor(v);
@@ -78,7 +79,7 @@ function setMain(){mainBtn.textContent=!started?"▶ Iniciar clase":finished?"�
  prevBtn.disabled=!started;repBtn.disabled=!started||finished;nextBtn.disabled=!started||si>=reach||finished;paintIndex()}
 
 /* pizarra y subtítulo sincronizados con la voz */
-function showStep(){var s=steps[si];$("board").innerHTML=s.board;
+function showStep(){var s=steps[si];audioAttemptedStep=-1;audioUnavailableStep=-1;audioResumeTime=0;$("board").innerHTML=s.board;
  parts=(s.say.match(/[^.!?]+[.!?]*/g)||[s.say]).map(function(x){return x.trim()}).filter(Boolean);
  items=[].slice.call($("board").querySelectorAll(".coins span,.bars>div"));
  var stop={"para":1,"como":1,"desde":1,"sobre":1,"entre":1,"tus":1,"sus":1,"todo":1,"cada":1,"porque":1,"cuando":1,"donde":1,"tambien":1,"hacia":1,"antes":1,"despues":1};
@@ -97,6 +98,17 @@ function mark(){var n=parts.length;$("cap").textContent=parts[sk];
 
 function speak(my){if(my!==run)return;
  if(sk>=parts.length){talk(false);timer=setTimeout(function(){next(my)},600);return}
+ if(audioAttemptedStep!==si&&audioUnavailableStep!==si){
+  audioAttemptedStep=si;var audio=new Audio("/api/audio/"+M+"/"+L+"/"+(si+1)),failed=false,resumeAt=audioResumeTime;currentAudio=audio;audio.preload="auto";audio.playbackRate=parseFloat(rsel.value)||1;
+  function fallback(){if(failed||my!==run)return;failed=true;audioUnavailableStep=si;audioResumeTime=0;if(currentAudio===audio)currentAudio=null;speak(my)}
+  audio.onloadedmetadata=function(){if(my!==run||currentAudio!==audio)return;var target=resumeAt>0?resumeAt:(sk>0&&parts.length?audio.duration*sk/parts.length:0);if(target>0&&target<audio.duration){audio.currentTime=target;audioResumeTime=target}};
+  audio.onplay=function(){if(my!==run)return;mark();talk(true);$("status").textContent="Reproduciendo el audio de la clase"};
+  audio.ontimeupdate=function(){if(my!==run||!isFinite(audio.duration)||audio.duration<=0)return;audioResumeTime=audio.currentTime;var nextSentence=Math.min(parts.length-1,Math.floor(audio.currentTime/audio.duration*parts.length));if(nextSentence!==sk){sk=nextSentence;mark()}$("pbar").style.width=Math.round((si+Math.min(1,audio.currentTime/audio.duration))/steps.length*100)+"%"};
+  audio.onended=function(){if(my!==run)return;if(currentAudio===audio)currentAudio=null;audioResumeTime=0;talk(false);sk=parts.length;speak(my)};
+  audio.onerror=fallback;
+  try{var promise=audio.play();if(promise&&promise.catch)promise.catch(fallback)}catch(err){fallback()}
+  return;
+ }
  var phrase=parts[sk],voice=chosenVoice();
  if(!window.speechSynthesis||!window.SpeechSynthesisUtterance||!voice){talk(false);$("status").textContent="Selecciona una voz en español para iniciar la clase.";return}
  var utterance=new window.SpeechSynthesisUtterance(phrase);utterance.voice=voice;utterance.lang=voice.lang;utterance.rate=parseFloat(rsel.value)||0.95;
