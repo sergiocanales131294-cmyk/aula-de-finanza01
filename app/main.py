@@ -76,6 +76,13 @@ SUPPORT_DIR = Path(os.getenv("SUPPORT_UPLOAD_DIR", str(BASE / "support_private")
 if SUPPORT_DIR == MEDIA_DIR or MEDIA_DIR in SUPPORT_DIR.parents:
     raise RuntimeError("SUPPORT_UPLOAD_DIR debe estar fuera del directorio público /media")
 SUPPORT_DIR.mkdir(parents=True, exist_ok=True)
+# Audios privados del curso: nunca se montan como archivos estáticos públicos.
+# En Render se ubican en el disco persistente /data.
+LESSON_AUDIO_DIR = Path(os.getenv("LESSON_AUDIO_DIR", "/tmp/aula-lesson-audio")).resolve()
+if LESSON_AUDIO_DIR == MEDIA_DIR or MEDIA_DIR in LESSON_AUDIO_DIR.parents:
+    raise RuntimeError("LESSON_AUDIO_DIR debe estar fuera del directorio público /media")
+LESSON_AUDIO_DIR.mkdir(parents=True, exist_ok=True)
+LESSON_AUDIO_MAX_BYTES = 20 * 1024 * 1024
 
 # Lifespan: inicializa DB y ejecuta migraciones al arranque.
 # Garantiza que las tablas existan en el primer deploy del volumen vacío.
@@ -1257,6 +1264,23 @@ def lesson(request: Request, m: int, l: int):
         r = c.execute("SELECT step,sent,reach,done FROM lesson_pos WHERE user_id=? AND key=?", (u["id"], f"{m}-{l}")).fetchone()
     return render(request, "leccion.html", m=m, l=l, lesson=data, mod=mod, pos=dict(r) if r else None)
 
+def _lesson_audio_path(m: int, l: int, step: int) -> Path:
+    return LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}" / f"step{step:02d}.mp3"
+
+@app.get("/api/audio/{m}/{l}/{step}")
+def lesson_audio(request: Request, m: int, l: int, step: int):
+    """Entrega audio solo a estudiantes activos con acceso a esa lección."""
+    u = current_user(request)
+    if not u or not is_active(u): raise HTTPException(403)
+    data = lesson_data(m, l)
+    if not data or not can_open(u, done_keys(u["id"]), m, l): raise HTTPException(404)
+    if not 1 <= step <= len(data.get("steps", [])): raise HTTPException(404)
+    path = _lesson_audio_path(m, l, step)
+    if not path.is_file(): raise HTTPException(404, "El audio de esta clase aún no está disponible.")
+    return FileResponse(path, media_type="audio/mpeg", headers={
+        "Cache-Control": "private, no-store", "Content-Disposition": 'inline; filename="audio-clase.mp3"'
+    })
+
 @app.post("/api/posicion/{m}/{l}")
 async def save_position(request: Request, m: int, l: int):
     u = current_user(request)
@@ -2015,6 +2039,38 @@ def cms_save(request: Request, csrf: str = Form(...), hero_title: str = Form(...
         audit(u["email"], "publicar_cms", 1)
         return RedirectResponse("/admin/editor?publicado=1", 303)
     return RedirectResponse("/admin/editor?guardado=1", 303)
+
+@app.post("/admin/audio/{m}/{l}/{step}")
+async def admin_upload_lesson_audio(
+    request: Request, m: int, l: int, step: int,
+    csrf: str = Form(...), audio: UploadFile = File(...),
+):
+    """Carga un MP3 al disco privado del curso; solo administrador."""
+    u = current_user(request)
+    if not is_admin(u): raise HTTPException(403)
+    check_cms_csrf(request, csrf)
+    data = lesson_data(m, l)
+    if not data or not 1 <= step <= len(data.get("steps", [])):
+        raise HTTPException(404, "Lección o paso no encontrado.")
+    raw = await audio.read(LESSON_AUDIO_MAX_BYTES + 1)
+    try:
+        if len(raw) > LESSON_AUDIO_MAX_BYTES:
+            raise HTTPException(413, "El MP3 supera el límite de 20 MB.")
+        is_mp3 = raw.startswith(b"ID3") or (len(raw) >= 2 and raw[0] == 0xFF and (raw[1] & 0xE0) == 0xE0)
+        if not is_mp3:
+            raise HTTPException(400, "El archivo no parece ser un MP3 válido.")
+        destination = _lesson_audio_path(m, l, step)
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        temporary = destination.with_name(destination.name + "." + secrets.token_hex(8) + ".tmp")
+        try:
+            temporary.write_bytes(raw)
+            os.replace(temporary, destination)
+        finally:
+            temporary.unlink(missing_ok=True)
+    finally:
+        await audio.close()
+    audit(u["email"], "subir_audio_leccion", f"{m}-{l}-{step}", f"{len(raw)} bytes")
+    return JSONResponse({"ok": True, "size_bytes": len(raw)}, headers={"Cache-Control": "no-store"})
 
 @app.post("/admin/editor/subir-imagen")
 async def cms_upload_image(request: Request, csrf: str = Form(...), image: UploadFile = File(...)):
