@@ -72,6 +72,8 @@ with tempfile.TemporaryDirectory() as td:
         assert 'href="/muestra"' not in nav and 'href="/#temario"' not in nav
         assert 'href="/panel"' in nav and 'href="/curso"' in nav
         assert "29 USD" not in home.text and "Comprar el curso" not in home.text
+        assert "Crear cuenta" not in home.text and "Iniciar sesión" not in home.text
+        assert 'href="/curso">Ir a mi curso' in home.text and 'href="/panel">Ver mi progreso' in home.text
         assert "de 100 clases completadas" in home.text and "Tu progreso se guarda automáticamente" in home.text
         assert client.get("/curso").status_code == 200
         panel = client.get("/panel")
