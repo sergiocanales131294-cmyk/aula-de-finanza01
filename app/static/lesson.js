@@ -50,7 +50,8 @@ function refreshNativeVoices(){if(!vsel)return;if(!window.speechSynthesis){vsel.
  nativeVoices.forEach(function(v,i){var o=document.createElement("option");o.value=String(i);o.textContent=v.name+" · "+v.lang+(voiceKind(v)==="male"?" (masculina detectada)":" (género no identificado)");vsel.appendChild(o)});
  var idx=nativeVoices.findIndex(function(v){return v.voiceURI===previous});
  if(idx<0)idx=nativeVoices.findIndex(function(v){return voiceKind(v)==="male"});vsel.value=idx>=0?String(idx):"";
- $("voiceNotice").textContent=maleCount?"Se muestran voces españolas locales; las de género desconocido requieren que las pruebes y confirmes antes de usarlas. Las voces que el navegador marca como remotas se excluyen.":"El navegador móvil no informa el género de sus voces. Selecciona una, pruébala y confirma solo si suena masculina. Las voces que el navegador marca como remotas se excluyen.";updateVoiceTest();
+ var serviceNote=nativeVoices.some(function(v){return v.localService!==true})?"El navegador no confirma si todas las voces usan procesamiento local.":"El navegador marca estas voces como locales.";
+ $("voiceNotice").textContent=(maleCount?"Se muestran voces españolas del sistema; las de género desconocido requieren que las pruebes y confirmes antes de usarlas.":"El navegador móvil no informa el género de sus voces. Selecciona una, pruébala y confirma solo si suena masculina.")+" Se excluyen las que marca como remotas. "+serviceNote;updateVoiceTest();
 }
 refreshNativeVoices();if(window.speechSynthesis)window.speechSynthesis.addEventListener?window.speechSynthesis.addEventListener("voiceschanged",refreshNativeVoices):window.speechSynthesis.onvoiceschanged=refreshNativeVoices;
 vsel.onchange=function(){var v=chosenVoice();if(v)try{localStorage.setItem("vozNavegador",v.voiceURI)}catch(e){}updateVoiceTest();
