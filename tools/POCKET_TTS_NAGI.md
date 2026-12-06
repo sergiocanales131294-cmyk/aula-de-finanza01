@@ -1,6 +1,6 @@
 # NAGI: muestra en la nube mediante GitHub Actions
 
-La prueba genera un WAV de voz en español con el MP3 NAGI como referencia. **No cambia el reproductor ni el código de producción, y no usa una API comercial de voz.** La inferencia corre en un runner temporal de GitHub Actions; el resultado queda como artefacto descargable durante siete días, no se publica en el sitio ni se añade al repositorio automáticamente.
+La prueba genera un WAV de voz en español con el MP3 NAGI como referencia. **No cambia el reproductor ni el código de producción, y no usa una API comercial de voz.** La inferencia corre en un runner temporal de GitHub Actions. Como este repositorio es público, el workflow no sube el audio generado como artefacto para no exponerlo. En repositorios privados, el artefacto temporal se conserva siete días; eso no sustituye al almacenamiento privado y permanente requerido por el curso.
 
 ## Revisión preliminar de la referencia
 

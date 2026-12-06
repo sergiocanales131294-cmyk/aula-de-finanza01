@@ -63,7 +63,12 @@ jobs:
             --sentences "${PREVIEW_SENTENCES:-2}" \
             --output "$RUNNER_TEMP/nagi-spanish-preview.wav"
 
-      - name: Publish preview as a downloadable workflow artifact
+      - name: Keep preview private on public repositories
+        if: ${{ github.event.repository.private != true }}
+        run: echo "::notice::Audio artifact is not uploaded because this repository is public. Configure private course storage before publishing lesson audio."
+
+      - name: Upload temporary artifact only for private repositories
+        if: ${{ github.event.repository.private == true }}
         uses: actions/upload-artifact@v4
         with:
           name: nagi-spanish-preview-${{ github.run_id }}
