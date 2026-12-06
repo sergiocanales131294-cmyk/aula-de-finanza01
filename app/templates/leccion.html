@@ -2,7 +2,7 @@
 {% if preview %}<p class="note"><a href="/">← Volver al inicio</a> · Clase de muestra gratuita</p>{% else %}<p class="note"><a href="/curso">← Mi curso</a> · Módulo {{ m }}: {{ mod.title }} · Clase {{ l }}</p>{% endif %}
 <div class="lhead"><div><h1>{{ lesson.title }}</h1><p class="note" style="margin:0">Objetivo: {{ lesson.objective }}</p></div>
 <div class="chips">{% if preview %}<span>Avance gratuito</span><span>4 pasos</span>{% else %}<span>⏱ {{ ((lesson.steps|map(attribute='say')|join(' ')).split()|length / 145)|round|int }} min</span><span>{{ lesson.steps|length }} pasos</span>{% endif %}</div></div>
-<div id="lesson" data-m="{{ m }}" data-l="{{ l }}" data-preview="{{ 1 if preview else 0 }}">
+<div id="lesson" data-m="{{ m }}" data-l="{{ l }}" data-preview="{{ 1 if preview else 0 }}" data-instructor-male="/static/instructor.png?v={{ asset_v }}" data-instructor-female="/static/instructor-femenina.png?v={{ asset_v }}">
 {% if lesson.video_url %}
 <video id="vid" controls preload="metadata" style="width:100%;border-radius:10px;background:#000;margin-top:1rem" src="{{ lesson.video_url }}"></video>
 <p class="note" id="status"></p>
@@ -12,7 +12,7 @@
 <div id="resume" class="banner hide"></div>
 <div class="prog" aria-hidden="true"><i id="pbar"></i></div>
 <div class="stage2">
-<div class="avatar" id="avatar" aria-label="Instructor de la clase"><img src="/static/instructor.png?v={{ asset_v }}" alt="Instructor virtual con traje negro"><div class="voice-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="note" style="text-align:center">Instructor de Aula de Finanzas</div></div>
+<div class="avatar" id="avatar" aria-label="Instructor de la clase"><img id="instructorImage" src="/static/instructor.png?v={{ asset_v }}" alt="Instructor virtual con traje negro"><div class="voice-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="note" id="instructorLabel" style="text-align:center">Instructor de Aula de Finanzas</div></div>
 <div class="board" id="board" aria-live="polite"><div class="big">Clase {{ l }}</div><div>{{ lesson.title }}</div></div>
 </div>
 <div class="cap" id="cap" aria-live="polite">Pulsa «Iniciar clase» para comenzar.</div>
