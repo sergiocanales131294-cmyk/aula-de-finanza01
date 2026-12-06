@@ -1275,16 +1275,88 @@ def _lesson_audio_path(m: int, l: int, step: int) -> Path:
 def _lesson_audio_phrase_path(m: int, l: int, step: int, phrase: int) -> Path:
     return LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}" / f"step{step:02d}_phrase{phrase:02d}.mp3"
 
+def _audio_object_key(m: int, l: int, filename: str) -> str:
+    return f"lesson-audio/m{m:02d}/l{l:02d}/{filename}"
+
+def _r2_is_configured() -> bool:
+    return any(os.getenv(name) for name in ("R2_ACCOUNT_ID", "R2_ENDPOINT_URL", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_BUCKET_NAME"))
+
+def _r2_client():
+    required = ("R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_BUCKET_NAME")
+    missing = [name for name in required if not os.getenv(name)]
+    endpoint = os.getenv("R2_ENDPOINT_URL", "").strip()
+    account_id = os.getenv("R2_ACCOUNT_ID", "").strip()
+    if not endpoint and account_id:
+        endpoint = f"https://{account_id}.r2.cloudflarestorage.com"
+    if missing or not endpoint:
+        raise RuntimeError("Cloudflare R2 incompleto: configura R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY y R2_BUCKET_NAME.")
+    import boto3
+    return boto3.client("s3", endpoint_url=endpoint,
+        aws_access_key_id=os.environ["R2_ACCESS_KEY_ID"],
+        aws_secret_access_key=os.environ["R2_SECRET_ACCESS_KEY"], region_name="auto")
+
+def _save_lesson_audio(m: int, l: int, filename: str, raw: bytes) -> None:
+    if _r2_is_configured():
+        _r2_client().put_object(Bucket=os.environ["R2_BUCKET_NAME"],
+            Key=_audio_object_key(m, l, filename), Body=raw,
+            ContentType="audio/mpeg", CacheControl="private, max-age=0, no-store")
+        return
+    destination = LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}" / filename
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    temporary = destination.with_name(destination.name + "." + secrets.token_hex(8) + ".tmp")
+    try:
+        temporary.write_bytes(raw)
+        os.replace(temporary, destination)
+    finally:
+        temporary.unlink(missing_ok=True)
+
+def _read_lesson_audio(m: int, l: int, filename: str) -> bytes | None:
+    if _r2_is_configured():
+        try:
+            result = _r2_client().get_object(Bucket=os.environ["R2_BUCKET_NAME"], Key=_audio_object_key(m, l, filename))
+            return result["Body"].read()
+        except Exception as exc:
+            code = getattr(exc, "response", {}).get("Error", {}).get("Code", "")
+            if code in {"NoSuchKey", "404", "NotFound"}:
+                return None
+            raise
+    path = LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}" / filename
+    return path.read_bytes() if path.is_file() else None
+
+def _list_lesson_audio(m: int, l: int) -> set[str]:
+    if _r2_is_configured():
+        prefix = f"lesson-audio/m{m:02d}/l{l:02d}/"
+        names = set()
+        paginator = _r2_client().get_paginator("list_objects_v2")
+        for page in paginator.paginate(Bucket=os.environ["R2_BUCKET_NAME"], Prefix=prefix):
+            names.update(item["Key"].rsplit("/", 1)[-1] for item in page.get("Contents", []))
+        return names
+    folder = LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}"
+    return {path.name for path in folder.glob("step*.mp3")} if folder.is_dir() else set()
+
+def _delete_lesson_audio(m: int, l: int, filenames: set[str] | None = None) -> None:
+    if _r2_is_configured():
+        names = filenames if filenames is not None else _list_lesson_audio(m, l)
+        if names:
+            prefix = f"lesson-audio/m{m:02d}/l{l:02d}/"
+            _r2_client().delete_objects(Bucket=os.environ["R2_BUCKET_NAME"],
+                Delete={"Objects": [{"Key": prefix + name} for name in sorted(names)], "Quiet": True})
+        return
+    folder = LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}"
+    if folder.is_dir():
+        for path in folder.glob("step*.mp3"):
+            if filenames is None or path.name in filenames:
+                path.unlink(missing_ok=True)
+        try:
+            folder.rmdir()
+        except OSError:
+            pass
+
 def _lesson_audio_phrases(text: str) -> list[str]:
     return [part.strip() for part in re.findall(r"[^.!?]+[.!?]*", str(text or "")) if part.strip()]
 
 def _clear_lesson_audio(m: int, l: int):
-    folder = LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}"
-    if folder.is_dir():
-        for path in folder.glob("step*.mp3"):
-            path.unlink(missing_ok=True)
-        try: folder.rmdir()
-        except OSError: pass
+    _delete_lesson_audio(m, l)
 
 def _audio_pipeline_authorized(request: Request) -> bool:
     supplied = request.headers.get("authorization", "")
