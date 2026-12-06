@@ -1,0 +1,23 @@
+{% extends "base.html" %}{% block title %}Editar lección{% endblock %}{% block body %}
+<div class="panel-head">
+  <div>
+    <span class="eyebrow">Administración · Lección {{ m }}-{{ l }}</span>
+    <h1 style="margin:.2rem 0 .3rem">{{ mod.title }}</h1>
+    <p class="note" style="margin:0">Clase {{ l }} · Estado: {{ 'Publicada' if published else 'Oculta' }} · {{ 'Edición personalizada activa' if has_override else 'Usando el archivo original' }}</p>
+  </div>
+  <a class="btn ghost" href="/admin/contenido">← Gestión de contenido</a>
+</div>
+
+<div class="card">
+  <b>Contenido de la lección (JSON)</b>
+  <p class="note">Requiere <code>steps</code> con texto <code>say</code> y <code>questions</code> con <code>id/q/options/answer</code>. Al guardar, la lección queda publicada con tu edición.</p>
+  <form method="post" action="/admin/contenido/{{ m }}/{{ l }}">
+    <textarea name="content_json" rows="22" spellcheck="false" style="width:100%;padding:.8rem;border:1.5px solid var(--line);border-radius:10px;background:#0a1322;color:var(--ink);font:13px/1.5 ui-monospace,Consolas,monospace">{{ raw }}</textarea>
+    <p style="margin:1rem 0 0"><button class="btn" type="submit">Guardar edición</button></p>
+  </form>
+  <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem">
+    <form method="post" action="/admin/contenido/{{ m }}/{{ l }}/publicar" style="display:inline"><button class="btn ghost" type="submit">{{ 'Ocultar lección' if published else 'Publicar lección' }}</button></form>
+    {% if has_override %}<form method="post" action="/admin/contenido/{{ m }}/{{ l }}/restaurar" style="display:inline"><button class="btn ghost" type="submit" onclick="return confirm('¿Restaurar la lección original del archivo? Se perderá tu edición.')">Restaurar original</button></form>{% endif %}
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "base.html" %}{% block title %}Mi perfil{% endblock %}{% block body %}
+<h1>Mi perfil</h1>
+<p class="note">Tus datos personales y de acceso. El correo no se puede cambiar porque está ligado a tu suscripción y tus certificados.</p>
+{% if error %}<div class="err">{{ error }}</div>{% endif %}
+{% if ok %}<div class="okbox">Cambios guardados correctamente.</div>{% endif %}
+
+<div class="card" style="max-width:520px">
+  <b>Datos personales</b>
+  <form class="f" method="post" action="/perfil" style="max-width:none">
+    <label for="name">Nombre completo</label><input id="name" name="name" type="text" required value="{{ user.name }}">
+    <label for="country">País de residencia</label><input id="country" name="country" type="text" value="{{ user.country or '' }}">
+    <label for="email">Correo electrónico</label><input id="email" type="email" value="{{ user.email }}" disabled>
+    <p><button class="btn" type="submit">Guardar cambios</button></p>
+  </form>
+</div>
+
+<div class="card" style="max-width:520px">
+  <b>Cambiar contraseña</b>
+  <form class="f" method="post" action="/perfil/password" style="max-width:none">
+    <label for="current">Contraseña actual</label><input id="current" name="current" type="password" required autocomplete="current-password">
+    <label for="new">Contraseña nueva (mínimo 10 caracteres)</label><input id="new" name="new" type="password" required minlength="10" autocomplete="new-password">
+    <label for="new2">Repite la contraseña nueva</label><input id="new2" name="new2" type="password" required minlength="10" autocomplete="new-password">
+    <p><button class="btn" type="submit">Actualizar contraseña</button></p>
+  </form>
+</div>
+{% endblock %}

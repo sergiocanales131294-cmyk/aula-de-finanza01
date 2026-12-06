@@ -1,6 +1,14 @@
 {% extends "base.html" %}{% block title %}Mi curso{% endblock %}{% block body %}
-<h1>Mi curso</h1>
-{% if admin %}<div class="card"><b>Modo revisión (administrador).</b> Todas las clases con contenido están abiertas para que las revises sin aprobar los exámenes. Los alumnos normales siguen el orden con 80%.</div>{% endif %}
+<div class="panel-head">
+  <div>
+    <span class="eyebrow">Mi curso</span>
+    <h1 style="margin:.2rem 0 .3rem">Ruta de aprendizaje</h1>
+    <p class="note" style="margin:0">Avanza en orden: cada módulo se abre al aprobar el anterior y cada clase al aprobar la anterior (80%).</p>
+  </div>
+  <a class="btn ghost" href="/panel">Mi panel</a>
+</div>
+
+{% if admin %}<div class="notice"><b>Modo revisión (administrador).</b> Todas las clases con contenido están abiertas para que las revises sin aprobar los exámenes. Los alumnos normales siguen el orden con 80%.</div>{% endif %}
 {% if has_final_cert %}<div class="card"><b>¡Felicitaciones! Aprobaste el curso con éxito.</b> Tu certificado final está emitido y tu panel de referidos está abierto con tu código personal y una ventana gratuita de {{ ref_window_days }} días para referir.
 <a class="btn" href="/certificado/final">Ver mi certificado</a> <a class="btn ghost" href="/referidos">Ir a referidos</a></div>
 {% elif all_done %}<div class="card"><b>Completaste las {{ total if total is defined else n * modules|length }} clases.</b> Genera tu certificado final para recibir tu diploma y desbloquear automáticamente el programa de referidos.

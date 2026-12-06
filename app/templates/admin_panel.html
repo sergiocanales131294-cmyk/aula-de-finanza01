@@ -1,148 +1,165 @@
 {% extends "base.html" %}{% block title %}Panel de administración{% endblock %}
+{% block wrapcls %}wrap wide{% endblock %}
 {% block body %}
-<h1>Panel de administración</h1>
-<p class="note">Vista restringida. Como administrador tienes acceso a todas las clases y a este panel de gestión de usuarios, comisiones y certificados. Todas las métricas provienen de la base de datos.</p>
-
-<div class="card"><b>Resumen</b>
-<div class="statgrid" style="margin-top:.8rem">
-<div class="stat"><div class="n">{{ stats.users }}</div><div class="l">Estudiantes totales</div></div>
-<div class="stat"><div class="n">{{ stats.new30 }}</div><div class="l">Nuevos registros (30 días)</div></div>
-<div class="stat"><div class="n">{{ stats.active }}</div><div class="l">Suscripciones activas</div></div>
-<div class="stat"><div class="n">{{ stats.suspended }}</div><div class="l">Suspendidos</div></div>
-<div class="stat"><div class="n">{{ stats.alumni }}</div><div class="l">Alumni activos</div></div>
-<div class="stat"><div class="n">{{ stats.graduated }}</div><div class="l">Graduados</div></div>
-<div class="stat"><div class="n">{{ stats.certs }}</div><div class="l">Certificados emitidos</div></div>
-<div class="stat"><div class="n">{{ stats.refs }}</div><div class="l">Usuarios referidos</div></div>
-<div class="stat"><div class="n">{{ '%.2f'|format(stats.income / 100) }} USD</div><div class="l">Ingresos confirmados ({{ stats.payments }} pagos)</div></div>
-<div class="stat"><div class="n">{{ '%.2f'|format(stats.pend / 100) }}</div><div class="l">Comisión pendiente (USD)</div></div>
-<div class="stat"><div class="n">{{ '%.2f'|format(stats.paid / 100) }}</div><div class="l">Comisión pagada (USD)</div></div>
-<div class="stat"><div class="n">{{ stats.payouts_pending }}</div><div class="l">Retiros pendientes</div></div>
-<div class="stat"><div class="n">{{ lessons_published }}/{{ lessons_total }}</div><div class="l">Lecciones publicadas ({{ modules_count }} módulos)</div></div>
-</div></div>
-
-<div class="card"><b>Estado de pagos y enlaces</b>
-<p class="note" style="margin:.5rem 0 0">
-Dominio público (APP_URL): <b>{{ public_base_hint or '—' }}</b><br>
-Datos legales/comerciales: {{ 'OK' if legal_ready else 'FALTAN (BUSINESS_*, CONTACT_EMAIL, GOVERNING_LAW, REFUND_POLICY)' }}<br>
-Lemon Squeezy (tarjeta/PayPal): {{ 'OK' if payments_ready else 'FALTAN LEMONSQUEEZY_API_KEY / STORE_ID / VARIANT_ID / WEBHOOK_SECRET' }}<br>
-Stripe (tarjeta): {{ 'OK' if stripe_ready else 'FALTAN STRIPE_SECRET_KEY / STRIPE_PRICE_ID / STRIPE_WEBHOOK_SECRET' }}
-</p>
-<p class="note" style="margin:.4rem 0 0">Se configuran en Render → Environment. Los botones de compra solo aparecen cuando todo está listo; ningún cobro se simula.</p></div>
-
-<div class="card"><b>Gráficos (últimos 6 meses)</b>
-<div class="charts" style="margin-top:.8rem">
-{% macro chart(title, series) %}{% set mx = series|map(attribute='value')|max or 1 %}<div class="chart"><h4>{{ title }}</h4><div class="bars2">{% for s in series %}<div class="col"><b>{{ s.value }}</b><i style="height:{{ (s.value * 78 / mx)|round(1) }}px"></i><small>{{ s.label[5:] }}</small></div>{% endfor %}</div></div>{% endmacro %}
-{{ chart('Registros mensuales', charts.registros) }}
-{{ chart('Pagos confirmados', charts.pagos) }}
-{{ chart('Comisiones generadas', charts.comisiones) }}
-{{ chart('Certificados emitidos', charts.certificados) }}
-</div></div>
-
-<div class="card"><b>Accesos rápidos</b>
-<p style="margin:.4rem 0"><a class="btn ghost" href="/admin/editor">Editor visual (CMS)</a> <a class="btn ghost" href="/admin/contenido">Gestión de contenido</a> <a class="btn ghost" href="/muestra">Ver muestra pública</a> <a class="btn ghost" href="/curso">Ver curso (modo revisión)</a>
-<a class="btn ghost" href="/referidos">Ver panel de referidos</a> <a class="btn ghost" href="/suscribirse">Ver página de compra</a></p>
-<p style="margin:.6rem 0 0"><b>Exportar CSV:</b> <a href="/admin/exportar/usuarios.csv">Usuarios</a> · <a href="/admin/exportar/pagos.csv">Pagos</a> · <a href="/admin/exportar/comisiones.csv">Comisiones</a> · <a href="/admin/exportar/retiros.csv">Retiros</a></p></div>
-
-<div class="card" id="retiros"><b>Solicitudes de retiro</b>
-<div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
-<thead><tr><th>ID</th><th>Estudiante</th><th>Monto</th><th>Método y destino</th><th>Referencia / motivo</th><th>Estado</th><th>Fecha</th><th>Acción</th></tr></thead>
-<tbody>
-{% for p in payouts %}
-<tr><td>{{ p.id }}</td><td>{{ p.user_name or '—' }}<br><span class="note">{{ p.user_email or '' }}</span></td>
-<td>{{ '%.2f'|format(p.amount / 100) }} {{ p.currency }}</td><td>{{ {'paypal':'PayPal','binance_usdt':'Binance (USDT)','transferencia':'Transferencia'}.get(p.method, p.method or '—') }}{% if p.network %} · Red {{ p.network }}{% endif %}{% if p.account %}<br><span class="note">{{ p.account }}</span>{% endif %}</td><td>{{ p.note or '—' }}</td>
-<td><span class="tag {{ p.status }}">{{ p.status }}</span></td><td>{{ (p.created or '')[:10] }}</td>
-<td>{% if p.status == 'pendiente' %}<form method="post" action="/admin/retiro/{{ p.id }}/pagar" style="display:inline"><input name="note" type="text" maxlength="200" placeholder="Referencia del pago (PayPal / txid USDT)" style="padding:.35rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;font-size:.85rem;width:210px;margin-bottom:.3rem"><br><button class="btn ghost" type="submit" onclick="return confirm('¿Marcar este retiro como pagado?')">Pagar</button></form>
-<form method="post" action="/admin/retiro/{{ p.id }}/rechazar" style="display:inline"><input name="note" type="text" maxlength="200" placeholder="Motivo (opcional)" style="padding:.35rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;font-size:.85rem;width:210px;margin-bottom:.3rem"><br><button class="btn ghost" type="submit" onclick="return confirm('¿Rechazar este retiro? El saldo volverá a pendiente.')">Rechazar</button></form>{% else %}—{% endif %}</td></tr>
-{% else %}<tr><td colspan="7" class="note">Sin solicitudes de retiro.</td></tr>{% endfor %}
-</tbody></table></div></div>
-
-<div class="card" id="afiliados"><b>Afiliados</b>
-<div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
-<thead><tr><th>Estudiante</th><th>Código</th><th>Clics</th><th>Registros</th><th>Conversiones</th><th>Pendiente</th><th>Pagada</th></tr></thead>
-<tbody>
-{% for a in affiliates %}
-<tr><td>{{ a.name }}<br><span class="note">{{ a.email }}</span></td><td>{{ a.ref_code }}</td><td>{{ a.clicks }}</td><td>{{ a.regs }}</td><td>{{ a.convs }}</td>
-<td>{{ '%.2f'|format(a.pend / 100) }} USD</td><td>{{ '%.2f'|format(a.paid / 100) }} USD</td></tr>
-{% else %}<tr><td colspan="7" class="note">Aún no hay afiliados con código activo.</td></tr>{% endfor %}
-</tbody></table></div></div>
-
-{# --- comisiones --- #}
-<div class="card" id="comisiones"><b>Comisiones</b>
-<div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
-<thead><tr><th>ID</th><th>Referidor</th><th>Referido</th><th>Monto</th><th>Estado</th><th>Fecha</th><th>Acción</th></tr></thead>
-<tbody>
-{% for cm in comms %}
-<tr>
-<td>{{ cm.id }}</td>
-<td>{{ cm.ref_name or '—' }}</td>
-<td>{{ cm.referred_name or '—' }}</td>
-<td>{{ '%.2f'|format(cm.amount / 100) }} {{ cm.currency }}</td>
-<td><span class="tag {{ cm.status }}">{{ cm.status }}</span></td>
-<td>{{ (cm.created or '')[:10] }}</td>
-<td>{% if cm.status == 'pendiente' %}
-<form method="post" action="/admin/comision/{{ cm.id }}/pagar" style="display:inline">
-<button class="btn ghost" type="submit" onclick="return confirm('¿Marcar esta comisión como pagada?')">Marcar pagada</button></form>
-{% else %}—{% endif %}</td>
-</tr>
-{% else %}<tr><td colspan="7" class="note">Sin comisiones registradas.</td></tr>{% endfor %}
-</tbody></table></div></div>
-
-{# --- certificados --- #}
-<div class="card"><b>Certificados emitidos</b>
-<div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
-<thead><tr><th>Código</th><th>Estudiante</th><th>Alcance</th><th>Fecha</th><th>Ver</th></tr></thead>
-<tbody>
-{% for ce in certs %}
-<tr><td>{{ ce.code }}</td><td>{{ ce.user_name or '—' }}</td>
-<td>{{ 'Curso completo' if ce.scope == 'final' else 'Módulo ' ~ ce.scope }}</td>
-<td>{{ ce.issued[:10] }}</td><td><a href="/verificar/{{ ce.code }}">verificar</a></td></tr>
-{% else %}<tr><td colspan="5" class="note">Sin certificados emitidos.</td></tr>{% endfor %}
-</tbody></table></div></div>
-
-{# --- usuarios --- #}
-<div class="card" id="usuarios"><b>Usuarios</b>
-<form method="get" action="/admin/panel" style="display:flex;gap:.6rem;flex-wrap:wrap;margin:.8rem 0">
-<input name="q" type="search" value="{{ q }}" placeholder="Buscar por nombre, correo o país" style="flex:1;min-width:200px;padding:.6rem;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit">
-<select name="estado" style="padding:.6rem;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit">
-<option value="" {% if not status_f %}selected{% endif %}>Todos</option>
-<option value="activos" {% if status_f == 'activos' %}selected{% endif %}>Suscripciones activas</option>
-<option value="suspendidos" {% if status_f == 'suspendidos' %}selected{% endif %}>Suspendidos</option>
-<option value="graduados" {% if status_f == 'graduados' %}selected{% endif %}>Graduados</option>
-<option value="sin_suscripcion" {% if status_f == 'sin_suscripcion' %}selected{% endif %}>Sin suscripción</option>
-</select><button class="btn" type="submit">Buscar</button>{% if q or status_f %}<a class="btn ghost" href="/admin/panel">Limpiar</a>{% endif %}</form>
-<div style="overflow-x:auto"><table class="tbl">
-<thead><tr><th>ID</th><th>Nombre</th><th>Correo</th><th>País</th><th>Suscripción</th><th>Alumni hasta</th><th>Graduado</th><th>Ventana</th><th>Código</th><th>Referido por</th><th>Acceso</th><th>Acciones</th></tr></thead>
-<tbody>
-{% for us in users %}
-<tr>
-<td>{{ us.id }}</td>
-<td>{{ us.name }}</td>
-<td>{{ us.email }}</td>
-<td>{{ us.country or '—' }}</td>
-<td>{{ us.sub_status }}</td>
-<td>{{ us.alumni_until[:10] if us.alumni_until else '—' }}</td>
-<td>{{ us.course_completed_at[:10] if us.course_completed_at else '—' }}</td>
-<td>{{ us.ref_window_until[:10] if us.ref_window_until else '—' }}</td>
-<td>{{ us.ref_code or '—' }}</td>
-<td>{{ us.referred_by or '—' }}</td>
-<td>{{ 'Suspendido' if us.admin_suspended else 'Normal' }}</td>
-<td><a href="/admin/usuario/{{ us.id }}">Ver detalle</a>
-<form method="post" action="/admin/usuario/{{ us.id }}/suspender" style="display:inline"><button class="btn ghost" type="submit" onclick="return confirm('¿Cambiar el estado de acceso de este usuario?')">{{ 'Reactivar' if us.admin_suspended else 'Suspender' }}</button></form></td>
-</tr>
-{% else %}<tr><td colspan="12" class="note">Sin usuarios.</td></tr>{% endfor %}
-</tbody></table></div></div>
-
-<div class="card"><b>Auditoría reciente</b>
-{% if audit_rows %}<div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
-<thead><tr><th>Fecha</th><th>Admin</th><th>Acción</th><th>Objetivo</th><th>Detalle</th></tr></thead>
-<tbody>{% for a in audit_rows %}<tr><td>{{ (a.at or '')[:16]|replace('T',' ') }}</td><td>{{ a.admin_email }}</td><td>{{ a.action }}</td><td>{{ a.target }}</td><td>{{ a.detail }}</td></tr>{% endfor %}</tbody></table></div>
-{% else %}<p class="note">Sin acciones registradas todavía.</p>{% endif %}
+<div class="panel-head">
+  <div>
+    <span class="eyebrow">Administración</span>
+    <h1 style="margin:.2rem 0 .3rem">Panel de control</h1>
+    <p class="note" style="margin:0">Vista restringida. Todas las métricas provienen de la base de datos en tiempo real.</p>
+  </div>
+  <span class="badge gold">Administrador</span>
 </div>
 
-<style>
-.tbl{width:100%;border-collapse:collapse;font-size:.9rem}
-.tbl th,.tbl td{padding:.5rem .6rem;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
-.tbl th{color:var(--mute);font-weight:600;font-size:.82rem;text-transform:uppercase;letter-spacing:.04em}
-.tbl tbody tr:hover{background:rgba(198,155,69,.06)}
-</style>
+<div class="card">
+  <b>Resumen</b>
+  <div class="statgrid" style="margin-top:.8rem">
+    <div class="stat"><div class="n">{{ stats.users }}</div><div class="l">Estudiantes totales</div></div>
+    <div class="stat"><div class="n">{{ stats.new30 }}</div><div class="l">Nuevos registros (30 días)</div></div>
+    <div class="stat"><div class="n">{{ stats.active }}</div><div class="l">Suscripciones activas</div></div>
+    <div class="stat"><div class="n">{{ stats.suspended }}</div><div class="l">Suspendidos</div></div>
+    <div class="stat"><div class="n">{{ stats.alumni }}</div><div class="l">Alumni activos</div></div>
+    <div class="stat"><div class="n">{{ stats.graduated }}</div><div class="l">Graduados</div></div>
+    <div class="stat"><div class="n">{{ stats.certs }}</div><div class="l">Certificados emitidos</div></div>
+    <div class="stat"><div class="n">{{ stats.refs }}</div><div class="l">Usuarios referidos</div></div>
+    <div class="stat"><div class="n">{{ '%.2f'|format(stats.income / 100) }} USD</div><div class="l">Ingresos confirmados ({{ stats.payments }} pagos)</div></div>
+    <div class="stat"><div class="n">{{ '%.2f'|format(stats.pend / 100) }}</div><div class="l">Comisión pendiente (USD)</div></div>
+    <div class="stat"><div class="n">{{ '%.2f'|format(stats.paid / 100) }}</div><div class="l">Comisión pagada (USD)</div></div>
+    <div class="stat"><div class="n">{{ stats.payouts_pending }}</div><div class="l">Retiros pendientes</div></div>
+    <div class="stat"><div class="n">{{ lessons_published }}/{{ lessons_total }}</div><div class="l">Lecciones publicadas ({{ modules_count }} módulos)</div></div>
+  </div>
+</div>
+
+<div class="card">
+  <b>Estado de pagos y enlaces</b>
+  <ul class="ck" style="margin-top:.6rem">
+    <li>Dominio público (APP_URL): <b>{{ public_base_hint or '—' }}</b></li>
+    <li>Datos legales/comerciales: {{ 'OK' if legal_ready else 'FALTAN (BUSINESS_*, CONTACT_EMAIL, GOVERNING_LAW, REFUND_POLICY)' }}</li>
+    <li>Lemon Squeezy (tarjeta/PayPal): {{ 'OK' if payments_ready else 'FALTAN LEMONSQUEEZY_API_KEY / STORE_ID / VARIANT_ID / WEBHOOK_SECRET' }}</li>
+    <li>Stripe (tarjeta): {{ 'OK' if stripe_ready else 'FALTAN STRIPE_SECRET_KEY / STRIPE_PRICE_ID / STRIPE_WEBHOOK_SECRET' }}</li>
+    <li>Avisos por correo (retiros): {{ 'OK — se envían a ' ~ owner_notify if mail_ready else 'SMTP sin configurar (SMTP_HOST/USER/PASS); los avisos quedan en el registro de auditoría' }}</li>
+  </ul>
+  <p class="note" style="margin:.4rem 0 0">Se configuran en Render → Environment. Los botones de compra solo aparecen cuando todo está listo; ningún cobro se simula.</p>
+</div>
+
+<div class="card">
+  <b>Gráficos (últimos 6 meses)</b>
+  <div class="charts" style="margin-top:.8rem">
+  {% macro chart(title, series) %}{% set mx = series|map(attribute='value')|max or 1 %}<div class="chart"><h4>{{ title }}</h4><div class="bars2">{% for s in series %}<div class="col"><b>{{ s.value }}</b><i style="height:{{ (s.value * 78 / mx)|round(1) }}px"></i><small>{{ s.label[5:] }}</small></div>{% endfor %}</div></div>{% endmacro %}
+  {{ chart('Registros mensuales', charts.registros) }}
+  {{ chart('Pagos confirmados', charts.pagos) }}
+  {{ chart('Comisiones generadas', charts.comisiones) }}
+  {{ chart('Certificados emitidos', charts.certificados) }}
+  </div>
+</div>
+
+<div class="card">
+  <b>Accesos rápidos</b>
+  <p style="margin:.4rem 0"><a class="btn ghost" href="/admin/editor">Editor visual (CMS)</a> <a class="btn ghost" href="/admin/contenido">Gestión de contenido</a> <a class="btn ghost" href="/muestra">Ver muestra pública</a> <a class="btn ghost" href="/curso">Ver curso (modo revisión)</a>
+  <a class="btn ghost" href="/referidos">Ver panel de referidos</a> <a class="btn ghost" href="/suscribirse">Ver página de compra</a></p>
+  <p style="margin:.6rem 0 0"><b>Exportar CSV:</b> <a href="/admin/exportar/usuarios.csv">Usuarios</a> · <a href="/admin/exportar/pagos.csv">Pagos</a> · <a href="/admin/exportar/comisiones.csv">Comisiones</a> · <a href="/admin/exportar/retiros.csv">Retiros</a></p>
+</div>
+
+<div class="card" id="retiros">
+  <b>Solicitudes de retiro</b>
+  <div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
+  <thead><tr><th>ID</th><th>Estudiante</th><th>Monto</th><th>Método y destino</th><th>Referencia / motivo</th><th>Estado</th><th>Fecha</th><th>Acción</th></tr></thead>
+  <tbody>
+  {% for p in payouts %}
+  <tr><td>{{ p.id }}</td><td>{{ p.user_name or '—' }}<br><span class="note">{{ p.user_email or '' }}</span></td>
+  <td>{{ '%.2f'|format(p.amount / 100) }} {{ p.currency }}</td><td>{{ {'paypal':'PayPal','binance_usdt':'Binance (USDT)','transferencia':'Transferencia'}.get(p.method, p.method or '—') }}{% if p.network %} · Red {{ p.network }}{% endif %}{% if p.account %}<br><span class="note">{{ p.account }}</span>{% endif %}</td><td>{{ p.note or '—' }}</td>
+  <td><span class="tag {{ p.status }}">{{ p.status }}</span></td><td>{{ (p.created or '')[:10] }}</td>
+  <td>{% if p.status == 'pendiente' %}<form method="post" action="/admin/retiro/{{ p.id }}/pagar" style="display:inline"><input name="note" type="text" maxlength="200" placeholder="Referencia del pago (PayPal / txid USDT)" style="padding:.35rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;font-size:.85rem;width:210px;margin-bottom:.3rem"><br><button class="btn ghost" type="submit" onclick="return confirm('¿Marcar este retiro como pagado?')">Pagar</button></form>
+  <form method="post" action="/admin/retiro/{{ p.id }}/rechazar" style="display:inline"><input name="note" type="text" maxlength="200" placeholder="Motivo (opcional)" style="padding:.35rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;font-size:.85rem;width:210px;margin-bottom:.3rem"><br><button class="btn ghost" type="submit" onclick="return confirm('¿Rechazar este retiro? El saldo volverá a pendiente.')">Rechazar</button></form>{% else %}—{% endif %}</td></tr>
+  {% else %}<tr><td colspan="8" class="note">Sin solicitudes de retiro.</td></tr>{% endfor %}
+  </tbody></table></div>
+</div>
+
+<div class="card" id="afiliados">
+  <b>Afiliados</b>
+  <div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
+  <thead><tr><th>Estudiante</th><th>Código</th><th>Clics</th><th>Registros</th><th>Conversiones</th><th>Pendiente</th><th>Pagada</th></tr></thead>
+  <tbody>
+  {% for a in affiliates %}
+  <tr><td>{{ a.name }}<br><span class="note">{{ a.email }}</span></td><td>{{ a.ref_code }}</td><td>{{ a.clicks }}</td><td>{{ a.regs }}</td><td>{{ a.convs }}</td>
+  <td>{{ '%.2f'|format(a.pend / 100) }} USD</td><td>{{ '%.2f'|format(a.paid / 100) }} USD</td></tr>
+  {% else %}<tr><td colspan="7" class="note">Aún no hay afiliados con código activo.</td></tr>{% endfor %}
+  </tbody></table></div>
+</div>
+
+<div class="card" id="comisiones">
+  <b>Comisiones</b>
+  <div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
+  <thead><tr><th>ID</th><th>Referidor</th><th>Referido</th><th>Monto</th><th>Estado</th><th>Fecha</th><th>Acción</th></tr></thead>
+  <tbody>
+  {% for cm in comms %}
+  <tr>
+  <td>{{ cm.id }}</td>
+  <td>{{ cm.ref_name or '—' }}</td>
+  <td>{{ cm.referred_name or '—' }}</td>
+  <td>{{ '%.2f'|format(cm.amount / 100) }} {{ cm.currency }}</td>
+  <td><span class="tag {{ cm.status }}">{{ cm.status }}</span></td>
+  <td>{{ (cm.created or '')[:10] }}</td>
+  <td>{% if cm.status == 'pendiente' %}
+  <form method="post" action="/admin/comision/{{ cm.id }}/pagar" style="display:inline">
+  <button class="btn ghost" type="submit" onclick="return confirm('¿Marcar esta comisión como pagada?')">Marcar pagada</button></form>
+  {% else %}—{% endif %}</td>
+  </tr>
+  {% else %}<tr><td colspan="7" class="note">Sin comisiones registradas.</td></tr>{% endfor %}
+  </tbody></table></div>
+</div>
+
+<div class="card">
+  <b>Certificados emitidos</b>
+  <div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
+  <thead><tr><th>Código</th><th>Estudiante</th><th>Alcance</th><th>Fecha</th><th>Ver</th></tr></thead>
+  <tbody>
+  {% for ce in certs %}
+  <tr><td>{{ ce.code }}</td><td>{{ ce.user_name or '—' }}</td>
+  <td>{{ 'Curso completo' if ce.scope == 'final' else 'Módulo ' ~ ce.scope }}</td>
+  <td>{{ ce.issued[:10] }}</td><td><a href="/verificar/{{ ce.code }}">verificar</a></td></tr>
+  {% else %}<tr><td colspan="5" class="note">Sin certificados emitidos.</td></tr>{% endfor %}
+  </tbody></table></div>
+</div>
+
+<div class="card" id="usuarios">
+  <b>Usuarios</b>
+  <form method="get" action="/admin/panel" style="display:flex;gap:.6rem;flex-wrap:wrap;margin:.8rem 0">
+  <input name="q" type="search" value="{{ q }}" placeholder="Buscar por nombre, correo o país" style="flex:1;min-width:200px;padding:.6rem;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit">
+  <select name="estado" style="padding:.6rem;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit">
+  <option value="" {% if not status_f %}selected{% endif %}>Todos</option>
+  <option value="activos" {% if status_f == 'activos' %}selected{% endif %}>Suscripciones activas</option>
+  <option value="suspendidos" {% if status_f == 'suspendidos' %}selected{% endif %}>Suspendidos</option>
+  <option value="graduados" {% if status_f == 'graduados' %}selected{% endif %}>Graduados</option>
+  <option value="sin_suscripcion" {% if status_f == 'sin_suscripcion' %}selected{% endif %}>Sin suscripción</option>
+  </select><button class="btn" type="submit">Buscar</button>{% if q or status_f %}<a class="btn ghost" href="/admin/panel">Limpiar</a>{% endif %}</form>
+  <div style="overflow-x:auto"><table class="tbl">
+  <thead><tr><th>ID</th><th>Nombre</th><th>Correo</th><th>País</th><th>Suscripción</th><th>Alumni hasta</th><th>Graduado</th><th>Ventana</th><th>Código</th><th>Referido por</th><th>Acceso</th><th>Acciones</th></tr></thead>
+  <tbody>
+  {% for us in users %}
+  <tr>
+  <td>{{ us.id }}</td>
+  <td>{{ us.name }}</td>
+  <td>{{ us.email }}</td>
+  <td>{{ us.country or '—' }}</td>
+  <td>{{ us.sub_status }}</td>
+  <td>{{ us.alumni_until[:10] if us.alumni_until else '—' }}</td>
+  <td>{{ us.course_completed_at[:10] if us.course_completed_at else '—' }}</td>
+  <td>{{ us.ref_window_until[:10] if us.ref_window_until else '—' }}</td>
+  <td>{{ us.ref_code or '—' }}</td>
+  <td>{{ us.referred_by or '—' }}</td>
+  <td>{{ 'Suspendido' if us.admin_suspended else 'Normal' }}</td>
+  <td><a href="/admin/usuario/{{ us.id }}">Ver detalle</a>
+  <form method="post" action="/admin/usuario/{{ us.id }}/suspender" style="display:inline"><button class="btn ghost" type="submit" onclick="return confirm('¿Cambiar el estado de acceso de este usuario?')">{{ 'Reactivar' if us.admin_suspended else 'Suspender' }}</button></form></td>
+  </tr>
+  {% else %}<tr><td colspan="12" class="note">Sin usuarios.</td></tr>{% endfor %}
+  </tbody></table></div>
+</div>
+
+<div class="card">
+  <b>Auditoría reciente</b>
+  {% if audit_rows %}<div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
+  <thead><tr><th>Fecha</th><th>Admin</th><th>Acción</th><th>Objetivo</th><th>Detalle</th></tr></thead>
+  <tbody>{% for a in audit_rows %}<tr><td>{{ (a.at or '')[:16]|replace('T',' ') }}</td><td>{{ a.admin_email }}</td><td>{{ a.action }}</td><td>{{ a.target }}</td><td>{{ a.detail }}</td></tr>{% endfor %}</tbody></table></div>
+  {% else %}<p class="note">Sin acciones registradas todavía.</p>{% endif %}
+</div>
 {% endblock %}

@@ -1,0 +1,33 @@
+{% extends "base.html" %}{% block title %}Gestión de contenido{% endblock %}{% block body %}
+<div class="panel-head">
+  <div>
+    <span class="eyebrow">Administración</span>
+    <h1 style="margin:.2rem 0 .3rem">Gestión de contenido</h1>
+    <p class="note" style="margin:0">Edita, publica o despublica cada lección. Los cambios se aplican de inmediato para los estudiantes.</p>
+  </div>
+  <a class="btn ghost" href="/admin/panel">← Panel admin</a>
+</div>
+
+{% for m in mods %}
+<div class="card">
+  <b>{{ m.n }}. {{ m.title }}</b>
+  <div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
+    <thead><tr><th>Clase</th><th>Archivo</th><th>Edición</th><th>Estado</th><th>Acciones</th></tr></thead>
+    <tbody>
+    {% for x in m.lessons_list %}
+    <tr>
+      <td>{{ x.i }}. {{ x.title }}</td>
+      <td>{{ 'Sí' if x.has_file else 'No' }}</td>
+      <td>{{ 'Editada' if x.has_override else 'Original' }}</td>
+      <td><span class="tag {{ 'pagada' if x.published else 'reversada' }}">{{ 'Publicada' if x.published else 'Oculta' }}</span></td>
+      <td style="white-space:normal">
+        <a class="btn ghost" href="/admin/contenido/{{ m.n }}/{{ x.i }}">Editar</a>
+        <form method="post" action="/admin/contenido/{{ m.n }}/{{ x.i }}/publicar" style="display:inline"><button class="btn ghost" type="submit">{{ 'Ocultar' if x.published else 'Publicar' }}</button></form>
+        {% if x.has_override %}<form method="post" action="/admin/contenido/{{ m.n }}/{{ x.i }}/restaurar" style="display:inline"><button class="btn ghost" type="submit" onclick="return confirm('¿Restaurar la lección original del archivo? Se perderá tu edición.')">Restaurar</button></form>{% endif %}
+      </td>
+    </tr>
+    {% endfor %}
+    </tbody></table></div>
+</div>
+{% endfor %}
+{% endblock %}

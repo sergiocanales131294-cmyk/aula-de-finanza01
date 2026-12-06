@@ -45,6 +45,25 @@ Para activar el servicio real necesitas tu cuenta de Render o Fly.io, el correo 
 
 Los documentos de términos y privacidad ya están redactados en el proyecto, pero la aplicación mantiene deshabilitados los pagos hasta que configures `BUSINESS_NAME`, `BUSINESS_COUNTRY`, `BUSINESS_ADDRESS`, `GOVERNING_LAW`, `REFUND_POLICY` y `CONTACT_EMAIL`. Esos datos dependen del titular real y de la jurisdicción; no se inventan. Revisa los textos con un profesional antes de vender.
 
+### Qué necesitas para que aparezca el carrito de compras (botón de pago)
+
+El botón de pago **solo** aparece cuando están completas las variables de **un** proveedor **y** los datos legales. Sin ellas, la página de compra muestra "Los pagos se están habilitando" y ningún estudiante puede pagar. Checklist para Render → Environment (luego redeploy):
+
+1. **Datos legales** (las 6): `CONTACT_EMAIL`, `BUSINESS_NAME`, `BUSINESS_COUNTRY`, `BUSINESS_ADDRESS`, `GOVERNING_LAW`, `REFUND_POLICY`.
+2. **Lemon Squeezy** (tarjeta + PayPal): `LEMONSQUEEZY_API_KEY`, `LEMONSQUEEZY_STORE_ID`, `LEMONSQUEEZY_VARIANT_ID` (producto de 29 USD/mes), `LEMONSQUEEZY_WEBHOOK_SECRET` (crea el webhook en Lemon Squeezy → Settings → Webhooks apuntando a `https://TU-DOMINIO/webhooks/lemonsqueezy`). Opcional: `LEMONSQUEEZY_ALUMNI_VARIANT_ID` (producto de 10 USD/mes).
+   **O Stripe** (tarjeta): `STRIPE_SECRET_KEY`, `STRIPE_PRICE_ID`, `STRIPE_WEBHOOK_SECRET` (webhook en `https://TU-DOMINIO/webhooks/stripe`). Opcional: `STRIPE_ALUMNI_PRICE_ID`.
+
+Flujo garantizado: el estudiante se registra → va directo a la página de compra → paga en el proveedor → el webhook activa su acceso → recién ahí ve "Mi curso" y "Mi panel" en el menú. Sin pago confirmado, el menú de estudiante no aparece (solo el botón "Completar mi compra").
+
+### Avisos por correo de retiros (SMTP)
+
+Cuando un estudiante solicita un retiro (desde su panel, con saldo ≥ `REFERRAL_MIN_PAYOUT`, por defecto 60 USD), el sistema envía un correo al responsable con nombre, correo, monto, método y cuenta destino para que procese el pago manual. Configura en Render → Environment:
+
+- `SMTP_HOST` (ej. `smtp.gmail.com`), `SMTP_PORT` (587), `SMTP_USER`, `SMTP_PASS` (en Gmail usa una *contraseña de aplicación*), `SMTP_FROM` (opcional, por defecto `SMTP_USER`).
+- `OWNER_NOTIFY_EMAIL` (opcional; por defecto el primer correo de `ADMIN_EMAILS`).
+
+Sin SMTP configurado, el aviso queda registrado en la auditoría del panel admin y en los logs del servidor; el retiro del estudiante nunca se bloquea por el correo. El estado del correo se ve en `/admin/panel` → "Estado de pagos y enlaces".
+
 ## Ejecutar localmente en Windows
 
 1. Instala Python 3.12.

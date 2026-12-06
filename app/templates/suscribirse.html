@@ -1,43 +1,85 @@
-{% extends "base.html" %}{% block title %}Comprar el curso{% endblock %}{% block body %}
-<h1>Paso 2 de 2: compra tu acceso</h1>
-<p class="note">Paga con <b>tarjeta de débito o crédito</b> en una página segura. Nunca guardamos los datos de tu tarjeta.</p>
-{% if adm %}<div class="card" style="border:1px solid var(--acc)"><b>Vista de administrador.</b> Ya tienes acceso completo, así que esta página no te cobrará nada: es la pantalla que ven los estudiantes que aún no han pagado. Para probar una compra real, regístrate con otro correo.</div>{% endif %}
-{% if not legal_ready %}<div class="err">Las ventas todavía no están habilitadas. El responsable debe completar los datos comerciales y legales antes de aceptar pagos.</div>{% elif not payments_ready and not stripe_ready and not adm %}<div class="err">Los pagos están pendientes de configuración. No se realizará ningún cobro hasta completar la conexión con el proveedor.</div>{% endif %}
+{% extends "base.html" %}{% block title %}Completar mi compra{% endblock %}{% block body %}
+<div class="steps" aria-label="Progreso de compra">
+  <span class="step done"><i>✓</i> Registro</span>
+  <span class="step-line"></span>
+  <span class="step now"><i>2</i> Pago</span>
+  <span class="step-line"></span>
+  <span class="step"><i>3</i> Acceso al curso</span>
+</div>
+
+<h1 style="margin-top:1.2rem">Completa tu compra</h1>
+<p class="note">Paga con <b>tarjeta de débito o crédito</b> en la página segura del proveedor. Nunca guardamos los datos de tu tarjeta.</p>
+
+{% if adm %}<div class="notice" style="margin-top:1rem"><b>Vista de administrador.</b> Ya tienes acceso completo, así que esta página no te cobrará nada: es la pantalla que ven los estudiantes que aún no han pagado. Para probar una compra real, regístrate con otro correo.</div>{% endif %}
 
 {% macro buy_buttons(kind, price_label) %}
-{% if legal_ready and payments_ready %}<form method="post" action="{{ '/alumni/activar' if kind == 'alumni' else '/pagar' }}" style="margin-top:.6rem"><button class="btn" type="submit" style="width:100%">Comprar con tarjeta o PayPal · {{ price_label }}</button></form>
-<p class="note" style="margin:.35rem 0 0">Procesado por Lemon Squeezy (tarjeta de débito/crédito o PayPal, según tu tienda).</p>{% endif %}
-{% if legal_ready and stripe_ready and (kind == 'principal' or stripe_alumni_ready) %}<form method="post" action="/pagar/stripe" style="margin-top:.6rem"><input type="hidden" name="kind" value="{{ kind }}"><button class="btn ghost" type="submit" style="width:100%">Comprar con Stripe · {{ price_label }}</button></form>
-<p class="note" style="margin:.35rem 0 0">Tarjeta de débito/crédito vía Stripe Checkout.</p>{% endif %}
-{% if not ((legal_ready and payments_ready) or (legal_ready and stripe_ready and (kind == 'principal' or stripe_alumni_ready))) %}<p class="note" style="margin-top:.6rem">Pago próximamente habilitado.</p>{% endif %}
+{% if legal_ready and payments_ready %}<form method="post" action="{{ '/alumni/activar' if kind == 'alumni' else '/pagar' }}"><button class="btn lg paybtn" type="submit">Pagar con tarjeta o PayPal · {{ price_label }}</button></form>
+<p class="note payhint">Procesado por Lemon Squeezy (tarjeta de débito/crédito o PayPal, según tu tienda).</p>{% endif %}
+{% if legal_ready and stripe_ready and (kind == 'principal' or stripe_alumni_ready) %}<form method="post" action="/pagar/stripe"><input type="hidden" name="kind" value="{{ kind }}"><button class="btn lg ghost paybtn" type="submit">Pagar con Stripe · {{ price_label }}</button></form>
+<p class="note payhint">Tarjeta de débito/crédito vía Stripe Checkout.</p>{% endif %}
+{% if not ((legal_ready and payments_ready) or (legal_ready and stripe_ready and (kind == 'principal' or stripe_alumni_ready))) %}
+<div class="soonbox"><b>Los pagos se están habilitando.</b>
+<p>Tu cuenta ya está creada. En cuanto el responsable active el proveedor de pagos, podrás completar tu compra aquí mismo sin registrarte de nuevo. Te avisaremos por correo.</p></div>
+{% endif %}
 {% endmacro %}
 
 {% if completed %}
-<div class="card" style="border:2px solid var(--acc)">
-<b>Ya completaste el curso.</b> Para reactivar tu acceso a las clases y al menú de referidos tienes dos opciones:
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem;align-items:start">
-<div><b>Renovación alumni · {{ alumni_price }}</b>
-<p class="note" style="margin:.4rem 0 .8rem">Cuota mensual de mantenimiento. Reactiva todas las clases y el panel de referidos con herramientas. No vuelves a pagar la suscripción completa.</p>
-{{ buy_buttons('alumni', alumni_price) }}</div>
-<div><b>Suscripción completa · {{ price }}</b>
-<p class="note" style="margin:.4rem 0 .8rem">Mismo acceso, pensada para quienes aún no terminan el curso.</p>
-{{ buy_buttons('principal', price) }}</div>
-</div>
-{% if dev %}<p class="note" style="margin-top:.8rem">[DEV] <a href="/dev/alumni">Activar alumni sin pagar</a> · <a href="/dev/activar">Activar suscripción sin pagar</a></p>{% endif %}
+<div class="checkout">
+  <div class="card order">
+    <div class="order-head"><span class="eyebrow">Tu pedido</span><b>Renovación alumni</b></div>
+    <p class="note" style="margin:.4rem 0 1rem">Ya completaste el curso. Para reactivar tu acceso a las clases y al menú de referidos:</p>
+    <ul class="ck">
+      <li>Acceso a todas las clases y al panel de referidos con herramientas</li>
+      <li>Cuota mensual de mantenimiento: <b>{{ alumni_price }}</b></li>
+      <li>No vuelves a pagar la suscripción completa</li>
+      <li>Cancelas cuando quieras desde el recibo por correo</li>
+    </ul>
+    <div class="order-total"><span>Total hoy</span><b>{{ alumni_price }}</b></div>
+    {{ buy_buttons('alumni', alumni_price) }}
+    <div class="order-alt"><b>¿Prefieres la suscripción completa · {{ price }}?</b>
+    <p class="note">Mismo acceso, pensada para quienes aún no terminan el curso.</p>
+    {{ buy_buttons('principal', price) }}</div>
+    {% if dev %}<p class="note" style="margin-top:.8rem">[DEV] <a href="/dev/alumni">Activar alumni sin pagar</a> · <a href="/dev/activar">Activar suscripción sin pagar</a></p>{% endif %}
+  </div>
+  <aside class="card order-side">
+    <b>Qué incluye</b>
+    <ul class="ck">
+      <li>Acceso completo a los {{ modules|length }} módulos ({{ modules|length * n }} clases)</li>
+      <li>Exámenes con reintentos y certificados de finalización</li>
+      <li>Seguimiento de progreso en tu panel</li>
+      <li>Programa de referidos al completar el curso</li>
+    </ul>
+    <p class="note" style="margin-top:.8rem">Pago seguro procesado por el proveedor. Sin permanencia: cancelas en cualquier momento.</p>
+  </aside>
 </div>
 {% else %}
-<div class="card" style="max-width:560px;margin:0 auto">
-<div style="text-align:center"><b style="font-size:1.15rem">Suscripción mensual: {{ price }}</b></div>
-<p style="margin:.8rem 0">Acceso completo a los {{ modules|length }} módulos ({{ modules|length * n }} clases), exámenes con reintentos, seguimiento de progreso y certificados de finalización. Al completar el curso al 100 % se desbloquea el programa de referidos. Cancelas cuando quieras desde el recibo que recibirás por correo.</p>
-<ul class="ck" style="margin:.6rem 0">
-<li>Tarjeta de débito o crédito (página segura del proveedor)</li>
-<li>PayPal disponible en el checkout de Lemon Squeezy</li>
-<li>Sin permanencia: cancelas en cualquier momento</li>
-</ul>
-{{ buy_buttons('principal', price) }}
-{% if dev %}<p><a href="/dev/activar">[DEV] Activar sin pagar</a></p>{% endif %}</div>
+<div class="checkout">
+  <div class="card order">
+    <div class="order-head"><span class="eyebrow">Tu pedido</span><b>Suscripción mensual</b></div>
+    <ul class="ck">
+      <li>Acceso completo a los {{ modules|length }} módulos ({{ modules|length * n }} clases)</li>
+      <li>Exámenes con reintentos, seguimiento de progreso y certificados de finalización</li>
+      <li>Al completar el curso al 100 % se desbloquea el programa de referidos</li>
+      <li>Cancelas cuando quieras desde el recibo que recibirás por correo</li>
+    </ul>
+    <div class="order-total"><span>Total hoy</span><b>{{ price }}</b></div>
+    {{ buy_buttons('principal', price) }}
+    {% if dev %}<p class="note" style="margin-top:.8rem">[DEV] <a href="/dev/activar">Activar sin pagar</a></p>{% endif %}
+  </div>
+  <aside class="card order-side">
+    <b>Compra protegida</b>
+    <ul class="ck">
+      <li>Tarjeta de débito o crédito (página segura del proveedor)</li>
+      <li>PayPal disponible en el checkout de Lemon Squeezy</li>
+      <li>Sin permanencia: cancelas en cualquier momento</li>
+      <li>Nunca guardamos los datos de tu tarjeta</li>
+    </ul>
+    <p class="note" style="margin-top:.8rem">¿Ya pagaste y no ves el acceso? Espera un minuto y <a href="/curso">actualiza aquí</a>.</p>
+  </aside>
+</div>
 {% endif %}
 
-<p class="note">¿Ya pagaste y no ves el acceso? Espera un minuto y <a href="/curso">actualiza aquí</a>.</p>
+<h2 style="margin-top:2.2rem">Temario del curso</h2>
+<p class="note">Se desbloquea completo al confirmar tu pago.</p>
 {% for m in modules %}<div class="card mod locked"><div class="n">{{ m.n }}</div><div><b>{{ m.title }}</b><br><span class="note">{{ n }} clases</span></div><div class="lk">🔒</div></div>{% endfor %}
 {% endblock %}

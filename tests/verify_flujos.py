@@ -1,0 +1,133 @@
+"""Verificación de los flujos mejorados: checkout tras registro, menú de
+estudiante solo con pago, enlace de referido en el panel, retiro con datos
+de pago y aviso por correo al responsable.
+
+Ejecutar: python tests/verify_flujos.py
+"""
+import os, sys, tempfile, json, hmac, hashlib
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+with tempfile.TemporaryDirectory() as td:
+    os.environ["DB_PATH"] = str(Path(td) / "verify.db")
+    os.environ["SECRET_KEY"] = "verify-secret-key-which-is-long-enough-123456789"
+    os.environ["ADMIN_EMAILS"] = "admin@example.com"
+    os.environ["APP_URL"] = "http://testserver"
+    os.environ["HTTPS_ONLY"] = "0"
+    os.environ["ENVIRONMENT"] = "development"
+    os.environ["LEMONSQUEEZY_WEBHOOK_SECRET"] = "webhook-test-secret"
+    from app.db import init_db, get_db
+    init_db(str(ROOT / "app" / "schema.sql"))
+    from fastapi.testclient import TestClient
+    from app.main import app
+    ORIGIN = {"Origin": "http://testserver"}
+
+    with TestClient(app) as client:
+        # --- 1. Registro -> directo a la página de compra (checkout) ---
+        reg = client.post("/registro", headers=ORIGIN, data={
+            "name": "Alumno Prueba", "email": "alumno@example.com", "country": "Nicaragua",
+            "password": "ClaveSegura123", "password2": "ClaveSegura123", "terms": "on"
+        }, follow_redirects=False)
+        assert reg.status_code == 303 and reg.headers["location"] == "/suscribirse", reg.headers
+
+        page = client.get("/suscribirse")
+        assert page.status_code == 200
+        assert "Completa tu compra" in page.text and "Tu pedido" in page.text
+        assert "Registro" in page.text and "Pago" in page.text  # pasos
+        # Sin pago: el menú de estudiante NO aparece; solo "Completar mi compra"
+        assert "Completar mi compra" in page.text
+        assert "Mi curso" not in page.text and "Mi panel" not in page.text
+
+        # --- 2. Sin pago no se entra al aula ni al panel ---
+        assert client.get("/curso", follow_redirects=False).status_code == 303
+        assert client.get("/panel", follow_redirects=False).headers["location"] == "/suscribirse"
+        assert client.get("/leccion/1/1", follow_redirects=False).status_code == 303
+
+        # --- 3. Login sin pago -> directo a completar la compra ---
+        client.post("/salir", headers=ORIGIN)
+        login = client.post("/login", headers=ORIGIN, data={
+            "email": "alumno@example.com", "password": "ClaveSegura123"}, follow_redirects=False)
+        assert login.status_code == 303 and login.headers["location"] == "/suscribirse"
+
+        # --- 4. Pago confirmado por webhook -> acceso al aula ---
+        payload = {"meta": {"event_name": "subscription_created", "custom_data": {"user_id": "1"}},
+                   "data": {"id": "sub-1", "attributes": {"status": "active", "ends_at": "2030-01-01T00:00:00Z", "variant_id": 123}}}
+        raw = json.dumps(payload).encode()
+        sig = hmac.new(b"webhook-test-secret", raw, hashlib.sha256).hexdigest()
+        assert client.post("/webhooks/lemonsqueezy", content=raw, headers={"X-Signature": sig}).status_code == 200
+
+        home = client.get("/")
+        assert "Mi curso" in home.text and "Mi panel" in home.text  # menú aparece solo con pago
+        assert client.get("/curso").status_code == 200
+        panel = client.get("/panel")
+        assert panel.status_code == 200 and "Tu progreso" in panel.text
+        assert "Programa de referidos" in panel.text  # aún sin completar: progreso hacia el desbloqueo
+        assert client.get("/perfil").status_code == 200
+
+        # --- 5. Completar el curso -> enlace de referido en el panel ---
+        with get_db() as c:
+            from app.main import CURSO, LESSONS_PER_MODULE, now
+            for m in CURSO:
+                for i in range(1, LESSONS_PER_MODULE + 1):
+                    c.execute("INSERT OR REPLACE INTO progress(user_id,key,score,at) VALUES(1,?,?,?)",
+                              (f"{m['n']}-{i}", 90, now()))
+            c.execute("INSERT OR REPLACE INTO certs VALUES('ABC123FINAL',1,'final','Alumno Prueba',?)", (now(),))
+            c.execute("UPDATE users SET course_completed_at=?, ref_window_until=?, ref_code='AUFN_00001' WHERE id=1",
+                      (now(), "2030-01-01T00:00:00"))
+        panel = client.get("/panel")
+        assert "Tu enlace de referido" in panel.text and "AUFN_00001" in panel.text
+        assert "http://testserver/?ref=AUFN_00001" in panel.text
+        ref = client.get("/referidos")
+        assert ref.status_code == 200 and "Tu enlace de referido" in ref.text
+
+        # --- 6. Saldo >= 60 USD -> formulario de retiro con datos de pago ---
+        with get_db() as c:
+            for i in range(4):  # 4 x 20 USD = 80 USD pendientes
+                c.execute("INSERT INTO commissions(referrer_id,referred_id,invoice_id,amount,currency,created) VALUES(1,99,?,2000,'USD',?)",
+                          (f"inv-{i}", now()))
+        panel = client.get("/panel")
+        assert "Solicitar retiro" in panel.text and 'name="account"' in panel.text
+        assert 'name="method"' in panel.text and 'name="network"' in panel.text
+
+        # --- 7. Solicitar retiro -> crea la solicitud y avisa al responsable ---
+        out = client.post("/referidos/retiro", headers=ORIGIN, data={
+            "amount": "80", "method": "paypal", "account": "alumno@ejemplo.com", "network": ""
+        }, follow_redirects=False)
+        assert out.status_code == 303, out.status_code
+        with get_db() as c:
+            p = c.execute("SELECT * FROM payout_requests WHERE user_id=1").fetchone()
+            assert p and p["amount"] == 8000 and p["method"] == "paypal" and p["account"] == "alumno@ejemplo.com"
+            # Sin SMTP configurado el aviso queda en auditoría (nunca bloquea el retiro)
+            av = c.execute("SELECT action FROM audit_log WHERE action='aviso_sin_smtp'").fetchone()
+            assert av, "debe quedar constancia del aviso al responsable"
+            solic = c.execute("SELECT COUNT(*) FROM commissions WHERE referrer_id=1 AND status='solicitada'").fetchone()[0]
+            assert solic == 4
+
+        # --- 8. Panel admin y páginas nuevas renderizan (como administrador) ---
+        client.post("/salir", headers=ORIGIN)
+        client.post("/registro", headers=ORIGIN, data={
+            "name": "Admin Prueba", "email": "admin@example.com", "country": "Nicaragua",
+            "password": "ClaveSegura123", "password2": "ClaveSegura123", "terms": "on"})
+        assert client.get("/admin/panel", follow_redirects=False).status_code == 200
+        assert client.get("/admin/usuario/1", follow_redirects=False).status_code == 200
+        assert client.get("/admin/contenido", follow_redirects=False).status_code == 200
+        assert client.get("/admin/contenido/1/1", follow_redirects=False).status_code == 200
+        adm = client.get("/admin/panel").text
+        assert "Avisos por correo (retiros)" in adm
+        # El admin procesa el retiro
+        pay = client.post(f"/admin/retiro/{p['id']}/pagar", headers=ORIGIN, data={"note": "tx-123"}, follow_redirects=False)
+        assert pay.status_code == 303
+        with get_db() as c:
+            assert c.execute("SELECT status FROM payout_requests WHERE id=?", (p["id"],)).fetchone()[0] == "pagada"
+        # Volver como estudiante para el resto de la prueba
+        client.post("/salir", headers=ORIGIN)
+        client.post("/login", headers=ORIGIN, data={
+            "email": "alumno@example.com", "password": "ClaveSegura123"})
+
+        # --- 9. Perfil editable ---
+        upd = client.post("/perfil", headers=ORIGIN, data={"name": "Alumno Nuevo Nombre", "country": "Costa Rica"}, follow_redirects=False)
+        assert upd.status_code == 303
+        assert "Alumno Nuevo Nombre" in client.get("/perfil").text
+
+print("OK: checkout tras registro, menú bloqueado sin pago, acceso tras webhook, enlace de referido en el panel, retiro con datos de pago + aviso al responsable, panel admin y páginas nuevas")
