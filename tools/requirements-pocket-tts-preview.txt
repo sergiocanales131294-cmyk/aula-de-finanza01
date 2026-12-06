@@ -1,0 +1,3 @@
+# Optional local audition only; never install this in the production web environment.
+pocket-tts==4.0.1
+scipy
