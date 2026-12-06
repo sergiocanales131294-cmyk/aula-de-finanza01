@@ -105,7 +105,7 @@ CREATE TABLE IF NOT EXISTS processed_events (
     processed_at TEXT NOT NULL
 );
 
--- Pagos reales confirmados por webhook (una fila por invoice de Lemon Squeezy).
+-- Pagos reales confirmados por webhook (una fila por invoice de Stripe).
 CREATE TABLE IF NOT EXISTS payments (
     id INTEGER PRIMARY KEY,
     user_id INTEGER NOT NULL,

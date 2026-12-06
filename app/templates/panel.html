@@ -47,22 +47,28 @@
     <div class="stat"><div class="n">{{ ref_min }} USD</div><div class="l">Mínimo de retiro</div></div>
   </div>
 
-  {% if pend >= ref_min_cents %}
+  {% set can_withdraw = pend >= ref_min_cents %}
   <div class="withdraw">
     <b>Solicitar retiro</b>
+    {% if can_withdraw %}
     <p class="note">Elige cómo quieres recibir tu pago y escribe tus datos. El responsable te pagará manualmente y te avisará por correo.</p>
+    {% else %}
+    <p class="note">Tu saldo disponible es <b>{{ '%.2f'|format(pend / 100) }} USD</b>. Al alcanzar <b>{{ ref_min }} USD</b> podrás solicitar tu retiro. Te faltan <b>{{ '%.2f'|format((ref_min_cents - pend) / 100) }} USD</b>.</p>
+    <div class="bar"><i style="width:{{ (pend * 100 // ref_min_cents) if ref_min_cents else 0 }}%"></i></div>
+    <p class="note" style="margin:.2rem 0 .6rem">{{ '%.2f'|format(pend / 100) }} / {{ ref_min }} USD</p>
+    {% endif %}
     <form method="post" action="/referidos/retiro">
       <label for="method">Método de retiro</label>
-      <select id="method" name="method" required>
+      <select id="method" name="method" required {% if not can_withdraw %}disabled{% endif %}>
         <option value="paypal">PayPal</option>
         <option value="binance_usdt">Binance (USDT)</option>
         <option value="transferencia">Transferencia bancaria</option>
       </select>
       <label for="account" id="accountLabel">Correo de tu cuenta PayPal</label>
-      <input id="account" name="account" type="text" required maxlength="200" placeholder="tucorreo@ejemplo.com">
+      <input id="account" name="account" type="text" required maxlength="200" placeholder="tucorreo@ejemplo.com" {% if not can_withdraw %}disabled{% endif %}>
       <div id="networkWrap" style="display:none">
         <label for="network">Red USDT (debe coincidir con la de tu billetera Binance)</label>
-        <select id="network" name="network">
+        <select id="network" name="network" {% if not can_withdraw %}disabled{% endif %}>
           <option value="BEP20">BEP20 (BSC)</option>
           <option value="TRC20">TRC20 (Tron)</option>
           <option value="ERC20">ERC20 (Ethereum)</option>
@@ -71,8 +77,8 @@
         <p class="note" style="margin:.3rem 0 0">Envía solo USDT por la red indicada: usar otra red puede perder los fondos.</p>
       </div>
       <label for="amount">Monto a retirar (USD)</label>
-      <input id="amount" name="amount" type="number" step="0.01" min="{{ ref_min }}" max="{{ '%.2f'|format(pend / 100) }}" value="{{ '%.2f'|format(pend / 100) }}" required>
-      <p style="margin:1rem 0 0"><button class="btn" type="submit">Solicitar retiro</button></p>
+      <input id="amount" name="amount" type="number" step="0.01" min="{{ ref_min }}" max="{{ '%.2f'|format(pend / 100) }}" value="{{ '%.2f'|format(pend / 100) }}" required {% if not can_withdraw %}disabled{% endif %}>
+      <p style="margin:1rem 0 0"><button class="btn" type="submit" {% if not can_withdraw %}disabled{% endif %}>Solicitar retiro</button></p>
     </form>
     <script>
     (function(){var m=document.getElementById('method'),a=document.getElementById('account'),l=document.getElementById('accountLabel'),w=document.getElementById('networkWrap');
@@ -82,9 +88,6 @@
     m.addEventListener('change',upd);upd();})();
     </script>
   </div>
-  {% else %}
-  <p class="note" style="margin-top:1rem">Tu saldo disponible es <b>{{ '%.2f'|format(pend / 100) }} USD</b>. Al alcanzar <b>{{ ref_min }} USD</b> podrás solicitar tu retiro aquí mismo.</p>
-  {% endif %}
 
   {% if payouts %}
   <div style="overflow-x:auto;margin-top:1rem"><table class="tbl">

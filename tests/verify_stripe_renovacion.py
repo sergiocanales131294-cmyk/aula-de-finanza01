@@ -117,4 +117,42 @@ with tempfile.TemporaryDirectory() as td:
             pay = c.execute("SELECT kind FROM payments WHERE invoice_id='pi_3'").fetchone()
             assert pay and pay["kind"] == "alumni", dict(pay) if pay else None
 
-print("OK: schedule 29 -> 10 USD creado e idempotente; renovación principal a 10 USD clasificada como principal; alumni separada como alumni")
+        # --- Prueba de conexión con Stripe (panel admin) ---
+        client.post("/salir", headers=ORIGIN)
+        client.post("/registro", headers=ORIGIN, data={
+            "name": "Admin Stripe", "email": "admin@example.com", "country": "Nicaragua",
+            "password": "ClaveSegura123", "password2": "ClaveSegura123", "terms": "on"})
+
+        class FakeResp2:
+            def __init__(self, payload, status=200): self._p, self.status_code = payload, status
+            def raise_for_status(self):
+                if self.status_code >= 400: raise M.httpx.HTTPStatusError("err", request=None, response=self)
+            def json(self): return self._p
+
+        def fake_get2(url, **kw):
+            if url.endswith("/balance"):
+                return FakeResp2({"available": []})
+            if url.endswith("/prices/price_29"):
+                return FakeResp2({"unit_amount": 2900, "currency": "usd", "recurring": {"interval": "month"}})
+            if url.endswith("/prices/price_10"):
+                return FakeResp2({"unit_amount": 1000, "currency": "usd", "recurring": {"interval": "month"}})
+            return FakeResp2({}, 404)
+
+        with patch.object(M.httpx, "get", fake_get2):
+            r = client.post("/admin/stripe/probar", headers=ORIGIN, follow_redirects=False)
+        assert r.status_code == 303
+        adm = client.get("/admin/panel")
+        assert "Clave válida (prueba (test))" in adm.text and "29 USD month" in adm.text
+        assert "Pagos recientes" in adm.text
+
+        # Precio inexistente en el modo de la clave -> detectado
+        def fake_get3(url, **kw):
+            if url.endswith("/balance"):
+                return FakeResp2({"available": []})
+            return FakeResp2({}, 404)
+        with patch.object(M.httpx, "get", fake_get3):
+            client.post("/admin/stripe/probar", headers=ORIGIN, follow_redirects=False)
+        adm = client.get("/admin/panel")
+        assert "no existe en modo prueba (test)" in adm.text
+
+print("OK: schedule 29 -> 10 USD creado e idempotente; renovación principal a 10 USD clasificada como principal; alumni separada como alumni; prueba de conexión Stripe OK y detecta precio inexistente")

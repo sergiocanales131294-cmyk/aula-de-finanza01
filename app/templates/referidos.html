@@ -22,7 +22,7 @@
 <div class="card">
   <b>Tu ventana gratuita de {{ ref_window_days }} días terminó.</b>
   <p>Para seguir usando el menú de referidos y las herramientas publicitarias, y además mantener el acceso a todas las clases del curso, activa la <b>renovación alumni</b> por {{ alumni_price }}. Con ella no vuelves a pagar los {{ price }}: solo pagas esta cuota mensual de mantenimiento.</p>
-  {% if alumni_variant_ok %}<form method="post" action="/alumni/activar" style="margin-top:.8rem"><button class="btn" type="submit">Activar renovación alumni · {{ alumni_price }}</button></form>
+  {% if alumni_ok %}<form method="post" action="/pagar/stripe" style="margin-top:.8rem"><input type="hidden" name="kind" value="alumni"><button class="btn" type="submit">Activar renovación alumni · {{ alumni_price }}</button></form>
   {% else %}<p class="note">La renovación alumni aún no está habilitada. Escríbenos{% if contact %} a <a href="mailto:{{ contact }}">{{ contact }}</a>{% endif %}.</p>{% endif %}
   {% if dev %}<p class="note" style="margin-top:.6rem"><a href="/dev/alumni">[DEV] Activar alumni sin pagar</a></p>{% endif %}
 </div>
@@ -84,31 +84,40 @@
 <div class="card">
   <b>Retiros</b>
   <p class="note" style="margin:.4rem 0">Puedes solicitar el pago de tus comisiones cuando acumules un mínimo de <b>{{ ref_min }} USD</b> en saldo pendiente. Los pagos son <b>manuales</b>: el gestor del programa los procesa contra el saldo verificado y te avisa por correo.</p>
-  {% if stats and stats.pend >= ref_min_cents %}
+  {% set pend = stats.pend if stats else 0 %}
+  {% set can_withdraw = pend >= ref_min_cents %}
   <div class="withdraw">
-  <form method="post" action="/referidos/retiro">
-    <label for="method">Método de retiro</label>
-    <select id="method" name="method" required>
-      <option value="paypal">PayPal</option>
-      <option value="binance_usdt">Binance (USDT)</option>
-      <option value="transferencia">Transferencia bancaria</option>
-    </select>
-    <label for="account" id="accountLabel">Correo de tu cuenta PayPal</label>
-    <input id="account" name="account" type="text" required maxlength="200" placeholder="tucorreo@ejemplo.com">
-    <div id="networkWrap" style="display:none">
-      <label for="network">Red USDT (debe coincidir con la de tu billetera Binance)</label>
-      <select id="network" name="network">
-        <option value="BEP20">BEP20 (BSC)</option>
-        <option value="TRC20">TRC20 (Tron)</option>
-        <option value="ERC20">ERC20 (Ethereum)</option>
-        <option value="Solana">Solana</option>
+    <b>Solicitar retiro</b>
+    {% if can_withdraw %}
+    <p class="note">Elige cómo quieres recibir tu pago y escribe tus datos. El responsable te pagará manualmente y te avisará por correo.</p>
+    {% else %}
+    <p class="note">Tu saldo disponible es <b>{{ '%.2f'|format(pend / 100) }} USD</b>. Al alcanzar <b>{{ ref_min }} USD</b> podrás solicitar tu retiro. Te faltan <b>{{ '%.2f'|format((ref_min_cents - pend) / 100) }} USD</b>.</p>
+    <div class="bar"><i style="width:{{ (pend * 100 // ref_min_cents) if ref_min_cents else 0 }}%"></i></div>
+    <p class="note" style="margin:.2rem 0 .6rem">{{ '%.2f'|format(pend / 100) }} / {{ ref_min }} USD</p>
+    {% endif %}
+    <form method="post" action="/referidos/retiro">
+      <label for="method">Método de retiro</label>
+      <select id="method" name="method" required {% if not can_withdraw %}disabled{% endif %}>
+        <option value="paypal">PayPal</option>
+        <option value="binance_usdt">Binance (USDT)</option>
+        <option value="transferencia">Transferencia bancaria</option>
       </select>
-      <p class="note" style="margin:.3rem 0 0">Envía solo USDT por la red indicada: usar otra red puede perder los fondos. Verifica también que la dirección sea de Binance.</p>
-    </div>
-    <label for="amount">Monto a retirar (USD)</label>
-    <input id="amount" name="amount" type="number" step="0.01" min="{{ ref_min }}" max="{{ '%.2f'|format(stats.pend / 100) }}" value="{{ '%.2f'|format(stats.pend / 100) }}" required>
-    <p style="margin:1rem 0 0"><button class="btn" type="submit">Solicitar retiro</button></p>
-  </form>
+      <label for="account" id="accountLabel">Correo de tu cuenta PayPal</label>
+      <input id="account" name="account" type="text" required maxlength="200" placeholder="tucorreo@ejemplo.com" {% if not can_withdraw %}disabled{% endif %}>
+      <div id="networkWrap" style="display:none">
+        <label for="network">Red USDT (debe coincidir con la de tu billetera Binance)</label>
+        <select id="network" name="network" {% if not can_withdraw %}disabled{% endif %}>
+          <option value="BEP20">BEP20 (BSC)</option>
+          <option value="TRC20">TRC20 (Tron)</option>
+          <option value="ERC20">ERC20 (Ethereum)</option>
+          <option value="Solana">Solana</option>
+        </select>
+        <p class="note" style="margin:.3rem 0 0">Envía solo USDT por la red indicada: usar otra red puede perder los fondos. Verifica también que la dirección sea de Binance.</p>
+      </div>
+      <label for="amount">Monto a retirar (USD)</label>
+      <input id="amount" name="amount" type="number" step="0.01" min="{{ ref_min }}" max="{{ '%.2f'|format(pend / 100) }}" value="{{ '%.2f'|format(pend / 100) }}" required {% if not can_withdraw %}disabled{% endif %}>
+      <p style="margin:1rem 0 0"><button class="btn" type="submit" {% if not can_withdraw %}disabled{% endif %}>Solicitar retiro</button></p>
+    </form>
   </div>
   <script>
   (function(){var m=document.getElementById('method'),a=document.getElementById('account'),l=document.getElementById('accountLabel'),w=document.getElementById('networkWrap');
@@ -117,7 +126,6 @@
   a.placeholder=v==='paypal'?'tucorreo@ejemplo.com':(v==='binance_usdt'?'Ej.: dirección USDT (verifica la red)':'Ej.: Banco X · Ahorros · 123456789');}
   m.addEventListener('change',upd);upd();})();
   </script>
-  {% else %}<p class="note">Tu saldo disponible es {{ '%.2f'|format((stats.pend if stats else 0) / 100) }} USD; el mínimo de retiro es {{ ref_min }} USD.</p>{% endif %}
   <ul class="ck">
     <li>Mínimo de retiro: <b>{{ ref_min }} USD</b>.</li>
     <li>Métodos: <b>PayPal</b>, <b>Binance (USDT)</b> o transferencia bancaria — eliges al solicitar.</li>

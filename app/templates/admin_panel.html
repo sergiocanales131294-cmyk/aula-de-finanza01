@@ -36,6 +36,24 @@
     {% for ok, text in diagnostics %}<li class="{{ 'ok' if ok else 'bad' }}">{{ '✓' if ok else '✕' }} {{ text }}</li>{% endfor %}
   </ul>
   <p class="note" style="margin:.4rem 0 0">Se configuran en Render → Environment. Los botones de compra solo aparecen cuando todo está listo; ningún cobro se simula.</p>
+  <div style="margin-top:.8rem;display:flex;gap:.6rem;flex-wrap:wrap;align-items:center">
+    <form method="post" action="/admin/stripe/probar" style="display:inline"><button class="btn" type="submit">Probar conexión con Stripe</button></form>
+    {% if stripe_test %}<span class="badge {{ 'ok' if stripe_test.ok else 'bad' }}">{{ stripe_test.msg }}</span>{% endif %}
+  </div>
+</div>
+
+<div class="card" id="pagos">
+  <b>Pagos recientes</b>
+  <div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
+  <thead><tr><th>Fecha</th><th>Estudiante</th><th>Tipo</th><th>Monto</th><th>Estado</th></tr></thead>
+  <tbody>
+  {% for p in recent_payments %}
+  <tr><td>{{ (p.created or '')[:10] }}</td><td>{{ p.user_name or '—' }}<br><span class="note">{{ p.user_email or '' }}</span></td>
+  <td>{{ 'Alumni' if p.kind == 'alumni' else ('Reembolso' if p.kind == 'reembolso' else 'Suscripción') }}</td>
+  <td>{{ '%.2f'|format(p.amount / 100) }} {{ p.currency }}</td>
+  <td><span class="tag {{ 'pagada' if p.status == 'pagado' else 'reversada' }}">{{ p.status }}</span></td></tr>
+  {% else %}<tr><td colspan="5" class="note">Aún no hay pagos registrados.</td></tr>{% endfor %}
+  </tbody></table></div>
 </div>
 
 <div class="card">

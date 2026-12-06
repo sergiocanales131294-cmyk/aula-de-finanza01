@@ -1,17 +1,17 @@
 # Aula de Finanzas — versión preparada para despliegue
 
-Esta versión parte del proyecto entregado y conserva su diseño, curso, módulos, sistema de lecciones, exámenes, progreso, certificados, referidos y pagos con Lemon Squeezy. Añade controles de acceso, una muestra comercial pública limitada, CMS para la landing, gestión de usuarios y configuración para Render/Fly.io.
+Esta versión parte del proyecto entregado y conserva su diseño, curso, módulos, sistema de lecciones, exámenes, progreso, certificados, referidos y pagos con Stripe. Añade controles de acceso, una muestra comercial pública limitada, CMS para la landing, gestión de usuarios y configuración para Render/Fly.io.
 
 ## Reconstrucción integral (diciembre 2026)
 
-Se conserva **toda** la funcionalidad original (registro/login, curso secuencial de 10 módulos × 10 clases con exámenes del 80 %, muestra pública `/muestra`, certificados verificables, referidos con ventana gratuita de 30 días y renovación alumni, pagos y webhooks de Lemon Squeezy, CMS básico, panel de administración) y se añade:
+Se conserva **toda** la funcionalidad original (registro/login, curso secuencial de 10 módulos × 10 clases con exámenes del 80 %, muestra pública `/muestra`, certificados verificables, referidos con ventana gratuita de 30 días y renovación alumni, pagos y webhooks de Stripe, CMS básico, panel de administración) y se añade:
 
 - **Diseño premium** único en toda la plataforma: azul noche profundo, negro azulado, dorado champagne y blanco cálido; tarjetas, botones dorados y tipografía Fraunces/Figtree en landing, login, registro, aula, paneles, certificados y referidos.
 - **Panel del estudiante** (`/panel`): progreso real calculado desde la base de datos, resultados e intentos de examen, certificados con descarga, historial de pagos, estado de suscripción y acceso al perfil (`/perfil`: datos y cambio de contraseña).
 - **Regla de referidos reforzada en el backend**: el panel solo se habilita con el curso completado al 100 % (certificado final emitido). Sin eso, `/referidos` redirige al curso y las herramientas/imágenes devuelven 403, aunque se escriba la URL manualmente. El menú tampoco muestra «Referidos» antes de completar.
 - **Referidos completos**: seguimiento de clics al enlace (con `utm_campaign`), conversiones, historial de comisiones por estado (pendiente/solicitada/pagada/reversada), **solicitudes de retiro** del afiliado eligiendo **PayPal**, **Binance (USDT)** o transferencia (con cuenta destino y red), y pago/rechazo desde administración. Las comisiones solo nacen de pagos reales por webhook; hay protección anti-duplicados, anti-autorreferido y reversión ante reembolsos.
-- **Página de compra clara** (`/suscribirse`): el botón principal de la landing lleva a comprar mientras no haya acceso activo y vuelve al aula cuando la suscripción está activa. Botones de **tarjeta/PayPal (Lemon Squeezy)** y **Stripe Checkout (tarjeta de débito/crédito)**; cada uno aparece solo si está configurado.
-- **Pagos registrados**: cada pago confirmado por webhook queda en la tabla `payments` (historial del estudiante e ingresos reales del panel). Webhooks con firma HMAC e idempotencia, tanto en Lemon Squeezy (`/webhooks/lemonsqueezy`) como en Stripe (`/webhooks/stripe`: pago, factura, reembolso, cambio de estado y cancelación). Sin credenciales, los pagos siguen deshabilitados (nunca se simulan).
+- **Página de compra clara** (`/suscribirse`): el botón principal de la landing lleva a comprar mientras no haya acceso activo y vuelve al aula cuando la suscripción está activa. Botón de **Stripe Checkout (tarjeta de débito/crédito)**; aparece solo si Stripe está configurado.
+- **Pagos registrados**: cada pago confirmado por webhook queda en la tabla `payments` (historial del estudiante e ingresos reales del panel). Webhook de Stripe (`/webhooks/stripe`) con firma HMAC e idempotencia: pago, factura, reembolso, cambio de estado y cancelación. Sin credenciales, los pagos siguen deshabilitados (nunca se simulan).
 - **Enlaces con el dominio real**: si `APP_URL` quedó sin configurar, los enlaces de referidos y certificados se generan con el dominio de la petición en lugar de `localhost`.
 - **Panel administrativo profesional**: métricas reales (registros, suspendidos, ingresos, pagos, comisiones, referidos, certificados, lecciones publicadas), gráficos de 6 meses (registros, pagos, comisiones, certificados), buscador/filtros de estudiantes, **detalle por estudiante**, tabla de afiliados, retiros, **exportación CSV** (usuarios, pagos, comisiones, retiros) y **registro de auditoría**.
 - **CMS completo**: además de textos, imagen y color, ahora permite editar **testimonios** (solo reales y autorizados), **preguntas frecuentes**, texto de promoción y precios visibles; secciones adicionales con **arrastrar y soltar, duplicar**, subir/bajar y eliminar; **vista previa del borrador** (`/admin/editor/vista-previa`) e **historial de versiones publicadas** con restauración.
@@ -33,7 +33,6 @@ Pendiente conocido: el contenido de las clases llega como archivos JSON en `app/
 - Roles separados: administrador principal (`ADMIN_EMAILS`) y editor de la landing (`site_editors`).
 - Editor CMS: borradores/publicación, textos principales, color, URL o carga optimizada de imagen, y hasta ocho secciones adicionales reordenables.
 - Upload de imágenes JPG/PNG/WEBP hasta 5 MB, convertidas a WEBP y almacenadas en el directorio persistente.
-- Webhook Lemon Squeezy con verificación HMAC y mejoras al tratamiento del estado de suscripción.
 - Endpoint de salud que comprueba también la base de datos.
 - `render.yaml` para crear servicio Docker en Render con disco persistente y variables de entorno.
 - `fly.toml` conservado con almacenamiento `/data`.
@@ -41,9 +40,9 @@ Pendiente conocido: el contenido de las clases llega como archivos JSON en `app/
 
 ## Requisitos externos que no pueden inventarse
 
-Para activar el servicio real necesitas tu cuenta de Render o Fly.io, el correo que será administrador, la URL final del dominio, los datos de Lemon Squeezy **o** de Stripe y los datos legales/comerciales del titular. Los cobros se mantienen deshabilitados hasta configurar las credenciales de alguno de los dos proveedores. En Stripe: crea un precio mensual (`STRIPE_PRICE_ID`), otro para alumni (`STRIPE_ALUMNI_PRICE_ID`, opcional) y un webhook en `https://TU-DOMINIO/webhooks/stripe` con los eventos `checkout.session.completed`, `invoice.paid`, `charge.refunded`, `customer.subscription.updated` y `customer.subscription.deleted`; su secreto `whsec_...` va en `STRIPE_WEBHOOK_SECRET`. No se ejecutan pagos reales desde las pruebas locales.
+Para activar el servicio real necesitas tu cuenta de Render o Fly.io, el correo que será administrador, la URL final del dominio, los datos de Stripe y los datos legales/comerciales del titular. Los cobros se mantienen deshabilitados hasta configurar las credenciales del proveedor. En Stripe: crea un precio mensual (`STRIPE_PRICE_ID`), otro para alumni (`STRIPE_ALUMNI_PRICE_ID`, opcional) y un webhook en `https://TU-DOMINIO/webhooks/stripe` con los eventos `checkout.session.completed`, `invoice.paid`, `charge.refunded`, `customer.subscription.updated` y `customer.subscription.deleted`; su secreto `whsec_...` va en `STRIPE_WEBHOOK_SECRET`. No se ejecutan pagos reales desde las pruebas locales.
 
-**Modelo de precios con Stripe (29 → 10 USD):** el alumno paga 29 USD el primer mes y la suscripción **renueva automáticamente a 10 USD/mes** desde el segundo mes, sin que el alumno haga nada. La app crea un *subscription schedule* de Stripe al confirmarse el pago (fase 1: precio principal hasta el fin del primer periodo; fase 2: precio alumni indefinida). Para activarlo, `STRIPE_ALUMNI_PRICE_ID` debe ser el precio recurrente de **10 USD/mes**; si no está configurado, la suscripción renueva a 29 USD. El mismo precio de 10 USD sirve para la renovación alumni manual de quien completó el curso y cuya suscripción principal ya terminó (la app evita el doble cobro si la suscripción principal sigue activa). Con Lemon Squeezy no hay cambio automático de precio: la renovación alumni de 10 USD se activa manualmente tras completar el curso.
+**Modelo de precios con Stripe (29 → 10 USD):** el alumno paga 29 USD el primer mes y la suscripción **renueva automáticamente a 10 USD/mes** desde el segundo mes, sin que el alumno haga nada. La app crea un *subscription schedule* de Stripe al confirmarse el pago (fase 1: precio principal hasta el fin del primer periodo; fase 2: precio alumni indefinida). Para activarlo, `STRIPE_ALUMNI_PRICE_ID` debe ser el precio recurrente de **10 USD/mes**; si no está configurado, la suscripción renueva a 29 USD. El mismo precio de 10 USD sirve para la renovación alumni manual de quien completó el curso y cuya suscripción principal ya terminó (la app evita el doble cobro si la suscripción principal sigue activa).
 
 Los documentos de términos y privacidad ya están redactados en el proyecto, pero la aplicación mantiene deshabilitados los pagos hasta que configures `BUSINESS_NAME`, `BUSINESS_COUNTRY`, `BUSINESS_ADDRESS`, `GOVERNING_LAW`, `REFUND_POLICY` y `CONTACT_EMAIL`. Esos datos dependen del titular real y de la jurisdicción; no se inventan. Revisa los textos con un profesional antes de vender.
 
@@ -52,8 +51,7 @@ Los documentos de términos y privacidad ya están redactados en el proyecto, pe
 El botón de pago **solo** aparece cuando están completas las variables de **un** proveedor **y** los datos legales. Sin ellas, la página de compra muestra "Los pagos se están habilitando" y ningún estudiante puede pagar. Checklist para Render → Environment (luego redeploy):
 
 1. **Datos legales** (las 6): `CONTACT_EMAIL`, `BUSINESS_NAME`, `BUSINESS_COUNTRY`, `BUSINESS_ADDRESS`, `GOVERNING_LAW`, `REFUND_POLICY`.
-2. **Lemon Squeezy** (tarjeta + PayPal): `LEMONSQUEEZY_API_KEY`, `LEMONSQUEEZY_STORE_ID`, `LEMONSQUEEZY_VARIANT_ID` (producto de 29 USD/mes), `LEMONSQUEEZY_WEBHOOK_SECRET` (crea el webhook en Lemon Squeezy → Settings → Webhooks apuntando a `https://TU-DOMINIO/webhooks/lemonsqueezy`). Opcional: `LEMONSQUEEZY_ALUMNI_VARIANT_ID` (producto de 10 USD/mes).
-   **O Stripe** (tarjeta): `STRIPE_SECRET_KEY`, `STRIPE_PRICE_ID`, `STRIPE_WEBHOOK_SECRET` (webhook en `https://TU-DOMINIO/webhooks/stripe`). Opcional: `STRIPE_ALUMNI_PRICE_ID`.
+2. **Stripe** (tarjeta): `STRIPE_SECRET_KEY`, `STRIPE_PRICE_ID` (precio recurrente de 29 USD/mes), `STRIPE_WEBHOOK_SECRET` (webhook en `https://TU-DOMINIO/webhooks/stripe`). Opcional pero recomendado: `STRIPE_ALUMNI_PRICE_ID` (precio recurrente de 10 USD/mes, para la renovación automática 29 → 10).
 
 Flujo garantizado: el estudiante se registra → va directo a la página de compra → paga en el proveedor → el webhook activa su acceso → recién ahí ve "Mi curso" y "Mi panel" en el menú. Sin pago confirmado, el menú de estudiante no aparece (solo el botón "Completar mi compra").
 
@@ -106,12 +104,12 @@ Sin SMTP configurado, el aviso queda registrado en la auditoría del panel admin
    - `ADMIN_EMAILS`: tu correo de administrador.
    - `APP_URL`: URL HTTPS asignada por Render, por ejemplo `https://aula-finanzas.onrender.com` (usa la URL real que aparezca en el Dashboard).
    - Antes de vender, configura `CONTACT_EMAIL`, `BUSINESS_NAME`, `BUSINESS_COUNTRY`, `BUSINESS_ADDRESS`, `GOVERNING_LAW` y `REFUND_POLICY` con los datos reales del titular.
-   - Si todavía no activarás cobros, no agregues las variables `LEMONSQUEEZY_*`. Cuando la cuenta esté lista, agrégalas manualmente en Environment.
+   - Si todavía no activarás cobros, no agregues las variables `STRIPE_*`. Cuando la cuenta esté lista, agrégalas manualmente en Environment.
 5. Render genera `SECRET_KEY` automáticamente. No la publiques ni la compartas.
 6. Tras el deploy, visita `/healthz`. Debe devolver `status: ok` y `database: ok`.
 7. Registra una cuenta con el correo definido en `ADMIN_EMAILS`; inicia sesión y prueba `/admin/panel` y `/admin/editor`.
 8. Comprueba `/muestra` desde una ventana privada/sin iniciar sesión.
-9. Antes de cobrar, configura el webhook de Lemon Squeezy en `https://TU-DOMINIO/webhooks/lemonsqueezy`, introduce el mismo secreto en Render y prueba eventos en modo test: suscripción creada, renovada, cancelada, expirada y reembolsada.
+9. Antes de cobrar, configura el webhook de Stripe en `https://TU-DOMINIO/webhooks/stripe`, introduce el mismo secreto en Render y prueba eventos en modo test: pago completado, factura pagada, reembolso, suscripción actualizada y cancelada.
 
 **Almacenamiento Render:** el filesystem ordinario de Render es efímero. El Blueprint adjunta un disco persistente, que requiere un servicio pagado. Como el proyecto usa SQLite en ese disco, mantén una sola instancia; Render no permite escalar horizontalmente un servicio con disco persistente. Revisa el costo vigente antes de crear los recursos. Consulta la [documentación oficial de discos persistentes](https://render.com/docs/disks) y [servicios web](https://render.com/docs/web-services).
 
@@ -120,7 +118,7 @@ Sin SMTP configurado, el aviso queda registrado en la auditoría del panel admin
 1. Instala Fly CLI e inicia sesión.
 2. Cambia `app` en `fly.toml` por un nombre único.
 3. Crea la app y el volumen `aula_data` montado en `/data`.
-4. Configura secretos (`SECRET_KEY`, `ADMIN_EMAILS`, `APP_URL`, `CONTACT_EMAIL` y las claves de Lemon Squeezy cuando estén listas).
+4. Configura secretos (`SECRET_KEY`, `ADMIN_EMAILS`, `APP_URL`, `CONTACT_EMAIL` y las claves de Stripe cuando estén listas).
 5. Despliega y comprueba `/healthz`.
 
 ## Editor visual
@@ -153,4 +151,4 @@ python tests/smoke_check.py
 python tests/test_plataforma.py
 ```
 
-La primera comprueba creación de tablas, health check, landing, muestra pública limitada, privacidad del aula, validación de origen en POST, registro y acceso al panel CMS. La segunda (86 comprobaciones) verifica además: la regla de referidos al 100 % en backend (sin curso, parcial y 100 % sin certificado denegados; con certificado, permitido), examen real y progreso en el panel, emisión y PDF de certificado, verificación pública, clics y comisiones por pagos reales firmados, idempotencia y firma inválida de webhooks, reversión por reembolso, anti-autorreferido, flujo completo de retiro (PayPal / Binance USDT con red y referencia de pago), compra con Stripe (checkout, webhook firmado, duplicados, reembolso, cancelación y comisión por pago real), métricas/buscador/detalle/exportaciones del admin, CMS con testimonios/FAQ/vista previa/versiones, gestión de contenido, auditoría, perfil y cambio de contraseña, y permisos (un estudiante no entra al admin ni exporta). Ninguna prueba sustituye un deploy real ni una transacción real con Lemon Squeezy: usa el modo de prueba del proveedor antes de vender.
+La primera comprueba creación de tablas, health check, landing, muestra pública limitada, privacidad del aula, validación de origen en POST, registro y acceso al panel CMS. La segunda (86 comprobaciones) verifica además: la regla de referidos al 100 % en backend (sin curso, parcial y 100 % sin certificado denegados; con certificado, permitido), examen real y progreso en el panel, emisión y PDF de certificado, verificación pública, clics y comisiones por pagos reales firmados, idempotencia y firma inválida de webhooks, reversión por reembolso, anti-autorreferido, flujo completo de retiro (PayPal / Binance USDT con red y referencia de pago), compra con Stripe (checkout, webhook firmado, duplicados, reembolso, cancelación y comisión por pago real), métricas/buscador/detalle/exportaciones del admin, CMS con testimonios/FAQ/vista previa/versiones, gestión de contenido, auditoría, perfil y cambio de contraseña, y permisos (un estudiante no entra al admin ni exporta). Ninguna prueba sustituye un deploy real ni una transacción real con Stripe: usa el modo de prueba del proveedor antes de vender.
