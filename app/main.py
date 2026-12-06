@@ -1272,6 +1272,12 @@ def lesson(request: Request, m: int, l: int):
 def _lesson_audio_path(m: int, l: int, step: int) -> Path:
     return LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}" / f"step{step:02d}.mp3"
 
+def _lesson_audio_phrase_path(m: int, l: int, step: int, phrase: int) -> Path:
+    return LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}" / f"step{step:02d}_phrase{phrase:02d}.mp3"
+
+def _lesson_audio_phrases(text: str) -> list[str]:
+    return [part.strip() for part in re.findall(r"[^.!?]+[.!?]*", str(text or "")) if part.strip()]
+
 def _clear_lesson_audio(m: int, l: int):
     folder = LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}"
     if folder.is_dir():
@@ -1316,12 +1322,14 @@ def audio_pipeline_source(request: Request, m: int, l: int):
                          "steps": [{"say": str(step.get("say", ""))} for step in data["steps"]]},
                         headers={"Cache-Control": "no-store"})
 
-@app.post("/internal/audio-pipeline/audio/{m}/{l}/{step}")
-async def audio_pipeline_upload(request: Request, m: int, l: int, step: int):
+async def _store_pipeline_audio(request: Request, m: int, l: int, step: int, phrase: int | None):
     if not _audio_pipeline_authorized(request): raise HTTPException(404)
     data = lesson_data(m, l)
     if not data or not 1 <= step <= len(data.get("steps", [])):
         raise HTTPException(404, "Lección o paso no encontrado.")
+    if phrase is not None:
+        phrases = _lesson_audio_phrases(data["steps"][step - 1].get("say", ""))
+        if not 1 <= phrase <= len(phrases): raise HTTPException(404, "Frase no encontrada.")
     content_length = request.headers.get("content-length", "")
     if content_length.isdigit() and int(content_length) > LESSON_AUDIO_MAX_BYTES:
         raise HTTPException(413, "El MP3 supera el límite de 20 MB.")
@@ -1335,7 +1343,8 @@ async def audio_pipeline_upload(request: Request, m: int, l: int, step: int):
     raw = b"".join(chunks)
     is_mp3 = raw.startswith(b"ID3") or (len(raw) >= 2 and raw[0] == 0xFF and (raw[1] & 0xE0) == 0xE0)
     if not is_mp3: raise HTTPException(400, "El contenido recibido no parece ser un MP3 válido.")
-    destination = _lesson_audio_path(m, l, step)
+    destination = (_lesson_audio_phrase_path(m, l, step, phrase) if phrase is not None
+                   else _lesson_audio_path(m, l, step))
     destination.parent.mkdir(parents=True, exist_ok=True)
     temporary = destination.with_name(destination.name + "." + secrets.token_hex(8) + ".tmp")
     try:
@@ -1344,6 +1353,61 @@ async def audio_pipeline_upload(request: Request, m: int, l: int, step: int):
     finally:
         temporary.unlink(missing_ok=True)
     return JSONResponse({"ok": True, "size_bytes": len(raw)}, headers={"Cache-Control": "no-store"})
+
+@app.post("/internal/audio-pipeline/audio/{m}/{l}/{step}")
+async def audio_pipeline_upload(request: Request, m: int, l: int, step: int):
+    return await _store_pipeline_audio(request, m, l, step, None)
+
+@app.post("/internal/audio-pipeline/audio/{m}/{l}/{step}/{phrase}")
+async def audio_pipeline_upload_phrase(request: Request, m: int, l: int, step: int, phrase: int):
+    return await _store_pipeline_audio(request, m, l, step, phrase)
+
+@app.post("/internal/audio-pipeline/complete/{m}/{l}")
+def audio_pipeline_complete(request: Request, m: int, l: int):
+    if not _audio_pipeline_authorized(request): raise HTTPException(404)
+    data = lesson_data(m, l)
+    if not data: raise HTTPException(404, "Lección no encontrada.")
+    folder = LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}"
+    expected = {
+        _lesson_audio_phrase_path(m, l, step_number, phrase_number).name
+        for step_number, step in enumerate(data.get("steps", []), start=1)
+        for phrase_number, _ in enumerate(_lesson_audio_phrases(step.get("say", "")), start=1)
+    }
+    missing = sorted(name for name in expected if not (folder / name).is_file())
+    if missing:
+        raise HTTPException(409, f"Faltan {len(missing)} clips de audio; no se limpió la versión anterior.")
+    for path in folder.glob("step*.mp3"):
+        if path.name not in expected: path.unlink(missing_ok=True)
+    return JSONResponse({"ok": True, "clips": len(expected)}, headers={"Cache-Control": "no-store"})
+
+@app.get("/api/audio/preview/{step}/{phrase}")
+def lesson_audio_preview(step: int, phrase: int):
+    """Public sample: only the four narrated steps shown on /muestra."""
+    data = lesson_data(1, 1)
+    if not data or not 1 <= step <= min(4, len(data.get("steps", []))): raise HTTPException(404)
+    phrases = _lesson_audio_phrases(data["steps"][step - 1].get("say", ""))
+    if not 1 <= phrase <= len(phrases): raise HTTPException(404)
+    path = _lesson_audio_phrase_path(1, 1, step, phrase)
+    if not path.is_file(): raise HTTPException(404, "El audio de muestra aún no está disponible.")
+    return FileResponse(path, media_type="audio/mpeg", headers={
+        "Cache-Control": "no-store", "Content-Disposition": 'inline; filename="muestra-audio.mp3"'
+    })
+
+@app.get("/api/audio/{m}/{l}/{step}/{phrase}")
+def lesson_audio_phrase(request: Request, m: int, l: int, step: int, phrase: int):
+    """Entrega frases privadas a estudiantes con acceso activo; el preview público usa ruta limitada."""
+    u = current_user(request)
+    if not u or not is_active(u): raise HTTPException(403)
+    data = lesson_data(m, l)
+    if not data or not can_open(u, done_keys(u["id"]), m, l): raise HTTPException(404)
+    if not 1 <= step <= len(data.get("steps", [])): raise HTTPException(404)
+    phrases = _lesson_audio_phrases(data["steps"][step - 1].get("say", ""))
+    if not 1 <= phrase <= len(phrases): raise HTTPException(404)
+    path = _lesson_audio_phrase_path(m, l, step, phrase)
+    if not path.is_file(): raise HTTPException(404, "El audio de esta frase aún no está disponible.")
+    return FileResponse(path, media_type="audio/mpeg", headers={
+        "Cache-Control": "private, no-store", "Content-Disposition": 'inline; filename="audio-frase.mp3"'
+    })
 
 @app.get("/api/audio/{m}/{l}/{step}")
 def lesson_audio(request: Request, m: int, l: int, step: int):

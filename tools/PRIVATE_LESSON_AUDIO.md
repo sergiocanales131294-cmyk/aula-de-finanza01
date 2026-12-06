@@ -1,44 +1,46 @@
-# Audio privado de lecciones: generación automática
+# Audio de lecciones: generación y reproducción
 
-Render ya tiene un disco persistente de 1 GB montado en `/data`. Los MP3 se guardan en `/data/lesson_audio`, fuera de `/media` y `/static`; no quedan expuestos como archivos públicos. Para desarrollo local, la ruta predeterminada es `/tmp/aula-lesson-audio`.
+Render tiene un disco persistente de 1 GB montado en `/data`. El audio completo del curso se guarda en `/data/lesson_audio`, fuera de `/media` y `/static`; las clases completas requieren una cuenta activa con acceso. Para desarrollo local, la ruta predeterminada es `/tmp/aula-lesson-audio`.
 
-## Flujo automático
+## Voz y sincronización
 
-1. Al guardar o publicar una clase en **Admin → Contenido**, la app envía a GitHub Actions solo los números de módulo y clase.
-2. El runner se autentica contra los endpoints internos de Render, obtiene el guion vigente sin colocarlo en el evento público, y genera un MP3 por paso con Pocket TTS en español usando NAGI como referencia.
-3. Los MP3 se cargan al disco persistente de Render mediante un token de pipeline.
-4. Los MP3 quedan preparados en almacenamiento privado. La integración con el reproductor del curso no está activada y requiere una decisión explícita sobre el uso de la voz generada.
+- La voz de referencia vigente es **DIO**, tomada del archivo de muestra ya disponible en la rama principal. No usar NAGI en nuevas generaciones.
+- Pocket TTS genera un clip por frase, a 64 kbps mono. El reproductor reproduce cada frase con su texto correspondiente, evitando el desfase de mapear una grabación larga a subtítulos por duración aproximada.
+- Si un clip aún no existe o no carga, se conserva la voz española local del navegador como respaldo.
 
-El estudiante no necesita cuenta de Hugging Face ni ejecuta TTS. La síntesis ocurre en el runner al guardar la clase y no usa una API comercial de generación de voz.
+## Muestra pública
 
-## Configuración de secretos
+El propietario autorizó que el audio aparezca en la página pública `/muestra`. La ruta pública entrega solamente las frases de los cuatro pasos mostrados en esa muestra. Los clips completos de los pasos restantes y las demás lecciones siguen protegidos por autenticación y acceso al curso. El audio público de la muestra puede ser escuchado y capturado por cualquier visitante.
 
-No copies valores de tokens a este archivo, a issues ni al chat. Tras desplegar esta PR, configura:
+## Generación
+
+1. Al guardar o publicar una clase en **Admin → Contenido**, la app envía a GitHub Actions solo el módulo y el número de clase.
+2. El runner obtiene el guion vigente desde Render, genera clips DIO frase por frase y los carga al disco persistente mediante los endpoints internos autenticados.
+3. Al terminar, la app verifica que estén todos los clips esperados y limpia los archivos antiguos de esa lección.
+4. También se puede ejecutar **Actions → Generate private lesson audio → Run workflow** para módulo y clase concretos.
+
+Las clases deben tener contenido y guion completo antes de generar el audio. No hace falta tener escritos los 100 guiones para generar una clase existente. No se suben los MP3 generados a GitHub ni a artefactos de Actions.
+
+## Configuración
 
 ### En Render
 
-- `AUDIO_PIPELINE_TOKEN`: valor aleatorio largo de uso exclusivo para autenticar las llamadas Actions ↔ Render.
-- `GITHUB_TTS_DISPATCH_TOKEN`: token fino de GitHub con permiso de escritura `Contents` únicamente para este repositorio, usado por Render para disparar el workflow al guardar contenido.
-- `LESSON_AUDIO_DIR` ya queda configurado por `render.yaml` como `/data/lesson_audio`.
+- `LESSON_AUDIO_DIR=/data/lesson_audio` queda definido en `render.yaml`.
+- `AUDIO_PIPELINE_TOKEN` autentica las llamadas entre Actions y Render.
+- `GITHUB_TTS_DISPATCH_TOKEN` permite a Render disparar el evento `repository_dispatch` al guardar contenido.
 
 ### En GitHub Actions
 
-- Secret `AUDIO_PIPELINE_TOKEN`: exactamente el mismo valor que en Render.
-- Secret `HF_TOKEN`: token con lectura autorizada del checkpoint de clonación de Pocket TTS. Verifica que exista y tenga acceso vigente antes de ejecutar el workflow; un trabajo anterior falló porque faltaba.
-- Variable `RENDER_APP_URL`: URL base HTTPS del servicio Render, sin barra final.
+- Secret `AUDIO_PIPELINE_TOKEN`: mismo valor que en Render.
+- Secret `HF_TOKEN`: acceso vigente de lectura al checkpoint de Pocket TTS.
+- Variable `RENDER_APP_URL`: URL HTTPS de Render sin barra final.
 
-El token de despacho de GitHub se guarda solo en Render, no en GitHub Actions. El workflow nunca sube MP3 como artefacto al repositorio público.
-
-## Generación inicial y clases futuras
-
-Después del despliegue y de completar los secretos, ejecuta **Actions → Generate private lesson audio → Run workflow** con módulo `1`, clase `1`. Guardará un MP3 privado por cada uno de sus pasos. Los siguientes guardados/publicaciones desde **Admin → Contenido** activarán la generación automáticamente. También se puede lanzar un trabajo manual por módulo/clase.
-
-No hacen falta los 100 guiones para crear la infraestructura ni para generar la clase 1. Para que las otras clases tengan audio, debe existir su guion completo y publicarse desde el administrador. Los MP3 no se guardan en el Git público ni en artefactos temporales de Actions.
+No compartir valores de tokens en chat, issues o archivos del repositorio.
 
 ## Seguridad y capacidad
 
-- `GET /api/audio/{module}/{lesson}/{step}` requiere cuenta activa y permiso de acceso a esa clase; responde `Cache-Control: private, no-store`.
-- `POST /admin/audio/{module}/{lesson}/{step}` es una ruta de carga manual protegida por sesión, rol de administrador y CSRF.
-- `/internal/audio-pipeline/*` requiere el token compartido y no forma parte de la interfaz pública.
-- Cada MP3 tiene un límite de 20 MB. El disco persistente actual es de 1 GB y también contiene base de datos y otros archivos; se debe revisar su uso antes de sintetizar las 100 clases. Si no alcanza, ampliar el disco o migrar a almacenamiento de objetos privado.
-- Las voces generadas respetan las condiciones del modelo y requieren consentimiento para clonar la voz de referencia.
+- `GET /api/audio/{module}/{lesson}/{step}/{phrase}` exige cuenta activa y permiso para abrir esa lección; responde `Cache-Control: private, no-store`.
+- `GET /api/audio/preview/{step}/{phrase}` es público y está limitado a los cuatro pasos de muestra aprobados.
+- `/internal/audio-pipeline/*` requiere el token compartido.
+- Cada archivo tiene un límite de carga de 20 MB. El disco de 1 GB también contiene la base de datos y otros archivos; revisar su uso antes de generar muchas clases. Si no alcanza, ampliar el disco o migrar a almacenamiento de objetos privado.
+- La generación ocurre en GitHub Actions y no usa una API comercial de generación de voz.
