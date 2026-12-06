@@ -106,7 +106,7 @@ function speak(my){if(my!==run)return;
  if(audioAttemptedKey!==audioKey&&audioUnavailableKey!==audioKey){
   audioAttemptedKey=audioKey;var audioUrl=PREVIEW?"/api/audio/preview/"+(si+1)+"/"+(sk+1):"/api/audio/"+M+"/"+L+"/"+(si+1)+"/"+(sk+1);
   var audio=new Audio(audioUrl),failed=false,resumeAt=audioResumeTime;currentAudio=audio;audio.preload="auto";audio.playbackRate=parseFloat(rsel.value)||1;
-  function fallback(){if(failed||my!==run)return;failed=true;audioUnavailableKey=audioKey;audioResumeTime=0;if(currentAudio===audio)currentAudio=null;speak(my)}
+  function fallback(){if(failed||my!==run)return;failed=true;audioUnavailableKey=audioKey;audioResumeTime=0;if(currentAudio===audio)currentAudio=null;talk(false);$("status").textContent="Audio DIO no disponible para esta frase. No se usará la voz del navegador."}
   audio.onloadedmetadata=function(){if(my!==run||currentAudio!==audio)return;if(resumeAt>0&&resumeAt<audio.duration){audio.currentTime=resumeAt;audioResumeTime=resumeAt}};
   audio.onplay=function(){if(my!==run)return;mark();talk(true);$("status").textContent="Reproduciendo audio DIO"};
   audio.ontimeupdate=function(){if(my!==run||!isFinite(audio.duration)||audio.duration<=0)return;audioResumeTime=audio.currentTime;var fraction=Math.min(1,audio.currentTime/audio.duration);$("pbar").style.width=Math.round((si+(sk+fraction)/Math.max(1,parts.length))/steps.length*100)+"%";if(Date.now()-lastSave>5000)save(false)};
@@ -115,13 +115,9 @@ function speak(my){if(my!==run)return;
   try{var promise=audio.play();if(promise&&promise.catch)promise.catch(fallback)}catch(err){fallback()}
   return;
  }
- var phrase=parts[sk],voice=chosenVoice();
- if(!window.speechSynthesis||!window.SpeechSynthesisUtterance||!voice){talk(false);$("status").textContent="Selecciona una voz en español para iniciar la clase.";return}
- var utterance=new window.SpeechSynthesisUtterance(phrase);utterance.voice=voice;utterance.lang=voice.lang;utterance.rate=parseFloat(rsel.value)||0.95;
- utterance.onstart=function(){if(my!==run)return;mark();talk(true);$("status").textContent="Leyendo con "+voice.name};
- utterance.onend=function(){if(my!==run)return;talk(false);sk++;speak(my)};
- utterance.onerror=function(event){if(my!==run)return;talk(false);$("status").textContent="El navegador no pudo reproducir la voz seleccionada.";console.warn("Voz del navegador:",event.error)};
- try{window.speechSynthesis.speak(utterance)}catch(err){talk(false);$("status").textContent="No se pudo iniciar la voz del navegador.";console.warn(err)}}
+ $("status").textContent="Audio DIO no disponible para esta frase. La narración se detuvo para no sustituir a DIO por una voz genérica.";
+ talk(false);
+}
 function next(my){if(my!==run)return;si++;if(si>=steps.length){si=steps.length-1;finish();return}
  reach=Math.max(reach,si);sk=0;showStep();save(false);speak(my)}
 function finish(){finished=true;paused=false;reach=steps.length-1;talk(false);save(true);$("pbar").style.width="100%";
