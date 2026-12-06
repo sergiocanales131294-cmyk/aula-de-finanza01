@@ -23,25 +23,33 @@ function loadQuiz(){fetch("/api/examen/"+M+"/"+L).then(function(r){if(!r.ok)thro
 if($("vid")){$("vid").onended=function(){$("status").textContent="Clase terminada. Responde el examen.";loadQuiz()};return}
 
 var run=0,si=0,sk=0,reach=0,paused=false,started=false,finished=false,timer=null,lastSave=0,parts=[],items=[],itemCues=[];
-var piperModulePromise=null,piperSession=null,piperSessionVoice="",piperLoading=false,audioContext=null,audioSource=null;
-var vsel=$("voiceSel"),rsel=$("rateSel"),mainBtn=$("mainBtn"),prevBtn=$("prevBtn"),nextBtn=$("nextBtn"),repBtn=$("repBtn"),ol=$("idx"),ASSET=root.dataset.assets;
+var nativeVoices=[];
+var vsel=$("voiceSel"),rsel=$("rateSel"),mainBtn=$("mainBtn"),prevBtn=$("prevBtn"),nextBtn=$("nextBtn"),repBtn=$("repBtn"),ol=$("idx");
 var titles=steps.map(function(s,i){if(s.title)return s.title;var d=document.createElement("div");d.innerHTML=s.board;var b=d.querySelector(".big");return b?b.textContent:"Paso "+(i+1)});
 
 /* avatar */
 function talk(on){var a=$("avatar");a.classList.toggle("talk",on)}
-function halt(){clearTimeout(timer);run++;if(audioSource){try{audioSource.onended=null;audioSource.stop()}catch(e){}audioSource=null}talk(false)}
+function halt(){clearTimeout(timer);run++;if(window.speechSynthesis)window.speechSynthesis.cancel();talk(false)}
 
-/* Piper TTS: modelos españoles disponibles en el navegador; el texto no sale del dispositivo. */
-var voiceLabels={"es_MX-ald-medium":"Ald · Latinoamérica","es_ES-davefx-medium":"Davefx · España"};
-(function(){var saved=null;try{saved=localStorage.getItem("vozPiper")}catch(e){}if(saved&&voiceLabels[saved])vsel.value=saved})();
-vsel.onchange=function(){try{localStorage.setItem("vozPiper",vsel.value)}catch(e){};if(piperModulePromise){save(false);window.location.reload()}};
-function unlockAudio(){try{var C=window.AudioContext||window.webkitAudioContext;if(!C)return;if(!audioContext)audioContext=new C();if(audioContext.state==="suspended")audioContext.resume().catch(function(){})}catch(e){}}
-function getPiperSession(my){var voice=vsel.value;if(piperSession&&piperSessionVoice===voice)return Promise.resolve(piperSession);
- piperLoading=true;$("status").textContent="Preparando voz "+(voiceLabels[voice]||"")+"…";
- if(!piperModulePromise)piperModulePromise=import("/static/piper/piper_entry.js?v="+encodeURIComponent(ASSET));
- return piperModulePromise.then(function(mod){return mod.TtsSession.create({voiceId:voice,progress:function(p){if(my!==run)return;
-  if(p&&p.total>0&&p.url&&p.url.endsWith(".onnx"))$("status").textContent="Descargando "+(voiceLabels[voice]||"voz")+": "+Math.round(p.loaded/p.total*100)+"%";
- }})}).then(function(session){piperSession=session;piperSessionVoice=voice;piperLoading=false;return session}).catch(function(err){piperLoading=false;throw err})}
+/* Solo voces españolas que el navegador identifica como masculinas; Web Speech no ofrece género estándar. */
+function isLikelyMale(v){var name=(v.name||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+ if(v.gender&&String(v.gender).toLowerCase()==="female")return false;
+ if(/female|femenin|woman|mujer|helena|monica|paulina|sabina|lucia|sofia|carmen|laura|elena|maria|alicia|victoria|penelope|isabel/.test(name))return false;
+ return String(v.gender||"").toLowerCase()==="male"||/(^|[^a-z])(male|masculino|hombre|man|jorge|pablo|raul|diego|enrique|miguel|juan|carlos|roberto|antonio|jose|manuel|alberto|alvaro|sergio|daniel|marcos|javier|luis|francisco|ricardo|pedro|mario|fernando|andres|gonzalo|hector|victor|alejandro|rafael|david|gabriel|mateo|lorenzo|bruno|nicolas|rodrigo|esteban|tomas|eduardo)([^a-z]|$)/.test(name)}
+function refreshNativeVoices(){if(!window.speechSynthesis||!vsel)return;
+ var previous="";try{previous=localStorage.getItem("vozNavegador")||""}catch(e){}
+ var all=window.speechSynthesis.getVoices();nativeVoices=all.filter(function(v){return v.localService===true&&/^es([_-]|$)/i.test(v.lang||"")&&isLikelyMale(v)});
+ vsel.innerHTML="";
+ if(!nativeVoices.length){var empty=document.createElement("option");empty.value="";empty.textContent="No hay voz masculina española detectada";vsel.appendChild(empty);vsel.disabled=true;
+  $("voiceNotice").textContent="Este dispositivo no ofrece una voz española identificable como masculina. Instala una voz masculina en la configuración de voz del sistema; no se usará una voz femenina como sustituto.";return}
+ vsel.disabled=false;nativeVoices.forEach(function(v,i){var o=document.createElement("option");o.value=String(i);o.textContent=v.name+" · "+v.lang;vsel.appendChild(o)});
+ var idx=nativeVoices.findIndex(function(v){return v.voiceURI===previous});vsel.value=String(idx>=0?idx:0);
+ $("voiceNotice").textContent="Se usan voces masculinas en español instaladas en este dispositivo. No se descarga ningún modelo ni se envía el texto fuera del navegador.";
+}
+refreshNativeVoices();if(window.speechSynthesis)window.speechSynthesis.addEventListener?window.speechSynthesis.addEventListener("voiceschanged",refreshNativeVoices):window.speechSynthesis.onvoiceschanged=refreshNativeVoices;
+vsel.onchange=function(){var v=nativeVoices[Number(vsel.value)];if(v)try{localStorage.setItem("vozNavegador",v.voiceURI)}catch(e){}
+ if(started&&!finished){halt();paused=true;setMain();$("status").textContent="Voz cambiada. Pulsa Continuar para seguir."}};
+function unlockAudio(){if(window.speechSynthesis)try{window.speechSynthesis.resume()}catch(e){}}
 
 /* progreso guardado en el servidor */
 function save(done){if(PREVIEW)return;var b=JSON.stringify({step:si,sent:sk,reach:reach,done:!!done});
@@ -76,15 +84,13 @@ function mark(){var n=parts.length;$("cap").textContent=parts[sk];
 
 function speak(my){if(my!==run)return;
  if(sk>=parts.length){talk(false);timer=setTimeout(function(){next(my)},600);return}
- var phrase=parts[sk],voice=vsel.value;
- $("status").textContent="Generando audio con "+(voiceLabels[voice]||"la voz elegida")+"…";
- getPiperSession(my).then(function(session){if(my!==run)return null;return session.predict(phrase)}).then(function(blob){
-  if(!blob||my!==run)return;var C=window.AudioContext||window.webkitAudioContext;if(!C)throw new Error("Este navegador no admite audio local.");
-  if(!audioContext)audioContext=new C();return audioContext.resume().then(function(){return blob.arrayBuffer()}).then(function(data){return audioContext.decodeAudioData(data)}).then(function(buffer){
-   if(my!==run)return;mark();var source=audioContext.createBufferSource();source.buffer=buffer;source.playbackRate.value=parseFloat(rsel.value)||1;source.connect(audioContext.destination);audioSource=source;
-   source.onended=function(){if(my!==run)return;audioSource=null;talk(false);sk++;speak(my)};source.start(0);talk(true);
-  });
- }).catch(function(err){if(my!==run)return;talk(false);$("status").textContent="No se pudo preparar la voz. Comprueba la conexión o prueba la otra voz.";console.error("Piper TTS:",err)})}
+ var phrase=parts[sk],voice=nativeVoices[Number(vsel.value)];
+ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance||!voice){talk(false);$("status").textContent="No hay una voz masculina española disponible en este dispositivo.";return}
+ var utterance=new window.SpeechSynthesisUtterance(phrase);utterance.voice=voice;utterance.lang=voice.lang;utterance.rate=parseFloat(rsel.value)||0.95;
+ utterance.onstart=function(){if(my!==run)return;mark();talk(true);$("status").textContent="Leyendo con "+voice.name};
+ utterance.onend=function(){if(my!==run)return;talk(false);sk++;speak(my)};
+ utterance.onerror=function(event){if(my!==run)return;talk(false);$("status").textContent="El navegador no pudo reproducir la voz seleccionada.";console.warn("Voz del navegador:",event.error)};
+ try{window.speechSynthesis.speak(utterance)}catch(err){talk(false);$("status").textContent="No se pudo iniciar la voz del navegador.";console.warn(err)}}
 function next(my){if(my!==run)return;si++;if(si>=steps.length){si=steps.length-1;finish();return}
  reach=Math.max(reach,si);sk=0;showStep();save(false);speak(my)}
 function finish(){finished=true;paused=false;reach=steps.length-1;talk(false);save(true);$("pbar").style.width="100%";

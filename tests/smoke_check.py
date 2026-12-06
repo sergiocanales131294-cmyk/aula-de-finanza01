@@ -32,9 +32,12 @@ with tempfile.TemporaryDirectory() as td:
         sample = client.get("/muestra")
         assert sample.status_code == 200 and "Clase de muestra gratuita" in sample.text
         assert "Bienvenida y objetivos" in sample.text and "Gastos fijos, variables y discrecionales" not in sample.text
-        assert 'value="es_MX-ald-medium"' in sample.text and 'value="es_ES-davefx-medium"' in sample.text
+        assert 'id="voiceSel"' in sample.text and "voces masculinas en español" in sample.text
         assert "Ver el texto de este paso" not in sample.text
-        assert client.get("/static/piper/piper_entry.js").status_code == 200
+        assert "Piper" not in sample.text and "s3-pro" not in sample.text
+        lesson_js = client.get("/static/lesson.js").text
+        assert "SpeechSynthesisUtterance" in lesson_js and "isLikelyMale" in lesson_js and "localService===true" in lesson_js
+        assert "piper_entry.js" not in lesson_js and "no se usará una voz femenina" in lesson_js
         assert client.get("/leccion/1/1", follow_redirects=False).status_code == 303
         # El navegador debe enviar Origin/Referer en peticiones mutables.
         assert client.post("/salir", follow_redirects=False).status_code == 403
