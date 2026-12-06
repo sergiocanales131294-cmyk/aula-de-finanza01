@@ -1,9 +1,25 @@
 """Pruebas locales de humo. Ejecutar: python tests/smoke_check.py"""
 import os, sys, tempfile
+from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+
+class LandingStructureCheck(HTMLParser):
+    def __init__(self):
+        super().__init__(); self.stack = []; self.about_inside_lp = False
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "section" and attrs.get("id") == "nosotros":
+            self.about_inside_lp = any(t == "div" and "lp" in d.get("class", "").split() for t, d in self.stack)
+        if tag not in {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}:
+            self.stack.append((tag, attrs))
+    def handle_endtag(self, tag):
+        for i in range(len(self.stack) - 1, -1, -1):
+            if self.stack[i][0] == tag:
+                self.stack = self.stack[:i]
+                break
 with tempfile.TemporaryDirectory() as td:
     os.environ["DB_PATH"] = str(Path(td) / "smoke.db")
     os.environ["SECRET_KEY"] = "smoke-test-secret-key-which-is-long-enough-123456"
@@ -29,6 +45,8 @@ with tempfile.TemporaryDirectory() as td:
         assert client.get("/privacidad").status_code == 200
         home = client.get("/")
         assert home.status_code == 200 and "Ver clase de muestra gratis" in home.text
+        structure = LandingStructureCheck(); structure.feed(home.text)
+        assert structure.about_inside_lp, "La portada debe mantener sus secciones dentro del wrapper con estilos responsive"
         assert "sergiocanales131294@gmail.com" not in home.text
         assert 'class="mock"' in home.text and "/static/instructor.png" in home.text
         assert client.get("/static/instructor.png").status_code == 200
