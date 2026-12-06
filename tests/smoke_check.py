@@ -11,7 +11,9 @@ with tempfile.TemporaryDirectory() as td:
     os.environ["APP_URL"] = "http://testserver"
     os.environ["HTTPS_ONLY"] = "0"
     os.environ["ENVIRONMENT"] = "development"
-    os.environ["LEMONSQUEEZY_WEBHOOK_SECRET"] = "webhook-test-secret"
+    os.environ["STRIPE_SECRET_KEY"] = "sk_test_fake"
+    os.environ["STRIPE_PRICE_ID"] = "price_29"
+    os.environ["STRIPE_WEBHOOK_SECRET"] = "whsec_fake"
     from app.db import init_db, get_db
     init_db(str(ROOT / "app" / "schema.sql"))
     with get_db() as conn:
@@ -63,19 +65,21 @@ with tempfile.TemporaryDirectory() as td:
         with get_db() as conn:
             draft_img = json.loads(conn.execute("SELECT draft_json FROM site_content WHERE id=1").fetchone()[0])["image_url"]
         assert draft_img.startswith("/media/") and client.get(draft_img).status_code == 200
-        payload = {"meta":{"event_name":"subscription_created","custom_data":{"user_id":"1"}},
-                   "data":{"id":"sub-test-1","attributes":{"status":"active","ends_at":"2030-01-01T00:00:00Z","variant_id":123}}}
-        raw = json.dumps(payload).encode()
-        sig = hmac.new(b"webhook-test-secret", raw, hashlib.sha256).hexdigest()
-        wh = client.post("/webhooks/lemonsqueezy", content=raw, headers={"X-Signature":sig})
+        import time
+        def stripe_post(payload):
+            raw = json.dumps(payload).encode()
+            ts = str(int(time.time()))
+            sig = hmac.new(b"whsec_fake", f"{ts}.".encode() + raw, hashlib.sha256).hexdigest()
+            return client.post("/webhooks/stripe", content=raw, headers={"Stripe-Signature": f"t={ts},v1={sig}"})
+        payload = {"id": "evt_test_1", "type": "checkout.session.completed",
+                   "data": {"object": {"id": "cs_test_1", "payment_status": "paid",
+                                       "client_reference_id": "1", "subscription": "sub-test-1",
+                                       "payment_intent": "pi_test_1", "amount_total": 2900,
+                                       "currency": "usd", "metadata": {"kind": "principal"}}}}
+        wh = stripe_post(payload)
         assert wh.status_code == 200
-        payment_payload = {"meta":{"event_name":"subscription_payment_success","custom_data":{"user_id":"1"}},
-                           "data":{"id":"invoice-test-1","attributes":{"status":"paid","subtotal":2900,"currency":"USD","variant_id":123}}}
-        payment_raw = json.dumps(payment_payload).encode()
-        payment_sig = hmac.new(b"webhook-test-secret", payment_raw, hashlib.sha256).hexdigest()
-        payment = client.post("/webhooks/lemonsqueezy", content=payment_raw, headers={"X-Signature":payment_sig})
-        duplicate = client.post("/webhooks/lemonsqueezy", content=payment_raw, headers={"X-Signature":payment_sig})
-        assert payment.status_code == 200 and duplicate.json().get("duplicate") is True
+        duplicate = stripe_post(payload)
+        assert duplicate.json().get("duplicate") is True
         with get_db() as conn:
             u = conn.execute("SELECT sub_status,sub_id FROM users WHERE email='admin@example.com'").fetchone()
         assert u["sub_status"] == "active" and u["sub_id"] == "sub-test-1"
@@ -89,6 +93,6 @@ with tempfile.TemporaryDirectory() as td:
             subscribe_page = student.get("/suscribirse")
             assert subscribe_page.status_code == 200 and "Los pagos se están habilitando" in subscribe_page.text
             assert "Completar mi compra" in subscribe_page.text and "Mi curso" not in subscribe_page.text
-            assert 'action="/pagar"' not in subscribe_page.text
-            assert student.post("/pagar", headers={"Origin":"http://testserver"}, follow_redirects=False).status_code == 503
+            assert 'action="/pagar/stripe"' not in subscribe_page.text
+            assert student.post("/pagar/stripe", headers={"Origin":"http://testserver"}, follow_redirects=False).status_code == 503
 print("OK: esquema, health check, landing, muestra pública limitada, aula privada, CSRF de origen, registro, CMS, subida de imagen, pagos bloqueados sin datos/configuración legal, webhook HMAC e idempotencia")

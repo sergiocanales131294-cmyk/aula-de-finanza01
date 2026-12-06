@@ -14,11 +14,9 @@
 {% if diagnostics %}<ul class="diag" style="margin-top:.6rem">{% for ok, text in diagnostics %}<li class="{{ 'ok' if ok else 'bad' }}">{{ '✓' if ok else '✕' }} {{ text }}</li>{% endfor %}</ul>{% endif %}</div>{% endif %}
 
 {% macro buy_buttons(kind, price_label) %}
-{% if legal_ready and payments_ready %}<form method="post" action="{{ '/alumni/activar' if kind == 'alumni' else '/pagar' }}"><button class="btn lg paybtn" type="submit">Pagar con tarjeta o PayPal · {{ price_label }}</button></form>
-<p class="note payhint">Procesado por Lemon Squeezy (tarjeta de débito/crédito o PayPal, según tu tienda).</p>{% endif %}
-{% if legal_ready and stripe_ready and (kind == 'principal' or stripe_alumni_ready) %}<form method="post" action="/pagar/stripe"><input type="hidden" name="kind" value="{{ kind }}"><button class="btn lg ghost paybtn" type="submit">Pagar con Stripe · {{ price_label }}</button></form>
-<p class="note payhint">Tarjeta de débito/crédito vía Stripe Checkout.</p>{% endif %}
-{% if not ((legal_ready and payments_ready) or (legal_ready and stripe_ready and (kind == 'principal' or stripe_alumni_ready))) %}
+{% if legal_ready and stripe_ready and (kind == 'principal' or stripe_alumni_ready) %}<form method="post" action="/pagar/stripe"><input type="hidden" name="kind" value="{{ kind }}"><button class="btn lg paybtn" type="submit">Pagar con tarjeta · {{ price_label }}</button></form>
+<p class="note payhint">Pago seguro procesado por Stripe (tarjeta de débito o crédito).</p>{% endif %}
+{% if not (legal_ready and stripe_ready and (kind == 'principal' or stripe_alumni_ready)) %}
 <div class="soonbox"><b>Los pagos se están habilitando.</b>
 <p>Tu cuenta ya está creada. En cuanto el responsable active el proveedor de pagos, podrás completar tu compra aquí mismo sin registrarte de nuevo. Te avisaremos por correo.</p></div>
 {% endif %}
@@ -71,8 +69,7 @@
   <aside class="card order-side">
     <b>Compra protegida</b>
     <ul class="ck">
-      <li>Tarjeta de débito o crédito (página segura del proveedor)</li>
-      <li>PayPal disponible en el checkout de Lemon Squeezy</li>
+      <li>Tarjeta de débito o crédito (página segura de Stripe)</li>
       <li>Sin permanencia: cancelas en cualquier momento</li>
       <li>Nunca guardamos los datos de tu tarjeta</li>
     </ul>

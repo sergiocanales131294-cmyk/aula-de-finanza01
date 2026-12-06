@@ -16,7 +16,9 @@ with tempfile.TemporaryDirectory() as td:
     os.environ["APP_URL"] = "http://testserver"
     os.environ["HTTPS_ONLY"] = "0"
     os.environ["ENVIRONMENT"] = "development"
-    os.environ["LEMONSQUEEZY_WEBHOOK_SECRET"] = "webhook-test-secret"
+    os.environ["STRIPE_SECRET_KEY"] = "sk_test_fake"
+    os.environ["STRIPE_PRICE_ID"] = "price_29"
+    os.environ["STRIPE_WEBHOOK_SECRET"] = "whsec_fake"
     from app.db import init_db, get_db
     init_db(str(ROOT / "app" / "schema.sql"))
     from fastapi.testclient import TestClient
@@ -51,11 +53,17 @@ with tempfile.TemporaryDirectory() as td:
         assert login.status_code == 303 and login.headers["location"] == "/suscribirse"
 
         # --- 4. Pago confirmado por webhook -> acceso al aula ---
-        payload = {"meta": {"event_name": "subscription_created", "custom_data": {"user_id": "1"}},
-                   "data": {"id": "sub-1", "attributes": {"status": "active", "ends_at": "2030-01-01T00:00:00Z", "variant_id": 123}}}
+        import time
+        payload = {"id": "evt_1", "type": "checkout.session.completed",
+                   "data": {"object": {"id": "cs_1", "payment_status": "paid",
+                                       "client_reference_id": "1", "subscription": "sub-1",
+                                       "payment_intent": "pi_1", "amount_total": 2900,
+                                       "currency": "usd", "metadata": {"kind": "principal"}}}}
         raw = json.dumps(payload).encode()
-        sig = hmac.new(b"webhook-test-secret", raw, hashlib.sha256).hexdigest()
-        assert client.post("/webhooks/lemonsqueezy", content=raw, headers={"X-Signature": sig}).status_code == 200
+        ts = str(int(time.time()))
+        sig = hmac.new(b"whsec_fake", f"{ts}.".encode() + raw, hashlib.sha256).hexdigest()
+        assert client.post("/webhooks/stripe", content=raw,
+                           headers={"Stripe-Signature": f"t={ts},v1={sig}"}).status_code == 200
 
         home = client.get("/")
         assert "Mi curso" in home.text and "Mi panel" in home.text  # menú aparece solo con pago

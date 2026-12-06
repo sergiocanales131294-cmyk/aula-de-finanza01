@@ -30,13 +30,8 @@ except ImportError:  # Pillow es obligatoria ahora, pero evitamos romper el arra
 BASE = Path(__file__).parent
 DB = os.getenv("DB_PATH", "aula.db")
 APP_URL = os.getenv("APP_URL", "http://localhost:8000")
-LS_KEY = os.getenv("LEMONSQUEEZY_API_KEY", "")
-LS_STORE = os.getenv("LEMONSQUEEZY_STORE_ID", "")
-LS_VARIANT = os.getenv("LEMONSQUEEZY_VARIANT_ID", "")          # suscripcion principal $29
-LS_ALUMNI_VARIANT = os.getenv("LEMONSQUEEZY_ALUMNI_VARIANT_ID", "")  # suscripcion alumni $10
-LS_HOOK = os.getenv("LEMONSQUEEZY_WEBHOOK_SECRET", "")
-# Stripe (opcional, alternativo a Lemon Squeezy): tarjeta vía Checkout. Solo se
-# activa si están las tres variables; sin ellas no aparece ningún botón de Stripe.
+# Stripe: tarjeta vía Checkout. Solo se activa si están las tres variables;
+# sin ellas no aparece ningún botón de pago.
 STRIPE_KEY = os.getenv("STRIPE_SECRET_KEY", "")
 STRIPE_PRICE = os.getenv("STRIPE_PRICE_ID", "")
 STRIPE_ALUMNI_PRICE = os.getenv("STRIPE_ALUMNI_PRICE_ID", "")
@@ -59,7 +54,6 @@ BUSINESS_ADDRESS = os.getenv("BUSINESS_ADDRESS", "")
 GOVERNING_LAW = os.getenv("GOVERNING_LAW", "")
 REFUND_POLICY = os.getenv("REFUND_POLICY", "")
 LEGAL_READY = all((CONTACT, BUSINESS_NAME, BUSINESS_COUNTRY, BUSINESS_ADDRESS, GOVERNING_LAW, REFUND_POLICY))
-PAYMENTS_READY = LEGAL_READY and all((LS_KEY, LS_STORE, LS_VARIANT, LS_HOOK))
 ADMINS = {e.strip().lower() for e in os.getenv("ADMIN_EMAILS", "").split(",") if e.strip()}
 # Notificaciones por correo al responsable (retiros de comisiones, avisos).
 # SMTP opcional: sin estas variables el aviso queda en audit_log y stdout,
@@ -97,9 +91,9 @@ app.add_middleware(SessionMiddleware, secret_key=SECRET_KEY, same_site="lax",
 
 @app.middleware("http")
 async def security_headers_and_csrf(request: Request, call_next):
-    # Los POST del navegador deben proceder del mismo origen. Lemon Squeezy
-    # llama al webhook servidor-a-servidor y se valida con su firma HMAC.
-    if request.method in {"POST", "PUT", "PATCH", "DELETE"} and request.url.path not in ("/webhooks/lemonsqueezy", "/webhooks/stripe"):
+    # Los POST del navegador deben proceder del mismo origen. Stripe llama
+    # al webhook servidor-a-servidor y se valida con su firma HMAC.
+    if request.method in {"POST", "PUT", "PATCH", "DELETE"} and request.url.path not in ("/webhooks/stripe",):
         source = request.headers.get("origin") or request.headers.get("referer")
         if not source or urlsplit(source).netloc.lower() != request.headers.get("host", "").lower():
             return JSONResponse({"detail": "Solicitud de origen no permitido"}, status_code=403)
@@ -193,10 +187,6 @@ def config_diagnostics(request=None):
             items.append((False, f"{name} no parece un ID de precio válido (debe empezar con price_): '{val}'"))
     items.append((bool(STRIPE_ALUMNI_PRICE), "Renovación automática 29 → 10 USD" +
                   ("" if STRIPE_ALUMNI_PRICE else ": falta STRIPE_ALUMNI_PRICE_ID (precio de 10 USD/mes)")))
-    missing_ls = [n for n, v in (("LEMONSQUEEZY_API_KEY", LS_KEY), ("LEMONSQUEEZY_STORE_ID", LS_STORE),
-                                 ("LEMONSQUEEZY_VARIANT_ID", LS_VARIANT), ("LEMONSQUEEZY_WEBHOOK_SECRET", LS_HOOK)) if not v]
-    items.append((not missing_ls, "Lemon Squeezy (tarjeta/PayPal)" +
-                  ("" if not missing_ls else f": faltan {', '.join(missing_ls)}")))
     items.append((MAIL_READY, "Avisos por correo de retiros (SMTP)" +
                   ("" if MAIL_READY else f": SMTP sin configurar; los avisos van a {OWNER_NOTIFY or 'ningún correo'}")))
     if request is not None:
@@ -499,7 +489,7 @@ def render(request, name, **ctx):
         "ref_months": REF_MONTHS, "ref_min": REF_MIN, "ref_window_days": REF_WINDOW_DAYS, "contact": CONTACT,
         "business_name": BUSINESS_NAME, "business_country": BUSINESS_COUNTRY,
         "business_address": BUSINESS_ADDRESS, "governing_law": GOVERNING_LAW,
-        "refund_policy": REFUND_POLICY, "legal_ready": LEGAL_READY, "payments_ready": PAYMENTS_READY,
+        "refund_policy": REFUND_POLICY, "legal_ready": LEGAL_READY,
         "stripe_ready": STRIPE_READY, "stripe_alumni_ready": bool(STRIPE_KEY and STRIPE_ALUMNI_PRICE and STRIPE_HOOK),
         "adm": is_admin(u), "editorok": is_editor(u), "refok": ref_eligible(u),
         "active": bool(u) and is_active(u), "mail_ready": MAIL_READY,
@@ -637,60 +627,9 @@ def subscribe(request: Request):
     # El administrador puede abrir la página de compra para revisarla aunque ya tenga acceso.
     if is_active(u) and not adm: return RedirectResponse("/curso", 303)
     return render(request, "suscribirse.html", modules=CURSO, n=LESSONS_PER_MODULE,
-                  completed=course_complete(u), alumni_variant_ok=bool(LS_ALUMNI_VARIANT),
+                  completed=course_complete(u), alumni_ok=bool(STRIPE_ALUMNI_PRICE),
                   adm=adm, public_base_hint=public_base(request),
                   diagnostics=config_diagnostics(request) if adm else [])
-
-@app.post("/pagar")
-def pay(request: Request):
-    u = current_user(request)
-    if not u: return RedirectResponse("/login", 303)
-    if is_active(u): return RedirectResponse("/curso", 303)
-    if not LEGAL_READY:
-        raise HTTPException(503, "Antes de vender, completa los datos legales y comerciales en las variables de entorno.")
-    if not all((LS_KEY, LS_STORE, LS_VARIANT, LS_HOOK)):
-        raise HTTPException(503, "Los pagos todavía no están configurados. Contacta con soporte.")
-    body = {"data": {"type": "checkouts", "attributes": {
-        "checkout_data": {"email": u["email"], "name": u["name"], "custom": {"user_id": str(u["id"])}},
-        "product_options": {"redirect_url": f"{public_base(request)}/curso"}},
-        "relationships": {"store": {"data": {"type": "stores", "id": LS_STORE}},
-                          "variant": {"data": {"type": "variants", "id": LS_VARIANT}}}}}
-    h = {"Authorization": f"Bearer {LS_KEY}", "Accept": "application/vnd.api+json",
-         "Content-Type": "application/vnd.api+json"}
-    try:
-        r = httpx.post("https://api.lemonsqueezy.com/v1/checkouts", json=body, headers=h, timeout=20)
-        r.raise_for_status()
-        checkout_url = r.json()["data"]["attributes"]["url"]
-    except (httpx.HTTPError, KeyError, ValueError):
-        raise HTTPException(502, "No se pudo iniciar el pago. Intenta de nuevo o contacta con soporte.")
-    return RedirectResponse(checkout_url, 303)
-
-@app.post("/alumni/activar")
-def alumni_activate(request: Request):
-    """Renovacion alumni $10/mes: reactiva el curso y el menu de referidos para quien completo el curso."""
-    u = current_user(request)
-    if not u: return RedirectResponse("/login", 303)
-    if not (course_complete(u) or is_admin(u)): return RedirectResponse("/curso", 303)
-    if alumni_active(u): return RedirectResponse("/referidos", 303)
-    if not LEGAL_READY:
-        raise HTTPException(503, "Antes de vender, completa los datos legales y comerciales en las variables de entorno.")
-    if not all((LS_KEY, LS_STORE, LS_ALUMNI_VARIANT, LS_HOOK)):
-        raise HTTPException(503, "La renovación alumni todavía no está configurada.")
-    body = {"data": {"type": "checkouts", "attributes": {
-        "checkout_data": {"email": u["email"], "name": u["name"], "custom": {"user_id": str(u["id"]), "kind": "alumni"}},
-        "product_options": {"redirect_url": f"{public_base(request)}/referidos"}},
-        "relationships": {"store": {"data": {"type": "stores", "id": LS_STORE}},
-                          "variant": {"data": {"type": "variants", "id": LS_ALUMNI_VARIANT}}}}}
-    h = {"Authorization": f"Bearer {LS_KEY}", "Accept": "application/vnd.api+json",
-         "Content-Type": "application/vnd.api+json"}
-    try:
-        r = httpx.post("https://api.lemonsqueezy.com/v1/checkouts", json=body, headers=h, timeout=20)
-        r.raise_for_status()
-        checkout_url = r.json()["data"]["attributes"]["url"]
-    except (httpx.HTTPError, KeyError, ValueError):
-        raise HTTPException(502, "No se pudo iniciar el pago. Intenta de nuevo o contacta con soporte.")
-    return RedirectResponse(checkout_url, 303)
-
 
 @app.post("/pagar/stripe")
 def pay_stripe(request: Request, kind: str = Form("principal")):
@@ -732,7 +671,15 @@ def pay_stripe(request: Request, kind: str = Form("principal")):
                        headers={"Authorization": f"Bearer {STRIPE_KEY}"}, timeout=20)
         r.raise_for_status()
         checkout_url = r.json()["url"]
-    except (httpx.HTTPError, KeyError, ValueError):
+    except httpx.HTTPError as e:
+        detail = ""
+        try:
+            detail = e.response.json().get("error", {}).get("message", "") if e.response is not None else ""
+        except Exception:
+            pass
+        print(f"[stripe-checkout-error] usuario {u['id']}: {detail or e}", flush=True)
+        raise HTTPException(502, "No se pudo iniciar el pago. Intenta de nuevo o contacta con soporte.")
+    except (KeyError, ValueError):
         raise HTTPException(502, "No se pudo iniciar el pago. Intenta de nuevo o contacta con soporte.")
     return RedirectResponse(checkout_url, 303)
 
@@ -902,7 +849,7 @@ async def stripe_webhook(request: Request):
 
 
 def grant_referral_commission(c, paid_user, invoice_id, base_cents, currency="USD"):
-    """Crea la comisión de referido de un pago REAL ya confirmado (Lemon o Stripe).
+    """Crea la comisión de referido de un pago REAL ya confirmado (Stripe).
 
     Reglas: solo si el pagador se registró con un código válido, nunca por
     autorreferido, máximo REF_MONTHS pagos por referido, monto configurado
@@ -919,104 +866,6 @@ def grant_referral_commission(c, paid_user, invoice_id, base_cents, currency="US
     if n < REF_MONTHS and amt > 0:
         c.execute("INSERT OR IGNORE INTO commissions(referrer_id,referred_id,invoice_id,amount,currency,created) VALUES(?,?,?,?,?,?)",
                   (ref["id"], paid_user["id"], str(invoice_id), amt, (currency or "USD").upper(), now()))
-
-@app.post("/webhooks/lemonsqueezy")
-async def webhook(request: Request):
-    raw = await request.body()
-    if not LS_HOOK:
-        raise HTTPException(503, "Webhook no configurado")
-    good = hmac.new(LS_HOOK.encode(), raw, hashlib.sha256).hexdigest()
-    if not hmac.compare_digest(request.headers.get("X-Signature", ""), good):
-        raise HTTPException(401, "firma inválida")
-    try:
-        p = json.loads(raw)
-    except (json.JSONDecodeError, UnicodeDecodeError):
-        raise HTTPException(400, "payload inválido")
-    try:
-        ev = p["meta"]["event_name"]
-        a = p["data"]["attributes"]
-        custom = p["meta"].get("custom_data") or {}
-        uid_raw = custom.get("user_id") if isinstance(custom, dict) else None
-        uid = int(uid_raw) if uid_raw is not None else None
-        custom_kind = custom.get("kind", "") if isinstance(custom, dict) else ""
-    except (KeyError, TypeError, ValueError):
-        raise HTTPException(400, "estructura de webhook inválida")
-    variant = str(a.get("variant_id") or "")
-    if ev in {"subscription_payment_success", "subscription_payment_refunded"}:
-        event_key = f"{ev}:{p['data'].get('id', '')}"
-        if event_key.endswith(":"):
-            raise HTTPException(400, "evento sin identificador")
-        with get_db() as c:
-            inserted = c.execute("INSERT OR IGNORE INTO processed_events(event_key,processed_at) VALUES(?,?)",
-                                 (event_key, now())).rowcount
-        if not inserted:
-            return {"ok": True, "duplicate": True}
-    is_alumni = bool(LS_ALUMNI_VARIANT) and variant == LS_ALUMNI_VARIANT
-
-    # --- ciclo de vida de suscripciones ---
-    if ev in {"subscription_created", "subscription_updated", "subscription_cancelled", "subscription_resumed",
-              "subscription_expired", "subscription_paused", "subscription_unpaused"} and uid:
-        with get_db() as c:
-            if is_alumni:
-                current = c.execute("SELECT alumni_until FROM users WHERE id=?", (int(uid),)).fetchone()
-                if ev == "subscription_created":
-                    c.execute("UPDATE users SET alumni_sub_id=?, alumni_until=? WHERE id=?",
-                              (str(p["data"]["id"]), a.get("renews_at") or a.get("ends_at"), int(uid)))
-                elif ev in {"subscription_cancelled", "subscription_expired"}:
-                    end = a.get("ends_at") or (current["alumni_until"] if current else None)
-                    c.execute("UPDATE users SET alumni_sub_id=?, alumni_until=? WHERE id=?",
-                              (str(p["data"]["id"]), end, int(uid)))
-                elif ev == "subscription_paused" and (a.get("pause") or {}).get("mode") == "void":
-                    c.execute("UPDATE users SET alumni_sub_id=?, alumni_until=? WHERE id=?",
-                              (str(p["data"]["id"]), now(), int(uid)))
-                else:
-                    c.execute("UPDATE users SET alumni_sub_id=?, alumni_until=? WHERE id=?",
-                              (str(p["data"]["id"]), a.get("renews_at") or a.get("ends_at") or (current["alumni_until"] if current else None), int(uid)))
-            else:
-                c.execute("UPDATE users SET sub_status=?, ends_at=?, sub_id=? WHERE id=?",
-                          (a.get("status", "none"), a.get("ends_at"), str(p["data"]["id"]), int(uid)))
-            c.commit()
-
-    # --- pagos: distinguir alumni de suscripcion principal ---
-    if ev == "subscription_payment_success" and uid:
-        inv = str(p["data"]["id"])
-        base = int(a.get("subtotal_usd") or a.get("subtotal") or 0)
-        if is_alumni:
-            # extiende alumni_until 30 dias desde hoy o desde el vencimiento actual, lo que sea mayor
-            with get_db() as c:
-                cur = c.execute("SELECT alumni_until FROM users WHERE id=?", (int(uid),)).fetchone()
-                t0 = parse_dt(cur["alumni_until"]) if cur and cur["alumni_until"] else datetime.now(timezone.utc)
-                base_t = max(t0, datetime.now(timezone.utc))
-                c.execute("UPDATE users SET alumni_until=? WHERE id=?",
-                          ((base_t + timedelta(days=30)).isoformat(timespec="seconds"), int(uid)))
-                c.commit()
-            record_payment(uid, inv, p["data"].get("subscription_id") or a.get("subscription_id"),
-                           variant, "alumni", base, a.get("currency", "USD"))
-        else:
-            # suscripcion principal: actualiza estado y genera comision de referido si corresponde
-            with get_db() as c:
-                # subscription_payment_success describe un pago/invoice; su status
-                # suele ser "paid", no el estado de la suscripción. No guardar ese
-                # valor como sub_status ni confundir el ID de invoice con sub_id.
-                current = c.execute("SELECT id, referred_by, sub_status FROM users WHERE id=?", (int(uid),)).fetchone()
-                if current and current["sub_status"] not in ("cancelled", "paused"):
-                    c.execute("UPDATE users SET sub_status='active' WHERE id=?", (int(uid),))
-                u = current
-                if u and a.get("status") in (None, "paid"):
-                    grant_referral_commission(c, u, inv, base, a.get("currency", "USD"))
-                c.commit()
-            record_payment(uid, inv, p["data"].get("subscription_id") or a.get("subscription_id"),
-                           variant, "principal", base, a.get("currency", "USD"))
-
-    if ev == "subscription_payment_refunded":
-        with get_db() as c:
-            c.execute("UPDATE commissions SET status='reversada', updated_at=? WHERE invoice_id=?", (now(), str(p["data"]["id"])))
-            c.commit()
-        if uid:
-            record_payment(uid, str(p["data"]["id"]), p["data"].get("subscription_id"),
-                           variant, "reembolso", int(a.get("subtotal_usd") or a.get("subtotal") or 0),
-                           a.get("currency", "USD"), status="reembolsado")
-    return {"ok": True}
 
 if DEV:
     @app.get("/dev/activar")
@@ -1247,7 +1096,7 @@ def referrals(request: Request):
     return render(request, "referidos.html", eligible=eligible, code=code, stats=stats, link=link,
                   wstate=wstate, wdeadline=wdeadline, alumni_active=alumni_active(u),
                   alumni_until=u["alumni_until"], approved=len(done_keys(u["id"])),
-                  total=len(CURSO) * LESSONS_PER_MODULE, alumni_variant_ok=bool(LS_ALUMNI_VARIANT),
+                  total=len(CURSO) * LESSONS_PER_MODULE, alumni_ok=bool(STRIPE_ALUMNI_PRICE),
                   my_comms=my_comms, my_payouts=my_payouts, ref_min_cents=int(float(REF_MIN) * 100),
                   ref_min=REF_MIN)
 
@@ -1508,6 +1357,8 @@ def admin_panel(request: Request):
             (SELECT COALESCE(SUM(amount),0) FROM commissions cm WHERE cm.referrer_id=us.id AND cm.status='pagada') AS paid
             FROM users us WHERE us.ref_code IS NOT NULL ORDER BY us.id DESC""").fetchall()
         audit_rows = c.execute("SELECT * FROM audit_log ORDER BY id DESC LIMIT 30").fetchall()
+        recent_payments = c.execute("""SELECT p.*, us.name AS user_name, us.email AS user_email FROM payments p
+                                       LEFT JOIN users us ON us.id=p.user_id ORDER BY p.id DESC LIMIT 20""").fetchall()
         since30 = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat(timespec="seconds")
         stats = {
             "users": c.execute("SELECT COUNT(*) FROM users").fetchone()[0],
@@ -1536,7 +1387,49 @@ def admin_panel(request: Request):
                   charts=charts, payouts=payouts, affiliates=affiliates, audit_rows=audit_rows,
                   q=q, status_f=status_f, modules_count=len(CURSO), public_base_hint=public_base(request),
                   owner_notify=OWNER_NOTIFY, diagnostics=config_diagnostics(request),
+                  recent_payments=recent_payments, stripe_test=request.session.pop("stripe_test", None),
                   lessons_total=len(CURSO) * LESSONS_PER_MODULE, lessons_published=published_lessons)
+
+@app.post("/admin/stripe/probar")
+def admin_stripe_test(request: Request):
+    """Prueba real de conexión con Stripe: valida la clave, su modo (test/live)
+    y que los precios configurados existan en ese mismo modo. El resultado se
+    muestra una vez en el panel admin."""
+    u = current_user(request)
+    if not admin_only(u): raise HTTPException(403)
+    ok, msg = False, ""
+    if not STRIPE_READY:
+        msg = "Faltan variables de Stripe (STRIPE_SECRET_KEY, STRIPE_PRICE_ID, STRIPE_WEBHOOK_SECRET)."
+    else:
+        h = {"Authorization": f"Bearer {STRIPE_KEY}"}
+        modo = "prueba (test)" if STRIPE_KEY.startswith("sk_test_") else ("live" if STRIPE_KEY.startswith("sk_live_") else "desconocido")
+        try:
+            r = httpx.get("https://api.stripe.com/v1/balance", headers=h, timeout=20)
+            r.raise_for_status()
+            msg = f"Clave válida ({modo})."
+            for name, pid in (("STRIPE_PRICE_ID", STRIPE_PRICE), ("STRIPE_ALUMNI_PRICE_ID", STRIPE_ALUMNI_PRICE)):
+                if not pid:
+                    continue
+                r2 = httpx.get(f"https://api.stripe.com/v1/prices/{pid}", headers=h, timeout=20)
+                if r2.status_code == 404:
+                    msg += f" PERO {name} '{pid}' no existe en modo {modo}: crea el precio en el mismo modo que la clave."
+                    ok = False
+                    break
+                r2.raise_for_status()
+                p2 = r2.json()
+                amt = (p2.get("unit_amount") or 0) / 100
+                msg += f" {name}: {amt:g} {str(p2.get('currency') or '').upper()} {p2.get('recurring', {}).get('interval', '')}."
+                ok = True
+        except httpx.HTTPError as e:
+            detail = ""
+            try:
+                detail = e.response.json().get("error", {}).get("message", "") if e.response is not None else ""
+            except Exception:
+                pass
+            msg = f"No se pudo conectar con Stripe: {detail or type(e).__name__}. Revisa STRIPE_SECRET_KEY."
+    audit(u["email"], "probar_stripe", "", msg[:200])
+    request.session["stripe_test"] = {"ok": ok, "msg": msg}
+    return RedirectResponse("/admin/panel#pagos", 303)
 
 @app.get("/admin/usuario/{uid}")
 def admin_user_detail(request: Request, uid: int):
