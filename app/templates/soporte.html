@@ -21,12 +21,12 @@
 @media(max-width:600px){.support-message{max-width:100%}.support-message .meta{flex-direction:column;gap:.2rem}}
 </style>
 <main class="support-page">
-<section class="support-hero"><span class="eyebrow">Acompañamiento al estudiante</span><h1>¿En qué podemos ayudarte?</h1><p>Escríbenos desde aquí. Tu mensaje y las respuestas quedan guardados en tu cuenta para que puedas volver a consultarlos.</p></section>
+<section class="support-hero"><span class="eyebrow">Acompañamiento al estudiante</span><h1>{{ 'Conversación de soporte' if thread else 'Nueva conversación' }}</h1><p>Tu mensaje y las respuestas quedan guardados en esta conversación. Para tratar otro tema, inicia un asunto nuevo desde tu bandeja.</p><div class="actions" style="margin-top:1rem"><a class="btn ghost" href="/soporte">← Volver a la bandeja</a>{% if thread %}<a class="btn ghost" href="/soporte/nuevo">+ Nuevo asunto</a>{% endif %}</div></section>
 {% if sent %}<div class="support-notice" role="status">Tu mensaje se envió y quedó guardado en la conversación.</div>{% endif %}
 {% if thread %}
 <section class="support-card"><div style="display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap"><div><span class="eyebrow">Tu conversación</span><h2 style="margin:.3rem 0">{{ thread.subject }}</h2></div><span class="badge {{ 'bad' if thread.status == 'abierto' else ('gold' if thread.status == 'respondido' else 'ok') }}">{{ {'abierto':'Esperando respuesta','respondido':'Respuesta recibida','cerrado':'Cerrado'}.get(thread.status,thread.status) }}</span></div>
 <div class="support-messages" aria-label="Mensajes de soporte">
-{% for m in messages %}<article class="support-message {{ 'mine' if m.sender_role == 'student' else '' }}"><div class="meta"><b>{{ 'Tú' if m.sender_role == 'student' else 'Soporte Aula de Finanzas' }}</b><time>{{ (m.created_at or '')[:16]|replace('T',' ') }}</time></div><div>{{ m.body }}</div>{% if m.attachments %}<div class="support-attachments">{% for a in m.attachments %}<a class="support-attachment" href="/soporte/adjunto/{{ a.id }}" target="_blank" rel="noopener"><img src="/soporte/adjunto/{{ a.id }}" alt="{{ a.original_name }}" loading="lazy"><span>{{ a.original_name }}</span></a>{% endfor %}</div>{% endif %}</article>{% endfor %}
+{% for m in messages %}<article class="support-message {{ 'mine' if m.sender_role == 'student' else '' }}"><div class="meta"><b>{{ 'Tú' if m.sender_role == 'student' else 'Soporte técnico de aula virtual' }}</b><time>{{ (m.created_at or '')[:16]|replace('T',' ') }}</time></div><div>{{ m.body }}</div>{% if m.attachments %}<div class="support-attachments">{% for a in m.attachments %}<a class="support-attachment" href="/soporte/adjunto/{{ a.id }}" target="_blank" rel="noopener"><img src="/soporte/adjunto/{{ a.id }}" alt="{{ a.original_name }}" loading="lazy"><span>{{ a.original_name }}</span></a>{% endfor %}</div>{% endif %}</article>{% endfor %}
 </div>
 </section>
 {% else %}
@@ -35,7 +35,7 @@
 <section class="support-card"><h2 style="margin-top:0">{{ 'Escribir otro mensaje' if thread else 'Enviar mensaje' }}</h2>
 {% if thread and thread.status == 'cerrado' %}<p class="support-hint">Al enviar un mensaje, la conversación se volverá a abrir.</p>{% endif %}
 <form class="support-form" method="post" action="/soporte" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ support_token }}">
-{% if not thread %}<label for="supportSubject">Asunto</label><input id="supportSubject" name="subject" maxlength="120" required placeholder="Ej.: No puedo abrir una lección">{% endif %}
+{% if thread %}<input type="hidden" name="thread_id" value="{{ thread.id }}">{% else %}<label for="supportSubject">Asunto</label><input id="supportSubject" name="subject" maxlength="120" required placeholder="Ej.: No puedo abrir una lección">{% endif %}
 <label for="supportBody">Tu mensaje</label><textarea id="supportBody" name="body" maxlength="5000" placeholder="Describe qué necesitas y qué pasó..."></textarea>
 <label for="supportImages">Capturas o imágenes (opcional)</label><input id="supportImages" type="file" name="images" accept="image/jpeg,image/png,image/webp" multiple>
 <p class="support-hint">Puedes adjuntar hasta 3 imágenes JPG, PNG o WEBP (máximo 5 MB cada una). No compartas información de tarjetas o contraseñas.</p><button class="btn" type="submit">Enviar a soporte</button></form></section>

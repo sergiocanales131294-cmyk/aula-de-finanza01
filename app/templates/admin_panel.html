@@ -40,7 +40,7 @@
 </section>
 <nav class="admin-section-nav" aria-label="Secciones del centro de operaciones"><a href="#soporte">Soporte{% if support_unread %} · {{ support_unread }} nuevos{% endif %}</a><a href="#pagos">Pagos</a><a href="#usuarios">Estudiantes</a><a href="#retiros">Retiros</a><a href="#afiliados">Afiliados</a><a href="#comisiones">Comisiones</a><a href="#auditoria">Auditoría</a><a href="/admin/contenido">Contenido</a><a href="/admin/editor">Editor CMS</a></nav>
 <div class="card support-inbox" id="soporte">
-  <div class="inbox-heading"><div><b>Bandeja de soporte</b><p class="note" style="margin:.3rem 0 0">Conversaciones organizadas por estudiante. Abre una conversación para responder o cerrarla.</p></div><span class="badge {{ 'bad' if support_unread else 'ok' }}">{{ support_unread }} sin leer</span></div>
+  <div class="inbox-heading"><div><b>Bandeja de soporte</b><p class="note" style="margin:.3rem 0 0">Hilos separados por estudiante y asunto. Abre cada conversación para responder o cerrarla.</p></div><span class="badge {{ 'bad' if support_unread else 'ok' }}">{{ support_unread }} sin leer</span></div>
   <div style="overflow-x:auto;margin-top:.8rem"><table class="tbl">
   <thead><tr><th>Estudiante</th><th>Asunto</th><th>Último mensaje</th><th>Estado</th><th>Pendientes</th><th></th></tr></thead>
   <tbody>{% for t in support_threads %}
