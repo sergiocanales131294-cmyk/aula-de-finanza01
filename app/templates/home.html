@@ -37,8 +37,20 @@
 .lp .ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.8rem 0 1.2rem}
 .lp .checks{display:flex;gap:.4rem 1.3rem;flex-wrap:wrap;list-style:none;padding:0;margin:0;color:var(--mute);font-size:.9rem}
 .lp .checks li{display:flex;gap:.4rem;align-items:center}.lp .checks .ico{width:16px;height:16px;color:var(--ok)}
-.lp .hero-art{margin:0;overflow:hidden;border-radius:18px;background:#f5f8ff;box-shadow:0 30px 60px -32px rgba(0,0,0,.48)}
-.lp .hero-art img{display:block;width:100%;height:auto;object-fit:contain}
+.lp .mock{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 60px -30px rgba(0,0,0,.4);overflow:hidden}
+.lp .mbar{display:flex;gap:.4rem;align-items:center;padding:.65rem .9rem;border-bottom:1px solid var(--line);font-size:.78rem;color:var(--mute)}
+.lp .mbar i{width:10px;height:10px;border-radius:50%;background:var(--line)}.lp .mbar span{margin-left:.6rem}
+.lp .mbody{padding:1rem}.lp .mstage{display:grid;grid-template-columns:92px 1fr;gap:.8rem;align-items:end}
+.lp .mav{height:120px;overflow:hidden;border:1px solid #397ba0;border-radius:12px;background:radial-gradient(ellipse at 50% 32%,#26a6d1 0,#13749f 48%,#102e4c 100%);box-shadow:0 8px 18px #0003}
+.lp .mav img{width:100%;height:100%;display:block;object-fit:cover;object-position:center top}
+.lp .mboard{background-color:#124536;background-image:repeating-linear-gradient(0deg,#ffffff03 0 1px,transparent 1px 4px),linear-gradient(145deg,#174b3c,#0d392f);border:6px solid #765333;border-radius:10px;padding:.75rem;color:#f4f1e6;text-align:center;box-shadow:inset 0 0 0 1px #c59b6455,inset 0 0 18px #061d1870,0 6px 18px #06152a35}
+.lp .mboard b{display:block;font:800 1.35rem Figtree,system-ui,sans-serif;color:#f4d77b;margin-bottom:.6rem;text-shadow:0 2px 8px #0004}
+.lp .mbars{display:flex;height:34px;border-radius:5px;overflow:hidden;border:1.5px solid var(--chalk);font-size:.72rem;font-weight:700;color:#10201b}
+.lp .mbars div{display:flex;align-items:center;justify-content:center}
+.lp .mcap{border-left:4px solid var(--acc);background:var(--bg);border-radius:8px;padding:.7rem .9rem;margin:.8rem 0 .6rem;font-size:.93rem}
+.lp .mprog{height:5px;background:var(--line);border-radius:3px;overflow:hidden}.lp .mprog i{display:block;height:100%;width:42%;background:var(--acc)}
+.lp .mq{margin-top:.8rem;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;font-size:.88rem}.lp .mq small{color:var(--mute);display:block;margin-bottom:.2rem}.lp .mq label{display:block;padding:.15rem 0;color:var(--mute)}
+.lp .mchip{position:absolute;right:14px;top:50px;background:var(--ok);color:#fff;font-size:.78rem;font-weight:700;padding:.3rem .7rem;border-radius:999px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
 .lp .stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden;margin-top:3rem}
 .lp .stats div{padding:1.2rem 1.4rem;border-right:1px solid var(--line)}.lp .stats div:last-child{border:0}
 .lp .stats b{display:block;font:600 1.9rem Fraunces,Georgia,serif}.lp .stats span{color:var(--mute);font-size:.88rem}
@@ -137,7 +149,17 @@
 <div class="ctas"><a class="btn lg" href="{{ cta }}">{{ cta_label }} · {{ price }}</a>{% if preview %}<a class="btn ghost lg" href="/muestra">Ver clase de muestra gratis</a>{% endif %}</div>
 <ul class="checks"><li>{{ ico('check') }}Acceso inmediato al pagar</li><li>{{ ico('check') }}Sin promesas de ganancias</li><li>{{ ico('check') }}Válido desde cualquier país</li></ul>
 </div>
-<figure class="hero-art"><img src="/static/robot-instructor.png?v={{ asset_v }}" alt="Robot instructor de Aula de Finanzas" fetchpriority="high"></figure>
+<div class="mock" aria-hidden="true">
+<div class="mbar"><i></i><i></i><i></i><span>Módulo 1 · Clase 3 · Presupuesto 50/30/20</span></div>
+<span class="mchip">✓ Aprobado 83%</span>
+<div class="mbody">
+<div class="mstage"><div class="mav"><img src="/static/instructor.png?v={{ asset_v }}" alt="Instructor virtual con traje negro"></div>
+<div class="mboard"><b>50 / 30 / 20</b><div class="mbars"><div style="width:50%;background:#f2c14e">Necesidades</div><div style="width:30%;background:#8fd0b6">Deseos</div><div style="width:20%;background:#f4f1e6">Ahorro</div></div></div></div>
+<div class="mcap">Págate a ti primero: aparta el ahorro apenas cobras.</div>
+<div class="mprog"><i></i></div>
+<div class="mq"><small>EXAMEN DE LA CLASE</small>¿Qué significa pagarte a ti primero?<label>○ Apartar el ahorro apenas cobras</label><label>○ Ahorrar lo que sobre a fin de mes</label></div>
+</div></div>
+</div>
 </div>
 <div class="stats"><div><b>{{ modules|length }}</b><span>módulos por niveles</span></div><div><b>{{ total }}</b><span>clases con pizarra</span></div><div><b>≈{{ hours }} h</b><span>de contenido guiado</span></div><div><b>80%</b><span>para desbloquear la siguiente</span></div></div>
 </div></header>

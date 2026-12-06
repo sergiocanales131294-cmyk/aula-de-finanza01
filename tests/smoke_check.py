@@ -30,10 +30,12 @@ with tempfile.TemporaryDirectory() as td:
         home = client.get("/")
         assert home.status_code == 200 and "Ver clase de muestra gratis" in home.text
         assert "sergiocanales131294@gmail.com" not in home.text
-        assert "/static/robot-instructor.png" in home.text and "hero-art" in home.text
-        assert client.get("/static/robot-instructor.png").status_code == 200
-        assert "/static/robot-instructor.png" in client.get("/muestra").text
+        assert 'class="mock"' in home.text and "/static/instructor.png" in home.text
+        assert client.get("/static/instructor.png").status_code == 200
+        assert client.get("/static/instructor-femenina.png").status_code == 200
         sample = client.get("/muestra")
+        assert "/static/instructor.png" in sample.text and "/static/instructor-femenina.png" in sample.text
+        assert 'id="instructorImage"' in sample.text and 'id="instructorLabel"' in sample.text
         assert sample.status_code == 200 and "Clase de muestra gratuita" in sample.text
         assert "Bienvenida y objetivos" in sample.text and "Gastos fijos, variables y discrecionales" not in sample.text
         assert 'id="voiceSel"' in sample.text and 'id="voiceTest"' in sample.text and "Probar voz" in sample.text
@@ -41,6 +43,8 @@ with tempfile.TemporaryDirectory() as td:
         assert "Piper" not in sample.text and "s3-pro" not in sample.text
         lesson_js = client.get("/static/lesson.js").text
         assert "SpeechSynthesisUtterance" in lesson_js and "voiceKind" in lesson_js and "localService!==false" in lesson_js
+        assert "function updateInstructor" in lesson_js and 'voiceKind(voice)==="female"' in lesson_js
+        assert "/static/instructor-femenina.png" in sample.text
         assert "voiceTest" in lesson_js and "vozNavegador" in lesson_js
         assert "piper_entry.js" not in lesson_js and 'id="voiceConfirm"' not in sample.text
         assert "El navegador móvil no informa" not in lesson_js and "suena masculina" not in lesson_js
