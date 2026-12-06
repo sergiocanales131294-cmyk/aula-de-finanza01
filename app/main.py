@@ -17,7 +17,7 @@ from html.parser import HTMLParser
 
 import httpx
 from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
-from fastapi.responses import JSONResponse, RedirectResponse, Response
+from fastapi.responses import FileResponse, JSONResponse, RedirectResponse, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from starlette.middleware.sessions import SessionMiddleware
@@ -70,6 +70,12 @@ FONTS = BASE / "static" / "fonts"
 ADS = BASE / "static" / "ads"
 MEDIA_DIR = Path(os.getenv("UPLOAD_DIR", str(BASE / "uploads"))).resolve()
 MEDIA_DIR.mkdir(parents=True, exist_ok=True)
+# Capturas de soporte fuera del directorio /media público; se sirven solo tras
+# comprobar que quien solicita el archivo pertenece al hilo o es administrador.
+SUPPORT_DIR = Path(os.getenv("SUPPORT_UPLOAD_DIR", str(BASE / "support_private"))).resolve()
+if SUPPORT_DIR == MEDIA_DIR or MEDIA_DIR in SUPPORT_DIR.parents:
+    raise RuntimeError("SUPPORT_UPLOAD_DIR debe estar fuera del directorio público /media")
+SUPPORT_DIR.mkdir(parents=True, exist_ok=True)
 
 # Lifespan: inicializa DB y ejecuta migraciones al arranque.
 # Garantiza que las tablas existan en el primer deploy del volumen vacío.
@@ -952,6 +958,65 @@ def check_support_csrf(request: Request, token: str):
     if not expected or not token or not hmac.compare_digest(expected, token):
         raise HTTPException(403, "Formulario vencido. Recarga la página e inténtalo de nuevo.")
 
+def _support_messages(c, thread_id):
+    rows = c.execute("SELECT * FROM support_messages WHERE thread_id=? ORDER BY id", (thread_id,)).fetchall()
+    if not rows: return []
+    ids = [r["id"] for r in rows]
+    marks = ",".join("?" for _ in ids)
+    attachments = c.execute(f"SELECT * FROM support_attachments WHERE message_id IN ({marks}) ORDER BY id", ids).fetchall()
+    by_message = {}
+    for a in attachments: by_message.setdefault(a["message_id"], []).append(a)
+    return [{**dict(r), "attachments": by_message.get(r["id"], [])} for r in rows]
+
+async def _store_support_images(uploads):
+    uploads = [u for u in (uploads or []) if u and u.filename]
+    if len(uploads) > 3:
+        for u in uploads: await u.close()
+        raise HTTPException(413, "Adjunta como máximo 3 imágenes por mensaje.")
+    saved = []
+    try:
+        for upload in uploads:
+            raw = await upload.read(5 * 1024 * 1024 + 1)
+            if len(raw) > 5 * 1024 * 1024:
+                raise HTTPException(413, "Cada imagen debe pesar como máximo 5 MB.")
+            if Image is None: raise HTTPException(503, "El procesador de imágenes no está disponible.")
+            try:
+                source = Image.open(io.BytesIO(raw))
+                if source.format not in {"JPEG", "PNG", "WEBP"} or source.width * source.height > 20_000_000:
+                    raise ValueError
+                source.load()
+                cleaned = source.convert("RGB")
+                cleaned.thumbnail((2200, 2200))
+                key = secrets.token_hex(24) + ".webp"
+                cleaned.save(SUPPORT_DIR / key, format="WEBP", quality=84, method=5)
+            except Exception:
+                raise HTTPException(400, "Una captura no es válida. Usa JPG, PNG o WEBP de hasta 20 megapíxeles.")
+            name = re.sub(r"[\x00-\x1f\x7f]", "", Path(upload.filename or "captura").name)[:160] or "captura"
+            saved.append({"storage_key": key, "original_name": name, "size_bytes": len(raw)})
+        return saved
+    except Exception:
+        for a in saved:
+            (SUPPORT_DIR / a["storage_key"]).unlink(missing_ok=True)
+        raise
+    finally:
+        for upload in uploads: await upload.close()
+
+@app.get("/soporte/adjunto/{attachment_id}")
+def support_attachment(request: Request, attachment_id: int):
+    u = current_user(request)
+    if not u: return RedirectResponse("/login", 303)
+    with get_db() as c:
+        row = c.execute("""SELECT a.*,t.user_id FROM support_attachments a
+                           JOIN support_messages m ON m.id=a.message_id
+                           JOIN support_threads t ON t.id=m.thread_id WHERE a.id=?""", (attachment_id,)).fetchone()
+    if not row or (not is_admin(u) and row["user_id"] != u["id"]):
+        raise HTTPException(404, "Captura no encontrada.")
+    path = SUPPORT_DIR / row["storage_key"]
+    if not path.is_file(): raise HTTPException(404, "El archivo ya no está disponible.")
+    return FileResponse(path, media_type="image/webp", headers={
+        "Cache-Control": "private, no-store", "Content-Disposition": 'inline; filename="captura.webp"'
+    })
+
 @app.get("/soporte")
 def student_support(request: Request):
     u = current_user(request)
@@ -963,33 +1028,45 @@ def student_support(request: Request):
         if thread:
             c.execute("UPDATE support_messages SET read_at=? WHERE thread_id=? AND sender_role='admin' AND read_at IS NULL",
                       (now(), thread["id"]))
-            messages = c.execute("SELECT * FROM support_messages WHERE thread_id=? ORDER BY id", (thread["id"],)).fetchall()
+            messages = _support_messages(c, thread["id"])
     return render(request, "soporte.html", thread=thread, messages=messages,
                   support_token=support_csrf(request), sent=request.query_params.get("enviado") == "1")
 
 @app.post("/soporte")
-def student_support_send(request: Request, body: str = Form(""), subject: str = Form(""),
-                         csrf: str = Form(...)):
+async def student_support_send(request: Request, body: str = Form(""), subject: str = Form(""),
+                               csrf: str = Form(...), images: list[UploadFile] = File(default=[])):
     u = current_user(request)
     if not u: return RedirectResponse("/login", 303)
     if is_admin(u): return RedirectResponse("/admin/panel#soporte", 303)
     check_support_csrf(request, csrf)
     body = body.strip()
     subject = subject.strip()[:120]
-    if not body or len(body) > 5000:
-        raise HTTPException(400, "Escribe un mensaje de hasta 5,000 caracteres.")
+    uploads = [image for image in images if image and image.filename]
+    if len(body) > 5000 or (not body and not uploads):
+        raise HTTPException(400, "Escribe un mensaje o adjunta una captura (máximo 5,000 caracteres).")
     with get_db() as c:
-        thread = c.execute("SELECT id FROM support_threads WHERE user_id=?", (u["id"],)).fetchone()
-        if thread:
-            thread_id = thread["id"]
-            c.execute("UPDATE support_threads SET status='abierto',updated_at=? WHERE id=?", (now(), thread_id))
-        else:
-            if not subject: raise HTTPException(400, "Escribe un asunto para tu primer mensaje.")
-            cur = c.execute("INSERT INTO support_threads(user_id,subject,status,created_at,updated_at) VALUES(?,?,'abierto',?,?)",
-                            (u["id"], subject, now(), now()))
-            thread_id = cur.lastrowid
-        c.execute("INSERT INTO support_messages(thread_id,sender_id,sender_role,body,created_at) VALUES(?,?,'student',?,?)",
-                  (thread_id, u["id"], body, now()))
+        current_thread = c.execute("SELECT id FROM support_threads WHERE user_id=?", (u["id"],)).fetchone()
+    if not current_thread and not subject:
+        raise HTTPException(400, "Escribe un asunto para tu primer mensaje.")
+    stored = await _store_support_images(uploads)
+    try:
+        with get_db() as c:
+            thread = c.execute("SELECT id FROM support_threads WHERE user_id=?", (u["id"],)).fetchone()
+            if thread:
+                thread_id = thread["id"]
+                c.execute("UPDATE support_threads SET status='abierto',updated_at=? WHERE id=?", (now(), thread_id))
+            else:
+                cur = c.execute("INSERT INTO support_threads(user_id,subject,status,created_at,updated_at) VALUES(?,?,'abierto',?,?)",
+                                (u["id"], subject, now(), now()))
+                thread_id = cur.lastrowid
+            message = c.execute("INSERT INTO support_messages(thread_id,sender_id,sender_role,body,created_at) VALUES(?,?,'student',?,?)",
+                                (thread_id, u["id"], body or "Adjuntó una captura.", now()))
+            for image in stored:
+                c.execute("INSERT INTO support_attachments(message_id,storage_key,original_name,size_bytes,created_at) VALUES(?,?,?,?,?)",
+                          (message.lastrowid, image["storage_key"], image["original_name"], image["size_bytes"], now()))
+    except Exception:
+        for image in stored: (SUPPORT_DIR / image["storage_key"]).unlink(missing_ok=True)
+        raise
     return RedirectResponse("/soporte?enviado=1", 303)
 
 @app.get("/admin/soporte/{thread_id}")
@@ -1002,7 +1079,7 @@ def admin_support_thread(request: Request, thread_id: int):
         if not thread: raise HTTPException(404, "Conversación no encontrada.")
         c.execute("UPDATE support_messages SET read_at=? WHERE thread_id=? AND sender_role='student' AND read_at IS NULL",
                   (now(), thread_id))
-        messages = c.execute("SELECT * FROM support_messages WHERE thread_id=? ORDER BY id", (thread_id,)).fetchall()
+        messages = _support_messages(c, thread_id)
     return render(request, "admin_soporte.html", thread=thread, messages=messages,
                   support_token=support_csrf(request))
 

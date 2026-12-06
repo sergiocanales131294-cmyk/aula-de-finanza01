@@ -19,6 +19,8 @@ services:
         value: /data/aula.db
       - key: UPLOAD_DIR
         value: /data/uploads
+      - key: SUPPORT_UPLOAD_DIR
+        value: /data/support_uploads
       - key: ENVIRONMENT
         value: production
       - key: DEV_MODE

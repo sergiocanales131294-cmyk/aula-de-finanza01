@@ -12,6 +12,7 @@
 .support-message{max-width:88%;padding:.9rem 1rem;border-radius:14px;background:var(--bg);border:1px solid var(--line);white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55}
 .support-message.mine{margin-left:auto;border-color:rgba(198,155,69,.48);background:color-mix(in srgb,var(--gold) 8%,var(--bg))}
 .support-message .meta{display:flex;justify-content:space-between;gap:1rem;color:var(--mute);font-size:.77rem;margin-bottom:.45rem}
+.support-attachments{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.75rem}.support-attachment{display:grid;gap:.3rem;max-width:220px;color:var(--mute);font-size:.78rem;text-decoration:none}.support-attachment img{display:block;width:220px;height:150px;max-width:100%;object-fit:cover;border-radius:9px;border:1px solid var(--line)}
 .support-form label{display:block;font-weight:700;margin:.85rem 0 .35rem}
 .support-form input,.support-form textarea{width:100%;padding:.75rem .85rem;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);font:inherit}
 .support-form textarea{min-height:150px;resize:vertical}
@@ -25,7 +26,7 @@
 {% if thread %}
 <section class="support-card"><div style="display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap"><div><span class="eyebrow">Tu conversación</span><h2 style="margin:.3rem 0">{{ thread.subject }}</h2></div><span class="badge {{ 'bad' if thread.status == 'abierto' else ('gold' if thread.status == 'respondido' else 'ok') }}">{{ {'abierto':'Esperando respuesta','respondido':'Respuesta recibida','cerrado':'Cerrado'}.get(thread.status,thread.status) }}</span></div>
 <div class="support-messages" aria-label="Mensajes de soporte">
-{% for m in messages %}<article class="support-message {{ 'mine' if m.sender_role == 'student' else '' }}"><div class="meta"><b>{{ 'Tú' if m.sender_role == 'student' else 'Soporte Aula de Finanzas' }}</b><time>{{ (m.created_at or '')[:16]|replace('T',' ') }}</time></div><div>{{ m.body }}</div></article>{% endfor %}
+{% for m in messages %}<article class="support-message {{ 'mine' if m.sender_role == 'student' else '' }}"><div class="meta"><b>{{ 'Tú' if m.sender_role == 'student' else 'Soporte Aula de Finanzas' }}</b><time>{{ (m.created_at or '')[:16]|replace('T',' ') }}</time></div><div>{{ m.body }}</div>{% if m.attachments %}<div class="support-attachments">{% for a in m.attachments %}<a class="support-attachment" href="/soporte/adjunto/{{ a.id }}" target="_blank" rel="noopener"><img src="/soporte/adjunto/{{ a.id }}" alt="{{ a.original_name }}" loading="lazy"><span>{{ a.original_name }}</span></a>{% endfor %}</div>{% endif %}</article>{% endfor %}
 </div>
 </section>
 {% else %}
@@ -33,9 +34,10 @@
 {% endif %}
 <section class="support-card"><h2 style="margin-top:0">{{ 'Escribir otro mensaje' if thread else 'Enviar mensaje' }}</h2>
 {% if thread and thread.status == 'cerrado' %}<p class="support-hint">Al enviar un mensaje, la conversación se volverá a abrir.</p>{% endif %}
-<form class="support-form" method="post" action="/soporte"><input type="hidden" name="csrf" value="{{ support_token }}">
+<form class="support-form" method="post" action="/soporte" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ support_token }}">
 {% if not thread %}<label for="supportSubject">Asunto</label><input id="supportSubject" name="subject" maxlength="120" required placeholder="Ej.: No puedo abrir una lección">{% endif %}
-<label for="supportBody">Tu mensaje</label><textarea id="supportBody" name="body" maxlength="5000" required placeholder="Describe qué necesitas y qué pasó..."></textarea>
-<p class="support-hint">Máximo 5,000 caracteres. No compartas información de tarjetas o contraseñas.</p><button class="btn" type="submit">Enviar a soporte</button></form></section>
+<label for="supportBody">Tu mensaje</label><textarea id="supportBody" name="body" maxlength="5000" placeholder="Describe qué necesitas y qué pasó..."></textarea>
+<label for="supportImages">Capturas o imágenes (opcional)</label><input id="supportImages" type="file" name="images" accept="image/jpeg,image/png,image/webp" multiple>
+<p class="support-hint">Puedes adjuntar hasta 3 imágenes JPG, PNG o WEBP (máximo 5 MB cada una). No compartas información de tarjetas o contraseñas.</p><button class="btn" type="submit">Enviar a soporte</button></form></section>
 </main>
 {% endblock %}

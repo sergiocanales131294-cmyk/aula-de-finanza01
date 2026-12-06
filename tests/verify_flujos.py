@@ -84,10 +84,18 @@ with tempfile.TemporaryDirectory() as td:
         support_page = client.get("/soporte")
         assert support_page.status_code == 200 and "Iniciar una conversación" in support_page.text
         support_token = support_page.text.split('name="csrf" value="', 1)[1].split('"', 1)[0]
+        from io import BytesIO
+        from PIL import Image
+        capture = BytesIO(); Image.new("RGB", (24, 18), (30, 80, 150)).save(capture, format="PNG")
         support_send = client.post("/soporte", headers=ORIGIN, data={
             "csrf": support_token, "subject": "No puedo abrir una lección", "body": "La clase se queda cargando."
-        }, follow_redirects=False)
+        }, files={"images": ("pantalla.png", capture.getvalue(), "image/png")}, follow_redirects=False)
         assert support_send.status_code == 303 and support_send.headers["location"] == "/soporte?enviado=1"
+        with get_db() as c:
+            attachment = c.execute("SELECT * FROM support_attachments ORDER BY id DESC LIMIT 1").fetchone()
+        private_image = client.get(f"/soporte/adjunto/{attachment['id']}")
+        assert private_image.status_code == 200 and private_image.headers["content-type"] == "image/webp"
+        assert client.get(f"/media/{attachment['storage_key']}").status_code == 404
 
         # --- 5. Completar el curso -> enlace de referido en el panel ---
         with get_db() as c:
@@ -146,7 +154,7 @@ with tempfile.TemporaryDirectory() as td:
         with get_db() as c:
             support_thread = c.execute("SELECT id FROM support_threads WHERE user_id=1").fetchone()
         thread_page = client.get(f"/admin/soporte/{support_thread['id']}")
-        assert thread_page.status_code == 200 and "La clase se queda cargando." in thread_page.text
+        assert thread_page.status_code == 200 and "La clase se queda cargando." in thread_page.text and "pantalla.png" in thread_page.text
         admin_support_token = thread_page.text.split('name="csrf" value="', 1)[1].split('"', 1)[0]
         reply = client.post(f"/admin/soporte/{support_thread['id']}", headers=ORIGIN, data={
             "csrf": admin_support_token, "action": "reply", "body": "Prueba con otra ventana del navegador."
@@ -163,7 +171,7 @@ with tempfile.TemporaryDirectory() as td:
             "email": "alumno@example.com", "password": "ClaveSegura123"})
         student_support = client.get("/soporte")
         assert "Prueba con otra ventana del navegador." in student_support.text
-        assert "La clase se queda cargando." in student_support.text
+        assert "La clase se queda cargando." in student_support.text and "pantalla.png" in student_support.text
 
         # --- 9. Perfil editable ---
         upd = client.post("/perfil", headers=ORIGIN, data={"name": "Alumno Nuevo Nombre", "country": "Costa Rica"}, follow_redirects=False)
