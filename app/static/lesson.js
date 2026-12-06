@@ -22,7 +22,7 @@ function loadQuiz(){fetch("/api/examen/"+M+"/"+L).then(function(r){if(!r.ok)thro
 
 if($("vid")){$("vid").onended=function(){$("status").textContent="Clase terminada. Responde el examen.";loadQuiz()};return}
 
-var run=0,si=0,sk=0,reach=0,paused=false,started=false,finished=false,timer=null,voices=[],lastSave=0,parts=[],items=[],itemCues=[],mt=null,SH=[1,2,0,3,1,2,1,0];
+var run=0,si=0,sk=0,reach=0,paused=false,started=false,finished=false,timer=null,voices=[],lastSave=0,parts=[],items=[],itemCues=[];
 var vsel=$("voiceSel"),rsel=$("rateSel"),mainBtn=$("mainBtn"),prevBtn=$("prevBtn"),nextBtn=$("nextBtn"),repBtn=$("repBtn"),ol=$("idx");
 var titles=steps.map(function(s,i){if(s.title)return s.title;var d=document.createElement("div");d.innerHTML=s.board;var b=d.querySelector(".big");return b?b.textContent:"Paso "+(i+1)});
 
@@ -36,9 +36,13 @@ function normalizedName(v){return (v.name||"").normalize("NFD").replace(/[\u0300
 function isFemaleVoice(v){return /female|femin|mujer|helena|sabina|dalia|laura|monica|elvira|zira|paulina|sofia/.test(normalizedName(v))}
 function isMaleVoice(v){var n=normalizedName(v);if(isFemaleVoice(v))return false;
  return /(^|[^a-z])(male|mascul|hombre|pablo|jorge|alvaro|raul|enrique|diego|carlos|antonio|juan|andres|sergio|miguel|david|manuel|roberto|joel|leonardo)([^a-z]|$)/.test(n)}
-function loadVoices(){var all=speechSynthesis.getVoices().filter(function(v){return /^es/i.test(v.lang)});voices=all.filter(isMaleVoice);maleVoiceDetected=voices.length>0;vsel.innerHTML="";
- voices.forEach(function(v,i){var o=document.createElement("option");o.value=i;o.textContent=v.name+" · masculina";vsel.appendChild(o)});
- if(!voices.length){var none=document.createElement("option");none.value="";none.textContent="No se detectó voz masculina española";vsel.appendChild(none);vsel.disabled=true;return}vsel.disabled=false;
+function loadVoices(){var all=speechSynthesis.getVoices().filter(function(v){return /^es/i.test(v.lang)}),men=all.filter(isMaleVoice);maleVoiceDetected=men.length>0;
+ voices=men.length?men:all.filter(function(v){return !isFemaleVoice(v)});vsel.innerHTML="";
+ voices.forEach(function(v,i){var o=document.createElement("option");o.value=i;o.textContent=v.name+(maleVoiceDetected?" · masculina":" · voz del dispositivo");vsel.appendChild(o)});
+ var notice=$("voiceNotice");if(!maleVoiceDetected&&voices.length)notice.textContent="Este dispositivo no identifica una voz masculina en español; se usará su voz española disponible con tono grave. La voz puede variar entre dispositivos.";
+ else if(!voices.length)notice.textContent="No hay una voz española masculina disponible en este dispositivo. Instala o activa una voz en español en sus ajustes de voz.";
+ else notice.textContent="";
+ if(!voices.length){var none=document.createElement("option");none.value="";none.textContent="No hay voz masculina española";vsel.appendChild(none);vsel.disabled=true;return}vsel.disabled=false;
  var sv=null;try{sv=localStorage.getItem("voz")}catch(e){}voices.forEach(function(v,i){if(v.name===sv)vsel.value=i})}
 if("speechSynthesis" in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
 vsel.onchange=function(){var v=voices[vsel.value];if(v)try{localStorage.setItem("voz",v.name)}catch(e){}};
@@ -68,10 +72,8 @@ function showStep(){var s=steps[si];$("board").innerHTML=s.board;
   parts.forEach(function(p,k){var sentence=words(p),hits=label.filter(function(w){return sentence.indexOf(w)>=0}).length,score=label.length?hits/label.length:0;if(score>bscore){bscore=score;best=k}});
   return best>=0&&bscore>=.34?best:Math.floor(j*parts.length/Math.max(1,items.length))});
  items.forEach(function(e){e.classList.add("pend")});
- var tb=$("tbody");tb.innerHTML="";parts.forEach(function(p,k){var sp=document.createElement("span");sp.className="sn";sp.textContent=p+" ";sp.onclick=function(){jump(si,k)};tb.appendChild(sp)});
  if(sk>=parts.length)sk=0;$("status").textContent="Paso "+(si+1)+" de "+steps.length;setMain()}
 function mark(){var n=parts.length;$("cap").textContent=parts[sk];
- [].forEach.call($("tbody").children,function(e,k){e.classList.toggle("now",k===sk);e.classList.toggle("past",k<sk)});
  items.forEach(function(e,j){e.classList.toggle("pend",sk<itemCues[j])});
  $("pbar").style.width=Math.round((si+(sk+1)/n)/steps.length*100)+"%";
  if(Date.now()-lastSave>5000)save(false)}
