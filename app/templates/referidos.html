@@ -100,7 +100,6 @@
       <select id="method" name="method" required {% if not can_withdraw %}disabled{% endif %}>
         <option value="paypal">PayPal</option>
         <option value="binance_usdt">Binance (USDT)</option>
-        <option value="transferencia">Transferencia bancaria</option>
       </select>
       <label for="account" id="accountLabel">Correo de tu cuenta PayPal</label>
       <input id="account" name="account" type="text" required maxlength="200" placeholder="tucorreo@ejemplo.com" {% if not can_withdraw %}disabled{% endif %}>
@@ -122,13 +121,13 @@
   <script>
   (function(){var m=document.getElementById('method'),a=document.getElementById('account'),l=document.getElementById('accountLabel'),w=document.getElementById('networkWrap');
   function upd(){var v=m.value;w.style.display=v==='binance_usdt'?'block':'none';
-  l.textContent=v==='paypal'?'Correo de tu cuenta PayPal':(v==='binance_usdt'?'Dirección USDT de Binance':'Datos bancarios (banco, tipo de cuenta y número)');
-  a.placeholder=v==='paypal'?'tucorreo@ejemplo.com':(v==='binance_usdt'?'Ej.: dirección USDT (verifica la red)':'Ej.: Banco X · Ahorros · 123456789');}
+  l.textContent=v==='paypal'?'Correo de tu cuenta PayPal':'Dirección USDT de Binance';
+  a.placeholder=v==='paypal'?'tucorreo@ejemplo.com':'Ej.: dirección USDT (verifica la red)';}
   m.addEventListener('change',upd);upd();})();
   </script>
   <ul class="ck">
     <li>Mínimo de retiro: <b>{{ ref_min }} USD</b>.</li>
-    <li>Métodos: <b>PayPal</b>, <b>Binance (USDT)</b> o transferencia bancaria — eliges al solicitar.</li>
+    <li>Métodos: <b>PayPal</b> o <b>Binance (USDT)</b> — eliges al solicitar.</li>
     <li>Solo se paga el saldo con estado <i>pendiente</i> no reversado.</li>
   </ul>
   {% if my_payouts %}
@@ -152,7 +151,7 @@
     <ul class="ck">
       <li>Recibes <b>{{ ref_text }}</b> {{ ref_when }}.</li>
       <li>El sistema identifica a tu referido porque registró tu código <b>{{ code or 'AUFN_XXXXX' }}</b>; el código es único por estudiante.</li>
-      <li>La comisión se calcula sobre el pago real y se revierte si el pago se reembolsa o se contracarga.</li>
+      <li>La comisión se calcula sobre el pago real confirmado.</li>
       <li>Solo se paga por suscripciones reales. No pagamos por reclutar ni exigimos comprar nada para participar.</li>
       <li>Lo que ganes depende de a cuántas personas ayudes a conocer el curso: no es un empleo ni un ingreso garantizado.</li>
     </ul></div>
@@ -169,9 +168,8 @@
     <ul class="ck no">
       <li>Spam, publicidad engañosa o suplantar a la plataforma: <b>suspensión del programa y del código</b>.</li>
       <li>Auto-referidos o referidos falsos: <b>se anulan las comisiones</b> y puede suspenderse la cuenta.</li>
-      <li>Reembolsos o contracargos del referido: <b>la comisión se revierte</b> automáticamente.</li>
       <li>Ventana gratuita vencida sin renovación alumni: <b>se bloquea el menú de referidos y el acceso al curso</b> hasta reactivar.</li>
-      <li>Infracción grave o fraude: <b>suspensión total de la cuenta</b> sin derecho a reembolso.</li>
+      <li>Infracción grave o fraude: <b>suspensión total de la cuenta</b>.</li>
     </ul></div>
 </div>
 {% endif %}

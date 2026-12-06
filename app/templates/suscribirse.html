@@ -31,7 +31,7 @@
       <li>Acceso a todas las clases y al panel de referidos con herramientas</li>
       <li>Cuota mensual de mantenimiento: <b>{{ alumni_price }}</b></li>
       <li>No vuelves a pagar la suscripción completa</li>
-      <li>Cancelas cuando quieras desde el recibo por correo</li>
+      <li>Tu acceso se activa al confirmar el pago y se mantiene activo</li>
     </ul>
     <div class="order-total"><span>Total hoy</span><b>{{ alumni_price }}</b></div>
     {{ buy_buttons('alumni', alumni_price) }}
@@ -48,7 +48,7 @@
       <li>Seguimiento de progreso en tu panel</li>
       <li>Programa de referidos al completar el curso</li>
     </ul>
-    <p class="note" style="margin-top:.8rem">Pago seguro procesado por el proveedor. Sin permanencia: cancelas en cualquier momento.</p>
+    <p class="note" style="margin-top:.8rem">Pago seguro procesado por Stripe. Tu acceso se activa al confirmar el pago.</p>
   </aside>
 </div>
 {% else %}
@@ -59,10 +59,10 @@
       <li>Acceso completo a los {{ modules|length }} módulos ({{ modules|length * n }} clases)</li>
       <li>Exámenes con reintentos, seguimiento de progreso y certificados de finalización</li>
       <li>Al completar el curso al 100 % se desbloquea el programa de referidos</li>
-      <li>Cancelas cuando quieras desde el recibo que recibirás por correo</li>
+      <li>Tu acceso se activa al confirmar el pago y se mantiene activo</li>
     </ul>
     <div class="order-total"><span>Total hoy (primer mes)</span><b>{{ price }}</b></div>
-    {% if renewal_drop %}<p class="note" style="margin:.2rem 0 0">Renovación automática: <b>{{ alumni_price }}</b> a partir del segundo mes, hasta que canceles.</p>{% endif %}
+    {% if renewal_drop %}<p class="note" style="margin:.2rem 0 0">Renovación automática: <b>{{ alumni_price }}</b> a partir del segundo mes.</p>{% endif %}
     {{ buy_buttons('principal', price) }}
     {% if dev %}<p class="note" style="margin-top:.8rem">[DEV] <a href="/dev/activar">Activar sin pagar</a></p>{% endif %}
   </div>
@@ -70,7 +70,6 @@
     <b>Compra protegida</b>
     <ul class="ck">
       <li>Tarjeta de débito o crédito (página segura de Stripe)</li>
-      <li>Sin permanencia: cancelas en cualquier momento</li>
       <li>Nunca guardamos los datos de tu tarjeta</li>
     </ul>
     <p class="note" style="margin-top:.8rem">¿Ya pagaste y no ves el acceso? Espera un minuto y <a href="/curso">actualiza aquí</a>.</p>
