@@ -62,7 +62,8 @@
       <li>Al completar el curso al 100 % se desbloquea el programa de referidos</li>
       <li>Cancelas cuando quieras desde el recibo que recibirás por correo</li>
     </ul>
-    <div class="order-total"><span>Total hoy</span><b>{{ price }}</b></div>
+    <div class="order-total"><span>Total hoy (primer mes)</span><b>{{ price }}</b></div>
+    {% if renewal_drop %}<p class="note" style="margin:.2rem 0 0">Renovación automática: <b>{{ alumni_price }}</b> a partir del segundo mes, hasta que canceles.</p>{% endif %}
     {{ buy_buttons('principal', price) }}
     {% if dev %}<p class="note" style="margin-top:.8rem">[DEV] <a href="/dev/activar">Activar sin pagar</a></p>{% endif %}
   </div>
