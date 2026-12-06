@@ -1,0 +1,43 @@
+{% extends "base.html" %}{% block title %}Comprar el curso{% endblock %}{% block body %}
+<h1>Paso 2 de 2: compra tu acceso</h1>
+<p class="note">Paga con <b>tarjeta de débito o crédito</b> en una página segura. Nunca guardamos los datos de tu tarjeta.</p>
+{% if adm %}<div class="card" style="border:1px solid var(--acc)"><b>Vista de administrador.</b> Ya tienes acceso completo, así que esta página no te cobrará nada: es la pantalla que ven los estudiantes que aún no han pagado. Para probar una compra real, regístrate con otro correo.</div>{% endif %}
+{% if not legal_ready %}<div class="err">Las ventas todavía no están habilitadas. El responsable debe completar los datos comerciales y legales antes de aceptar pagos.</div>{% elif not payments_ready and not stripe_ready and not adm %}<div class="err">Los pagos están pendientes de configuración. No se realizará ningún cobro hasta completar la conexión con el proveedor.</div>{% endif %}
+
+{% macro buy_buttons(kind, price_label) %}
+{% if legal_ready and payments_ready %}<form method="post" action="{{ '/alumni/activar' if kind == 'alumni' else '/pagar' }}" style="margin-top:.6rem"><button class="btn" type="submit" style="width:100%">Comprar con tarjeta o PayPal · {{ price_label }}</button></form>
+<p class="note" style="margin:.35rem 0 0">Procesado por Lemon Squeezy (tarjeta de débito/crédito o PayPal, según tu tienda).</p>{% endif %}
+{% if legal_ready and stripe_ready and (kind == 'principal' or stripe_alumni_ready) %}<form method="post" action="/pagar/stripe" style="margin-top:.6rem"><input type="hidden" name="kind" value="{{ kind }}"><button class="btn ghost" type="submit" style="width:100%">Comprar con Stripe · {{ price_label }}</button></form>
+<p class="note" style="margin:.35rem 0 0">Tarjeta de débito/crédito vía Stripe Checkout.</p>{% endif %}
+{% if not ((legal_ready and payments_ready) or (legal_ready and stripe_ready and (kind == 'principal' or stripe_alumni_ready))) %}<p class="note" style="margin-top:.6rem">Pago próximamente habilitado.</p>{% endif %}
+{% endmacro %}
+
+{% if completed %}
+<div class="card" style="border:2px solid var(--acc)">
+<b>Ya completaste el curso.</b> Para reactivar tu acceso a las clases y al menú de referidos tienes dos opciones:
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem;align-items:start">
+<div><b>Renovación alumni · {{ alumni_price }}</b>
+<p class="note" style="margin:.4rem 0 .8rem">Cuota mensual de mantenimiento. Reactiva todas las clases y el panel de referidos con herramientas. No vuelves a pagar la suscripción completa.</p>
+{{ buy_buttons('alumni', alumni_price) }}</div>
+<div><b>Suscripción completa · {{ price }}</b>
+<p class="note" style="margin:.4rem 0 .8rem">Mismo acceso, pensada para quienes aún no terminan el curso.</p>
+{{ buy_buttons('principal', price) }}</div>
+</div>
+{% if dev %}<p class="note" style="margin-top:.8rem">[DEV] <a href="/dev/alumni">Activar alumni sin pagar</a> · <a href="/dev/activar">Activar suscripción sin pagar</a></p>{% endif %}
+</div>
+{% else %}
+<div class="card" style="max-width:560px;margin:0 auto">
+<div style="text-align:center"><b style="font-size:1.15rem">Suscripción mensual: {{ price }}</b></div>
+<p style="margin:.8rem 0">Acceso completo a los {{ modules|length }} módulos ({{ modules|length * n }} clases), exámenes con reintentos, seguimiento de progreso y certificados de finalización. Al completar el curso al 100 % se desbloquea el programa de referidos. Cancelas cuando quieras desde el recibo que recibirás por correo.</p>
+<ul class="ck" style="margin:.6rem 0">
+<li>Tarjeta de débito o crédito (página segura del proveedor)</li>
+<li>PayPal disponible en el checkout de Lemon Squeezy</li>
+<li>Sin permanencia: cancelas en cualquier momento</li>
+</ul>
+{{ buy_buttons('principal', price) }}
+{% if dev %}<p><a href="/dev/activar">[DEV] Activar sin pagar</a></p>{% endif %}</div>
+{% endif %}
+
+<p class="note">¿Ya pagaste y no ves el acceso? Espera un minuto y <a href="/curso">actualiza aquí</a>.</p>
+{% for m in modules %}<div class="card mod locked"><div class="n">{{ m.n }}</div><div><b>{{ m.title }}</b><br><span class="note">{{ n }} clases</span></div><div class="lk">🔒</div></div>{% endfor %}
+{% endblock %}

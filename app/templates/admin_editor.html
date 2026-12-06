@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% block title %}Editor visual · Aula de Finanzas{% endblock %}
+{% block body %}
+<style>
+.cms{max-width:1050px;margin:2rem auto;padding:0 1rem}.cms h1{margin-bottom:.35rem}.cms .muted{color:var(--mute)}
+.cms .panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:1.2rem;margin:1rem 0}
+.cms label{display:block;font-weight:650;margin:.9rem 0 .35rem}.cms input,.cms textarea{width:100%;padding:.75rem;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);font:inherit}.cms textarea{min-height:95px}.cms .grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.cms .actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}.cms .preview{border:1px dashed var(--line);border-radius:12px;padding:1rem;background:var(--bg)}.cms .preview h2{font-size:1.6rem}.cms .notice{padding:.8rem 1rem;border-radius:9px;background:color-mix(in srgb,var(--ok) 12%,transparent);margin:1rem 0}
+@media(max-width:700px){.cms .grid{grid-template-columns:1fr}}
+</style>
+<div class="cms">
+<h1>Editor visual de la página</h1>
+<p class="muted">Edita los textos principales de la landing, guarda un borrador y publícalo cuando estés conforme. Las clases del aula no se editan desde aquí.</p>
+{% if request.query_params.get('guardado') %}<div class="notice">Borrador guardado. Todavía no está publicado.</div>{% endif %}
+{% if request.query_params.get('publicado') %}<div class="notice">Cambios publicados correctamente.</div>{% endif %}
+<form class="panel" method="post" action="/admin/editor/guardar">
+<input type="hidden" name="csrf" value="{{ csrf }}">
+<h2>Portada</h2>
+<label>Título principal</label><input name="hero_title" maxlength="180" required value="{{ draft.hero_title }}">
+<label>Descripción principal</label><textarea name="hero_subtitle" maxlength="400" required>{{ draft.hero_subtitle }}</textarea>
+<label>Texto del botón principal</label><input name="hero_cta" maxlength="60" required value="{{ draft.hero_cta }}">
+<label>Mensaje destacado</label><input name="announcement" maxlength="220" value="{{ draft.announcement }}">
+<div class="grid"><div><label>Título de presentación</label><input name="about_title" maxlength="180" required value="{{ draft.about_title }}"></div><div><label>Color de acento (hexadecimal)</label><input name="theme_accent" value="{{ draft.theme_accent }}" placeholder="#c69b45"></div></div>
+<label>Texto de presentación</label><textarea name="about_text" maxlength="700" required>{{ draft.about_text }}</textarea>
+<label>Imagen de portada (URL HTTPS o ruta /static/ o /media/)</label><input name="image_url" value="{{ draft.image_url }}" placeholder="https://...">
+<label>Texto de promoción (opcional, se muestra sobre la portada)</label><input name="promo_text" maxlength="220" value="{{ draft.promo_text|default('') }}" placeholder="Ej.: 20% de descuento este mes">
+<div class="grid"><div><label>Precio visible en la landing (opcional)</label><input name="price_label" maxlength="40" value="{{ draft.price_label|default('') }}" placeholder="Vacío = precio de configuración"></div><div><label>Precio alumni visible (opcional)</label><input name="alumni_price_label" maxlength="40" value="{{ draft.alumni_price_label|default('') }}" placeholder="Vacío = precio de configuración"></div></div>
+<input type="hidden" name="sections_json" id="sectionsJson" value="{{ draft.custom_sections|default([])|tojson|forceescape }}">
+<input type="hidden" name="testimonials_json" id="testimonialsJson" value="{{ draft.testimonials|default([])|tojson|forceescape }}">
+<input type="hidden" name="faqs_json" id="faqsJson" value="{{ draft.faqs|default([])|tojson|forceescape }}">
+<div class="actions"><button class="btn" type="submit">Guardar borrador</button><a class="btn ghost" href="/admin/editor/vista-previa" target="_blank">Vista previa del borrador</a><a class="btn ghost" href="/" target="_blank">Ver página publicada</a></div>
+</form>
+<div class="panel"><h2>Subir imagen de portada</h2><p class="muted">JPG, PNG o WEBP, máximo 5 MB. Se optimiza y se guarda en el almacenamiento persistente.</p>
+<form method="post" action="/admin/editor/subir-imagen" enctype="multipart/form-data" class="actions"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="file" name="image" accept="image/jpeg,image/png,image/webp" required><button class="btn" type="submit">Subir y usar como portada</button></form>
+{% if request.query_params.get('imagen') %}<p class="notice">Imagen subida y añadida al borrador. Guarda el borrador para conservar los demás cambios.</p>{% endif %}</div>
+<div class="panel"><h2>Secciones adicionales</h2><p class="muted">Crea hasta 8 bloques propios. Puedes arrastrarlas para reordenarlas, duplicarlas o usar las flechas. Aparecen en la landing después de la presentación.</p><div id="sectionsBuilder"></div><button class="btn ghost" type="button" id="addSection">+ Añadir sección</button></div>
+<div class="panel"><h2>Testimonios</h2><p class="muted">Publica solo testimonios reales y con autorización de la persona. Hasta 6. Si no agregas ninguno, la sección no se muestra.</p><div id="testimonialsBuilder"></div><button class="btn ghost" type="button" id="addTestimonial">+ Añadir testimonio</button></div>
+<div class="panel"><h2>Preguntas frecuentes</h2><p class="muted">Edita las preguntas y respuestas de la landing. Hasta 15. La pregunta sobre referidos se mantiene siempre.</p><div id="faqsBuilder"></div><button class="btn ghost" type="button" id="addFaq">+ Añadir pregunta</button></div>
+<div class="panel"><h2>Historial de versiones publicadas</h2><p class="muted">Cada publicación guarda una versión. Restaurar una versión la deja como borrador para revisarla y publicarla de nuevo.</p>
+{% for v in versions %}<div style="display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--line)"><span>Versión #{{ v.id }} · {{ v.created_at[:16]|replace('T',' ') }} · {{ v.created_by or '' }}</span><form method="post" action="/admin/editor/version/{{ v.id }}/restaurar"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn ghost" type="submit">Restaurar como borrador</button></form></div>{% else %}<p class="muted">Aún no hay versiones publicadas.</p>{% endfor %}</div>
+<div class="panel"><h2>Previsualización del borrador</h2><div class="preview" id="cmsPreview" style="--preview-accent:{{ draft.theme_accent }}"><small class="muted">VISTA PREVIA DEL BORRADOR</small><h2 id="pvTitle">{{ draft.hero_title }}</h2><p id="pvSubtitle">{{ draft.hero_subtitle }}</p><span class="btn" id="pvCta">{{ draft.hero_cta }}</span><hr><h3 id="pvAboutTitle">{{ draft.about_title }}</h3><p id="pvAboutText">{{ draft.about_text }}</p><img id="pvImage" src="{{ draft.image_url }}" alt="Previsualización de portada" style="display:{% if draft.image_url %}block{% else %}none{% endif %};max-width:100%;max-height:180px;object-fit:cover;border-radius:10px"></div>
+<form method="post" action="/admin/editor/publicar" class="actions" onsubmit="return confirm('¿Publicar estos cambios para todos los visitantes?')"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn" type="submit">Publicar cambios</button></form></div>
+{% if can_manage_editors %}<div class="panel" id="editores"><h2>Permisos de editor</h2><p class="muted">Los editores pueden modificar y publicar la landing. No pueden administrar pagos ni usuarios.</p>
+<form method="post" action="/admin/editores/agregar" class="grid"><input type="hidden" name="csrf" value="{{ csrf }}"><div><label>Correo de un usuario ya registrado</label><input name="email" type="email" required placeholder="editor@correo.com"></div><div style="align-self:end"><button class="btn" type="submit">Agregar editor</button></div></form>
+{% for ed in editors %}<div style="display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--line)"><span>{{ ed.email }}</span><form method="post" action="/admin/editores/quitar"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="email" value="{{ ed.email }}"><button class="btn ghost" type="submit">Quitar</button></form></div>{% else %}<p class="muted">No hay editores adicionales.</p>{% endfor %}</div>{% endif %}
+</div>
+<script>
+(function(){
+ const pairs={hero_title:'pvTitle',hero_subtitle:'pvSubtitle',hero_cta:'pvCta',about_title:'pvAboutTitle',about_text:'pvAboutText'};
+ Object.keys(pairs).forEach(function(name){const input=document.querySelector('[name="'+name+'"]'),out=document.getElementById(pairs[name]);if(input&&out)input.addEventListener('input',()=>out.textContent=input.value)});
+ const color=document.querySelector('[name="theme_accent"]');if(color)color.addEventListener('input',()=>document.getElementById('cmsPreview').style.setProperty('--preview-accent',color.value));
+ const img=document.querySelector('[name="image_url"]'),pv=document.getElementById('pvImage');if(img)img.addEventListener('input',()=>{pv.src=img.value;pv.style.display=img.value?'block':'none'});
+})();
+(function(){
+ const form=document.querySelector('form[action="/admin/editor/guardar"]');
+ function parseHidden(id){try{return JSON.parse(document.getElementById(id).value||'[]')}catch(e){return[]}}
+ function makeBuilder(hostId,hiddenId,fields,blank,max,btnId,label){
+  const host=document.getElementById(hostId),hidden=document.getElementById(hiddenId);
+  let items=parseHidden(hiddenId);
+  function sync(){hidden.value=JSON.stringify(items);}
+  function render(){host.innerHTML='';items.forEach((it,i)=>{
+   const card=document.createElement('div');card.className='panel';card.draggable=true;card.style.cursor='grab';
+   card.addEventListener('dragstart',e=>{e.dataTransfer.setData('text/plain',String(i));card.style.opacity='.5'});
+   card.addEventListener('dragend',()=>{card.style.opacity='1'});
+   card.addEventListener('dragover',e=>e.preventDefault());
+   card.addEventListener('drop',e=>{e.preventDefault();const from=parseInt(e.dataTransfer.getData('text/plain'),10);if(isNaN(from)||from===i)return;const moved=items.splice(from,1)[0];items.splice(i,0,moved);render()});
+   const heading=document.createElement('b');heading.textContent=label+' '+(i+1)+' (arrastra para reordenar)';card.appendChild(heading);
+   fields.forEach(([txt,key,tag])=>{const l=document.createElement('label');l.textContent=txt;card.appendChild(l);const el=document.createElement(tag||'input');if(tag==='textarea')el.rows=3;el.value=it[key]||'';el.addEventListener('input',()=>{it[key]=el.value;sync()});card.appendChild(el)});
+   const actions=document.createElement('div');actions.className='actions';
+   [['↑ Subir',()=>{if(i>0){[items[i-1],items[i]]=[items[i],items[i-1]];render()}}],['↓ Bajar',()=>{if(i<items.length-1){[items[i+1],items[i]]=[items[i],items[i+1]];render()}}],['Duplicar',()=>{if(items.length>=max)return alert('Máximo '+max+' elementos.');items.splice(i+1,0,JSON.parse(JSON.stringify(it)));render()}],['Eliminar',()=>{items.splice(i,1);render()}]].forEach(([t,fn])=>{const b=document.createElement('button');b.type='button';b.className='btn ghost';b.textContent=t;b.onclick=fn;actions.appendChild(b)});
+   card.appendChild(actions);host.appendChild(card);
+  });sync();}
+  document.getElementById(btnId).addEventListener('click',()=>{if(items.length>=max)return alert('Máximo '+max+' elementos.');items.push(JSON.parse(JSON.stringify(blank)));render()});
+  if(form)form.addEventListener('submit',sync);render();
+ }
+ makeBuilder('sectionsBuilder','sectionsJson',[['Título','title'],['Texto','text','textarea'],['Imagen URL (opcional)','image_url'],['Texto del botón (opcional)','button_text'],['Enlace del botón (opcional)','button_url']],{title:'',text:'',image_url:'',button_text:'',button_url:''},8,'addSection','Sección');
+ makeBuilder('testimonialsBuilder','testimonialsJson',[['Nombre','name'],['Cargo o ciudad (opcional)','role'],['Testimonio','text','textarea']],{name:'',role:'',text:''},6,'addTestimonial','Testimonio');
+ makeBuilder('faqsBuilder','faqsJson',[['Pregunta','q'],['Respuesta','a','textarea']],{q:'',a:''},15,'addFaq','Pregunta');
+})();
+</script>
+{% endblock %}

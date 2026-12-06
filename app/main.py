@@ -1,0 +1,1761 @@
+"""Aula de Finanzas: registro, pago por suscripcion, curso por niveles con examen,
+certificado verificable, programa de referidos con ventana de 30 dias, estado alumni
+(renovacion $10/mes) y panel de administracion."""
+import csv, hashlib, hmac, io, json, os, random, secrets, sqlite3, sys, re
+# Import robusto: funciona tanto si se lanza como `uvicorn app.main:app`
+# (desde la raíz del proyecto) como `uvicorn main:app` (desde app/).
+try:
+    from app.db import get_db, init_db
+except ImportError:
+    from db import get_db, init_db
+# from contextlib import closing  # ya no se usa, reemplazado por get_db()
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+from urllib.parse import urlsplit
+from html import escape
+from html.parser import HTMLParser
+
+import httpx
+from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
+from fastapi.responses import JSONResponse, RedirectResponse, Response
+from fastapi.staticfiles import StaticFiles
+from fastapi.templating import Jinja2Templates
+from starlette.middleware.sessions import SessionMiddleware
+
+try:
+    from PIL import Image, ImageDraw, ImageFont
+except ImportError:  # Pillow es obligatoria ahora, pero evitamos romper el arranque
+    Image = ImageDraw = ImageFont = None
+
+BASE = Path(__file__).parent
+DB = os.getenv("DB_PATH", "aula.db")
+APP_URL = os.getenv("APP_URL", "http://localhost:8000")
+LS_KEY = os.getenv("LEMONSQUEEZY_API_KEY", "")
+LS_STORE = os.getenv("LEMONSQUEEZY_STORE_ID", "")
+LS_VARIANT = os.getenv("LEMONSQUEEZY_VARIANT_ID", "")          # suscripcion principal $29
+LS_ALUMNI_VARIANT = os.getenv("LEMONSQUEEZY_ALUMNI_VARIANT_ID", "")  # suscripcion alumni $10
+LS_HOOK = os.getenv("LEMONSQUEEZY_WEBHOOK_SECRET", "")
+# Stripe (opcional, alternativo a Lemon Squeezy): tarjeta vía Checkout. Solo se
+# activa si están las tres variables; sin ellas no aparece ningún botón de Stripe.
+STRIPE_KEY = os.getenv("STRIPE_SECRET_KEY", "")
+STRIPE_PRICE = os.getenv("STRIPE_PRICE_ID", "")
+STRIPE_ALUMNI_PRICE = os.getenv("STRIPE_ALUMNI_PRICE_ID", "")
+STRIPE_HOOK = os.getenv("STRIPE_WEBHOOK_SECRET", "")
+STRIPE_READY = all((STRIPE_KEY, STRIPE_PRICE, STRIPE_HOOK))
+PRICE = os.getenv("PRICE_LABEL", "29 USD / mes")
+ALUMNI_PRICE = os.getenv("ALUMNI_PRICE_LABEL", "10 USD / mes")
+DEV = os.getenv("DEV_MODE") == "1"
+if DEV and os.getenv("ENVIRONMENT", "production").lower() == "production":
+    raise RuntimeError("DEV_MODE=1 no está permitido en producción")
+REF_FIXED = float(os.getenv("REFERRAL_FIXED", "20"))        # comision fija en USD por pago (0 = usar porcentaje)
+REF_PCT = float(os.getenv("REFERRAL_PCT", "69"))            # solo si REFERRAL_FIXED=0
+REF_MONTHS = int(os.getenv("REFERRAL_MONTHS", "1"))         # cuantos pagos de cada referido generan comision
+REF_MIN = os.getenv("REFERRAL_MIN_PAYOUT", "60")            # saldo minimo para retirar (USD)
+REF_WINDOW_DAYS = int(os.getenv("REFERRAL_WINDOW_DAYS", "30"))  # dias gratis para referir tras completar el curso
+CONTACT = os.getenv("CONTACT_EMAIL", "")
+BUSINESS_NAME = os.getenv("BUSINESS_NAME", "")
+BUSINESS_COUNTRY = os.getenv("BUSINESS_COUNTRY", "")
+BUSINESS_ADDRESS = os.getenv("BUSINESS_ADDRESS", "")
+GOVERNING_LAW = os.getenv("GOVERNING_LAW", "")
+REFUND_POLICY = os.getenv("REFUND_POLICY", "")
+LEGAL_READY = all((CONTACT, BUSINESS_NAME, BUSINESS_COUNTRY, BUSINESS_ADDRESS, GOVERNING_LAW, REFUND_POLICY))
+PAYMENTS_READY = LEGAL_READY and all((LS_KEY, LS_STORE, LS_VARIANT, LS_HOOK))
+ADMINS = {e.strip().lower() for e in os.getenv("ADMIN_EMAILS", "").split(",") if e.strip()}
+PASS_RATIO, EXAM_SIZE, LESSONS_PER_MODULE = 0.8, 6, 10
+FONTS = BASE / "static" / "fonts"
+ADS = BASE / "static" / "ads"
+MEDIA_DIR = Path(os.getenv("UPLOAD_DIR", str(BASE / "uploads"))).resolve()
+MEDIA_DIR.mkdir(parents=True, exist_ok=True)
+
+# Lifespan: inicializa DB y ejecuta migraciones al arranque.
+# Garantiza que las tablas existan en el primer deploy del volumen vacío.
+from contextlib import asynccontextmanager
+
+@asynccontextmanager
+async def _lifespan(_app: FastAPI):
+    _migrate_columns()    # agrega columnas nuevas a users si faltan (DBs viejas)
+    init_db()              # crea tablas y indices que falten (idempotente)
+    yield
+
+SECRET_KEY = os.getenv("SECRET_KEY", "")
+if len(SECRET_KEY) < 32:
+    raise RuntimeError("SECRET_KEY debe estar configurada y tener al menos 32 caracteres aleatorios")
+
+app = FastAPI(title="Aula de Finanzas", lifespan=_lifespan)
+app.add_middleware(SessionMiddleware, secret_key=SECRET_KEY, same_site="lax",
+                   https_only=os.getenv("HTTPS_ONLY", "1") == "1", max_age=60 * 60 * 24 * 14)
+
+@app.middleware("http")
+async def security_headers_and_csrf(request: Request, call_next):
+    # Los POST del navegador deben proceder del mismo origen. Lemon Squeezy
+    # llama al webhook servidor-a-servidor y se valida con su firma HMAC.
+    if request.method in {"POST", "PUT", "PATCH", "DELETE"} and request.url.path not in ("/webhooks/lemonsqueezy", "/webhooks/stripe"):
+        source = request.headers.get("origin") or request.headers.get("referer")
+        if not source or urlsplit(source).netloc.lower() != request.headers.get("host", "").lower():
+            return JSONResponse({"detail": "Solicitud de origen no permitido"}, status_code=403)
+    response = await call_next(request)
+    response.headers.setdefault("X-Content-Type-Options", "nosniff")
+    response.headers.setdefault("X-Frame-Options", "DENY")
+    response.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
+    response.headers.setdefault("Permissions-Policy", "camera=(), microphone=(), geolocation=()")
+    response.headers.setdefault("Cross-Origin-Opener-Policy", "same-origin")
+    return response
+app.mount("/static", StaticFiles(directory=BASE / "static"), name="static")
+app.mount("/media", StaticFiles(directory=MEDIA_DIR), name="media")
+tpl = Jinja2Templates(directory=BASE / "templates")
+CURSO = json.loads((BASE / "content" / "curso.json").read_text("utf-8"))["modules"]
+
+
+# ---------- base de datos ----------
+def db():
+    """Compat: devuelve una conexión suelta (sin auto-commit/cerrar).
+    Preferido: usar `with get_db() as c:` desde el código nuevo."""
+    c = sqlite3.connect(DB)
+    c.row_factory = sqlite3.Row
+    return c
+
+# Migraciones de columnas (idempotentes). Se ejecutan en lifespan al arranque.
+_MIGRATION_COLS = ("ref_code TEXT", "referred_by TEXT", "course_completed_at TEXT",
+                   "alumni_until TEXT", "ref_window_until TEXT", "admin_suspended INTEGER NOT NULL DEFAULT 0",
+                   "alumni_sub_id TEXT")
+_MIGRATION_COMMISSION_COLS = ("paid_at TEXT", "updated_at TEXT")
+_MIGRATION_PAYOUT_COLS = ("account TEXT", "network TEXT")
+
+def _migrate_columns():
+    """Agrega columnas nuevas a las tablas si no existen (idempotente).
+    Solo corre el ALTER TABLE; el índice lo crea init_db() al final."""
+    try:
+        with get_db() as c:
+            for col in _MIGRATION_COLS:
+                try:
+                    c.execute(f"ALTER TABLE users ADD COLUMN {col}")
+                except sqlite3.OperationalError:
+                    pass
+            for col in _MIGRATION_COMMISSION_COLS:
+                try:
+                    c.execute(f"ALTER TABLE commissions ADD COLUMN {col}")
+                except sqlite3.OperationalError:
+                    pass
+            for col in _MIGRATION_PAYOUT_COLS:
+                try:
+                    c.execute(f"ALTER TABLE payout_requests ADD COLUMN {col}")
+                except sqlite3.OperationalError:
+                    pass
+    except sqlite3.OperationalError:
+        # La tabla users todavía no existe (DB recién creada): init_db la creará
+        # con todas las columnas incluidas.
+        pass
+
+
+def public_base(request=None):
+    """URL pública base para enlaces (referidos, certificados, retornos de pago).
+
+    Si APP_URL está bien configurada (dominio real) se usa esa. Si quedó el
+    valor por defecto localhost (olvidaron configurarla en Render), se deriva
+    del host de la petición para que los enlaces no salgan con localhost."""
+    cfg = (APP_URL or "").strip().rstrip("/")
+    if cfg and "localhost" not in cfg and "127.0.0.1" not in cfg:
+        return cfg
+    if request is not None:
+        host = request.headers.get("host")
+        if host:
+            scheme = request.headers.get("x-forwarded-proto") or request.url.scheme
+            return f"{scheme}://{host}"
+    return cfg or "http://localhost:8000"
+
+def now(): return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+def parse_dt(s):
+    if not s: return None
+    return datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+def remember_ref(request):
+    code = (request.query_params.get("ref") or "").strip().upper()[:20]
+    if code.replace("_", "").isalnum(): request.session["ref"] = code
+
+def asset_v():
+    return int(max(f.stat().st_mtime for f in (BASE / "static").iterdir() if f.is_file()))
+
+def auth_attempt_key(request):
+    host = request.client.host if request.client else "unknown"
+    return hashlib.sha256(host.encode("utf-8", "ignore")).hexdigest()
+
+def auth_is_limited(request, record=False):
+    key = auth_attempt_key(request)
+    cutoff = (datetime.now(timezone.utc) - timedelta(minutes=15)).isoformat(timespec="seconds")
+    with get_db() as c:
+        c.execute("DELETE FROM auth_attempts WHERE attempted_at < ?", (cutoff,))
+        count = c.execute("SELECT COUNT(*) FROM auth_attempts WHERE ip_hash=? AND attempted_at>=?", (key, cutoff)).fetchone()[0]
+        if record:
+            c.execute("INSERT INTO auth_attempts(ip_hash,attempted_at) VALUES(?,?)", (key, now()))
+        return count >= 10
+
+def hash_pw(pw, salt=None):
+    salt = salt or secrets.token_bytes(16)
+    return salt.hex() + "$" + hashlib.scrypt(pw.encode(), salt=salt, n=2**14, r=8, p=1).hex()
+
+def check_pw(pw, stored):
+    try:
+        salt, _ = stored.split("$")
+        return hmac.compare_digest(hash_pw(pw, bytes.fromhex(salt)), stored)
+    except (ValueError, TypeError, AttributeError):
+        return False
+
+def current_user(request):
+    uid = request.session.get("uid")
+    if not uid: return None
+    with get_db() as c:
+        return c.execute("SELECT * FROM users WHERE id=?", (uid,)).fetchone()
+
+def is_admin(u): return bool(u) and u["email"] in ADMINS
+
+def can_open(u, done, m, l): return is_admin(u) or lesson_open(done, m, l)
+
+def done_keys(uid):
+    with get_db() as c:
+        return {r["key"] for r in c.execute("SELECT key FROM progress WHERE user_id=?", (uid,))}
+
+class _BoardSanitizer(HTMLParser):
+    """Whitelist mínima para HTML de pizarra dentro de los JSON de lecciones."""
+    ALLOWED = {"div", "span"}
+    CLASSES = {"big", "coins", "bars"}
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts = []
+    def handle_starttag(self, tag, attrs):
+        if tag not in self.ALLOWED: return
+        clean = []
+        for key, value in attrs:
+            if key == "class" and value in self.CLASSES:
+                clean.append(f'class="{escape(value, quote=True)}"')
+            elif key == "style" and tag == "div":
+                rules = []
+                for rule in (value or "").split(";"):
+                    if ":" not in rule: continue
+                    prop, val = [x.strip().lower() for x in rule.split(":", 1)]
+                    if prop == "width" and re.fullmatch(r"(?:100|[0-9]{1,2})(?:\.[0-9]+)?%", val):
+                        rules.append(f"width:{val}")
+                    elif prop == "background" and re.fullmatch(r"#[0-9a-f]{3}(?:[0-9a-f]{3})?", val):
+                        rules.append(f"background:{val}")
+                if rules: clean.append(f'style="{escape(";".join(rules), quote=True)}"')
+        self.parts.append("<" + tag + (" " + " ".join(clean) if clean else "") + ">")
+    def handle_endtag(self, tag):
+        if tag in self.ALLOWED: self.parts.append(f"</{tag}>")
+    def handle_data(self, data): self.parts.append(escape(data))
+
+def sanitize_board(value):
+    parser = _BoardSanitizer()
+    parser.feed(str(value or ""))
+    parser.close()
+    return "".join(parser.parts)
+
+def _prepare_lesson(data):
+    if not isinstance(data, dict) or not isinstance(data.get("steps"), list): return None
+    for step in data["steps"]:
+        if isinstance(step, dict):
+            step["board"] = sanitize_board(step.get("board", ""))
+    video = str(data.get("video_url", ""))
+    data["video_url"] = video if video.startswith("https://") else ""
+    return data
+
+def lesson_data(m, l):
+    if not (1 <= int(m) <= len(CURSO) and 1 <= int(l) <= LESSONS_PER_MODULE):
+        return None
+    # Contenido gestionado desde /admin/contenido: si hay override, manda él.
+    # published=0 despublica la lección; data_json reemplaza el archivo JSON.
+    try:
+        with get_db() as c:
+            ov = c.execute("SELECT data_json,published FROM lesson_overrides WHERE key=?",
+                           (f"{int(m)}-{int(l)}",)).fetchone()
+        if ov:
+            if not ov["published"]: return None
+            if ov["data_json"]:
+                try:
+                    return _prepare_lesson(json.loads(ov["data_json"]))
+                except json.JSONDecodeError:
+                    return None
+    except sqlite3.OperationalError:
+        pass
+    p = BASE / "content" / f"m{m:02d}" / f"l{l:02d}.json"
+    if not p.exists(): return None
+    try:
+        return _prepare_lesson(json.loads(p.read_text("utf-8")))
+    except (OSError, UnicodeDecodeError, json.JSONDecodeError):
+        return None
+
+def module_done(done, m): return all(f"{m}-{i}" in done for i in range(1, LESSONS_PER_MODULE + 1))
+def module_open(done, m): return m == 1 or module_done(done, m - 1)
+def lesson_open(done, m, l): return module_open(done, m) and (l == 1 or f"{m}-{l-1}" in done)
+
+def course_complete(u):
+    """Completo cuando se genero el certificado final (course_completed_at)."""
+    return bool(u) and bool(u["course_completed_at"])
+
+def window_active(u):
+    t = parse_dt(u["ref_window_until"]) if u else None
+    return bool(t) and t > datetime.now(timezone.utc)
+
+def alumni_active(u):
+    t = parse_dt(u["alumni_until"]) if u else None
+    return bool(t) and t > datetime.now(timezone.utc)
+
+def is_active(u):
+    if is_admin(u): return True
+    if u["admin_suspended"]: return False
+    if alumni_active(u): return True
+    if u["sub_status"] in ("active", "on_trial"): return True
+    if u["sub_status"] == "cancelled" and u["ends_at"]:
+        t = parse_dt(u["ends_at"])
+        if t and t > datetime.now(timezone.utc): return True
+    # ventana gratuita de 30 dias tras completar el curso: acceso de repaso
+    if course_complete(u) and window_active(u): return True
+    return False
+
+def ref_eligible(u):
+    """Acceso al menu de referidos: admin, o curso completo + (ventana gratis o alumni o suscripcion)."""
+    if is_admin(u): return True
+    if not u or not course_complete(u): return False
+    return window_active(u) or alumni_active(u) or is_active(u)
+
+def ref_window_state(u):
+    """Devuelve ('active'|'expired'|'none', deadline_iso)."""
+    t = parse_dt(u["ref_window_until"]) if u and u["ref_window_until"] else None
+    if not t: return "none", None
+    return ("active" if t > datetime.now(timezone.utc) else "expired"), t.isoformat()
+
+def make_ref_code(uid): return f"AUFN_{uid:05d}"
+
+def ensure_ref_code(u):
+    """Activa el codigo de referido de un alumno que completo el curso (idempotente)."""
+    if not u or u["ref_code"]: return u["ref_code"]
+    code = make_ref_code(u["id"])
+    with get_db() as c:
+        c.execute("UPDATE users SET ref_code=? WHERE id=? AND ref_code IS NULL", (code, u["id"]))
+        c.commit()
+    return code
+
+DEFAULT_FAQS = [
+    {"q": "¿Necesito conocimientos previos?", "a": "No. El módulo 1 parte desde cero y cada módulo construye sobre el anterior."},
+    {"q": "¿Cuánto tiempo necesito?", "a": "Cada clase dura unos 15 minutos más el examen. Vas a tu ritmo y tu avance se guarda."},
+    {"q": "¿En qué se diferencia de ver videos sueltos?", "a": "En la secuencia, la evaluación y la práctica: cada tema se apoya en el anterior, se comprueba con un examen y termina en un entregable aplicable."},
+    {"q": "¿Qué pasa si no apruebo un examen?", "a": "Repites la clase y haces el examen otra vez con preguntas distintas. No hay límite de intentos."},
+    {"q": "¿Sirve en mi país?", "a": "Los principios son universales. En los temas legales y fiscales cada clase indica qué verificar según tu país, porque las normas cambian."},
+    {"q": "¿Las clases las da una persona?", "a": "Las imparte un instructor virtual. El contenido se elabora con apoyo de herramientas digitales, incluida la inteligencia artificial, y puede contener errores: por eso es educativo y debes verificar tu caso con un profesional."},
+    {"q": "¿Los certificados tienen validez oficial?", "a": "No. Acreditan que completaste el curso y se verifican con un código, pero no son un título."},
+    {"q": "¿Me garantizan ganancias?", "a": "No. Es un curso educativo. Los resultados dependen de tus decisiones y de tu situación."},
+    {"q": "¿Cómo cancelo?", "a": "Desde el recibo que recibes por correo, en cualquier momento. Conservas el acceso hasta el final del periodo pagado."},
+]
+
+DEFAULT_SITE_CONTENT = {
+    "hero_title": "Aprende a gestionar tu dinero con criterio y estructura",
+    "hero_subtitle": "Un programa práctico de educación financiera, paso a paso y a tu ritmo.",
+    "hero_cta": "Adquirir el curso",
+    "announcement": "Formación financiera práctica, desde las bases hasta la planificación patrimonial.",
+    "about_title": "Aprende a tomar mejores decisiones financieras",
+    "about_text": "Estudia con una ruta organizada, ejercicios y evaluaciones para comprobar lo aprendido.",
+    "image_url": "",
+    "theme_accent": "#c69b45",
+    "custom_sections": [],
+    "testimonials": [],
+    "faqs": list(DEFAULT_FAQS),
+    "promo_text": "",
+    "price_label": "",
+    "alumni_price_label": "",
+}
+
+def site_content(published=True):
+    try:
+        with get_db() as c:
+            row = c.execute("SELECT draft_json,published_json FROM site_content WHERE id=1").fetchone()
+        if row:
+            data = json.loads(row["published_json"] if published else row["draft_json"])
+            merged = dict(DEFAULT_SITE_CONTENT)
+            if isinstance(data, dict):
+                merged.update(data)
+            return merged
+    except (sqlite3.OperationalError, ValueError, TypeError):
+        pass
+    return {**DEFAULT_SITE_CONTENT, "faqs": list(DEFAULT_FAQS), "custom_sections": [], "testimonials": []}
+
+def audit(admin_email, action, target="", detail=""):
+    try:
+        with get_db() as c:
+            c.execute("INSERT INTO audit_log(admin_email,action,target,detail,at) VALUES(?,?,?,?,?)",
+                      (admin_email or "", action, str(target), str(detail)[:500], now()))
+    except sqlite3.OperationalError:
+        pass
+
+def record_ref_click(request, code):
+    """Registra la visita a un enlace de referido (solo si el código existe)."""
+    code = (code or "").strip().upper()[:20]
+    if not code or not code.replace("_", "").isalnum():
+        return
+    try:
+        with get_db() as c:
+            ref = c.execute("SELECT id FROM users WHERE ref_code=?", (code,)).fetchone()
+            if ref:
+                c.execute("INSERT INTO ref_clicks(referrer_id,ref_code,campaign,at) VALUES(?,?,?,?)",
+                          (ref["id"], code, (request.query_params.get("utm_campaign") or "")[:60] or None, now()))
+    except sqlite3.OperationalError:
+        pass
+
+def record_payment(uid, invoice_id, subscription_id, variant, kind, amount, currency, status="pagado"):
+    """Registra un pago real confirmado por webhook (idempotente por invoice_id)."""
+    try:
+        with get_db() as c:
+            c.execute("""INSERT INTO payments(user_id,invoice_id,subscription_id,variant_id,kind,amount,currency,status,created,updated_at)
+                         VALUES(?,?,?,?,?,?,?,?,?,?)
+                         ON CONFLICT(invoice_id) DO UPDATE SET status=excluded.status, updated_at=excluded.updated_at""",
+                      (int(uid), str(invoice_id), str(subscription_id or ""), str(variant or ""), kind,
+                       int(amount or 0), currency or "USD", status, now(), now()))
+    except (sqlite3.OperationalError, TypeError, ValueError):
+        pass
+
+def render(request, name, **ctx):
+    u = current_user(request)
+    return tpl.TemplateResponse(request, name, {
+        "user": u, "price": PRICE, "alumni_price": ALUMNI_PRICE, "dev": DEV, "asset_v": asset_v(),
+        "ref_text": f"{REF_FIXED:g} USD" if REF_FIXED > 0 else f"{REF_PCT:g}%",
+        "ref_when": ("por la primera suscripción de cada persona que se registre con tu enlace" if REF_MONTHS == 1
+                     else f"por cada uno de los primeros {REF_MONTHS} pagos de cada persona que se registre con tu enlace"),
+        "ref_months": REF_MONTHS, "ref_min": REF_MIN, "ref_window_days": REF_WINDOW_DAYS, "contact": CONTACT,
+        "business_name": BUSINESS_NAME, "business_country": BUSINESS_COUNTRY,
+        "business_address": BUSINESS_ADDRESS, "governing_law": GOVERNING_LAW,
+        "refund_policy": REFUND_POLICY, "legal_ready": LEGAL_READY, "payments_ready": PAYMENTS_READY,
+        "stripe_ready": STRIPE_READY, "stripe_alumni_ready": bool(STRIPE_KEY and STRIPE_ALUMNI_PRICE and STRIPE_HOOK),
+        "adm": is_admin(u), "editorok": is_editor(u), "refok": ref_eligible(u),
+        "completed": course_complete(u), "site": site_content(True), **ctx})
+
+def gate(request):
+    u = current_user(request)
+    if not u: return None, RedirectResponse("/login", 303)
+    if not is_active(u): return u, RedirectResponse("/suscribirse", 303)
+    return u, None
+
+def admin_only(u):
+    return u if is_admin(u) else None
+
+
+# ---------- paginas publicas ----------
+@app.get("/")
+def home(request: Request):
+    remember_ref(request)
+    if request.query_params.get("ref"):
+        record_ref_click(request, request.query_params.get("ref"))
+    # El botón principal manda a COMPRAR si aún no hay acceso activo (no al aula):
+    # sin sesión -> registro; registrado sin pago -> página de compra; con pago -> aula.
+    u = current_user(request)
+    if u and is_active(u):
+        cta, cta_label = "/curso", "Ir a mi curso"
+    elif u:
+        cta, cta_label = "/suscribirse", "Comprar el curso"
+    else:
+        cta, cta_label = "/registro", None
+    return render(request, "home.html", modules=CURSO, n=LESSONS_PER_MODULE, preview=True,
+                  cta=cta, cta_label=cta_label)
+
+@app.get("/muestra")
+def preview(request: Request):
+    # Demostración comercial pública y limitada: solo los primeros cuatro pasos
+    # de la primera clase. No incluye preguntas, respuestas ni el resto del curso.
+    data = lesson_data(1, 1)
+    if not data:
+        return render(request, "muestra_no_disponible.html")
+    sample = dict(data)
+    sample["steps"] = list(data.get("steps", []))[:4]
+    sample["questions"] = []
+    sample["video_url"] = ""
+    return render(request, "leccion.html", m=1, l=1, lesson=sample,
+                  mod=CURSO[0], pos=None, preview=True)
+
+@app.get("/terminos")
+def terms(request: Request): return render(request, "terminos.html")
+
+@app.get("/privacidad")
+def privacy(request: Request): return render(request, "privacidad.html")
+
+@app.get("/healthz")
+def healthz():
+    try:
+        with get_db() as c:
+            c.execute("SELECT 1").fetchone()
+        return {"status": "ok", "database": "ok"}
+    except sqlite3.Error:
+        return JSONResponse({"status": "degraded", "database": "error"}, status_code=503)
+
+@app.get("/verificar")
+def verify_form(request: Request):
+    return render(request, "verificar.html", cert=None, searched=False)
+
+@app.get("/verificar/{code}")
+def verify(request: Request, code: str):
+    with get_db() as c:
+        r = c.execute("SELECT * FROM certs WHERE code=?", (code.upper(),)).fetchone()
+    return render(request, "verificar.html", cert=r, searched=True)
+
+
+# ---------- registro, login, pago ----------
+@app.get("/registro")
+def register_form(request: Request):
+    remember_ref(request)
+    return render(request, "registro.html", error=None)
+
+@app.post("/registro")
+def register(request: Request, name: str = Form(...), email: str = Form(...), country: str = Form(...),
+             password: str = Form(...), password2: str = Form(...), terms: str = Form(None)):
+    if auth_is_limited(request): raise HTTPException(429, "Demasiados intentos. Espera 15 minutos e inténtalo de nuevo.")
+    auth_is_limited(request, record=True)
+    email = email.strip().lower()
+    err = None
+    if len(name.strip()) < 3: err = "Escribe tu nombre completo."
+    elif not re.fullmatch(r"[^\s@]+@[^\s@]+\.[^\s@]+", email) or len(email) > 254: err = "Correo no válido."
+    elif len(password) < 10 or len(password) > 128: err = "La contraseña debe tener entre 10 y 128 caracteres."
+    elif password != password2: err = "Las contraseñas no coinciden."
+    elif not terms: err = "Debes aceptar los términos y la política de privacidad."
+    if err: return render(request, "registro.html", error=err)
+    ref = (request.session.get("ref") or "").upper()
+    try:
+        with get_db() as c:
+            if ref and not c.execute("SELECT 1 FROM users WHERE ref_code=?", (ref,)).fetchone(): ref = ""
+            cur = c.execute("INSERT INTO users(email,pw,name,country,accepted_terms_at,created,referred_by) VALUES(?,?,?,?,?,?,?)",
+                            (email, hash_pw(password), name.strip(), country.strip(), now(), now(), ref or None))
+            c.commit()
+            request.session.clear()
+            request.session["uid"] = cur.lastrowid
+    except sqlite3.IntegrityError:
+        return render(request, "registro.html", error="Ese correo ya está registrado. Inicia sesión.")
+    return RedirectResponse("/suscribirse", 303)
+
+@app.get("/login")
+def login_form(request: Request): return render(request, "login.html", error=None)
+
+@app.post("/login")
+def login(request: Request, email: str = Form(...), password: str = Form(...)):
+    if auth_is_limited(request): raise HTTPException(429, "Demasiados intentos. Espera 15 minutos e inténtalo de nuevo.")
+    with get_db() as c:
+        u = c.execute("SELECT * FROM users WHERE email=?", (email.strip().lower(),)).fetchone()
+    if len(password) > 128 or not u or not check_pw(password, u["pw"]):
+        auth_is_limited(request, record=True)
+        return render(request, "login.html", error="Correo o contraseña incorrectos.")
+    if u["admin_suspended"] and not is_admin(u):
+        return render(request, "login.html", error="La cuenta está temporalmente suspendida. Contacta con soporte.")
+    with get_db() as c:
+        c.execute("DELETE FROM auth_attempts WHERE ip_hash=?", (auth_attempt_key(request),))
+    request.session.clear(); request.session["uid"] = u["id"]
+    return RedirectResponse("/curso", 303)
+
+@app.post("/salir")
+def logout(request: Request):
+    request.session.clear(); return RedirectResponse("/", 303)
+
+@app.get("/suscribirse")
+def subscribe(request: Request):
+    u = current_user(request)
+    if not u: return RedirectResponse("/registro", 303)
+    adm = is_admin(u)
+    # El administrador puede abrir la página de compra para revisarla aunque ya tenga acceso.
+    if is_active(u) and not adm: return RedirectResponse("/curso", 303)
+    return render(request, "suscribirse.html", modules=CURSO, n=LESSONS_PER_MODULE,
+                  completed=course_complete(u), alumni_variant_ok=bool(LS_ALUMNI_VARIANT),
+                  adm=adm, public_base_hint=public_base(request))
+
+@app.post("/pagar")
+def pay(request: Request):
+    u = current_user(request)
+    if not u: return RedirectResponse("/login", 303)
+    if is_active(u): return RedirectResponse("/curso", 303)
+    if not LEGAL_READY:
+        raise HTTPException(503, "Antes de vender, completa los datos legales y comerciales en las variables de entorno.")
+    if not all((LS_KEY, LS_STORE, LS_VARIANT, LS_HOOK)):
+        raise HTTPException(503, "Los pagos todavía no están configurados. Contacta con soporte.")
+    body = {"data": {"type": "checkouts", "attributes": {
+        "checkout_data": {"email": u["email"], "name": u["name"], "custom": {"user_id": str(u["id"])}},
+        "product_options": {"redirect_url": f"{public_base(request)}/curso"}},
+        "relationships": {"store": {"data": {"type": "stores", "id": LS_STORE}},
+                          "variant": {"data": {"type": "variants", "id": LS_VARIANT}}}}}
+    h = {"Authorization": f"Bearer {LS_KEY}", "Accept": "application/vnd.api+json",
+         "Content-Type": "application/vnd.api+json"}
+    try:
+        r = httpx.post("https://api.lemonsqueezy.com/v1/checkouts", json=body, headers=h, timeout=20)
+        r.raise_for_status()
+        checkout_url = r.json()["data"]["attributes"]["url"]
+    except (httpx.HTTPError, KeyError, ValueError):
+        raise HTTPException(502, "No se pudo iniciar el pago. Intenta de nuevo o contacta con soporte.")
+    return RedirectResponse(checkout_url, 303)
+
+@app.post("/alumni/activar")
+def alumni_activate(request: Request):
+    """Renovacion alumni $10/mes: reactiva el curso y el menu de referidos para quien completo el curso."""
+    u = current_user(request)
+    if not u: return RedirectResponse("/login", 303)
+    if not (course_complete(u) or is_admin(u)): return RedirectResponse("/curso", 303)
+    if alumni_active(u): return RedirectResponse("/referidos", 303)
+    if not LEGAL_READY:
+        raise HTTPException(503, "Antes de vender, completa los datos legales y comerciales en las variables de entorno.")
+    if not all((LS_KEY, LS_STORE, LS_ALUMNI_VARIANT, LS_HOOK)):
+        raise HTTPException(503, "La renovación alumni todavía no está configurada.")
+    body = {"data": {"type": "checkouts", "attributes": {
+        "checkout_data": {"email": u["email"], "name": u["name"], "custom": {"user_id": str(u["id"]), "kind": "alumni"}},
+        "product_options": {"redirect_url": f"{public_base(request)}/referidos"}},
+        "relationships": {"store": {"data": {"type": "stores", "id": LS_STORE}},
+                          "variant": {"data": {"type": "variants", "id": LS_ALUMNI_VARIANT}}}}}
+    h = {"Authorization": f"Bearer {LS_KEY}", "Accept": "application/vnd.api+json",
+         "Content-Type": "application/vnd.api+json"}
+    try:
+        r = httpx.post("https://api.lemonsqueezy.com/v1/checkouts", json=body, headers=h, timeout=20)
+        r.raise_for_status()
+        checkout_url = r.json()["data"]["attributes"]["url"]
+    except (httpx.HTTPError, KeyError, ValueError):
+        raise HTTPException(502, "No se pudo iniciar el pago. Intenta de nuevo o contacta con soporte.")
+    return RedirectResponse(checkout_url, 303)
+
+
+@app.post("/pagar/stripe")
+def pay_stripe(request: Request, kind: str = Form("principal")):
+    """Compra con tarjeta vía Stripe Checkout (solo si está configurado)."""
+    u = current_user(request)
+    if not u: return RedirectResponse("/login", 303)
+    kind = "alumni" if kind == "alumni" else "principal"
+    if kind == "alumni":
+        if not (course_complete(u) or is_admin(u)): return RedirectResponse("/curso", 303)
+        if alumni_active(u): return RedirectResponse("/referidos", 303)
+    elif is_active(u):
+        return RedirectResponse("/curso", 303)
+    if not LEGAL_READY:
+        raise HTTPException(503, "Antes de vender, completa los datos legales y comerciales en las variables de entorno.")
+    if not STRIPE_READY:
+        raise HTTPException(503, "Stripe todavía no está configurado. Contacta con soporte.")
+    price_id = STRIPE_ALUMNI_PRICE if kind == "alumni" else STRIPE_PRICE
+    if not price_id:
+        raise HTTPException(503, "Este plan todavía no está configurado en Stripe.")
+    base = public_base(request)
+    form = {
+        "mode": "subscription",
+        "success_url": f"{base}/curso",
+        "cancel_url": f"{base}/suscribirse",
+        "client_reference_id": str(u["id"]),
+        "customer_email": u["email"],
+        "line_items[0][price]": price_id,
+        "line_items[0][quantity]": "1",
+        "metadata[kind]": kind,
+        "metadata[user_id]": str(u["id"]),
+        "subscription_data[metadata][kind]": kind,
+        "subscription_data[metadata][user_id]": str(u["id"]),
+    }
+    try:
+        r = httpx.post("https://api.stripe.com/v1/checkout/sessions", data=form,
+                       headers={"Authorization": f"Bearer {STRIPE_KEY}"}, timeout=20)
+        r.raise_for_status()
+        checkout_url = r.json()["url"]
+    except (httpx.HTTPError, KeyError, ValueError):
+        raise HTTPException(502, "No se pudo iniciar el pago. Intenta de nuevo o contacta con soporte.")
+    return RedirectResponse(checkout_url, 303)
+
+def _stripe_uid(obj):
+    """Identifica al usuario de un objeto de Stripe (sesión, factura o suscripción)."""
+    ref = obj.get("client_reference_id") or (obj.get("metadata") or {}).get("user_id")
+    try:
+        if ref: return int(ref)
+    except (TypeError, ValueError):
+        pass
+    email = (obj.get("customer_email") or "").strip().lower()
+    sub_id = str(obj.get("subscription") or obj.get("id") or "")
+    with get_db() as c:
+        if email:
+            row = c.execute("SELECT id FROM users WHERE email=?", (email,)).fetchone()
+            if row: return row["id"]
+        if sub_id and sub_id.startswith("sub_"):
+            row = c.execute("SELECT id FROM users WHERE sub_id=?", (sub_id,)).fetchone()
+            if row: return row["id"]
+    return None
+
+def _stripe_apply(uid, invoice_id, subscription_id, kind, amount_cents, currency, price_id):
+    """Aplica un pago confirmado por Stripe. Devuelve False si ya estaba registrado
+    (checkout.session.completed e invoice.paid pueden describir el mismo primer pago)."""
+    if not uid or not invoice_id:
+        return False
+    with get_db() as c:
+        if c.execute("SELECT 1 FROM payments WHERE invoice_id=?", (str(invoice_id),)).fetchone():
+            return False
+        if kind == "alumni":
+            cur = c.execute("SELECT alumni_until FROM users WHERE id=?", (uid,)).fetchone()
+            t0 = parse_dt(cur["alumni_until"]) if cur and cur["alumni_until"] else datetime.now(timezone.utc)
+            base_t = max(t0, datetime.now(timezone.utc))
+            c.execute("UPDATE users SET alumni_until=? WHERE id=?",
+                      ((base_t + timedelta(days=30)).isoformat(timespec="seconds"), uid))
+        else:
+            c.execute("UPDATE users SET sub_status='active', sub_id=? WHERE id=?", (str(subscription_id or ""), uid))
+            paid_user = c.execute("SELECT * FROM users WHERE id=?", (uid,)).fetchone()
+            grant_referral_commission(c, paid_user, invoice_id, amount_cents, currency)
+    record_payment(uid, invoice_id, subscription_id, price_id, kind, amount_cents, currency)
+    return True
+
+@app.post("/webhooks/stripe")
+async def stripe_webhook(request: Request):
+    raw = await request.body()
+    if not STRIPE_HOOK:
+        raise HTTPException(503, "Webhook de Stripe no configurado")
+    # Firma oficial de Stripe: v1 = HMAC_SHA256(secret, f"{timestamp}.{payload}")
+    sig_header = request.headers.get("Stripe-Signature", "")
+    parts = {}
+    for kv in sig_header.split(","):
+        if "=" in kv:
+            k, v = kv.split("=", 1)
+            parts[k.strip()] = v.strip()
+    ts, v1 = parts.get("t", ""), parts.get("v1", "")
+    expected = hmac.new(STRIPE_HOOK.encode(), f"{ts}.".encode() + raw, hashlib.sha256).hexdigest()
+    if not ts or not v1 or not hmac.compare_digest(v1, expected):
+        raise HTTPException(401, "firma inválida")
+    try:
+        p = json.loads(raw)
+    except (json.JSONDecodeError, UnicodeDecodeError):
+        raise HTTPException(400, "payload inválido")
+    ev_id = str(p.get("id") or "")
+    if not ev_id:
+        raise HTTPException(400, "evento sin identificador")
+    with get_db() as c:
+        inserted = c.execute("INSERT OR IGNORE INTO processed_events(event_key,processed_at) VALUES(?,?)",
+                             (f"stripe:{ev_id}", now())).rowcount
+    if not inserted:
+        return {"ok": True, "duplicate": True}
+    ev = p.get("type", "")
+    obj = (p.get("data") or {}).get("object") or {}
+    uid = _stripe_uid(obj)
+
+    if ev == "checkout.session.completed" and obj.get("payment_status") == "paid":
+        if uid:
+            kind = (obj.get("metadata") or {}).get("kind", "principal")
+            _stripe_apply(uid, str(obj.get("payment_intent") or obj.get("id")), obj.get("subscription"),
+                          kind, int(obj.get("amount_total") or 0), (obj.get("currency") or "USD").upper(),
+                          STRIPE_ALUMNI_PRICE if kind == "alumni" else STRIPE_PRICE)
+    elif ev == "invoice.paid":
+        if uid:
+            price_id = ""
+            try:
+                price_id = obj["lines"]["data"][0]["price"]["id"]
+            except (KeyError, TypeError, IndexError):
+                pass
+            kind = "alumni" if STRIPE_ALUMNI_PRICE and price_id == STRIPE_ALUMNI_PRICE else "principal"
+            _stripe_apply(uid, str(obj.get("payment_intent") or obj.get("id")), obj.get("subscription"),
+                          kind, int(obj.get("amount_paid") or 0), (obj.get("currency") or "USD").upper(), price_id)
+    elif ev == "charge.refunded":
+        pi = str(obj.get("payment_intent") or "")
+        if pi:
+            with get_db() as c:
+                pay = c.execute("SELECT user_id,currency,kind FROM payments WHERE invoice_id=?", (pi,)).fetchone()
+            if pay and pay["kind"] != "reembolso":
+                with get_db() as c:
+                    c.execute("UPDATE commissions SET status='reversada', updated_at=? WHERE invoice_id=?", (now(), pi))
+                record_payment(pay["user_id"], pi, None, "", "reembolso",
+                               int(obj.get("amount_refunded") or 0), pay["currency"], status="reembolsado")
+    elif ev in ("customer.subscription.deleted", "customer.subscription.updated"):
+        status = obj.get("status")
+        if ev.endswith("deleted") or status in ("canceled", "unpaid", "incomplete_expired"):
+            new_status = "cancelled"
+        elif status in ("active", "trialing"):
+            new_status = "active"
+        elif status == "paused":
+            new_status = "paused"
+        else:
+            new_status = None
+        if uid and new_status:
+            with get_db() as c:
+                if new_status == "active":
+                    # solo si la suscripción del evento es la vigente del usuario
+                    c.execute("UPDATE users SET sub_status='active' WHERE id=? AND sub_id=?", (uid, str(obj.get("id") or "")))
+                else:
+                    c.execute("UPDATE users SET sub_status=? WHERE id=? AND (sub_id=? OR sub_id IS NULL OR sub_id='')",
+                              (new_status, uid, str(obj.get("id") or "")))
+    return {"ok": True}
+
+
+def grant_referral_commission(c, paid_user, invoice_id, base_cents, currency="USD"):
+    """Crea la comisión de referido de un pago REAL ya confirmado (Lemon o Stripe).
+
+    Reglas: solo si el pagador se registró con un código válido, nunca por
+    autorreferido, máximo REF_MONTHS pagos por referido, monto configurado
+    (fijo con tope del 80 % del pago, o porcentaje) e idempotente por invoice.
+    `c` es una conexión abierta; el llamador hace commit."""
+    if not paid_user or not paid_user["referred_by"] or not invoice_id:
+        return
+    ref = c.execute("SELECT id FROM users WHERE ref_code=?", (paid_user["referred_by"],)).fetchone()
+    if not ref or ref["id"] == paid_user["id"]:
+        return
+    n = c.execute("SELECT COUNT(*) FROM commissions WHERE referred_id=? AND status!='reversada'",
+                  (paid_user["id"],)).fetchone()[0]
+    amt = min(int(REF_FIXED * 100), base_cents * 80 // 100) if REF_FIXED > 0 else int(base_cents * REF_PCT / 100)
+    if n < REF_MONTHS and amt > 0:
+        c.execute("INSERT OR IGNORE INTO commissions(referrer_id,referred_id,invoice_id,amount,currency,created) VALUES(?,?,?,?,?,?)",
+                  (ref["id"], paid_user["id"], str(invoice_id), amt, (currency or "USD").upper(), now()))
+
+@app.post("/webhooks/lemonsqueezy")
+async def webhook(request: Request):
+    raw = await request.body()
+    if not LS_HOOK:
+        raise HTTPException(503, "Webhook no configurado")
+    good = hmac.new(LS_HOOK.encode(), raw, hashlib.sha256).hexdigest()
+    if not hmac.compare_digest(request.headers.get("X-Signature", ""), good):
+        raise HTTPException(401, "firma inválida")
+    try:
+        p = json.loads(raw)
+    except (json.JSONDecodeError, UnicodeDecodeError):
+        raise HTTPException(400, "payload inválido")
+    try:
+        ev = p["meta"]["event_name"]
+        a = p["data"]["attributes"]
+        custom = p["meta"].get("custom_data") or {}
+        uid_raw = custom.get("user_id") if isinstance(custom, dict) else None
+        uid = int(uid_raw) if uid_raw is not None else None
+        custom_kind = custom.get("kind", "") if isinstance(custom, dict) else ""
+    except (KeyError, TypeError, ValueError):
+        raise HTTPException(400, "estructura de webhook inválida")
+    variant = str(a.get("variant_id") or "")
+    if ev in {"subscription_payment_success", "subscription_payment_refunded"}:
+        event_key = f"{ev}:{p['data'].get('id', '')}"
+        if event_key.endswith(":"):
+            raise HTTPException(400, "evento sin identificador")
+        with get_db() as c:
+            inserted = c.execute("INSERT OR IGNORE INTO processed_events(event_key,processed_at) VALUES(?,?)",
+                                 (event_key, now())).rowcount
+        if not inserted:
+            return {"ok": True, "duplicate": True}
+    is_alumni = bool(LS_ALUMNI_VARIANT) and variant == LS_ALUMNI_VARIANT
+
+    # --- ciclo de vida de suscripciones ---
+    if ev in {"subscription_created", "subscription_updated", "subscription_cancelled", "subscription_resumed",
+              "subscription_expired", "subscription_paused", "subscription_unpaused"} and uid:
+        with get_db() as c:
+            if is_alumni:
+                current = c.execute("SELECT alumni_until FROM users WHERE id=?", (int(uid),)).fetchone()
+                if ev == "subscription_created":
+                    c.execute("UPDATE users SET alumni_sub_id=?, alumni_until=? WHERE id=?",
+                              (str(p["data"]["id"]), a.get("renews_at") or a.get("ends_at"), int(uid)))
+                elif ev in {"subscription_cancelled", "subscription_expired"}:
+                    end = a.get("ends_at") or (current["alumni_until"] if current else None)
+                    c.execute("UPDATE users SET alumni_sub_id=?, alumni_until=? WHERE id=?",
+                              (str(p["data"]["id"]), end, int(uid)))
+                elif ev == "subscription_paused" and (a.get("pause") or {}).get("mode") == "void":
+                    c.execute("UPDATE users SET alumni_sub_id=?, alumni_until=? WHERE id=?",
+                              (str(p["data"]["id"]), now(), int(uid)))
+                else:
+                    c.execute("UPDATE users SET alumni_sub_id=?, alumni_until=? WHERE id=?",
+                              (str(p["data"]["id"]), a.get("renews_at") or a.get("ends_at") or (current["alumni_until"] if current else None), int(uid)))
+            else:
+                c.execute("UPDATE users SET sub_status=?, ends_at=?, sub_id=? WHERE id=?",
+                          (a.get("status", "none"), a.get("ends_at"), str(p["data"]["id"]), int(uid)))
+            c.commit()
+
+    # --- pagos: distinguir alumni de suscripcion principal ---
+    if ev == "subscription_payment_success" and uid:
+        inv = str(p["data"]["id"])
+        base = int(a.get("subtotal_usd") or a.get("subtotal") or 0)
+        if is_alumni:
+            # extiende alumni_until 30 dias desde hoy o desde el vencimiento actual, lo que sea mayor
+            with get_db() as c:
+                cur = c.execute("SELECT alumni_until FROM users WHERE id=?", (int(uid),)).fetchone()
+                t0 = parse_dt(cur["alumni_until"]) if cur and cur["alumni_until"] else datetime.now(timezone.utc)
+                base_t = max(t0, datetime.now(timezone.utc))
+                c.execute("UPDATE users SET alumni_until=? WHERE id=?",
+                          ((base_t + timedelta(days=30)).isoformat(timespec="seconds"), int(uid)))
+                c.commit()
+            record_payment(uid, inv, p["data"].get("subscription_id") or a.get("subscription_id"),
+                           variant, "alumni", base, a.get("currency", "USD"))
+        else:
+            # suscripcion principal: actualiza estado y genera comision de referido si corresponde
+            with get_db() as c:
+                # subscription_payment_success describe un pago/invoice; su status
+                # suele ser "paid", no el estado de la suscripción. No guardar ese
+                # valor como sub_status ni confundir el ID de invoice con sub_id.
+                current = c.execute("SELECT id, referred_by, sub_status FROM users WHERE id=?", (int(uid),)).fetchone()
+                if current and current["sub_status"] not in ("cancelled", "paused"):
+                    c.execute("UPDATE users SET sub_status='active' WHERE id=?", (int(uid),))
+                u = current
+                if u and a.get("status") in (None, "paid"):
+                    grant_referral_commission(c, u, inv, base, a.get("currency", "USD"))
+                c.commit()
+            record_payment(uid, inv, p["data"].get("subscription_id") or a.get("subscription_id"),
+                           variant, "principal", base, a.get("currency", "USD"))
+
+    if ev == "subscription_payment_refunded":
+        with get_db() as c:
+            c.execute("UPDATE commissions SET status='reversada', updated_at=? WHERE invoice_id=?", (now(), str(p["data"]["id"])))
+            c.commit()
+        if uid:
+            record_payment(uid, str(p["data"]["id"]), p["data"].get("subscription_id"),
+                           variant, "reembolso", int(a.get("subtotal_usd") or a.get("subtotal") or 0),
+                           a.get("currency", "USD"), status="reembolsado")
+    return {"ok": True}
+
+if DEV:
+    @app.get("/dev/activar")
+    def dev_activate(request: Request):
+        u = current_user(request)
+        if u:
+            with get_db() as c:
+                c.execute("UPDATE users SET sub_status='active' WHERE id=?", (u["id"],)); c.commit()
+        return RedirectResponse("/curso", 303)
+
+    @app.get("/dev/alumni")
+    def dev_alumni(request: Request):
+        u = current_user(request)
+        if u:
+            t = (datetime.now(timezone.utc) + timedelta(days=30)).isoformat(timespec="seconds")
+            with get_db() as c:
+                c.execute("UPDATE users SET alumni_until=? WHERE id=?", (t, u["id"])); c.commit()
+        return RedirectResponse("/referidos", 303)
+
+    @app.get("/dev/completar")
+    def dev_complete(request: Request):
+        """Solo pruebas: marca todas las clases como aprobadas y redirige al certificado final."""
+        u = current_user(request)
+        if u:
+            with get_db() as c:
+                for m in CURSO:
+                    for i in range(1, LESSONS_PER_MODULE + 1):
+                        c.execute("INSERT OR REPLACE INTO progress(user_id,key,score,at) VALUES(?,?,?,?)",
+                                  (u["id"], f"{m['n']}-{i}", 90, now()))
+                c.commit()
+        return RedirectResponse("/certificado/final", 303)
+
+
+# ---------- curso ----------
+@app.get("/curso")
+def dashboard(request: Request):
+    u, redir = gate(request)
+    if redir: return redir
+    done = done_keys(u["id"])
+    adm = is_admin(u)
+    mods = []
+    for m in CURSO:
+        n = m["n"]
+        lessons = []
+        for i in range(1, LESSONS_PER_MODULE + 1):
+            has = lesson_data(n, i) is not None
+            state = "done" if f"{n}-{i}" in done else ("open" if can_open(u, done, n, i) and has else
+                    ("soon" if can_open(u, done, n, i) and not has else "locked"))
+            title = m["lessons"][i - 1] if i <= len(m["lessons"]) else f"Clase {i}"
+            lessons.append({"i": i, "title": title, "state": state})
+        mods.append({**m, "open": adm or module_open(done, n), "done": module_done(done, n),
+                     "count": sum(1 for x in lessons if x["state"] == "done"), "lessons": lessons})
+    return render(request, "curso.html", mods=mods, n=LESSONS_PER_MODULE,
+                  all_done=all(x["done"] for x in mods), admin=adm, has_final_cert=bool(u["course_completed_at"]))
+
+@app.get("/panel")
+def student_panel(request: Request):
+    """Panel personal del estudiante: progreso real, resultados, certificados,
+    pagos y estado de suscripción calculados desde la base de datos."""
+    u, redir = gate(request)
+    if redir: return redir
+    done = done_keys(u["id"])
+    total = len(CURSO) * LESSONS_PER_MODULE
+    approved = len(done)
+    with get_db() as c:
+        scores = c.execute("SELECT key,score,at FROM progress WHERE user_id=? ORDER BY at DESC", (u["id"],)).fetchall()
+        attempts = c.execute("SELECT key,score,passed,at FROM exam_attempts WHERE user_id=? ORDER BY id DESC LIMIT 15", (u["id"],)).fetchall()
+        certs = c.execute("SELECT * FROM certs WHERE user_id=? ORDER BY issued DESC", (u["id"],)).fetchall()
+        payments = c.execute("SELECT * FROM payments WHERE user_id=? ORDER BY created DESC", (u["id"],)).fetchall()
+        payouts = []
+        if u["ref_code"]:
+            payouts = c.execute("SELECT * FROM payout_requests WHERE user_id=? ORDER BY id DESC", (u["id"],)).fetchall()
+    mods = []
+    for m in CURSO:
+        cnt = sum(1 for i in range(1, LESSONS_PER_MODULE + 1) if f"{m['n']}-{i}" in done)
+        mods.append({**m, "count": cnt, "pct": cnt * 100 // LESSONS_PER_MODULE})
+    sub_label = "Suspendida por administración" if u["admin_suspended"] else (
+        "Alumni activa" if alumni_active(u) else
+        {"active": "Activa", "on_trial": "Periodo de prueba", "cancelled": "Cancelada (acceso hasta el fin del periodo)",
+         "paused": "Pausada", "expired": "Vencida"}.get(u["sub_status"] or "none", u["sub_status"] or "Sin suscripción"))
+    return render(request, "panel.html", mods=mods, approved=approved, total=total,
+                  pct=(approved * 100 // total if total else 0), scores=scores, attempts=attempts,
+                  certs=certs, payments=payments, payouts=payouts, sub_label=sub_label,
+                  wstate=ref_window_state(u)[0])
+
+@app.get("/perfil")
+def profile_form(request: Request):
+    u = current_user(request)
+    if not u: return RedirectResponse("/login", 303)
+    return render(request, "perfil.html", error=None, ok=bool(request.query_params.get("ok")))
+
+@app.post("/perfil")
+def profile_update(request: Request, name: str = Form(...), country: str = Form("")):
+    u = current_user(request)
+    if not u: return RedirectResponse("/login", 303)
+    if len(name.strip()) < 3:
+        return render(request, "perfil.html", error="Escribe tu nombre completo.", ok=False)
+    with get_db() as c:
+        c.execute("UPDATE users SET name=?, country=? WHERE id=?", (name.strip()[:120], country.strip()[:80], u["id"]))
+    return RedirectResponse("/perfil?ok=1", 303)
+
+@app.post("/perfil/password")
+def profile_password(request: Request, current: str = Form(...), new: str = Form(...), new2: str = Form(...)):
+    u = current_user(request)
+    if not u: return RedirectResponse("/login", 303)
+    if len(new) < 10 or len(new) > 128 or new != new2:
+        return render(request, "perfil.html", error="La contraseña nueva debe tener entre 10 y 128 caracteres y coincidir.", ok=False)
+    if not check_pw(current, u["pw"]):
+        return render(request, "perfil.html", error="La contraseña actual no es correcta.", ok=False)
+    with get_db() as c:
+        c.execute("UPDATE users SET pw=? WHERE id=?", (hash_pw(new), u["id"]))
+    return RedirectResponse("/perfil?ok=1", 303)
+
+@app.get("/leccion/{m}/{l}")
+def lesson(request: Request, m: int, l: int):
+    u, redir = gate(request)
+    if redir: return redir
+    data = lesson_data(m, l)
+    if not data or not can_open(u, done_keys(u["id"]), m, l): return RedirectResponse("/curso", 303)
+    mod = CURSO[m - 1]
+    with get_db() as c:
+        r = c.execute("SELECT step,sent,reach,done FROM lesson_pos WHERE user_id=? AND key=?", (u["id"], f"{m}-{l}")).fetchone()
+    return render(request, "leccion.html", m=m, l=l, lesson=data, mod=mod, pos=dict(r) if r else None)
+
+@app.post("/api/posicion/{m}/{l}")
+async def save_position(request: Request, m: int, l: int):
+    u = current_user(request)
+    if not u or not is_active(u) or not lesson_data(m, l) or not can_open(u, done_keys(u["id"]), m, l):
+        raise HTTPException(403)
+    try:
+        b = await request.json()
+        step, sent, reach = (max(0, min(int(b.get(k, 0)), 60)) for k in ("step", "sent", "reach"))
+    except Exception:
+        raise HTTPException(400)
+    with get_db() as c:
+        c.execute("INSERT OR REPLACE INTO lesson_pos VALUES(?,?,?,?,?,?,?)",
+                  (u["id"], f"{m}-{l}", step, sent, reach, 1 if b.get("done") else 0, now()))
+        c.commit()
+    return {"ok": True}
+
+@app.get("/api/examen/{m}/{l}")
+def exam(request: Request, m: int, l: int):
+    u = current_user(request)
+    data = lesson_data(m, l)
+    if not u or not is_active(u) or not data or not can_open(u, done_keys(u["id"]), m, l):
+        raise HTTPException(403)
+    qs = random.sample(data["questions"], min(EXAM_SIZE, len(data["questions"])))
+    request.session[f"exam-{m}-{l}"] = [q["id"] for q in qs]
+    out = [{"id": q["id"], "q": q["q"], "options": random.sample(q["options"], len(q["options"]))} for q in qs]
+    return {"questions": out, "pass_pct": int(PASS_RATIO * 100)}
+
+@app.post("/api/examen/{m}/{l}")
+async def grade(request: Request, m: int, l: int):
+    u = current_user(request)
+    data = lesson_data(m, l)
+    ids = request.session.get(f"exam-{m}-{l}")
+    if not u or not is_active(u) or not data or not ids or not can_open(u, done_keys(u["id"]), m, l):
+        raise HTTPException(403)
+    answers = (await request.json()).get("answers", {})
+    bank = {q["id"]: q for q in data["questions"]}
+    review, ok = [], 0
+    for qid in ids:
+        q = bank[qid]
+        good = answers.get(qid) == q["answer"]
+        ok += good
+        review.append({"id": qid, "correct": good, "explanation": q.get("explanation", "")})
+    pct = round(ok / len(ids) * 100)
+    passed = pct >= PASS_RATIO * 100
+    with get_db() as c:
+        # Historial completo de intentos (también los reprobados), para el panel.
+        try:
+            c.execute("INSERT INTO exam_attempts(user_id,key,score,passed,at) VALUES(?,?,?,?,?)",
+                      (u["id"], f"{m}-{l}", pct, 1 if passed else 0, now()))
+        except sqlite3.OperationalError:
+            pass
+        if passed:
+            c.execute("INSERT OR REPLACE INTO progress(user_id,key,score,at) VALUES(?,?,?,?)", (u["id"], f"{m}-{l}", pct, now()))
+        c.commit()
+    request.session.pop(f"exam-{m}-{l}", None)
+    return {"score": pct, "passed": passed, "review": review}
+
+
+# ---------- programa de referidos ----------
+@app.get("/referidos")
+def referrals(request: Request):
+    u, redir = gate(request)
+    if redir: return redir
+    # REGLA OBLIGATORIA (backend): el panel de referidos solo existe para quien
+    # completó el 100 % del curso (certificado final emitido) o es administrador.
+    # Sin eso, la URL se deniega aquí en el servidor, no solo en la interfaz.
+    if not is_admin(u) and not course_complete(u):
+        return RedirectResponse("/curso", 303)
+    eligible = ref_eligible(u)
+    code = u["ref_code"]
+    stats, link = None, ""
+    my_comms, my_payouts, clicks = [], [], 0
+    wstate, wdeadline = ref_window_state(u)
+    # Estadísticas reales siempre (también para quien aún no activa su enlace).
+    with get_db() as c:
+        reg = c.execute("SELECT COUNT(*) FROM users WHERE referred_by=?", (code,)).fetchone()[0] if code else 0
+        act = c.execute("SELECT COUNT(*) FROM users WHERE referred_by=? AND sub_status IN ('active','on_trial')", (code,)).fetchone()[0] if code else 0
+        rows = c.execute("SELECT status, COALESCE(SUM(amount),0) s FROM commissions WHERE referrer_id=? GROUP BY status", (u["id"],)).fetchall()
+        clicks = c.execute("SELECT COUNT(*) FROM ref_clicks WHERE referrer_id=?", (u["id"],)).fetchone()[0] if code else 0
+        my_comms = c.execute("""SELECT cm.*, rd.name AS referred_name FROM commissions cm
+                                LEFT JOIN users rd ON rd.id=cm.referred_id
+                                WHERE cm.referrer_id=? ORDER BY cm.id DESC LIMIT 25""", (u["id"],)).fetchall()
+        my_payouts = c.execute("SELECT * FROM payout_requests WHERE user_id=? ORDER BY id DESC", (u["id"],)).fetchall()
+    sums = {r["status"]: r["s"] for r in rows}
+    # Saldo disponible para retirar = solo comisiones pendientes (las solicitadas ya están en curso de pago).
+    stats = {"reg": reg, "act": act, "clicks": clicks,
+             "conv": (round(reg * 100 / clicks) if clicks else 0),
+             "pend": sums.get("pendiente", 0),
+             "solicitada": sums.get("solicitada", 0),
+             "paid": sums.get("pagada", 0), "rev": sums.get("reversada", 0)}
+    if code:
+        link = f"{public_base(request)}/?ref={code}"
+    return render(request, "referidos.html", eligible=eligible, code=code, stats=stats, link=link,
+                  wstate=wstate, wdeadline=wdeadline, alumni_active=alumni_active(u),
+                  alumni_until=u["alumni_until"], approved=len(done_keys(u["id"])),
+                  total=len(CURSO) * LESSONS_PER_MODULE, alumni_variant_ok=bool(LS_ALUMNI_VARIANT),
+                  my_comms=my_comms, my_payouts=my_payouts, ref_min_cents=int(float(REF_MIN) * 100),
+                  ref_min=REF_MIN)
+
+PAYOUT_METHODS = ("paypal", "binance_usdt", "transferencia")
+PAYOUT_NETWORKS = ("BEP20", "ERC20", "TRC20", "Solana")
+
+@app.post("/referidos/retiro")
+def request_payout(request: Request, amount: str = Form(...), method: str = Form("paypal"),
+                   account: str = Form(...), network: str = Form("")):
+    """El afiliado solicita el retiro de su saldo pendiente (mínimo REF_MIN)
+    eligiendo método (PayPal, Binance USDT o transferencia) y la cuenta destino.
+    Las comisiones solicitadas pasan a 'solicitada' y dejan de estar disponibles."""
+    u, redir = gate(request)
+    if redir: return redir
+    if not is_admin(u) and not course_complete(u):
+        raise HTTPException(403)
+    if not ref_eligible(u):
+        return RedirectResponse("/referidos", 303)
+    method = method.strip().lower()
+    account = account.strip()
+    network = network.strip()
+    if method not in PAYOUT_METHODS:
+        raise HTTPException(400, "Elige un método de retiro: PayPal, Binance (USDT) o transferencia.")
+    if len(account) < 5 or len(account) > 200:
+        raise HTTPException(400, "Escribe la cuenta destino (correo PayPal, dirección USDT o datos bancarios).")
+    if method == "paypal" and "@" not in account:
+        raise HTTPException(400, "Para PayPal escribe el correo de tu cuenta PayPal.")
+    if method == "binance_usdt":
+        if network not in PAYOUT_NETWORKS:
+            raise HTTPException(400, "Para Binance USDT elige la red: BEP20, ERC20, TRC20 o Solana.")
+        if len(account) < 10:
+            raise HTTPException(400, "La dirección USDT parece demasiado corta. Revísala.")
+    else:
+        network = ""
+    try:
+        cents = int(round(float(amount) * 100))
+    except (TypeError, ValueError):
+        raise HTTPException(400, "Monto no válido.")
+    min_cents = int(float(REF_MIN) * 100)
+    with get_db() as c:
+        pending = c.execute("SELECT COALESCE(SUM(amount),0) FROM commissions WHERE referrer_id=? AND status='pendiente'", (u["id"],)).fetchone()[0]
+        if cents < min_cents or cents <= 0:
+            raise HTTPException(400, f"El retiro mínimo es {REF_MIN} USD.")
+        if cents > pending:
+            raise HTTPException(400, "El monto supera tu saldo pendiente.")
+        cur = c.execute("INSERT INTO payout_requests(user_id,amount,currency,status,method,account,network,created) VALUES(?,?,?,'pendiente',?,?,?,?)",
+                        (u["id"], cents, "USD", method, account, network or None, now()))
+        pid = cur.lastrowid
+        remaining = cents
+        for row in c.execute("SELECT id,amount FROM commissions WHERE referrer_id=? AND status='pendiente' ORDER BY id", (u["id"],)).fetchall():
+            if remaining <= 0: break
+            c.execute("UPDATE commissions SET status='solicitada', updated_at=? WHERE id=?", (now(), row["id"]))
+            remaining -= row["amount"]
+    return RedirectResponse("/referidos", 303)
+
+@app.post("/referidos/activar")
+def activate_referral(request: Request):
+    u, redir = gate(request)
+    if redir: return redir
+    if (is_admin(u) or course_complete(u)) and not u["ref_code"]:
+        ensure_ref_code(u)
+    return RedirectResponse("/referidos", 303)
+
+@app.get("/referidos/herramientas")
+def tools(request: Request):
+    u, redir = gate(request)
+    if redir: return redir
+    # Misma regla del 100 % en backend: sin curso completo no hay herramientas.
+    if not is_admin(u) and not course_complete(u):
+        raise HTTPException(403)
+    if not ref_eligible(u) or not u["ref_code"]:
+        return RedirectResponse("/referidos", 303)
+    ensure_ref_code(u)
+    images = sorted(p.stem for p in ADS.glob("*.png")) if ADS.exists() else []
+    return render(request, "herramientas.html", images=images, code=u["ref_code"],
+                  link=f"{public_base(request)}/?ref={u['ref_code']}")
+
+@app.get("/referidos/imagen/{name}.png")
+def referral_image(request: Request, name: str):
+    u = current_user(request)
+    if not u or not ref_eligible(u) or not u["ref_code"]:
+        raise HTTPException(403)
+    if Image is None: raise HTTPException(500, "Pillow no instalado")
+    base = ADS / f"{name}.png"
+    if not base.exists() or not name.replace("_", "").isalnum(): raise HTTPException(404)
+    try:
+        img = Image.open(base).convert("RGBA")
+    except Exception:
+        raise HTTPException(500)
+    overlay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    draw = ImageDraw.Draw(overlay)
+    W, H = img.size
+    banner_h = max(160, H // 6)
+    draw.rectangle([0, H - banner_h, W, H], fill=(20, 30, 40, 215))
+    draw.rectangle([0, H - banner_h, W, H - banner_h + 4], fill=(242, 193, 78, 255))
+    def font(path, size):
+        try: return ImageFont.truetype(str(FONTS / path), size)
+        except Exception: return ImageFont.load_default()
+    f_label = font("DejaVuSans.ttf", max(22, W // 40))
+    f_code = font("DejaVuSans-Bold.ttf", max(60, W // 14))
+    f_link = font("DejaVuSans.ttf", max(24, W // 36))
+    code = u["ref_code"]
+    link = f"{public_base(request)}/?ref={code}"
+    pad = max(30, W // 30)
+    y = H - banner_h + 18
+    draw.text((pad, y), "ESTUDIANTE VERIFICADO", font=f_label, fill=(242, 193, 78, 255))
+    draw.text((pad, y + 32), code, font=f_code, fill=(255, 255, 255, 255))
+    draw.text((pad, y + 32 + f_code.size + 14), "Comparte tu enlace:", font=f_label, fill=(200, 206, 212, 255))
+    draw.text((pad, y + 32 + f_code.size + 44), link, font=f_link, fill=(255, 255, 255, 255))
+    out = Image.alpha_composite(img, overlay).convert("RGB")
+    buf = io.BytesIO()
+    out.save(buf, format="PNG", optimize=True)
+    return Response(content=buf.getvalue(), media_type="image/png",
+                    headers={"Cache-Control": "no-store"})
+
+
+# ---------- certificados ----------
+@app.get("/certificado/{scope}")
+def certificate(request: Request, scope: str):
+    u, redir = gate(request)
+    if redir: return redir
+    done = done_keys(u["id"])
+    if scope == "final":
+        ok = all(module_done(done, m["n"]) for m in CURSO); title = "Curso completo de Finanzas"
+    elif scope.isdigit() and 1 <= int(scope) <= len(CURSO):
+        ok = module_done(done, int(scope)); title = f"Módulo {scope}: {CURSO[int(scope)-1]['title']}"
+    else: raise HTTPException(404)
+    if not ok: return RedirectResponse("/curso", 303)
+    with get_db() as c:
+        r = c.execute("SELECT * FROM certs WHERE user_id=? AND scope=?", (u["id"], scope)).fetchone()
+        if not r:
+            code = None
+            for _ in range(8):
+                candidate = secrets.token_hex(6).upper()
+                try:
+                    c.execute("INSERT INTO certs VALUES(?,?,?,?,?)", (candidate, u["id"], scope, u["name"], now()))
+                    code = candidate
+                    break
+                except sqlite3.IntegrityError:
+                    continue
+            if code is None: raise HTTPException(500, "No se pudo emitir el certificado. Intenta de nuevo.")
+            # Al emitir el certificado FINAL por primera vez: marcar curso completo,
+            # abrir la ventana gratuita de 30 dias para referir y activar el codigo.
+            if scope == "final" and not u["course_completed_at"]:
+                deadline = (datetime.now(timezone.utc) + timedelta(days=REF_WINDOW_DAYS)).isoformat(timespec="seconds")
+                refcode = u["ref_code"] or make_ref_code(u["id"])
+                c.execute("UPDATE users SET course_completed_at=?, ref_window_until=?, ref_code=? WHERE id=?",
+                          (now(), deadline, refcode, u["id"]))
+            c.commit()
+            r = c.execute("SELECT * FROM certs WHERE code=?", (code,)).fetchone()
+    return render(request, "certificado.html", cert=r, title=title, verify=f"{public_base(request)}/verificar/{r['code']}")
+
+@app.get("/certificado/{scope}/pdf")
+def certificate_pdf(request: Request, scope: str):
+    """Descarga del certificado en PDF (generado en el servidor con Pillow)."""
+    u, redir = gate(request)
+    if redir: return redir
+    if Image is None: raise HTTPException(500, "Pillow no instalado")
+    with get_db() as c:
+        r = c.execute("SELECT * FROM certs WHERE user_id=? AND scope=?", (u["id"], scope)).fetchone()
+    if not r: raise HTTPException(404, "Certificado no encontrado.")
+    title = "Curso completo de Finanzas" if scope == "final" else (
+        f"Módulo {scope}: {CURSO[int(scope)-1]['title']}" if scope.isdigit() and 1 <= int(scope) <= len(CURSO) else "Certificado")
+    W, H = 1754, 1240
+    img = Image.new("RGB", (W, H), (7, 13, 26))
+    d = ImageDraw.Draw(img)
+    gold = (198, 155, 69)
+    d.rectangle([40, 40, W - 40, H - 40], outline=gold, width=6)
+    d.rectangle([64, 64, W - 64, H - 64], outline=gold, width=2)
+    def font(size, bold=False):
+        name = "DejaVuSans-Bold.ttf" if bold else "DejaVuSans.ttf"
+        try: return ImageFont.truetype(str(FONTS / name), size)
+        except Exception: return ImageFont.load_default()
+    def centered(text, y, fnt, fill):
+        bbox = d.textbbox((0, 0), text, font=fnt)
+        d.text(((W - (bbox[2] - bbox[0])) // 2, y), text, font=fnt, fill=fill)
+    cream = (245, 239, 226)
+    centered("AULA DE FINANZAS", 180, font(54, True), gold)
+    centered("Certificado de finalización", 270, font(40), cream)
+    centered("Se certifica que", 400, font(36), (154, 167, 189))
+    centered(r["name"][:60], 470, font(72, True), cream)
+    centered("completó y aprobó:", 590, font(36), (154, 167, 189))
+    centered(title[:70], 650, font(46, True), gold)
+    centered(f"Emitido el {r['issued'][:10]}  ·  Código {r['code']}", 800, font(34), cream)
+    centered(f"{public_base(request)}/verificar/{r['code']}", 860, font(30), (154, 167, 189))
+    centered("Documento educativo verificable. No es un título oficial.", 1020, font(26), (154, 167, 189))
+    buf = io.BytesIO()
+    img.save(buf, format="PDF", resolution=150.0)
+    return Response(content=buf.getvalue(), media_type="application/pdf",
+                    headers={"Content-Disposition": f'attachment; filename="certificado-{r["code"]}.pdf"'})
+
+
+# ---------- panel de administracion ----------
+def _month_series(c, table, col, where="1=1", months=6):
+    """Serie mensual real (últimos `months` meses) para los gráficos del panel."""
+    out = []
+    now_dt = datetime.now(timezone.utc)
+    starts = []
+    y, mo = now_dt.year, now_dt.month
+    for _ in range(months):
+        starts.append(datetime(y, mo, 1, tzinfo=timezone.utc))
+        mo -= 1
+        if mo == 0:
+            mo, y = 12, y - 1
+    starts.reverse()
+    for idx, start in enumerate(starts):
+        nxt = starts[idx + 1] if idx + 1 < len(starts) else (
+            datetime(start.year + (1 if start.month == 12 else 0), 1 if start.month == 12 else start.month + 1, 1, tzinfo=timezone.utc))
+        n = c.execute(f"SELECT COUNT(*) FROM {table} WHERE {where} AND {col} >= ? AND {col} < ?",
+                      (start.isoformat(timespec="seconds"), nxt.isoformat(timespec="seconds"))).fetchone()[0]
+        out.append({"label": start.strftime("%Y-%m"), "value": n})
+    return out
+
+@app.get("/admin/panel")
+def admin_panel(request: Request):
+    u = current_user(request)
+    if not admin_only(u): return RedirectResponse("/curso", 303)
+    q = (request.query_params.get("q") or "").strip()
+    status_f = (request.query_params.get("estado") or "").strip()
+    with get_db() as c:
+        sql = """SELECT id,name,email,country,sub_status,ends_at,alumni_until,course_completed_at,
+                        ref_window_until,ref_code,referred_by,created,admin_suspended FROM users WHERE 1=1"""
+        params = []
+        if q:
+            sql += " AND (name LIKE ? OR email LIKE ? OR country LIKE ?)"
+            params += [f"%{q}%"] * 3
+        if status_f == "suspendidos":
+            sql += " AND admin_suspended=1"
+        elif status_f == "activos":
+            sql += " AND sub_status IN ('active','on_trial') AND admin_suspended=0"
+        elif status_f == "graduados":
+            sql += " AND course_completed_at IS NOT NULL"
+        elif status_f == "sin_suscripcion":
+            sql += " AND sub_status NOT IN ('active','on_trial') AND admin_suspended=0"
+        sql += " ORDER BY id DESC LIMIT 500"
+        users = c.execute(sql, params).fetchall()
+        comms = c.execute("""SELECT cm.*, ru.name AS ref_name, rd.name AS referred_name
+                             FROM commissions cm LEFT JOIN users ru ON ru.id=cm.referrer_id
+                             LEFT JOIN users rd ON rd.id=cm.referred_id ORDER BY cm.created DESC LIMIT 300""").fetchall()
+        certs = c.execute("SELECT ce.*, us.name AS user_name FROM certs ce LEFT JOIN users us ON us.id=ce.user_id ORDER BY ce.issued DESC LIMIT 300").fetchall()
+        payouts = c.execute("""SELECT p.*, us.name AS user_name, us.email AS user_email FROM payout_requests p
+                               LEFT JOIN users us ON us.id=p.user_id ORDER BY p.id DESC""").fetchall()
+        affiliates = c.execute("""SELECT us.id, us.name, us.email, us.ref_code,
+            (SELECT COUNT(*) FROM ref_clicks rc WHERE rc.referrer_id=us.id) AS clicks,
+            (SELECT COUNT(*) FROM users r WHERE r.referred_by=us.ref_code) AS regs,
+            (SELECT COUNT(*) FROM commissions cm WHERE cm.referrer_id=us.id AND cm.status!='reversada') AS convs,
+            (SELECT COALESCE(SUM(amount),0) FROM commissions cm WHERE cm.referrer_id=us.id AND cm.status='pendiente') AS pend,
+            (SELECT COALESCE(SUM(amount),0) FROM commissions cm WHERE cm.referrer_id=us.id AND cm.status='pagada') AS paid
+            FROM users us WHERE us.ref_code IS NOT NULL ORDER BY us.id DESC""").fetchall()
+        audit_rows = c.execute("SELECT * FROM audit_log ORDER BY id DESC LIMIT 30").fetchall()
+        since30 = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat(timespec="seconds")
+        stats = {
+            "users": c.execute("SELECT COUNT(*) FROM users").fetchone()[0],
+            "new30": c.execute("SELECT COUNT(*) FROM users WHERE created>=?", (since30,)).fetchone()[0],
+            "suspended": c.execute("SELECT COUNT(*) FROM users WHERE admin_suspended=1").fetchone()[0],
+            "active": c.execute("SELECT COUNT(*) FROM users WHERE sub_status IN ('active','on_trial') AND admin_suspended=0").fetchone()[0],
+            "alumni": c.execute("SELECT COUNT(*) FROM users WHERE alumni_until IS NOT NULL AND alumni_until>?", (now(),)).fetchone()[0],
+            "graduated": c.execute("SELECT COUNT(*) FROM users WHERE course_completed_at IS NOT NULL").fetchone()[0],
+            "certs": c.execute("SELECT COUNT(*) FROM certs").fetchone()[0],
+            "refs": c.execute("SELECT COUNT(*) FROM users WHERE referred_by IS NOT NULL").fetchone()[0],
+            "income": c.execute("SELECT COALESCE(SUM(amount),0) FROM payments WHERE status='pagado'").fetchone()[0],
+            "payments": c.execute("SELECT COUNT(*) FROM payments WHERE status='pagado'").fetchone()[0],
+            "pend": c.execute("SELECT COALESCE(SUM(amount),0) FROM commissions WHERE status='pendiente'").fetchone()[0],
+            "solicitada": c.execute("SELECT COALESCE(SUM(amount),0) FROM commissions WHERE status='solicitada'").fetchone()[0],
+            "paid": c.execute("SELECT COALESCE(SUM(amount),0) FROM commissions WHERE status='pagada'").fetchone()[0],
+            "payouts_pending": c.execute("SELECT COUNT(*) FROM payout_requests WHERE status='pendiente'").fetchone()[0],
+        }
+        charts = {
+            "registros": _month_series(c, "users", "created"),
+            "pagos": _month_series(c, "payments", "created", "status='pagado'"),
+            "comisiones": _month_series(c, "commissions", "created", "status!='reversada'"),
+            "certificados": _month_series(c, "certs", "issued"),
+        }
+        published_lessons = sum(1 for m in CURSO for i in range(1, LESSONS_PER_MODULE + 1) if lesson_data(m["n"], i))
+    return render(request, "admin_panel.html", users=users, comms=comms, certs=certs, stats=stats,
+                  charts=charts, payouts=payouts, affiliates=affiliates, audit_rows=audit_rows,
+                  q=q, status_f=status_f, modules_count=len(CURSO), public_base_hint=public_base(request),
+                  lessons_total=len(CURSO) * LESSONS_PER_MODULE, lessons_published=published_lessons)
+
+@app.get("/admin/usuario/{uid}")
+def admin_user_detail(request: Request, uid: int):
+    u = current_user(request)
+    if not admin_only(u): return RedirectResponse("/curso", 303)
+    with get_db() as c:
+        target = c.execute("SELECT * FROM users WHERE id=?", (uid,)).fetchone()
+        if not target: raise HTTPException(404, "Usuario no encontrado.")
+        done = {r["key"] for r in c.execute("SELECT key FROM progress WHERE user_id=?", (uid,))}
+        attempts = c.execute("SELECT * FROM exam_attempts WHERE user_id=? ORDER BY id DESC LIMIT 30", (uid,)).fetchall()
+        certs = c.execute("SELECT * FROM certs WHERE user_id=? ORDER BY issued DESC", (uid,)).fetchall()
+        payments = c.execute("SELECT * FROM payments WHERE user_id=? ORDER BY id DESC", (uid,)).fetchall()
+        comms_ref = c.execute("SELECT * FROM commissions WHERE referrer_id=? ORDER BY id DESC", (uid,)).fetchall()
+        comms_referred = c.execute("SELECT * FROM commissions WHERE referred_id=? ORDER BY id DESC", (uid,)).fetchall()
+        payouts = c.execute("SELECT * FROM payout_requests WHERE user_id=? ORDER BY id DESC", (uid,)).fetchall()
+    total = len(CURSO) * LESSONS_PER_MODULE
+    mods = [{**m, "count": sum(1 for i in range(1, LESSONS_PER_MODULE + 1) if f"{m['n']}-{i}" in done)} for m in CURSO]
+    return render(request, "admin_usuario.html", target=target, mods=mods, approved=len(done), total=total,
+                  attempts=attempts, certs=certs, payments=payments, comms_ref=comms_ref,
+                  comms_referred=comms_referred, payouts=payouts)
+
+def _csv_response(filename, rows):
+    buf = io.StringIO()
+    w = csv.writer(buf)
+    for r in rows:
+        w.writerow(r)
+    return Response(content=buf.getvalue().encode("utf-8-sig"), media_type="text/csv",
+                    headers={"Content-Disposition": f'attachment; filename="{filename}"'})
+
+@app.get("/admin/exportar/{kind}.csv")
+def admin_export(request: Request, kind: str):
+    u = current_user(request)
+    if not admin_only(u): raise HTTPException(403)
+    with get_db() as c:
+        if kind == "usuarios":
+            rows = [["id", "nombre", "correo", "pais", "suscripcion", "alumni_hasta", "graduado", "codigo_ref", "referido_por", "suspendido", "creado"]]
+            for r in c.execute("SELECT id,name,email,country,sub_status,alumni_until,course_completed_at,ref_code,referred_by,admin_suspended,created FROM users ORDER BY id"):
+                rows.append(list(r))
+        elif kind == "comisiones":
+            rows = [["id", "referidor_id", "referido_id", "invoice_id", "monto_centavos", "moneda", "estado", "creada"]]
+            for r in c.execute("SELECT id,referrer_id,referred_id,invoice_id,amount,currency,status,created FROM commissions ORDER BY id"):
+                rows.append(list(r))
+        elif kind == "pagos":
+            rows = [["id", "usuario_id", "invoice_id", "suscripcion_id", "tipo", "monto_centavos", "moneda", "estado", "creado"]]
+            for r in c.execute("SELECT id,user_id,invoice_id,subscription_id,kind,amount,currency,status,created FROM payments ORDER BY id"):
+                rows.append(list(r))
+        elif kind == "retiros":
+            rows = [["id", "usuario_id", "monto_centavos", "moneda", "estado", "metodo", "cuenta_destino", "red", "creado", "procesado"]]
+            for r in c.execute("SELECT id,user_id,amount,currency,status,method,account,network,created,processed_at FROM payout_requests ORDER BY id"):
+                rows.append(list(r))
+        else:
+            raise HTTPException(404)
+    audit(u["email"], f"exportar_{kind}", kind)
+    return _csv_response(f"aula-finanzas-{kind}.csv", rows)
+
+@app.post("/admin/retiro/{pid}/pagar")
+def admin_pay_payout(request: Request, pid: int, note: str = Form("")):
+    u = current_user(request)
+    if not admin_only(u): raise HTTPException(403)
+    with get_db() as c:
+        p = c.execute("SELECT * FROM payout_requests WHERE id=?", (pid,)).fetchone()
+        if not p or p["status"] != "pendiente": raise HTTPException(400, "Solicitud no disponible.")
+        remaining = p["amount"]
+        for row in c.execute("SELECT id,amount FROM commissions WHERE referrer_id=? AND status='solicitada' ORDER BY id", (p["user_id"],)).fetchall():
+            if remaining <= 0: break
+            c.execute("UPDATE commissions SET status='pagada', paid_at=?, updated_at=? WHERE id=?", (now(), now(), row["id"]))
+            remaining -= row["amount"]
+        ref = note.strip()[:200] or None
+        c.execute("UPDATE payout_requests SET status='pagada', processed_at=?, processed_by=?, note=? WHERE id=?", (now(), u["email"], ref, pid))
+    audit(u["email"], "pagar_retiro", pid, f"usuario {p['user_id']} monto {p['amount']} referencia {ref or '-'}")
+    return RedirectResponse("/admin/panel#retiros", 303)
+
+@app.post("/admin/retiro/{pid}/rechazar")
+def admin_reject_payout(request: Request, pid: int, note: str = Form("")):
+    u = current_user(request)
+    if not admin_only(u): raise HTTPException(403)
+    with get_db() as c:
+        p = c.execute("SELECT * FROM payout_requests WHERE id=?", (pid,)).fetchone()
+        if not p or p["status"] != "pendiente": raise HTTPException(400, "Solicitud no disponible.")
+        c.execute("UPDATE commissions SET status='pendiente', updated_at=? WHERE referrer_id=? AND status='solicitada'", (now(), p["user_id"]))
+        ref = note.strip()[:200] or None
+        c.execute("UPDATE payout_requests SET status='rechazada', processed_at=?, processed_by=?, note=? WHERE id=?", (now(), u["email"], ref, pid))
+    audit(u["email"], "rechazar_retiro", pid, f"usuario {p['user_id']} motivo {ref or '-'}")
+    return RedirectResponse("/admin/panel#retiros", 303)
+
+@app.post("/admin/comision/{cid}/pagar")
+def admin_pay_commission(request: Request, cid: int):
+    u = current_user(request)
+    if not admin_only(u): raise HTTPException(403)
+    with get_db() as c:
+        c.execute("UPDATE commissions SET status='pagada', paid_at=?, updated_at=? WHERE id=? AND status='pendiente'", (now(), now(), cid))
+        c.commit()
+    audit(u["email"], "pagar_comision", cid)
+    return RedirectResponse("/admin/panel#comisiones", 303)
+
+@app.post("/admin/usuario/{uid}/suspender")
+def admin_toggle_user_suspension(request: Request, uid: int):
+    admin = current_user(request)
+    if not is_admin(admin): raise HTTPException(403)
+    if admin["id"] == uid: raise HTTPException(400, "No puedes suspender tu propia cuenta.")
+    with get_db() as c:
+        row = c.execute("SELECT admin_suspended FROM users WHERE id=?", (uid,)).fetchone()
+        if not row: raise HTTPException(404, "Usuario no encontrado.")
+        c.execute("UPDATE users SET admin_suspended=? WHERE id=?", (0 if row["admin_suspended"] else 1, uid))
+    audit(admin["email"], "reactivar_usuario" if row["admin_suspended"] else "suspender_usuario", uid)
+    return RedirectResponse("/admin/panel#usuarios", 303)
+
+
+# ---------- gestión educativa (contenido de lecciones) ----------
+@app.get("/admin/contenido")
+def admin_content(request: Request):
+    u = current_user(request)
+    if not admin_only(u): return RedirectResponse("/curso", 303)
+    with get_db() as c:
+        ovs = {r["key"]: dict(r) for r in c.execute("SELECT key,data_json,published,updated_at FROM lesson_overrides")}
+    mods = []
+    for m in CURSO:
+        lessons = []
+        for i in range(1, LESSONS_PER_MODULE + 1):
+            key = f"{m['n']}-{i}"
+            ov = ovs.get(key)
+            has_file = (BASE / "content" / f"m{m['n']:02d}" / f"l{i:02d}.json").exists()
+            published = ov["published"] if ov else 1
+            lessons.append({"i": i, "title": m["lessons"][i - 1] if i <= len(m["lessons"]) else f"Clase {i}",
+                            "has_file": has_file, "has_override": bool(ov and ov["data_json"]),
+                            "published": published})
+        mods.append({**m, "lessons_list": lessons})
+    return render(request, "admin_contenido.html", mods=mods)
+
+def _lesson_admin_guard(request, m, l):
+    u = current_user(request)
+    if not admin_only(u): raise HTTPException(403)
+    if not (1 <= int(m) <= len(CURSO) and 1 <= int(l) <= LESSONS_PER_MODULE): raise HTTPException(404)
+    return u
+
+@app.get("/admin/contenido/{m}/{l}")
+def admin_lesson_edit(request: Request, m: int, l: int):
+    u = current_user(request)
+    if not admin_only(u): return RedirectResponse("/curso", 303)
+    if not (1 <= m <= len(CURSO) and 1 <= l <= LESSONS_PER_MODULE): raise HTTPException(404)
+    with get_db() as c:
+        ov = c.execute("SELECT data_json,published FROM lesson_overrides WHERE key=?", (f"{m}-{l}",)).fetchone()
+    current = lesson_data(m, l)
+    raw = ov["data_json"] if ov and ov["data_json"] else json.dumps(current, ensure_ascii=False, indent=1) if current else ""
+    return render(request, "admin_leccion.html", m=m, l=l, mod=CURSO[m - 1], raw=raw,
+                  published=ov["published"] if ov else 1, has_override=bool(ov and ov["data_json"]))
+
+@app.post("/admin/contenido/{m}/{l}")
+def admin_lesson_save(request: Request, m: int, l: int, content_json: str = Form(...)):
+    u = _lesson_admin_guard(request, m, l)
+    try:
+        data = json.loads(content_json)
+        if not isinstance(data, dict) or not isinstance(data.get("steps"), list) or not data["steps"]:
+            raise ValueError
+        for s in data["steps"]:
+            if not isinstance(s, dict) or not str(s.get("say", "")).strip(): raise ValueError
+        qs = data.get("questions", [])
+        if not isinstance(qs, list): raise ValueError
+        for q in qs:
+            if not isinstance(q, dict) or "id" not in q or "q" not in q or "answer" not in q or not isinstance(q.get("options"), list):
+                raise ValueError
+    except (ValueError, json.JSONDecodeError):
+        raise HTTPException(400, "JSON no válido: requiere steps con texto 'say' y questions con id/q/options/answer.")
+    with get_db() as c:
+        c.execute("""INSERT INTO lesson_overrides(key,data_json,published,updated_at,updated_by) VALUES(?,?,1,?,?)
+                     ON CONFLICT(key) DO UPDATE SET data_json=excluded.data_json, published=1,
+                     updated_at=excluded.updated_at, updated_by=excluded.updated_by""",
+                  (f"{m}-{l}", json.dumps(data, ensure_ascii=False), now(), u["email"]))
+    audit(u["email"], "editar_leccion", f"{m}-{l}")
+    return RedirectResponse(f"/admin/contenido/{m}/{l}", 303)
+
+@app.post("/admin/contenido/{m}/{l}/publicar")
+def admin_lesson_toggle(request: Request, m: int, l: int):
+    u = _lesson_admin_guard(request, m, l)
+    with get_db() as c:
+        ov = c.execute("SELECT published FROM lesson_overrides WHERE key=?", (f"{m}-{l}",)).fetchone()
+        new_pub = 0 if (ov and ov["published"]) else 1
+        c.execute("""INSERT INTO lesson_overrides(key,published,updated_at,updated_by) VALUES(?,?,?,?)
+                     ON CONFLICT(key) DO UPDATE SET published=excluded.published, updated_at=excluded.updated_at, updated_by=excluded.updated_by""",
+                  (f"{m}-{l}", new_pub, now(), u["email"]))
+    audit(u["email"], "publicar_leccion" if new_pub else "despublicar_leccion", f"{m}-{l}")
+    return RedirectResponse("/admin/contenido", 303)
+
+@app.post("/admin/contenido/{m}/{l}/restaurar")
+def admin_lesson_restore(request: Request, m: int, l: int):
+    u = _lesson_admin_guard(request, m, l)
+    with get_db() as c:
+        c.execute("DELETE FROM lesson_overrides WHERE key=?", (f"{m}-{l}",))
+    audit(u["email"], "restaurar_leccion", f"{m}-{l}")
+    return RedirectResponse("/admin/contenido", 303)
+
+
+# ---------- CMS visual y roles ----------
+def is_editor(u):
+    if not u: return False
+    if is_admin(u): return True
+    try:
+        with get_db() as c:
+            return bool(c.execute("SELECT 1 FROM site_editors WHERE email=?", (u["email"],)).fetchone())
+    except sqlite3.OperationalError:
+        return False
+
+def cms_csrf(request):
+    token = request.session.get("cms_csrf")
+    if not token:
+        token = secrets.token_urlsafe(32)
+        request.session["cms_csrf"] = token
+    return token
+
+def check_cms_csrf(request, token):
+    expected = request.session.get("cms_csrf", "")
+    if not expected or not token or not hmac.compare_digest(expected, token):
+        raise HTTPException(403, "Formulario vencido. Recarga la página e inténtalo de nuevo.")
+
+@app.get("/admin/editor")
+def cms_editor(request: Request):
+    u = current_user(request)
+    if not is_editor(u): return RedirectResponse("/login", 303)
+    draft = site_content(False)
+    with get_db() as c:
+        editors = c.execute("SELECT email,created_at FROM site_editors ORDER BY email").fetchall() if is_admin(u) else []
+        versions = c.execute("SELECT id,created_at,created_by FROM site_versions ORDER BY id DESC LIMIT 10").fetchall()
+    return render(request, "admin_editor.html", draft=draft, csrf=cms_csrf(request), editors=editors,
+                  can_manage_editors=is_admin(u), published=site_content(True), versions=versions)
+
+@app.get("/admin/editor/vista-previa")
+def cms_preview(request: Request):
+    u = current_user(request)
+    if not is_editor(u): return RedirectResponse("/login", 303)
+    return render(request, "home.html", modules=CURSO, n=LESSONS_PER_MODULE, preview=True, site=site_content(False))
+
+@app.post("/admin/editor/version/{vid}/restaurar")
+def cms_restore_version(request: Request, vid: int, csrf: str = Form(...)):
+    u = current_user(request)
+    if not is_editor(u): raise HTTPException(403)
+    check_cms_csrf(request, csrf)
+    with get_db() as c:
+        row = c.execute("SELECT json FROM site_versions WHERE id=?", (vid,)).fetchone()
+        if not row: raise HTTPException(404)
+        c.execute("UPDATE site_content SET draft_json=?, updated_at=? WHERE id=1", (row["json"], now()))
+    audit(u["email"], "restaurar_version_cms", vid)
+    return RedirectResponse("/admin/editor?guardado=1", 303)
+
+def _parse_cms_list(raw, keys, max_items, max_len=500):
+    if len(raw or "") > 30000: raise ValueError
+    items = json.loads(raw or "[]")
+    if not isinstance(items, list) or len(items) > max_items: raise ValueError
+    out = []
+    for it in items:
+        if not isinstance(it, dict): raise ValueError
+        out.append({k: str(it.get(k, "")).strip()[:max_len] for k in keys})
+    return out
+
+@app.post("/admin/editor/guardar")
+def cms_save(request: Request, csrf: str = Form(...), hero_title: str = Form(...),
+             hero_subtitle: str = Form(...), hero_cta: str = Form(...), announcement: str = Form(""),
+             about_title: str = Form(...), about_text: str = Form(...), image_url: str = Form(""),
+             theme_accent: str = Form("#c69b45"), sections_json: str = Form("[]"),
+             testimonials_json: str = Form("[]"), faqs_json: str = Form("[]"),
+             promo_text: str = Form(""), price_label: str = Form(""), alumni_price_label: str = Form("")):
+    u = current_user(request)
+    if not is_editor(u): raise HTTPException(403)
+    check_cms_csrf(request, csrf)
+    image_url = image_url.strip()
+    if image_url and not (image_url.startswith("https://") or image_url.startswith("/static/") or image_url.startswith("/media/")):
+        raise HTTPException(400, "La imagen debe usar HTTPS o una ruta /static/ o /media/ local.")
+    try:
+        if len(sections_json) > 20000: raise ValueError
+        raw_sections = json.loads(sections_json or "[]")
+        if not isinstance(raw_sections, list) or len(raw_sections) > 8:
+            raise ValueError
+        custom_sections = []
+        for sec in raw_sections:
+            if not isinstance(sec, dict): raise ValueError
+            sec_image = str(sec.get("image_url", "")).strip()
+            sec_button_url = str(sec.get("button_url", "")).strip()
+            if sec_image and not (sec_image.startswith("https://") or sec_image.startswith("/static/") or sec_image.startswith("/media/")): raise ValueError
+            if sec_button_url and not (sec_button_url.startswith("https://") or (sec_button_url.startswith("/") and not sec_button_url.startswith("//") and "\\" not in sec_button_url)): raise ValueError
+            custom_sections.append({
+                "title": str(sec.get("title", "")).strip()[:120],
+                "text": str(sec.get("text", "")).strip()[:1200],
+                "image_url": sec_image[:500],
+                "button_text": str(sec.get("button_text", "")).strip()[:60],
+                "button_url": sec_button_url[:500]
+            })
+        if any(not x["title"] or not x["text"] for x in custom_sections): raise ValueError
+        testimonials = _parse_cms_list(testimonials_json, ("name", "role", "text"), 6, 600)
+        if any(not t["name"] or not t["text"] for t in testimonials): raise ValueError
+        faqs = _parse_cms_list(faqs_json, ("q", "a"), 15, 600)
+        if any(not f["q"] or not f["a"] for f in faqs): raise ValueError
+    except (ValueError, TypeError, json.JSONDecodeError):
+        raise HTTPException(400, "Las secciones nuevas no tienen un formato válido.")
+    if not re.fullmatch(r"#[0-9a-fA-F]{3}(?:[0-9a-fA-F]{3})?", theme_accent):
+        theme_accent = "#c69b45"
+    draft = {"hero_title": hero_title.strip()[:180], "hero_subtitle": hero_subtitle.strip()[:400],
+             "hero_cta": hero_cta.strip()[:60], "announcement": announcement.strip()[:220],
+             "about_title": about_title.strip()[:180], "about_text": about_text.strip()[:700],
+             "image_url": image_url[:500], "theme_accent": theme_accent,
+             "custom_sections": custom_sections, "testimonials": testimonials, "faqs": faqs,
+             "promo_text": promo_text.strip()[:220], "price_label": price_label.strip()[:40],
+             "alumni_price_label": alumni_price_label.strip()[:40]}
+    if not draft["hero_title"] or not draft["about_title"]: raise HTTPException(400, "Completa los títulos obligatorios.")
+    raw = json.dumps(draft, ensure_ascii=False)
+    with get_db() as c:
+        c.execute("INSERT INTO site_content(id,draft_json,published_json,updated_at) VALUES(1,?,?,?) "
+                  "ON CONFLICT(id) DO UPDATE SET draft_json=excluded.draft_json,updated_at=excluded.updated_at",
+                  (raw, json.dumps(DEFAULT_SITE_CONTENT, ensure_ascii=False), now()))
+    return RedirectResponse("/admin/editor?guardado=1", 303)
+
+@app.post("/admin/editor/subir-imagen")
+async def cms_upload_image(request: Request, csrf: str = Form(...), image: UploadFile = File(...)):
+    u = current_user(request)
+    if not is_editor(u): raise HTTPException(403)
+    check_cms_csrf(request, csrf)
+    raw = await image.read(5 * 1024 * 1024 + 1)
+    if len(raw) > 5 * 1024 * 1024:
+        raise HTTPException(413, "La imagen supera el límite de 5 MB.")
+    if Image is None: raise HTTPException(503, "El procesador de imágenes no está disponible.")
+    try:
+        source = Image.open(io.BytesIO(raw))
+        if source.format not in {"JPEG", "PNG", "WEBP"} or source.width * source.height > 20_000_000:
+            raise ValueError
+        source.load()
+        cleaned = source.convert("RGB")
+        filename = secrets.token_hex(16) + ".webp"
+        cleaned.save(MEDIA_DIR / filename, format="WEBP", quality=86, method=6)
+    except Exception:
+        raise HTTPException(400, "Archivo de imagen no válido. Usa JPG, PNG o WEBP.")
+    draft = site_content(False)
+    draft["image_url"] = f"/media/{filename}"
+    raw_draft = json.dumps(draft, ensure_ascii=False)
+    with get_db() as c:
+        c.execute("INSERT INTO site_content(id,draft_json,published_json,updated_at) VALUES(1,?,?,?) "
+                  "ON CONFLICT(id) DO UPDATE SET draft_json=excluded.draft_json,updated_at=excluded.updated_at",
+                  (raw_draft, json.dumps(DEFAULT_SITE_CONTENT, ensure_ascii=False), now()))
+    return RedirectResponse("/admin/editor?imagen=1", 303)
+
+
+@app.post("/admin/editor/publicar")
+def cms_publish(request: Request, csrf: str = Form(...)):
+    u = current_user(request)
+    if not is_editor(u): raise HTTPException(403)
+    check_cms_csrf(request, csrf)
+    with get_db() as c:
+        row = c.execute("SELECT draft_json FROM site_content WHERE id=1").fetchone()
+        if not row: raise HTTPException(400, "Primero guarda un borrador.")
+        c.execute("UPDATE site_content SET published_json=?,updated_at=? WHERE id=1", (row["draft_json"], now()))
+        c.execute("INSERT INTO site_versions(json,created_at,created_by) VALUES(?,?,?)", (row["draft_json"], now(), u["email"]))
+    audit(u["email"], "publicar_cms", 1)
+    return RedirectResponse("/admin/editor?publicado=1", 303)
+
+@app.post("/admin/editores/agregar")
+def cms_add_editor(request: Request, csrf: str = Form(...), email: str = Form(...)):
+    u = current_user(request)
+    if not is_admin(u): raise HTTPException(403)
+    check_cms_csrf(request, csrf)
+    email = email.strip().lower()
+    if "@" not in email or len(email) > 254: raise HTTPException(400, "Correo no válido.")
+    with get_db() as c:
+        if not c.execute("SELECT 1 FROM users WHERE email=?", (email,)).fetchone():
+            raise HTTPException(400, "La persona debe registrarse primero como usuario.")
+        c.execute("INSERT OR IGNORE INTO site_editors(email,created_at,created_by) VALUES(?,?,?)",
+                  (email, now(), u["email"]))
+    audit(u["email"], "agregar_editor", email)
+    return RedirectResponse("/admin/editor#editores", 303)
+
+@app.post("/admin/editores/quitar")
+def cms_remove_editor(request: Request, csrf: str = Form(...), email: str = Form(...)):
+    u = current_user(request)
+    if not is_admin(u): raise HTTPException(403)
+    check_cms_csrf(request, csrf)
+    email = email.strip().lower()
+    if email not in ADMINS:
+        with get_db() as c: c.execute("DELETE FROM site_editors WHERE email=?", (email,))
+    audit(u["email"], "quitar_editor", email)
+    return RedirectResponse("/admin/editor#editores", 303)

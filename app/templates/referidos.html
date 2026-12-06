@@ -1,0 +1,150 @@
+{% extends "base.html" %}{% block title %}Programa de referidos{% endblock %}
+{% block body %}
+<h1>Programa de referidos</h1>
+<p class="note">Solo visible para quien completa el curso y obtiene su certificado final. Es un programa de un solo nivel: se paga por suscripciones reales, nunca por reclutar.</p>
+
+{% if not eligible %}
+<div class="card"><b>Se desbloquea al completar el curso</b>
+<div class="bar"><i style="width:{{ approved * 100 // total }}%"></i></div><span class="note">{{ approved }} de {{ total }} clases aprobadas</span>
+<p class="note" style="margin-top:.6rem">Aprueba las {{ total }} clases, genera tu <a href="/curso">certificado final</a> y se abrirá automáticamente este panel con tu código personal y una ventana gratuita de {{ ref_window_days }} días para empezar a referir.</p>
+<p><a class="btn" href="/curso">Continuar el curso</a></p></div>
+
+{% elif wstate == 'expired' and not alumni_active %}
+<div class="card"><b>Tu ventana gratuita de {{ ref_window_days }} días terminó.</b>
+<p>Para seguir usando el menú de referidos y las herramientas publicitarias, y además mantener el acceso a todas las clases del curso, activa la <b>renovación alumni</b> por {{ alumni_price }}. Con ella no vuelves a pagar los {{ price }}: solo pagas esta cuota mensual de mantenimiento.</p>
+{% if alumni_variant_ok %}<form method="post" action="/alumni/activar" style="margin-top:.8rem"><button class="btn" type="submit">Activar renovación alumni · {{ alumni_price }}</button></form>
+{% else %}<p class="note">La renovación alumni aún no está habilitada. Escríbenos{% if contact %} a <a href="mailto:{{ contact }}">{{ contact }}</a>{% endif %}.</p>{% endif %}
+{% if dev %}<p class="note" style="margin-top:.6rem"><a href="/dev/alumni">[DEV] Activar alumni sin pagar</a></p>{% endif %}</div>
+
+{% else %}
+{# --- estado: ventana activa o alumni activo --- #}
+<div class="card" id="estado">
+{% if alumni_active %}
+<b>Estado: Alumni activo</b><span class="note"> · Renovación vigente hasta el {{ alumni_until[:10] }}</span>
+<p class="note" style="margin:0">Tienes acceso a todas las clases y al menú de referidos. Cada mes, al procesarse tu pago de {{ alumni_price }}, se extiende tu acceso 30 días más.</p>
+{% elif wstate == 'active' %}
+<b>Estado: ventana gratuita activa</b>
+<p class="note" style="margin:.3rem 0 0">Tienes {{ ref_window_days }} días desde que generaste tu certificado final para referir a alguien sin pagar. Al terminar, podrás activar la renovación alumni ({{ alumni_price }}/mes) para seguir usando este panel y conservar el acceso al curso.</p>
+{% endif %}
+</div>
+
+{# --- cronometro de 30 dias --- #}
+{% if wstate == 'active' %}
+<div class="card" style="text-align:center">
+<h2 style="margin:0 0 .4rem;font-size:1.3rem">Tiempo restante de tu ventana gratuita</h2>
+<div id="cron" data-deadline="{{ wdeadline }}" style="font:700 clamp(1.6rem,5vw,2.6rem)/1 Figtree,sans-serif;letter-spacing:.04em;color:var(--acc)">— : — : — : —</div>
+<p class="note" style="margin:.4rem 0 0">Días · Horas · Minutos · Segundos</p>
+</div>
+{% endif %}
+
+{# --- enlace y codigo --- #}
+{% if not code %}
+<div class="card"><b>Completaste el curso. Ya puedes activar tu código personal.</b>
+<form method="post" action="/referidos/activar" style="margin-top:.8rem"><button class="btn" type="submit">Obtener mi código de referido</button></form></div>
+{% else %}
+<div class="card"><b>Tu enlace de referido</b>
+<p style="margin:.5rem 0"><input id="lnk" readonly value="{{ link }}" style="width:100%;padding:.7rem;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit"></p>
+<div class="tool" style="margin:0">
+<button class="btn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('lnk').value);this.textContent='Copiado ✓'">Copiar enlace</button>
+<span class="sp"></span><span class="note">Código personal: <b style="color:var(--ink)">{{ code }}</b></span></div></div>
+
+{# --- resultados --- #}
+{% if stats %}
+<div class="card"><b>Tus resultados</b>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:.8rem">
+<div><div class="note">Visitas a tu enlace</div><div style="font-size:1.6rem;font-weight:700">{{ stats.clicks }}</div></div>
+<div><div class="note">Registradas con tu enlace</div><div style="font-size:1.6rem;font-weight:700">{{ stats.reg }}</div></div>
+<div><div class="note">Conversión visitas→registro</div><div style="font-size:1.6rem;font-weight:700">{{ stats.conv }}%</div></div>
+<div><div class="note">Suscripciones activas</div><div style="font-size:1.6rem;font-weight:700">{{ stats.act }}</div></div>
+<div><div class="note">Comisión pendiente</div><div style="font-size:1.6rem;font-weight:700">{{ '%.2f'|format(stats.pend / 100) }} USD</div></div>
+<div><div class="note">Retiro en proceso</div><div style="font-size:1.6rem;font-weight:700">{{ '%.2f'|format(stats.solicitada / 100) }} USD</div></div>
+<div><div class="note">Comisión pagada</div><div style="font-size:1.6rem;font-weight:700">{{ '%.2f'|format(stats.paid / 100) }} USD</div></div></div>
+{% if my_comms %}<div style="overflow-x:auto;margin-top:1rem"><table style="width:100%;border-collapse:collapse;font-size:.92rem">
+<thead><tr><th style="text-align:left;padding:.4rem;border-bottom:1px solid var(--line)">Fecha</th><th style="text-align:left;padding:.4rem;border-bottom:1px solid var(--line)">Referido</th><th style="text-align:left;padding:.4rem;border-bottom:1px solid var(--line)">Monto</th><th style="text-align:left;padding:.4rem;border-bottom:1px solid var(--line)">Estado</th></tr></thead>
+<tbody>{% for cm in my_comms %}<tr><td style="padding:.4rem;border-bottom:1px solid var(--line)">{{ (cm.created or '')[:10] }}</td><td style="padding:.4rem;border-bottom:1px solid var(--line)">{{ cm.referred_name or '—' }}</td><td style="padding:.4rem;border-bottom:1px solid var(--line)">{{ '%.2f'|format(cm.amount / 100) }} {{ cm.currency }}</td><td style="padding:.4rem;border-bottom:1px solid var(--line)"><span class="tag {{ cm.status }}">{{ cm.status }}</span></td></tr>{% endfor %}</tbody></table></div>{% endif %}
+</div>
+{% endif %}
+
+{# --- retiros --- #}
+<div class="card"><b>Retiros</b>
+<p style="margin:.4rem 0">Puedes solicitar el pago de tus comisiones cuando acumules un mínimo de <b>{{ ref_min }} USD</b> en saldo pendiente. Los pagos son <b>manuales</b>: el gestor del programa los procesa contra el saldo verificado.</p>
+{% if stats and stats.pend >= ref_min_cents %}
+<form method="post" action="/referidos/retiro" style="margin:.8rem 0">
+<label for="method" style="display:block;font-weight:600">Método de retiro</label>
+<select id="method" name="method" required style="padding:.6rem;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;width:100%;max-width:340px">
+<option value="paypal">PayPal</option>
+<option value="binance_usdt">Binance (USDT)</option>
+<option value="transferencia">Transferencia bancaria</option>
+</select>
+<label for="account" id="accountLabel" style="display:block;font-weight:600;margin-top:.6rem">Correo de tu cuenta PayPal</label>
+<input id="account" name="account" type="text" required maxlength="200" placeholder="tucorreo@ejemplo.com" style="padding:.6rem;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;width:100%;max-width:420px">
+<div id="networkWrap" style="display:none;margin-top:.6rem">
+<label for="network" style="display:block;font-weight:600">Red USDT (debe coincidir con la de tu billetera Binance)</label>
+<select id="network" name="network" style="padding:.6rem;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;max-width:220px">
+<option value="BEP20">BEP20 (BSC)</option>
+<option value="TRC20">TRC20 (Tron)</option>
+<option value="ERC20">ERC20 (Ethereum)</option>
+<option value="Solana">Solana</option>
+</select>
+<p class="note" style="margin:.3rem 0 0">Envía solo USDT por la red indicada: usar otra red puede perder los fondos. Verifica también que la dirección sea de Binance.</p></div>
+<label for="amount" style="display:block;font-weight:600;margin-top:.6rem">Monto a retirar (USD)</label>
+<input id="amount" name="amount" type="number" step="0.01" min="{{ ref_min }}" max="{{ '%.2f'|format(stats.pend / 100) }}" value="{{ '%.2f'|format(stats.pend / 100) }}" required style="padding:.6rem;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;max-width:220px">
+<p style="margin:.8rem 0 0"><button class="btn" type="submit">Solicitar retiro</button></p></form>
+<script>
+(function(){var m=document.getElementById('method'),a=document.getElementById('account'),l=document.getElementById('accountLabel'),w=document.getElementById('networkWrap');
+function upd(){var v=m.value;w.style.display=v==='binance_usdt'?'block':'none';
+l.textContent=v==='paypal'?'Correo de tu cuenta PayPal':(v==='binance_usdt'?'Dirección USDT de Binance':'Datos bancarios (banco, tipo de cuenta y número)');
+a.placeholder=v==='paypal'?'tucorreo@ejemplo.com':(v==='binance_usdt'?'Ej.: dirección USDT (verifica la red)':'Ej.: Banco X · Ahorros · 123456789');}
+m.addEventListener('change',upd);upd();})();
+</script>
+{% else %}<p class="note">Tu saldo disponible es {{ '%.2f'|format((stats.pend if stats else 0) / 100) }} USD; el mínimo de retiro es {{ ref_min }} USD.</p>{% endif %}
+<ul class="ck"><li>Mínimo de retiro: <b>{{ ref_min }} USD</b>.</li><li>Métodos: **PayPal**, **Binance (USDT)** o transferencia bancaria — eliges al solicitar.</li><li>Solo se paga el saldo con estado <i>pendiente</i> no reversado.</li></ul>
+{% if my_payouts %}<div style="overflow-x:auto;margin-top:.8rem"><table style="width:100%;border-collapse:collapse;font-size:.92rem">
+<thead><tr><th style="text-align:left;padding:.4rem;border-bottom:1px solid var(--line)">Fecha</th><th style="text-align:left;padding:.4rem;border-bottom:1px solid var(--line)">Método</th><th style="text-align:left;padding:.4rem;border-bottom:1px solid var(--line)">Destino</th><th style="text-align:left;padding:.4rem;border-bottom:1px solid var(--line)">Monto</th><th style="text-align:left;padding:.4rem;border-bottom:1px solid var(--line)">Referencia</th><th style="text-align:left;padding:.4rem;border-bottom:1px solid var(--line)">Estado</th></tr></thead>
+<tbody>{% for p in my_payouts %}<tr><td style="padding:.4rem;border-bottom:1px solid var(--line)">{{ (p.created or '')[:10] }}</td><td style="padding:.4rem;border-bottom:1px solid var(--line)">{{ {'paypal':'PayPal','binance_usdt':'Binance (USDT)','transferencia':'Transferencia'}.get(p.method, p.method or '—') }}{% if p.network %} · {{ p.network }}{% endif %}</td><td style="padding:.4rem;border-bottom:1px solid var(--line)">{{ p.account or '—' }}</td><td style="padding:.4rem;border-bottom:1px solid var(--line)">{{ '%.2f'|format(p.amount / 100) }} {{ p.currency }}</td><td style="padding:.4rem;border-bottom:1px solid var(--line)">{{ p.note or '—' }}</td><td style="padding:.4rem;border-bottom:1px solid var(--line)"><span class="tag {{ p.status }}">{{ p.status }}</span></td></tr>{% endfor %}</tbody></table></div>{% endif %}
+</div>
+
+{# --- herramientas --- #}
+<div class="card"><b>Herramientas publicitarias oficiales</b>
+<p style="margin:.4rem 0 .8rem">Imágenes listas para redes sociales. Cada descarga incluye <b>tu código único de estudiante verificado</b> y tu enlace, incrustados automáticamente en la imagen.</p>
+<a class="btn" href="/referidos/herramientas">Ver herramientas y descargar imágenes</a></div>
+{% endif %}
+{% endif %}
+
+{# --- reglas y penalizaciones (visibles siempre que se desbloquea el panel) --- #}
+{% if eligible %}
+<div class="card"><b>Cómo funciona</b>
+<ul class="ck">
+<li>Recibes <b>{{ ref_text }}</b> {{ ref_when }}.</li>
+<li>El sistema identifica a tu referido porque registró tu código <b>{{ code or 'AUFN_XXXXX' }}</b>; el código es único por estudiante.</li>
+<li>La comisión se calcula sobre el pago real y se revierte si el pago se reembolsa o se contracarga.</li>
+<li>Solo se paga por suscripciones reales. No pagamos por reclutar ni exigimos comprar nada para participar.</li>
+<li>Lo que ganes depende de a cuántas personas ayudes a conocer el curso: no es un empleo ni un ingreso garantizado.</li>
+</ul></div>
+
+<div class="card"><b>Reglas</b>
+<ul class="ck">
+<li>Indica siempre que es un enlace de referido y no prometas ingresos ni resultados.</li>
+<li>Usa las imágenes oficiales tal cual: no las modifiques ni les cambies el código.</li>
+<li>Respeta las normas de cada red social y las leyes de publicidad de tu país.</li>
+<li>Solo puedes compartir tu propio enlace, no el de otros estudiantes.</li>
+</ul></div>
+
+<div class="card"><b>Penalizaciones</b>
+<ul class="ck no">
+<li>Spam, publicidad engañosa o suplantar a la plataforma: <b>suspensión del programa y del código</b>.</li>
+<li>Auto-referidos o referidos falsos: <b>se anulan las comisiones</b> y puede suspenderse la cuenta.</li>
+<li>Reembolsos o contracargos del referido: <b>la comisión se revierte</b> automáticamente.</li>
+<li>Ventana gratuita vencida sin renovación alumni: <b>se bloquea el menú de referidos y el acceso al curso</b> hasta reactivar.</li>
+<li>Infracción grave o fraude: <b>suspensión total de la cuenta</b> sin derecho a reembolso.</li>
+</ul></div>
+{% endif %}
+
+<script>
+(function(){var el=document.getElementById("cron");if(!el)return;var dl=new Date(el.dataset.deadline).getTime();
+function tick(){var diff=dl-Date.now();if(diff<=0){el.textContent="VENCIDO";el.style.color="var(--bad)";return}
+var d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);
+el.textContent=String(d).padStart(2,"0")+" : "+String(h).padStart(2,"0")+" : "+String(m).padStart(2,"0")+" : "+String(s).padStart(2,"0");}
+tick();setInterval(tick,1000);})();
+</script>
+{% endblock %}

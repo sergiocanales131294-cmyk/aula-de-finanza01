@@ -1,0 +1,35 @@
+AULA DE FINANZAS — PUBLICACIÓN EN RENDER
+
+ANTES DE EMPEZAR
+- Necesitas una cuenta Render y un repositorio GitHub.
+- Este paquete usa SQLite en un disco persistente /data. El Blueprint solicita un servicio pagado y un disco de 1 GB.
+- No uses el plan gratuito para producción: el filesystem normal es efímero y no conserva la base de datos.
+
+PASOS
+1. Sube TODO el contenido de esta carpeta a la raíz de un repositorio GitHub privado.
+2. En Render elige New > Blueprint y conecta ese repositorio. Render detectará render.yaml.
+3. Revisa el plan y el costo antes de confirmar. El Blueprint crea un servicio Docker en Virginia y un disco persistente en /data.
+4. Cuando Render solicite valores:
+   - ADMIN_EMAILS: tu correo exacto. Registra luego la cuenta con ese correo para convertirla en administrador principal.
+   - APP_URL: la URL HTTPS real que Render asigne a tu servicio.
+5. La SECRET_KEY se genera automáticamente. No la publiques ni la compartas.
+6. Espera el deploy. Abre https://TU-SERVICIO.onrender.com/healthz; debe devolver status=ok y database=ok.
+7. Registra una cuenta con el mismo correo de ADMIN_EMAILS.
+8. Comprueba la landing, /muestra, /admin/panel y /admin/editor.
+9. En Render > Environment agrega antes de vender:
+   CONTACT_EMAIL, BUSINESS_NAME, BUSINESS_COUNTRY, BUSINESS_ADDRESS, GOVERNING_LAW y REFUND_POLICY.
+   Deben ser datos reales del titular y la política aplicable. Sin ellos los pagos permanecen deshabilitados.
+10. AVISO DE LEMON SQUEEZY: su documentación oficial indica que no acepta nuevos registros y que el servicio cerrará el 31 de marzo de 2027. Solo continúa con esta integración si ya tienes una cuenta activa y aprobada. Si no, elige otra pasarela antes de habilitar cobros.
+11. Si tienes una cuenta activa de Lemon Squeezy, agrega:
+   LEMONSQUEEZY_API_KEY, LEMONSQUEEZY_STORE_ID, LEMONSQUEEZY_VARIANT_ID,
+   LEMONSQUEEZY_WEBHOOK_SECRET y, si usas la renovación alumni,
+   LEMONSQUEEZY_ALUMNI_VARIANT_ID.
+12. Crea en Lemon Squeezy el webhook https://TU-SERVICIO.onrender.com/webhooks/lemonsqueezy con los eventos de suscripción y pagos. Usa exactamente el mismo secreto en Render. Prueba en modo test: alta, pago, renovación, cancelación, expiración y reembolso.
+
+ALMACENAMIENTO Y ESCALADO
+- Render documenta que los discos persistentes solo están disponibles para servicios pagados; el filesystem normal es efímero.
+- Un disco persistente se conecta a una sola instancia. Este proyecto usa SQLite, por lo que debe mantenerse una sola instancia.
+- No escales horizontalmente esta versión con SQLite/disco. Si el curso crece y necesitas varias instancias, migraremos a PostgreSQL administrado.
+- Revisa precios actuales antes de crear el servicio y el disco.
+
+NO SUBAS .env, claves, contraseñas ni aula.db a GitHub.

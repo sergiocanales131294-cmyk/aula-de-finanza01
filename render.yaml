@@ -1,0 +1,77 @@
+services:
+  - type: web
+    name: aula-finanzas
+    runtime: docker
+    region: virginia
+    plan: 0.5c-512mb
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /healthz
+    autoDeployTrigger: commit
+    disk:
+      name: aula-finanzas-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: DB_PATH
+        value: /data/aula.db
+      - key: UPLOAD_DIR
+        value: /data/uploads
+      - key: ENVIRONMENT
+        value: production
+      - key: DEV_MODE
+        value: "0"
+      - key: HTTPS_ONLY
+        value: "1"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ADMIN_EMAILS
+        value: sergiocanales131294@gmail.com
+      - key: APP_URL
+        sync: false
+      - key: PRICE_LABEL
+        value: 29 USD / mes
+      - key: ALUMNI_PRICE_LABEL
+        value: 10 USD / mes
+      - key: REFERRAL_FIXED
+        value: "20"
+      - key: REFERRAL_PCT
+        value: "69"
+      - key: REFERRAL_MONTHS
+        value: "1"
+      - key: REFERRAL_MIN_PAYOUT
+        value: "60"
+      - key: REFERRAL_WINDOW_DAYS
+        value: "30"
+      - key: CONTACT_EMAIL
+        sync: false
+      - key: BUSINESS_NAME
+        sync: false
+      - key: BUSINESS_COUNTRY
+        sync: false
+      - key: BUSINESS_ADDRESS
+        sync: false
+      - key: GOVERNING_LAW
+        sync: false
+      - key: REFUND_POLICY
+        sync: false
+      - key: LEMONSQUEEZY_API_KEY
+        sync: false
+      - key: LEMONSQUEEZY_STORE_ID
+        sync: false
+      - key: LEMONSQUEEZY_VARIANT_ID
+        sync: false
+      - key: LEMONSQUEEZY_ALUMNI_VARIANT_ID
+        sync: false
+      - key: LEMONSQUEEZY_WEBHOOK_SECRET
+        sync: false
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_PRICE_ID
+        sync: false
+      - key: STRIPE_ALUMNI_PRICE_ID
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false

@@ -1,0 +1,46 @@
+AULA DE FINANZAS — INSTRUCCIONES
+
+1. DESCARGA Y DESCOMPRIME
+   Descarga el ZIP y descomprímelo en tu PC.
+
+2. GITHUB
+   Crea un repositorio privado nuevo.
+   Sube el contenido de la carpeta a la raíz del repositorio: app, Dockerfile, render.yaml, fly.toml, requirements.txt, README.md, etc.
+   No subas .env, contraseñas ni archivos de base de datos.
+
+3. RENDER (RECOMENDADO)
+   En Render selecciona New > Blueprint y conecta el repositorio.
+   Render usará render.yaml para preparar el servicio Docker y el disco persistente.
+   Este Blueprint necesita un plan pagado y un disco persistente; revisa el costo antes de confirmar.
+   Introduce ADMIN_EMAILS y APP_URL cuando Render los solicite.
+   La clave SECRET_KEY se genera automáticamente.
+
+4. PRIMER ARRANQUE
+   Cuando termine el deploy, abre /healthz y confirma status=ok y database=ok.
+   Registra una cuenta usando exactamente el correo definido en ADMIN_EMAILS.
+   Esa cuenta tendrá el rol de administrador principal.
+
+5. MUESTRA PÚBLICA
+   Comprueba la landing y entra a /muestra sin iniciar sesión.
+   La muestra pública se conserva y enseña los primeros cuatro pasos de la primera clase.
+   El resto del aula requiere cuenta y acceso autorizado.
+
+6. ADMINISTRADOR Y EDITOR
+   Entra a /admin/panel para gestionar alumnos, suspensiones, certificados y comisiones.
+   Entra a /admin/editor para editar la landing, subir imágenes, crear secciones adicionales y publicarlas.
+   Para crear un editor, registra primero su cuenta y luego agrégalo desde el editor visual.
+
+7. DATOS LEGALES Y PAGOS
+   Antes de vender configura en Render Environment:
+   CONTACT_EMAIL, BUSINESS_NAME, BUSINESS_COUNTRY, BUSINESS_ADDRESS, GOVERNING_LAW y REFUND_POLICY.
+   La documentación oficial de Lemon Squeezy indica que ya no acepta nuevos registros y que cerrará el servicio el 31 de marzo de 2027. Úsalo solo si ya tienes una cuenta activa y aprobada; si no, elegiremos otra pasarela.
+   Configura el proveedor elegido y su webhook. Los botones de pago se mantienen deshabilitados hasta completar los datos legales y las credenciales.
+   Prueba todos los eventos en modo test antes de cobrar a alumnos.
+
+8. LAS 100 CLASES JSON
+   No se añadieron porque indicaste que las subirás al final.
+   Cuando estén listas, colócalas en app/content/mNN/lNN.json y ejecuta:
+     python tools/verificar_contenido.py
+   Deben estar las 100 clases válidas antes de abrir todo el curso.
+
+Lee README.md y LEEME_RENDER.txt para las instrucciones completas.
