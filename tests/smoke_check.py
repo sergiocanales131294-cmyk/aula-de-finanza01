@@ -5,6 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from tools.kokoro_preview import first_sentences, lesson_sample
 
 class LandingStructureCheck(HTMLParser):
     def __init__(self):
@@ -20,6 +21,9 @@ class LandingStructureCheck(HTMLParser):
             if self.stack[i][0] == tag:
                 self.stack = self.stack[:i]
                 break
+assert first_sentences("Una frase. Dos! Tres?", 2) == "Una frase. Dos!"
+assert lesson_sample(1, 1, 1).startswith("Bienvenido al módulo uno")
+
 with tempfile.TemporaryDirectory() as td:
     os.environ["DB_PATH"] = str(Path(td) / "smoke.db")
     os.environ["SECRET_KEY"] = "smoke-test-secret-key-which-is-long-enough-123456"
