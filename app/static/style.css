@@ -188,3 +188,8 @@ footer.note{border-top:1px solid var(--line);background:rgba(7,13,26,.6)}
 .withdraw input,.withdraw select{width:100%;max-width:420px;padding:.65rem .8rem;border:1.5px solid var(--line);border-radius:10px;background:#0a1322;color:var(--ink);font:inherit}
 .withdraw input:focus,.withdraw select:focus{border-color:var(--acc);outline:3px solid color-mix(in srgb,var(--acc) 25%,transparent)}
 .rules-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
+.diag{list-style:none;padding:0;margin:.5rem 0 0}
+.diag li{padding:.3rem 0 .3rem 1.7rem;position:relative;font-size:.92rem}
+.diag li::before{position:absolute;left:0;font-weight:700}
+.diag li.ok{color:var(--mute)}.diag li.ok::before{content:"✓";color:var(--ok)}
+.diag li.bad{color:#f0b3ab}.diag li.bad::before{content:"✕";color:var(--bad)}

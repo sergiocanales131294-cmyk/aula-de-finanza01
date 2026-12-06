@@ -10,7 +10,8 @@
 <h1 style="margin-top:1.2rem">Completa tu compra</h1>
 <p class="note">Paga con <b>tarjeta de débito o crédito</b> en la página segura del proveedor. Nunca guardamos los datos de tu tarjeta.</p>
 
-{% if adm %}<div class="notice" style="margin-top:1rem"><b>Vista de administrador.</b> Ya tienes acceso completo, así que esta página no te cobrará nada: es la pantalla que ven los estudiantes que aún no han pagado. Para probar una compra real, regístrate con otro correo.</div>{% endif %}
+{% if adm %}<div class="notice" style="margin-top:1rem"><b>Vista de administrador.</b> Ya tienes acceso completo, así que esta página no te cobrará nada: es la pantalla que ven los estudiantes que aún no han pagado. Para probar una compra real, regístrate con otro correo.
+{% if diagnostics %}<ul class="diag" style="margin-top:.6rem">{% for ok, text in diagnostics %}<li class="{{ 'ok' if ok else 'bad' }}">{{ '✓' if ok else '✕' }} {{ text }}</li>{% endfor %}</ul>{% endif %}</div>{% endif %}
 
 {% macro buy_buttons(kind, price_label) %}
 {% if legal_ready and payments_ready %}<form method="post" action="{{ '/alumni/activar' if kind == 'alumni' else '/pagar' }}"><button class="btn lg paybtn" type="submit">Pagar con tarjeta o PayPal · {{ price_label }}</button></form>

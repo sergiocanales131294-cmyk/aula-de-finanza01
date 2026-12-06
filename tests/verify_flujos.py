@@ -114,7 +114,7 @@ with tempfile.TemporaryDirectory() as td:
         assert client.get("/admin/contenido", follow_redirects=False).status_code == 200
         assert client.get("/admin/contenido/1/1", follow_redirects=False).status_code == 200
         adm = client.get("/admin/panel").text
-        assert "Avisos por correo (retiros)" in adm
+        assert "Avisos por correo de retiros (SMTP)" in adm
         # El admin procesa el retiro
         pay = client.post(f"/admin/retiro/{p['id']}/pagar", headers=ORIGIN, data={"note": "tx-123"}, follow_redirects=False)
         assert pay.status_code == 303

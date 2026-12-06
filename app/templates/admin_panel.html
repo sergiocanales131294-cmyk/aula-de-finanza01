@@ -31,13 +31,9 @@
 
 <div class="card">
   <b>Estado de pagos y enlaces</b>
-  <ul class="ck" style="margin-top:.6rem">
-    <li>Dominio público (APP_URL): <b>{{ public_base_hint or '—' }}</b></li>
-    <li>Datos legales/comerciales: {{ 'OK' if legal_ready else 'FALTAN (BUSINESS_*, CONTACT_EMAIL, GOVERNING_LAW, REFUND_POLICY)' }}</li>
-    <li>Lemon Squeezy (tarjeta/PayPal): {{ 'OK' if payments_ready else 'FALTAN LEMONSQUEEZY_API_KEY / STORE_ID / VARIANT_ID / WEBHOOK_SECRET' }}</li>
-    <li>Stripe (tarjeta): {{ 'OK' if stripe_ready else 'FALTAN STRIPE_SECRET_KEY / STRIPE_PRICE_ID / STRIPE_WEBHOOK_SECRET' }}</li>
-    <li>Renovación automática 29 → 10 USD: {{ 'OK (STRIPE_ALUMNI_PRICE_ID configurado)' if renewal_drop else 'SIN CONFIGURAR (falta STRIPE_ALUMNI_PRICE_ID con el precio de 10 USD/mes; la suscripción renovaría a 29 USD)' }}</li>
-    <li>Avisos por correo (retiros): {{ 'OK — se envían a ' ~ owner_notify if mail_ready else 'SMTP sin configurar (SMTP_HOST/USER/PASS); los avisos quedan en el registro de auditoría' }}</li>
+  <p class="note" style="margin:.4rem 0 0">Dominio público (APP_URL): <b>{{ public_base_hint or '—' }}</b></p>
+  <ul class="diag" style="margin-top:.6rem">
+    {% for ok, text in diagnostics %}<li class="{{ 'ok' if ok else 'bad' }}">{{ '✓' if ok else '✕' }} {{ text }}</li>{% endfor %}
   </ul>
   <p class="note" style="margin:.4rem 0 0">Se configuran en Render → Environment. Los botones de compra solo aparecen cuando todo está listo; ningún cobro se simula.</p>
 </div>

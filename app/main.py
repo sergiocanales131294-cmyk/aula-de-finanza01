@@ -160,18 +160,52 @@ def _migrate_columns():
 def public_base(request=None):
     """URL pública base para enlaces (referidos, certificados, retornos de pago).
 
-    Si APP_URL está bien configurada (dominio real) se usa esa. Si quedó el
-    valor por defecto localhost (olvidaron configurarla en Render), se deriva
-    del host de la petición para que los enlaces no salgan con localhost."""
-    cfg = (APP_URL or "").strip().rstrip("/")
-    if cfg and "localhost" not in cfg and "127.0.0.1" not in cfg:
-        return cfg
+    Si la petición llega desde un dominio real, se usa ese dominio: así los
+    enlaces y los retornos de pago siempre salen con el dominio que el
+    visitante está usando, aunque APP_URL esté mal configurada. APP_URL solo
+    se usa como respaldo cuando no hay petición (correos en segundo plano)."""
     if request is not None:
         host = request.headers.get("host")
-        if host:
+        if host and "localhost" not in host and "127.0.0.1" not in host:
             scheme = request.headers.get("x-forwarded-proto") or request.url.scheme
             return f"{scheme}://{host}"
+    cfg = (APP_URL or "").strip().rstrip("/")
     return cfg or "http://localhost:8000"
+
+def config_diagnostics(request=None):
+    """Diagnóstico de la configuración de pagos para el administrador.
+
+    Devuelve una lista de (ok, texto) indicando exactamente qué falta o está
+    mal configurado, para que el botón de compra no desaparezca sin explicar
+    por qué. No incluye valores secretos."""
+    items = []
+    missing_legal = [n for n, v in (("CONTACT_EMAIL", CONTACT), ("BUSINESS_NAME", BUSINESS_NAME),
+                                    ("BUSINESS_COUNTRY", BUSINESS_COUNTRY), ("BUSINESS_ADDRESS", BUSINESS_ADDRESS),
+                                    ("GOVERNING_LAW", GOVERNING_LAW), ("REFUND_POLICY", REFUND_POLICY)) if not v]
+    items.append((not missing_legal, "Datos legales/comerciales" +
+                  ("" if not missing_legal else f": faltan {', '.join(missing_legal)}")))
+    missing_stripe = [n for n, v in (("STRIPE_SECRET_KEY", STRIPE_KEY), ("STRIPE_PRICE_ID", STRIPE_PRICE),
+                                     ("STRIPE_WEBHOOK_SECRET", STRIPE_HOOK)) if not v]
+    items.append((not missing_stripe, "Stripe (tarjeta)" +
+                  ("" if not missing_stripe else f": faltan {', '.join(missing_stripe)}")))
+    for name, val in (("STRIPE_PRICE_ID", STRIPE_PRICE), ("STRIPE_ALUMNI_PRICE_ID", STRIPE_ALUMNI_PRICE)):
+        if val and not val.startswith("price_"):
+            items.append((False, f"{name} no parece un ID de precio válido (debe empezar con price_): '{val}'"))
+    items.append((bool(STRIPE_ALUMNI_PRICE), "Renovación automática 29 → 10 USD" +
+                  ("" if STRIPE_ALUMNI_PRICE else ": falta STRIPE_ALUMNI_PRICE_ID (precio de 10 USD/mes)")))
+    missing_ls = [n for n, v in (("LEMONSQUEEZY_API_KEY", LS_KEY), ("LEMONSQUEEZY_STORE_ID", LS_STORE),
+                                 ("LEMONSQUEEZY_VARIANT_ID", LS_VARIANT), ("LEMONSQUEEZY_WEBHOOK_SECRET", LS_HOOK)) if not v]
+    items.append((not missing_ls, "Lemon Squeezy (tarjeta/PayPal)" +
+                  ("" if not missing_ls else f": faltan {', '.join(missing_ls)}")))
+    items.append((MAIL_READY, "Avisos por correo de retiros (SMTP)" +
+                  ("" if MAIL_READY else f": SMTP sin configurar; los avisos van a {OWNER_NOTIFY or 'ningún correo'}")))
+    if request is not None:
+        host = request.headers.get("host", "")
+        cfg = (APP_URL or "").strip()
+        if cfg and host and "localhost" not in cfg and "127.0.0.1" not in cfg and host not in cfg:
+            items.append((False, f"APP_URL ({cfg}) no coincide con el dominio actual ({host}): "
+                                  "corrígela en Render para que los enlaces salgan bien"))
+    return items
 
 def now(): return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
@@ -604,7 +638,8 @@ def subscribe(request: Request):
     if is_active(u) and not adm: return RedirectResponse("/curso", 303)
     return render(request, "suscribirse.html", modules=CURSO, n=LESSONS_PER_MODULE,
                   completed=course_complete(u), alumni_variant_ok=bool(LS_ALUMNI_VARIANT),
-                  adm=adm, public_base_hint=public_base(request))
+                  adm=adm, public_base_hint=public_base(request),
+                  diagnostics=config_diagnostics(request) if adm else [])
 
 @app.post("/pagar")
 def pay(request: Request):
@@ -1500,7 +1535,7 @@ def admin_panel(request: Request):
     return render(request, "admin_panel.html", users=users, comms=comms, certs=certs, stats=stats,
                   charts=charts, payouts=payouts, affiliates=affiliates, audit_rows=audit_rows,
                   q=q, status_f=status_f, modules_count=len(CURSO), public_base_hint=public_base(request),
-                  owner_notify=OWNER_NOTIFY,
+                  owner_notify=OWNER_NOTIFY, diagnostics=config_diagnostics(request),
                   lessons_total=len(CURSO) * LESSONS_PER_MODULE, lessons_published=published_lessons)
 
 @app.get("/admin/usuario/{uid}")
