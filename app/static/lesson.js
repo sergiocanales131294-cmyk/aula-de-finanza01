@@ -30,16 +30,15 @@ var titles=steps.map(function(s,i){if(s.title)return s.title;var d=document.crea
 function talk(on){var a=$("avatar");a.classList.toggle("talk",on)}
 function halt(){clearTimeout(timer);run++;try{speechSynthesis.cancel()}catch(e){}talk(false)}
 
-/* voces: prioriza voces masculinas conocidas; si el dispositivo no informa género,
-   usa la voz española disponible con un tono algo más grave. */
+/* voces: solo ofrece voces españolas identificadas como masculinas. */
 var maleVoiceDetected=false;
 function normalizedName(v){return (v.name||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()}
 function isFemaleVoice(v){return /female|femin|mujer|helena|sabina|dalia|laura|monica|elvira|zira|paulina|sofia/.test(normalizedName(v))}
 function isMaleVoice(v){var n=normalizedName(v);if(isFemaleVoice(v))return false;
  return /(^|[^a-z])(male|mascul|hombre|pablo|jorge|alvaro|raul|enrique|diego|carlos|antonio|juan|andres|sergio|miguel|david|manuel|roberto|joel|leonardo)([^a-z]|$)/.test(n)}
-function loadVoices(){var all=speechSynthesis.getVoices().filter(function(v){return /^es/i.test(v.lang)}),men=all.filter(isMaleVoice);maleVoiceDetected=men.length>0;voices=men.length?men:all.filter(function(v){return !isFemaleVoice(v)});vsel.innerHTML="";
- voices.forEach(function(v,i){var o=document.createElement("option");o.value=i;o.textContent=v.name+(maleVoiceDetected?" · masculina":" · tono grave, género no informado");vsel.appendChild(o)});
- if(!voices.length){var none=document.createElement("option");none.value="";none.textContent="No hay voz masculina española detectada";vsel.appendChild(none);vsel.disabled=true;return}vsel.disabled=false;
+function loadVoices(){var all=speechSynthesis.getVoices().filter(function(v){return /^es/i.test(v.lang)});voices=all.filter(isMaleVoice);maleVoiceDetected=voices.length>0;vsel.innerHTML="";
+ voices.forEach(function(v,i){var o=document.createElement("option");o.value=i;o.textContent=v.name+" · masculina";vsel.appendChild(o)});
+ if(!voices.length){var none=document.createElement("option");none.value="";none.textContent="No se detectó voz masculina española";vsel.appendChild(none);vsel.disabled=true;return}vsel.disabled=false;
  var sv=null;try{sv=localStorage.getItem("voz")}catch(e){}voices.forEach(function(v,i){if(v.name===sv)vsel.value=i})}
 if("speechSynthesis" in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
 vsel.onchange=function(){var v=voices[vsel.value];if(v)try{localStorage.setItem("voz",v.name)}catch(e){}};
