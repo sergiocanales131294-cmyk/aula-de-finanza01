@@ -1415,15 +1415,12 @@ async def _store_pipeline_audio(request: Request, m: int, l: int, step: int, phr
     raw = b"".join(chunks)
     is_mp3 = raw.startswith(b"ID3") or (len(raw) >= 2 and raw[0] == 0xFF and (raw[1] & 0xE0) == 0xE0)
     if not is_mp3: raise HTTPException(400, "El contenido recibido no parece ser un MP3 válido.")
-    destination = (_lesson_audio_phrase_path(m, l, step, phrase) if phrase is not None
-                   else _lesson_audio_path(m, l, step))
-    destination.parent.mkdir(parents=True, exist_ok=True)
-    temporary = destination.with_name(destination.name + "." + secrets.token_hex(8) + ".tmp")
+    filename = (f"step{step:02d}_phrase{phrase:02d}.mp3" if phrase is not None else f"step{step:02d}.mp3")
     try:
-        temporary.write_bytes(raw)
-        os.replace(temporary, destination)
-    finally:
-        temporary.unlink(missing_ok=True)
+        _save_lesson_audio(m, l, filename, raw)
+    except Exception as exc:
+        audit("system", "audio_storage_failed", f"{m}-{l}-{step}", type(exc).__name__)
+        raise HTTPException(503, "No se pudo guardar el audio en el almacenamiento configurado.")
     return JSONResponse({"ok": True, "size_bytes": len(raw)}, headers={"Cache-Control": "no-store"})
 
 @app.post("/internal/audio-pipeline/audio/{m}/{l}/{step}")
@@ -1439,17 +1436,22 @@ def audio_pipeline_complete(request: Request, m: int, l: int):
     if not _audio_pipeline_authorized(request): raise HTTPException(404)
     data = lesson_data(m, l)
     if not data: raise HTTPException(404, "Lección no encontrada.")
-    folder = LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}"
     expected = {
-        _lesson_audio_phrase_path(m, l, step_number, phrase_number).name
+        f"step{step_number:02d}_phrase{phrase_number:02d}.mp3"
         for step_number, step in enumerate(data.get("steps", []), start=1)
         for phrase_number, _ in enumerate(_lesson_audio_phrases(step.get("say", "")), start=1)
     }
-    missing = sorted(name for name in expected if not (folder / name).is_file())
-    if missing:
-        raise HTTPException(409, f"Faltan {len(missing)} clips de audio; no se limpió la versión anterior.")
-    for path in folder.glob("step*.mp3"):
-        if path.name not in expected: path.unlink(missing_ok=True)
+    try:
+        existing = _list_lesson_audio(m, l)
+        missing = sorted(name for name in expected if name not in existing)
+        if missing:
+            raise HTTPException(409, f"Faltan {len(missing)} clips de audio; no se limpió la versión anterior.")
+        _delete_lesson_audio(m, l, existing - expected)
+    except HTTPException:
+        raise
+    except Exception as exc:
+        audit("system", "audio_storage_verify_failed", f"{m}-{l}", type(exc).__name__)
+        raise HTTPException(503, "No se pudo verificar el almacenamiento de audio.")
     return JSONResponse({"ok": True, "clips": len(expected)}, headers={"Cache-Control": "no-store"})
 
 @app.get("/api/audio/preview/{step}/{phrase}")
@@ -1459,9 +1461,14 @@ def lesson_audio_preview(step: int, phrase: int):
     if not data or not 1 <= step <= min(4, len(data.get("steps", []))): raise HTTPException(404)
     phrases = _lesson_audio_phrases(data["steps"][step - 1].get("say", ""))
     if not 1 <= phrase <= len(phrases): raise HTTPException(404)
-    path = _lesson_audio_phrase_path(1, 1, step, phrase)
-    if not path.is_file(): raise HTTPException(404, "El audio de muestra aún no está disponible.")
-    return FileResponse(path, media_type="audio/mpeg", headers={
+    filename = f"step{step:02d}_phrase{phrase:02d}.mp3"
+    try:
+        raw = _read_lesson_audio(1, 1, filename)
+    except Exception as exc:
+        audit("system", "audio_storage_read_failed", "1-1", type(exc).__name__)
+        raise HTTPException(503, "No se pudo acceder al almacenamiento de audio.")
+    if raw is None: raise HTTPException(404, "El audio de muestra aún no está disponible.")
+    return Response(content=raw, media_type="audio/mpeg", headers={
         "Cache-Control": "no-store", "Content-Disposition": 'inline; filename="muestra-audio.mp3"'
     })
 
@@ -1475,9 +1482,14 @@ def lesson_audio_phrase(request: Request, m: int, l: int, step: int, phrase: int
     if not 1 <= step <= len(data.get("steps", [])): raise HTTPException(404)
     phrases = _lesson_audio_phrases(data["steps"][step - 1].get("say", ""))
     if not 1 <= phrase <= len(phrases): raise HTTPException(404)
-    path = _lesson_audio_phrase_path(m, l, step, phrase)
-    if not path.is_file(): raise HTTPException(404, "El audio de esta frase aún no está disponible.")
-    return FileResponse(path, media_type="audio/mpeg", headers={
+    filename = f"step{step:02d}_phrase{phrase:02d}.mp3"
+    try:
+        raw = _read_lesson_audio(m, l, filename)
+    except Exception as exc:
+        audit("system", "audio_storage_read_failed", f"{m}-{l}", type(exc).__name__)
+        raise HTTPException(503, "No se pudo acceder al almacenamiento de audio.")
+    if raw is None: raise HTTPException(404, "El audio de esta frase aún no está disponible.")
+    return Response(content=raw, media_type="audio/mpeg", headers={
         "Cache-Control": "private, no-store", "Content-Disposition": 'inline; filename="audio-frase.mp3"'
     })
 
@@ -1489,9 +1501,14 @@ def lesson_audio(request: Request, m: int, l: int, step: int):
     data = lesson_data(m, l)
     if not data or not can_open(u, done_keys(u["id"]), m, l): raise HTTPException(404)
     if not 1 <= step <= len(data.get("steps", [])): raise HTTPException(404)
-    path = _lesson_audio_path(m, l, step)
-    if not path.is_file(): raise HTTPException(404, "El audio de esta clase aún no está disponible.")
-    return FileResponse(path, media_type="audio/mpeg", headers={
+    filename = f"step{step:02d}.mp3"
+    try:
+        raw = _read_lesson_audio(m, l, filename)
+    except Exception as exc:
+        audit("system", "audio_storage_read_failed", f"{m}-{l}", type(exc).__name__)
+        raise HTTPException(503, "No se pudo acceder al almacenamiento de audio.")
+    if raw is None: raise HTTPException(404, "El audio de esta clase aún no está disponible.")
+    return Response(content=raw, media_type="audio/mpeg", headers={
         "Cache-Control": "private, no-store", "Content-Disposition": 'inline; filename="audio-clase.mp3"'
     })
 
@@ -2277,14 +2294,11 @@ async def admin_upload_lesson_audio(
         is_mp3 = raw.startswith(b"ID3") or (len(raw) >= 2 and raw[0] == 0xFF and (raw[1] & 0xE0) == 0xE0)
         if not is_mp3:
             raise HTTPException(400, "El archivo no parece ser un MP3 válido.")
-        destination = _lesson_audio_path(m, l, step)
-        destination.parent.mkdir(parents=True, exist_ok=True)
-        temporary = destination.with_name(destination.name + "." + secrets.token_hex(8) + ".tmp")
         try:
-            temporary.write_bytes(raw)
-            os.replace(temporary, destination)
-        finally:
-            temporary.unlink(missing_ok=True)
+            _save_lesson_audio(m, l, f"step{step:02d}.mp3", raw)
+        except Exception as exc:
+            audit("system", "audio_storage_failed", f"{m}-{l}-{step}", type(exc).__name__)
+            raise HTTPException(503, "No se pudo guardar el audio en el almacenamiento configurado.")
     finally:
         await audio.close()
     audit(u["email"], "subir_audio_leccion", f"{m}-{l}-{step}", f"{len(raw)} bytes")
