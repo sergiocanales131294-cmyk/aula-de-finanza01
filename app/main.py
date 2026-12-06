@@ -85,6 +85,7 @@ from contextlib import asynccontextmanager
 async def _lifespan(_app: FastAPI):
     _migrate_columns()    # agrega columnas nuevas a users si faltan (DBs viejas)
     init_db()              # crea tablas y indices que falten (idempotente)
+    _migrate_support_threads()  # permite varios asuntos/hilos por estudiante
     yield
 
 SECRET_KEY = os.getenv("SECRET_KEY", "")
@@ -156,6 +157,33 @@ def _migrate_columns():
         # con todas las columnas incluidas.
         pass
 
+def _migrate_support_threads():
+    """Quita el UNIQUE por usuario de la versión inicial de soporte, preservando hilos y mensajes."""
+    with get_db() as c:
+        indexes = c.execute("PRAGMA index_list('support_threads')").fetchall()
+        unique_user = False
+        for idx in indexes:
+            if idx["unique"]:
+                cols = c.execute(f"PRAGMA index_info('{idx['name']}')").fetchall()
+                if [col["name"] for col in cols] == ["user_id"]:
+                    unique_user = True
+                    break
+        if not unique_user:
+            return
+        c.execute("BEGIN IMMEDIATE")
+        c.execute("ALTER TABLE support_threads RENAME TO support_threads_legacy")
+        c.execute("""CREATE TABLE support_threads (
+            id INTEGER PRIMARY KEY,
+            user_id INTEGER NOT NULL,
+            subject TEXT NOT NULL,
+            status TEXT NOT NULL DEFAULT 'abierto',
+            created_at TEXT NOT NULL,
+            updated_at TEXT NOT NULL
+        )""")
+        c.execute("""INSERT INTO support_threads(id,user_id,subject,status,created_at,updated_at)
+                     SELECT id,user_id,subject,status,created_at,updated_at FROM support_threads_legacy""")
+        c.execute("DROP TABLE support_threads_legacy")
+        c.execute("CREATE INDEX IF NOT EXISTS idx_support_threads_updated ON support_threads(updated_at)")
 
 def public_base(request=None):
     """URL pública base para enlaces (referidos, certificados, retornos de pago).
@@ -1018,23 +1046,47 @@ def support_attachment(request: Request, attachment_id: int):
     })
 
 @app.get("/soporte")
-def student_support(request: Request):
+def student_support_inbox(request: Request):
     u = current_user(request)
     if not u: return RedirectResponse("/login", 303)
     if is_admin(u): return RedirectResponse("/admin/panel#soporte", 303)
     with get_db() as c:
-        thread = c.execute("SELECT * FROM support_threads WHERE user_id=?", (u["id"],)).fetchone()
-        messages = []
-        if thread:
-            c.execute("UPDATE support_messages SET read_at=? WHERE thread_id=? AND sender_role='admin' AND read_at IS NULL",
-                      (now(), thread["id"]))
-            messages = _support_messages(c, thread["id"])
+        threads = c.execute("""SELECT t.*,
+            (SELECT body FROM support_messages m WHERE m.thread_id=t.id ORDER BY m.id DESC LIMIT 1) AS last_body,
+            (SELECT sender_role FROM support_messages m WHERE m.thread_id=t.id ORDER BY m.id DESC LIMIT 1) AS last_sender,
+            (SELECT created_at FROM support_messages m WHERE m.thread_id=t.id ORDER BY m.id DESC LIMIT 1) AS last_at,
+            (SELECT COUNT(*) FROM support_messages m WHERE m.thread_id=t.id AND m.sender_role='admin' AND m.read_at IS NULL) AS unread
+            FROM support_threads t WHERE t.user_id=? ORDER BY unread DESC,t.updated_at DESC""", (u["id"],)).fetchall()
+    unread_total = sum(t["unread"] for t in threads)
+    return render(request, "soporte_bandeja.html", threads=threads, unread_total=unread_total,
+                  sent=request.query_params.get("enviado") == "1")
+
+@app.get("/soporte/nuevo")
+def student_support_new(request: Request):
+    u = current_user(request)
+    if not u: return RedirectResponse("/login", 303)
+    if is_admin(u): return RedirectResponse("/admin/panel#soporte", 303)
+    return render(request, "soporte.html", thread=None, messages=[],
+                  support_token=support_csrf(request), sent=False)
+
+@app.get("/soporte/{thread_id:int}")
+def student_support_thread(request: Request, thread_id: int):
+    u = current_user(request)
+    if not u: return RedirectResponse("/login", 303)
+    if is_admin(u): return RedirectResponse("/admin/panel#soporte", 303)
+    with get_db() as c:
+        thread = c.execute("SELECT * FROM support_threads WHERE id=? AND user_id=?", (thread_id, u["id"])).fetchone()
+        if not thread: raise HTTPException(404, "Conversación no encontrada.")
+        c.execute("UPDATE support_messages SET read_at=? WHERE thread_id=? AND sender_role='admin' AND read_at IS NULL",
+                  (now(), thread_id))
+        messages = _support_messages(c, thread_id)
     return render(request, "soporte.html", thread=thread, messages=messages,
                   support_token=support_csrf(request), sent=request.query_params.get("enviado") == "1")
 
 @app.post("/soporte")
 async def student_support_send(request: Request, body: str = Form(""), subject: str = Form(""),
-                               csrf: str = Form(...), images: list[UploadFile] = File(default=[])):
+                               thread_id: int | None = Form(None), csrf: str = Form(...),
+                               images: list[UploadFile] = File(default=[])):
     u = current_user(request)
     if not u: return RedirectResponse("/login", 303)
     if is_admin(u): return RedirectResponse("/admin/panel#soporte", 303)
@@ -1045,15 +1097,15 @@ async def student_support_send(request: Request, body: str = Form(""), subject: 
     if len(body) > 5000 or (not body and not uploads):
         raise HTTPException(400, "Escribe un mensaje o adjunta una captura (máximo 5,000 caracteres).")
     with get_db() as c:
-        current_thread = c.execute("SELECT id FROM support_threads WHERE user_id=?", (u["id"],)).fetchone()
-    if not current_thread and not subject:
-        raise HTTPException(400, "Escribe un asunto para tu primer mensaje.")
+        current_thread = c.execute("SELECT id FROM support_threads WHERE id=? AND user_id=?", (thread_id, u["id"])).fetchone() if thread_id else None
+    if thread_id and not current_thread:
+        raise HTTPException(404, "Conversación no encontrada.")
+    if not thread_id and not subject:
+        raise HTTPException(400, "Escribe un asunto para iniciar una conversación.")
     stored = await _store_support_images(uploads)
     try:
         with get_db() as c:
-            thread = c.execute("SELECT id FROM support_threads WHERE user_id=?", (u["id"],)).fetchone()
-            if thread:
-                thread_id = thread["id"]
+            if thread_id:
                 c.execute("UPDATE support_threads SET status='abierto',updated_at=? WHERE id=?", (now(), thread_id))
             else:
                 cur = c.execute("INSERT INTO support_threads(user_id,subject,status,created_at,updated_at) VALUES(?,?,'abierto',?,?)",
@@ -1067,7 +1119,7 @@ async def student_support_send(request: Request, body: str = Form(""), subject: 
     except Exception:
         for image in stored: (SUPPORT_DIR / image["storage_key"]).unlink(missing_ok=True)
         raise
-    return RedirectResponse("/soporte?enviado=1", 303)
+    return RedirectResponse(f"/soporte/{thread_id}?enviado=1", 303)
 
 @app.get("/admin/soporte/{thread_id}")
 def admin_support_thread(request: Request, thread_id: int):

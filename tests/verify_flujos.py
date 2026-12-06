@@ -4,7 +4,7 @@ de pago y aviso por correo al responsable.
 
 Ejecutar: python tests/verify_flujos.py
 """
-import os, sys, tempfile, json, hmac, hashlib
+import os, sys, tempfile, json, hmac, hashlib, sqlite3
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -81,8 +81,12 @@ with tempfile.TemporaryDirectory() as td:
         assert panel.status_code == 200 and "Tu progreso" in panel.text
         assert "Programa de referidos" in panel.text  # aún sin completar: progreso hacia el desbloqueo
         assert client.get("/perfil").status_code == 200
-        support_page = client.get("/soporte")
-        assert support_page.status_code == 200 and "Iniciar una conversación" in support_page.text
+        support_inbox = client.get("/soporte")
+        assert support_inbox.status_code == 200 and "Aún no tienes conversaciones" in support_inbox.text
+        assert "Nueva conversación" in support_inbox.text
+        assert "support-messages" not in support_inbox.text  # la bandeja no muestra el chat expandido
+        support_page = client.get("/soporte/nuevo")
+        assert support_page.status_code == 200 and "Nueva conversación" in support_page.text
         support_token = support_page.text.split('name="csrf" value="', 1)[1].split('"', 1)[0]
         from io import BytesIO
         from PIL import Image
@@ -90,9 +94,14 @@ with tempfile.TemporaryDirectory() as td:
         support_send = client.post("/soporte", headers=ORIGIN, data={
             "csrf": support_token, "subject": "No puedo abrir una lección", "body": "La clase se queda cargando."
         }, files={"images": ("pantalla.png", capture.getvalue(), "image/png")}, follow_redirects=False)
-        assert support_send.status_code == 303 and support_send.headers["location"] == "/soporte?enviado=1"
+        assert support_send.status_code == 303
         with get_db() as c:
+            support_thread = c.execute("SELECT * FROM support_threads WHERE user_id=1 ORDER BY id DESC LIMIT 1").fetchone()
             attachment = c.execute("SELECT * FROM support_attachments ORDER BY id DESC LIMIT 1").fetchone()
+        assert support_send.headers["location"] == f"/soporte/{support_thread['id']}?enviado=1"
+        inbox_after_send = client.get("/soporte")
+        assert "No puedo abrir una lección" in inbox_after_send.text and "La clase se queda cargando." in inbox_after_send.text
+        assert "support-messages" not in inbox_after_send.text
         private_image = client.get(f"/soporte/adjunto/{attachment['id']}")
         assert private_image.status_code == 200 and private_image.headers["content-type"] == "image/webp"
         assert client.get(f"/media/{attachment['storage_key']}").status_code == 404
@@ -169,13 +178,48 @@ with tempfile.TemporaryDirectory() as td:
         client.post("/salir", headers=ORIGIN)
         client.post("/login", headers=ORIGIN, data={
             "email": "alumno@example.com", "password": "ClaveSegura123"})
-        student_support = client.get("/soporte")
+        student_support = client.get(f"/soporte/{support_thread['id']}")
         assert "Prueba con otra ventana del navegador." in student_support.text
         assert "La clase se queda cargando." in student_support.text and "pantalla.png" in student_support.text
+        assert "Soporte técnico de aula virtual" in student_support.text
+        other_subject_page = client.get("/soporte/nuevo")
+        other_token = other_subject_page.text.split('name="csrf" value="', 1)[1].split('"', 1)[0]
+        other_send = client.post("/soporte", headers=ORIGIN, data={
+            "csrf": other_token, "subject": "Consulta sobre otro tema", "body": "Tengo otra pregunta distinta."
+        }, follow_redirects=False)
+        assert other_send.status_code == 303
+        inbox_two_threads = client.get("/soporte")
+        assert "No puedo abrir una lección" in inbox_two_threads.text
+        assert "Consulta sobre otro tema" in inbox_two_threads.text
+        with get_db() as c:
+            assert c.execute("SELECT COUNT(*) FROM support_threads WHERE user_id=1").fetchone()[0] == 2
 
         # --- 9. Perfil editable ---
         upd = client.post("/perfil", headers=ORIGIN, data={"name": "Alumno Nuevo Nombre", "country": "Costa Rica"}, follow_redirects=False)
         assert upd.status_code == 303
         assert "Alumno Nuevo Nombre" in client.get("/perfil").text
 
-print("OK: checkout tras registro, menú bloqueado sin pago, acceso tras webhook, enlace de referido en el panel, retiro con datos de pago + aviso al responsable, panel admin y páginas nuevas")
+# Migración de la primera versión (un hilo único por usuario) conserva los hilos
+# existentes y elimina el UNIQUE para permitir asuntos separados.
+from app import db as db_module
+legacy_dir = tempfile.TemporaryDirectory()
+legacy_path = str(Path(legacy_dir.name) / "legacy.db")
+legacy_conn = sqlite3.connect(legacy_path)
+legacy_conn.execute("CREATE TABLE support_threads(id INTEGER PRIMARY KEY,user_id INTEGER NOT NULL UNIQUE,subject TEXT NOT NULL,status TEXT NOT NULL DEFAULT 'abierto',created_at TEXT NOT NULL,updated_at TEXT NOT NULL)")
+legacy_conn.execute("CREATE INDEX idx_support_threads_updated ON support_threads(updated_at)")
+legacy_conn.execute("INSERT INTO support_threads VALUES(1,7,'Tema anterior','respondido','hoy','hoy')")
+legacy_conn.commit(); legacy_conn.close()
+old_db_path = db_module.DB_PATH
+db_module.DB_PATH = legacy_path
+try:
+    from app.main import _migrate_support_threads
+    _migrate_support_threads()
+    with db_module.get_db() as c:
+        assert c.execute("SELECT subject FROM support_threads WHERE id=1").fetchone()[0] == "Tema anterior"
+        c.execute("INSERT INTO support_threads(user_id,subject,created_at,updated_at) VALUES(7,'Otro asunto','ahora','ahora')")
+        assert c.execute("SELECT COUNT(*) FROM support_threads WHERE user_id=7").fetchone()[0] == 2
+finally:
+    db_module.DB_PATH = old_db_path
+    legacy_dir.cleanup()
+
+print("OK: checkout tras registro, acceso al curso, bandeja y múltiples conversaciones de soporte por usuario, capturas privadas, respuestas admin y migración de hilos antiguos")

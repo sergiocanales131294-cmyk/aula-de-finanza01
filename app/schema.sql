@@ -161,10 +161,10 @@ CREATE TABLE IF NOT EXISTS payout_requests (
 CREATE INDEX IF NOT EXISTS idx_payouts_user ON payout_requests(user_id);
 CREATE INDEX IF NOT EXISTS idx_payouts_status ON payout_requests(status);
 
--- Bandeja de soporte: un hilo por estudiante, con mensajes bidireccionales.
+-- Bandeja de soporte: hilos independientes por asunto, con mensajes bidireccionales.
 CREATE TABLE IF NOT EXISTS support_threads (
     id INTEGER PRIMARY KEY,
-    user_id INTEGER NOT NULL UNIQUE,
+    user_id INTEGER NOT NULL,
     subject TEXT NOT NULL,
     status TEXT NOT NULL DEFAULT 'abierto',
     created_at TEXT NOT NULL,
