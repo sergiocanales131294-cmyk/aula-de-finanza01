@@ -60,6 +60,9 @@ jobs:
       AUDIO_PIPELINE_TOKEN: ${{ secrets.AUDIO_PIPELINE_TOKEN }}
       HF_HUB_DISABLE_TELEMETRY: "1"
       HF_HUB_DISABLE_PROGRESS_BARS: "1"
+      PYTHONUNBUFFERED: "1"
+      OMP_NUM_THREADS: "4"
+      MKL_NUM_THREADS: "4"
     steps:
       - name: Check out this branch
         uses: actions/checkout@v4
@@ -112,12 +115,13 @@ jobs:
             -o "$RUNNER_TEMP/lesson.json"
           test -s "$RUNNER_TEMP/lesson.json"
 
-      - name: Generate sentence clips with Qwen and DIO reference
+      - name: Generate batched sentence clips with Qwen and DIO reference
         run: >-
-          python tools/generate_lesson_audio.py
+          python -u tools/generate_lesson_audio.py
           --lesson-json "$RUNNER_TEMP/lesson.json"
           --voice-audio "$RUNNER_TEMP/dio-reference.mp3"
           --output-dir "$RUNNER_TEMP/lesson-audio"
+          --batch-size 2
 
       - name: Send sentence clips to private Render storage
         shell: bash
