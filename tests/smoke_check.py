@@ -29,6 +29,9 @@ with tempfile.TemporaryDirectory() as td:
         assert client.get("/privacidad").status_code == 200
         home = client.get("/")
         assert home.status_code == 200 and "Ver clase de muestra gratis" in home.text
+        assert "sergiocanales131294@gmail.com" not in home.text
+        assert "/static/finance-learning-robot.png" in home.text and "hero-art" in home.text
+        assert client.get("/static/finance-learning-robot.png").status_code == 200
         sample = client.get("/muestra")
         assert sample.status_code == 200 and "Clase de muestra gratuita" in sample.text
         assert "Bienvenida y objetivos" in sample.text and "Gastos fijos, variables y discrecionales" not in sample.text
