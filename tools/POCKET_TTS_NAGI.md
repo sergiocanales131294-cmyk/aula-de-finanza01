@@ -18,9 +18,9 @@ GitHub Actions descarga el modelo y dependencias, procesa el MP3 en un runner te
 
 ## Ejecutar y escuchar
 
-En el repositorio de GitHub: pestaña **Actions → NAGI Spanish voice preview → Run workflow**. El valor predeterminado sintetiza las dos primeras frases de la lección 1. Al terminar correctamente, descarga `nagi-spanish-preview-<run_id>` desde la sección **Artifacts** de esa ejecución. El WAV no se incorpora automáticamente al sitio; primero escúchalo y decide si la voz te sirve.
+El workflow se inicia cuando se abre o actualiza una PR hacia `main`; también admite ejecución manual desde **Actions → NAGI Spanish voice preview → Run workflow** una vez que el workflow exista en la rama por defecto. El valor predeterminado sintetiza las dos primeras frases de la lección 1. Al terminar correctamente, descarga `nagi-spanish-preview-<run_id>` desde **Artifacts** de esa ejecución. El WAV no se incorpora automáticamente al sitio; primero escúchalo y decide si la voz te sirve.
 
-Este flujo lee el MP3 desde `main` y el texto de la lección desde la rama actual. Funciona bajo ejecución manual (`workflow_dispatch`) para evitar descargar el modelo en cada cambio de código.
+Este flujo lee el MP3 desde `main` y el texto de la lección desde la rama de la PR. La ejecución manual permite elegir la cantidad de frases sin descargar el modelo en cada cambio de código.
 
 ## Si el modelo no está autorizado
 
