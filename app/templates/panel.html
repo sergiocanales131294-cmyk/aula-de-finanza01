@@ -62,7 +62,6 @@
       <select id="method" name="method" required {% if not can_withdraw %}disabled{% endif %}>
         <option value="paypal">PayPal</option>
         <option value="binance_usdt">Binance (USDT)</option>
-        <option value="transferencia">Transferencia bancaria</option>
       </select>
       <label for="account" id="accountLabel">Correo de tu cuenta PayPal</label>
       <input id="account" name="account" type="text" required maxlength="200" placeholder="tucorreo@ejemplo.com" {% if not can_withdraw %}disabled{% endif %}>
@@ -83,8 +82,8 @@
     <script>
     (function(){var m=document.getElementById('method'),a=document.getElementById('account'),l=document.getElementById('accountLabel'),w=document.getElementById('networkWrap');
     function upd(){var v=m.value;w.style.display=v==='binance_usdt'?'block':'none';
-    l.textContent=v==='paypal'?'Correo de tu cuenta PayPal':(v==='binance_usdt'?'Dirección USDT de Binance':'Datos bancarios (banco, tipo de cuenta y número)');
-    a.placeholder=v==='paypal'?'tucorreo@ejemplo.com':(v==='binance_usdt'?'Ej.: dirección USDT (verifica la red)':'Ej.: Banco X · Ahorros · 123456789');}
+    l.textContent=v==='paypal'?'Correo de tu cuenta PayPal':'Dirección USDT de Binance';
+    a.placeholder=v==='paypal'?'tucorreo@ejemplo.com':'Ej.: dirección USDT (verifica la red)';}
     m.addEventListener('change',upd);upd();})();
     </script>
   </div>

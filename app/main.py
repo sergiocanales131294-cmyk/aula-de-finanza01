@@ -380,7 +380,7 @@ DEFAULT_FAQS = [
     {"q": "¿Las clases las da una persona?", "a": "Las imparte un instructor virtual. El contenido se elabora con apoyo de herramientas digitales, incluida la inteligencia artificial, y puede contener errores: por eso es educativo y debes verificar tu caso con un profesional."},
     {"q": "¿Los certificados tienen validez oficial?", "a": "No. Acreditan que completaste el curso y se verifican con un código, pero no son un título."},
     {"q": "¿Me garantizan ganancias?", "a": "No. Es un curso educativo. Los resultados dependen de tus decisiones y de tu situación."},
-    {"q": "¿Cómo cancelo?", "a": "Desde el recibo que recibes por correo, en cualquier momento. Conservas el acceso hasta el final del periodo pagado."},
+    {"q": "¿Cuánto dura mi acceso?", "a": "Tu acceso se activa al confirmar el pago y se mantiene activo mientras la suscripción esté vigente. La renovación es mensual."},
 ]
 
 DEFAULT_SITE_CONTENT = {
@@ -1100,14 +1100,14 @@ def referrals(request: Request):
                   my_comms=my_comms, my_payouts=my_payouts, ref_min_cents=int(float(REF_MIN) * 100),
                   ref_min=REF_MIN)
 
-PAYOUT_METHODS = ("paypal", "binance_usdt", "transferencia")
+PAYOUT_METHODS = ("paypal", "binance_usdt")
 PAYOUT_NETWORKS = ("BEP20", "ERC20", "TRC20", "Solana")
 
 @app.post("/referidos/retiro")
 def request_payout(request: Request, amount: str = Form(...), method: str = Form("paypal"),
                    account: str = Form(...), network: str = Form("")):
     """El afiliado solicita el retiro de su saldo pendiente (mínimo REF_MIN)
-    eligiendo método (PayPal, Binance USDT o transferencia) y la cuenta destino.
+    eligiendo método (PayPal o Binance USDT) y la cuenta destino.
     Las comisiones solicitadas pasan a 'solicitada' y dejan de estar disponibles."""
     u, redir = gate(request)
     if redir: return redir
@@ -1119,7 +1119,7 @@ def request_payout(request: Request, amount: str = Form(...), method: str = Form
     account = account.strip()
     network = network.strip()
     if method not in PAYOUT_METHODS:
-        raise HTTPException(400, "Elige un método de retiro: PayPal, Binance (USDT) o transferencia.")
+        raise HTTPException(400, "Elige un método de retiro: PayPal o Binance (USDT).")
     if len(account) < 5 or len(account) > 200:
         raise HTTPException(400, "Escribe la cuenta destino (correo PayPal, dirección USDT o datos bancarios).")
     if method == "paypal" and "@" not in account:
@@ -1418,7 +1418,12 @@ def admin_stripe_test(request: Request):
                 r2.raise_for_status()
                 p2 = r2.json()
                 amt = (p2.get("unit_amount") or 0) / 100
-                msg += f" {name}: {amt:g} {str(p2.get('currency') or '').upper()} {p2.get('recurring', {}).get('interval', '')}."
+                interval = (p2.get("recurring") or {}).get("interval", "")
+                if not interval:
+                    msg += f" PERO {name} es un precio de pago único, no recurrente: Stripe exige precio mensual para suscripciones. Recrea el precio como Recurrente."
+                    ok = False
+                    break
+                msg += f" {name}: {amt:g} {str(p2.get('currency') or '').upper()} {interval}."
                 ok = True
         except httpx.HTTPError as e:
             detail = ""

@@ -155,4 +155,16 @@ with tempfile.TemporaryDirectory() as td:
         adm = client.get("/admin/panel")
         assert "no existe en modo prueba (test)" in adm.text
 
+        # Precio de pago único (no recurrente) -> detectado
+        def fake_get4(url, **kw):
+            if url.endswith("/balance"):
+                return FakeResp2({"available": []})
+            if url.endswith("/prices/price_29"):
+                return FakeResp2({"unit_amount": 2900, "currency": "usd", "recurring": None})
+            return FakeResp2({}, 404)
+        with patch.object(M.httpx, "get", fake_get4):
+            client.post("/admin/stripe/probar", headers=ORIGIN, follow_redirects=False)
+        adm = client.get("/admin/panel")
+        assert "no recurrente" in adm.text
+
 print("OK: schedule 29 -> 10 USD creado e idempotente; renovación principal a 10 USD clasificada como principal; alumni separada como alumni; prueba de conexión Stripe OK y detecta precio inexistente")
