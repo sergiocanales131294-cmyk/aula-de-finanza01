@@ -44,13 +44,13 @@ function updateInstructor(voice){var female=!!voice&&voiceKind(voice)==="female"
  if(box)box.setAttribute("aria-label",female?"Instructora de la clase":"Instructor de la clase");
  if(label)label.textContent=female?"Instructora de Aula de Finanzas":"Instructor de Aula de Finanzas"}
 function updateVoiceTest(){$("voiceTest").hidden=false;$("voiceTest").disabled=false}
-function refreshNativeVoices(){if(!vsel)return;if(!window.speechSynthesis){vsel.disabled=true;vsel.innerHTML="<option value=''>Voz de respaldo no disponible</option>";$("voiceNotice").textContent="DIO es la voz principal; este dispositivo no ofrece voz de respaldo si falta un clip.";updateVoiceTest();return}
+function refreshNativeVoices(){if(!vsel)return;if(!window.speechSynthesis){vsel.disabled=true;vsel.innerHTML="<option value=''>Voz de respaldo no disponible</option>";$("voiceNotice").textContent="La narración utiliza exclusivamente clips MP3 generados con DIO. No se sustituye por una voz del navegador.";updateVoiceTest();return}
  var previous="";try{previous=localStorage.getItem("vozNavegador")||""}catch(e){}
  var all=window.speechSynthesis.getVoices();nativeVoices=all.filter(function(v){return v.localService!==false&&/^es([_-]|$)/i.test(v.lang||"")});
  function rank(v){return voiceKind(v)==="male"?0:voiceKind(v)==="female"?1:2}
  nativeVoices.sort(function(a,b){return rank(a)-rank(b)});vsel.innerHTML="";
  if(!nativeVoices.length){var empty=document.createElement("option");empty.value="";empty.textContent="No hay voz en español";vsel.appendChild(empty);vsel.disabled=true;
-  $("voiceNotice").textContent="DIO es la voz principal. Si un clip falta, el dispositivo intentará usar automáticamente una voz española.";updateVoiceTest();return}
+  $("voiceNotice").textContent="La narración utiliza exclusivamente clips MP3 generados con DIO. No se sustituye por una voz del navegador.";updateVoiceTest();return}
  vsel.disabled=false;var placeholder=document.createElement("option");placeholder.value="";placeholder.textContent="Elige una voz";vsel.appendChild(placeholder);
  nativeVoices.forEach(function(v,i){var o=document.createElement("option");o.value=String(i);var kind=voiceKind(v);o.textContent=v.name+" · "+v.lang+(kind==="male"?" (masculina)":kind==="female"?" (femenina)":"");vsel.appendChild(o)});
  var idx=nativeVoices.findIndex(function(v){return v.voiceURI===previous});if(idx<0)idx=nativeVoices.findIndex(function(v){return voiceKind(v)==="male"});if(idx<0)idx=nativeVoices.findIndex(function(v){return voiceKind(v)==="female"});if(idx<0&&nativeVoices.length)idx=0;vsel.value=idx>=0?String(idx):"";
