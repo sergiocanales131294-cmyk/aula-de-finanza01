@@ -74,6 +74,7 @@ with tempfile.TemporaryDirectory() as td:
         assert 'href="/panel"' in nav and 'href="/curso"' in nav and 'href="/soporte"' in nav
         assert "29 USD" not in home.text and "Comprar el curso" not in home.text
         assert "Crear cuenta" not in home.text and "Iniciar sesión" not in home.text
+        assert "Correo de soporte" not in home.text
         assert 'href="/curso">Ir a mi curso' in home.text and 'href="/panel">Ver mi progreso' in home.text
         assert "de 100 clases completadas" in home.text and "Tu progreso se guarda automáticamente" in home.text
         assert client.get("/curso").status_code == 200
@@ -178,10 +179,18 @@ with tempfile.TemporaryDirectory() as td:
         client.post("/salir", headers=ORIGIN)
         client.post("/login", headers=ORIGIN, data={
             "email": "alumno@example.com", "password": "ClaveSegura123"})
+        unread_course = client.get("/curso")
+        unread_nav = unread_course.text.split("<nav class=\"top\">", 1)[1].split("</nav>", 1)[0]
+        assert 'class="unread-pill">1</b>' in unread_nav
+        assert client.get("/soporte/no-leidos").json()["count"] == 1
         student_support = client.get(f"/soporte/{support_thread['id']}")
         assert "Prueba con otra ventana del navegador." in student_support.text
         assert "La clase se queda cargando." in student_support.text and "pantalla.png" in student_support.text
         assert "Soporte técnico de aula virtual" in student_support.text
+        assert 'href="/soporte/nuevo"' not in student_support.text
+        read_nav = student_support.text.split("<nav class=\"top\">", 1)[1].split("</nav>", 1)[0]
+        assert 'class="unread-pill"' not in read_nav
+        assert client.get("/soporte/no-leidos").json()["count"] == 0
         other_subject_page = client.get("/soporte/nuevo")
         other_token = other_subject_page.text.split('name="csrf" value="', 1)[1].split('"', 1)[0]
         other_send = client.post("/soporte", headers=ORIGIN, data={
