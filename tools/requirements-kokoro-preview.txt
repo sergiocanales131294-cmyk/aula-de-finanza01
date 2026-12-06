@@ -1,0 +1,3 @@
+# Optional audition environment only. Never add this file to requirements.txt or the production Docker image.
+kokoro==0.9.4
+soundfile>=0.12,<1
