@@ -31,38 +31,31 @@ var titles=steps.map(function(s,i){if(s.title)return s.title;var d=document.crea
 function talk(on){var a=$("avatar");a.classList.toggle("talk",on)}
 function halt(){clearTimeout(timer);run++;if(window.speechSynthesis)window.speechSynthesis.cancel();talk(false)}
 
-/* El género no forma parte estándar de Web Speech. Las voces ambiguas se ofrecen solo con prueba y confirmación explícita. */
+/* Filtra voces identificadas como femeninas; permite probar manualmente las que no tienen género indicado. */
 function voiceKind(v){var name=(v.name||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase(),gender=String(v.gender||"").toLowerCase();
  if(gender==="female"||/(female|femenin|woman|mujer|helena|monica|paulina|sabina|lucia|sofia|carmen|laura|elena|maria|alicia|victoria|penelope|isabel)/.test(name))return "female";
  if(gender==="male"||/(^|[^a-z])(male|masculino|hombre|man|jorge|pablo|raul|diego|enrique|miguel|juan|carlos|roberto|antonio|jose|manuel|alberto|alvaro|sergio|daniel|marcos|javier|luis|francisco|ricardo|pedro|mario|fernando|andres|gonzalo|hector|victor|alejandro|rafael|david|gabriel|mateo|lorenzo|bruno|nicolas|rodrigo|esteban|tomas|eduardo)([^a-z]|$)/.test(name))return "male";
  return "unknown"}
 function chosenVoice(){if(!vsel||vsel.value==="")return null;var i=Number(vsel.value);return Number.isInteger(i)?nativeVoices[i]:null}
-function updateVoiceTest(){var v=chosenVoice(),unknown=v&&voiceKind(v)==="unknown",confirmed="";try{confirmed=localStorage.getItem("vozNavegadorConfirmada")||""}catch(e){}
- $("voiceTest").hidden=!unknown;$("voiceTest").disabled=!unknown;$("voiceConfirm").hidden=!(unknown&&confirmed===v.voiceURI&&$("voiceConfirm").dataset.tested===v.voiceURI)}
-function refreshNativeVoices(){if(!vsel)return;if(!window.speechSynthesis){vsel.disabled=true;vsel.innerHTML="<option value=''>Voz del navegador no disponible</option>";$("voiceNotice").textContent="Este navegador no ofrece síntesis de voz. Prueba con Chrome o Safari actualizado y una voz española instalada en el sistema.";$("voiceTest").hidden=true;$("voiceConfirm").hidden=true;return}
+function updateVoiceTest(){var v=chosenVoice();$("voiceTest").hidden=!v;$("voiceTest").disabled=!v}
+function refreshNativeVoices(){if(!vsel)return;if(!window.speechSynthesis){vsel.disabled=true;vsel.innerHTML="<option value=''>Voz no disponible</option>";$("voiceNotice").textContent="Este navegador no ofrece voz. Prueba con un navegador actualizado y una voz española instalada en el teléfono.";$("voiceTest").hidden=true;return}
  var previous="";try{previous=localStorage.getItem("vozNavegador")||""}catch(e){}
  var all=window.speechSynthesis.getVoices();nativeVoices=all.filter(function(v){return v.localService!==false&&/^es([_-]|$)/i.test(v.lang||"")&&voiceKind(v)!=="female"});
  nativeVoices.sort(function(a,b){return (voiceKind(a)==="male"?0:1)-(voiceKind(b)==="male"?0:1)});vsel.innerHTML="";
- var maleCount=nativeVoices.filter(function(v){return voiceKind(v)==="male"}).length;
- if(!nativeVoices.length){var empty=document.createElement("option");empty.value="";empty.textContent="No se detectó una voz española local";vsel.appendChild(empty);vsel.disabled=true;
-  $("voiceNotice").textContent="No encontramos una voz española local disponible. En Android, revisa Ajustes > Sistema > Idiomas y entrada > Salida de texto a voz e instala datos de voz en español. Esta página no descargará modelos ni usará una voz femenina.";$("voiceTest").hidden=true;$("voiceConfirm").hidden=true;return}
- vsel.disabled=false;var placeholder=document.createElement("option");placeholder.value="";placeholder.textContent=maleCount?"Elige una voz masculina":"Elige y prueba una voz";vsel.appendChild(placeholder);
- nativeVoices.forEach(function(v,i){var o=document.createElement("option");o.value=String(i);o.textContent=v.name+" · "+v.lang+(voiceKind(v)==="male"?" (masculina detectada)":" (género no identificado)");vsel.appendChild(o)});
- var idx=nativeVoices.findIndex(function(v){return v.voiceURI===previous});
- if(idx<0)idx=nativeVoices.findIndex(function(v){return voiceKind(v)==="male"});vsel.value=idx>=0?String(idx):"";
- var serviceNote=nativeVoices.some(function(v){return v.localService!==true})?"El navegador no confirma si todas las voces usan procesamiento local.":"El navegador marca estas voces como locales.";
- $("voiceNotice").textContent=(maleCount?"Se muestran voces españolas del sistema; las de género desconocido requieren que las pruebes y confirmes antes de usarlas.":"El navegador móvil no informa el género de sus voces. Selecciona una, pruébala y confirma solo si suena masculina.")+" Se excluyen las que marca como remotas. "+serviceNote;updateVoiceTest();
+ if(!nativeVoices.length){var empty=document.createElement("option");empty.value="";empty.textContent="No hay voz en español";vsel.appendChild(empty);vsel.disabled=true;
+  $("voiceNotice").textContent="Instala una voz española en los ajustes de voz del teléfono para usarla aquí.";$("voiceTest").hidden=true;return}
+ vsel.disabled=false;var placeholder=document.createElement("option");placeholder.value="";placeholder.textContent="Elige una voz";vsel.appendChild(placeholder);
+ nativeVoices.forEach(function(v,i){var o=document.createElement("option");o.value=String(i);o.textContent=v.name+" · "+v.lang;vsel.appendChild(o)});
+ var idx=nativeVoices.findIndex(function(v){return v.voiceURI===previous});if(idx<0)idx=nativeVoices.findIndex(function(v){return voiceKind(v)==="male"});vsel.value=idx>=0?String(idx):"";
+ $("voiceNotice").textContent="Selecciona una voz y pulsa «Probar voz» para escucharla.";updateVoiceTest();
 }
 refreshNativeVoices();if(window.speechSynthesis)window.speechSynthesis.addEventListener?window.speechSynthesis.addEventListener("voiceschanged",refreshNativeVoices):window.speechSynthesis.onvoiceschanged=refreshNativeVoices;
 vsel.onchange=function(){var v=chosenVoice();if(v)try{localStorage.setItem("vozNavegador",v.voiceURI)}catch(e){}updateVoiceTest();
  if(started&&!finished){halt();paused=true;setMain();$("status").textContent="Voz cambiada. Pulsa Continuar para seguir."}};
 $("voiceTest").onclick=function(){var v=chosenVoice();if(!v||!window.speechSynthesis)return;
- if(started&&!finished){halt();paused=true;setMain()}window.speechSynthesis.cancel();$("voiceConfirm").hidden=true;$("voiceConfirm").dataset.tested="";
+ if(started&&!finished){halt();paused=true;setMain()}window.speechSynthesis.cancel();
  var u=new window.SpeechSynthesisUtterance("Hola, esta es una prueba de voz en español.");u.voice=v;u.lang=v.lang;u.rate=1;
- u.onstart=function(){$("status").textContent="Probando "+v.name+"…"};u.onend=function(){$("status").textContent="Prueba terminada. Si suena masculina, confirma para usarla.";$("voiceConfirm").dataset.tested=v.voiceURI;$("voiceConfirm").hidden=false};u.onerror=function(){$("status").textContent="No se pudo probar esta voz."};window.speechSynthesis.speak(u)};
-$("voiceConfirm").onclick=function(){var v=chosenVoice();if(!v||voiceKind(v)!=="unknown"||$("voiceConfirm").dataset.tested!==v.voiceURI)return;
- try{localStorage.setItem("vozNavegadorConfirmada",v.voiceURI);localStorage.setItem("vozNavegador",v.voiceURI)}catch(e){}
- $("status").textContent="Voz confirmada. Ya puedes iniciar o continuar la clase.";$("voiceConfirm").hidden=true};
+ u.onstart=function(){$("status").textContent="Probando "+v.name+"…"};u.onend=function(){$("status").textContent="Prueba terminada."};u.onerror=function(){$("status").textContent="No se pudo probar esta voz."};window.speechSynthesis.speak(u)};
 function unlockAudio(){if(window.speechSynthesis)try{window.speechSynthesis.resume()}catch(e){}}
 
 /* progreso guardado en el servidor */
@@ -98,9 +91,8 @@ function mark(){var n=parts.length;$("cap").textContent=parts[sk];
 
 function speak(my){if(my!==run)return;
  if(sk>=parts.length){talk(false);timer=setTimeout(function(){next(my)},600);return}
- var phrase=parts[sk],voice=chosenVoice(),confirmed="";try{confirmed=localStorage.getItem("vozNavegadorConfirmada")||""}catch(e){}
- if(!window.speechSynthesis||!window.SpeechSynthesisUtterance||!voice){talk(false);$("status").textContent="No hay una voz española seleccionada en este dispositivo.";return}
- if(voiceKind(voice)==="unknown"&&confirmed!==voice.voiceURI){talk(false);$("status").textContent="Esta voz no informa si es masculina. Pulsa «Probar voz» y confírmala solo si suena masculina.";return}
+ var phrase=parts[sk],voice=chosenVoice();
+ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance||!voice){talk(false);$("status").textContent="Selecciona una voz en español para iniciar la clase.";return}
  var utterance=new window.SpeechSynthesisUtterance(phrase);utterance.voice=voice;utterance.lang=voice.lang;utterance.rate=parseFloat(rsel.value)||0.95;
  utterance.onstart=function(){if(my!==run)return;mark();talk(true);$("status").textContent="Leyendo con "+voice.name};
  utterance.onend=function(){if(my!==run)return;talk(false);sk++;speak(my)};
