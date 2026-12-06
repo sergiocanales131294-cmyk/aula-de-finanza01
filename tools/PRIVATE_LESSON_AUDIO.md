@@ -1,6 +1,6 @@
 # Audio de lecciones: generación y reproducción
 
-Render tiene un disco persistente de 1 GB montado en `/data`. El audio completo del curso se guarda en `/data/lesson_audio`, fuera de `/media` y `/static`; las clases completas requieren una cuenta activa con acceso. Para desarrollo local, la ruta predeterminada es `/tmp/aula-lesson-audio`.
+Los audios se guardan en un bucket privado de Cloudflare R2 cuando se configuran sus credenciales. En desarrollo o cuando R2 no está configurado, se usa `LESSON_AUDIO_DIR` local. Las clases completas requieren una cuenta activa con acceso; el bucket nunca se publica directamente.
 
 ## Voz y sincronización
 
@@ -8,7 +8,7 @@ Render tiene un disco persistente de 1 GB montado en `/data`. El audio completo 
 - La generación usa Qwen3-TTS Base (0.6B), modelo abierto con soporte para español. Extrae la identidad de DIO de la muestra con el modo de *speaker embedding* (sin forzar una transcripción de referencia); corre aislado en GitHub Actions y no usa una API comercial.
 - El decodificador limita tokens en función de las palabras de cada oración y genera clips en lotes pequeños; así se evitan ciclos abiertos excesivos en el runner CPU sin cortar el audio normal.
 - Se genera un clip por oración, sin separar cada coma en otro archivo; el reproductor muestra la oración correspondiente mientras suena para reducir cortes y pausas artificiales.
-- El audio completo del curso permanece privado. Si un clip falta o no se puede reproducir, se conserva la voz española del dispositivo como respaldo automático.
+- El audio completo del curso permanece privado. Si un clip falta o no se puede reproducir, el reproductor detiene la narración y no sustituye DIO por una voz del navegador.
 
 ## Muestra pública
 
@@ -27,7 +27,8 @@ El guion completo debe existir antes de generar audio. No se suben los MP3 gener
 
 ### En Render
 
-- `LESSON_AUDIO_DIR=/data/lesson_audio` queda definido en `render.yaml`.
+- Configura `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` y `R2_BUCKET_NAME` con los datos del bucket privado de Cloudflare R2. La aplicación usa el endpoint S3 de la cuenta y mantiene la entrega protegida mediante sus rutas autenticadas.
+- `LESSON_AUDIO_DIR` queda como almacenamiento local de respaldo para desarrollo; con las cuatro variables R2 presentes, los MP3 se guardan y leen desde R2.
 - `AUDIO_PIPELINE_TOKEN` autentica las llamadas entre Actions y Render.
 - `GITHUB_TTS_DISPATCH_TOKEN` permite a Render disparar el evento `repository_dispatch` al guardar contenido.
 
