@@ -1276,7 +1276,7 @@ def _lesson_audio_phrase_path(m: int, l: int, step: int, phrase: int) -> Path:
     return LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}" / f"step{step:02d}_phrase{phrase:02d}.mp3"
 
 def _lesson_audio_phrases(text: str) -> list[str]:
-    return [part.strip() for part in re.findall(r"[^,.!?;]+[,;.!?]*", str(text or "")) if part.strip()]
+    return [part.strip() for part in re.findall(r"[^.!?]+[.!?]*", str(text or "")) if part.strip()]
 
 def _clear_lesson_audio(m: int, l: int):
     folder = LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}"
