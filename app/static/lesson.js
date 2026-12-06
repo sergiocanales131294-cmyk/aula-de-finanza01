@@ -106,7 +106,7 @@ function speak(my){if(my!==run)return;
  if(audioAttemptedKey!==audioKey&&audioUnavailableKey!==audioKey){
   audioAttemptedKey=audioKey;var audioUrl=PREVIEW?"/api/audio/preview/"+(si+1)+"/"+(sk+1):"/api/audio/"+M+"/"+L+"/"+(si+1)+"/"+(sk+1);
   var audio=new Audio(audioUrl),failed=false,resumeAt=audioResumeTime;currentAudio=audio;audio.preload="auto";audio.playbackRate=parseFloat(rsel.value)||1;
-  function fallback(){if(failed||my!==run)return;failed=true;audioUnavailableKey=audioKey;audioResumeTime=0;if(currentAudio===audio)currentAudio=null;talk(false);$("status").textContent="Audio DIO no disponible para esta frase. No se usará la voz del navegador."}
+  function fallback(){if(failed||my!==run)return;failed=true;audioUnavailableKey=audioKey;audioResumeTime=0;if(currentAudio===audio)currentAudio=null;talk(false);$("status").textContent="Audio DIO no disponible para esta frase. Pulsa «Repetir frase» cuando el clip esté disponible. No se usará la voz del navegador."}
   audio.onloadedmetadata=function(){if(my!==run||currentAudio!==audio)return;if(resumeAt>0&&resumeAt<audio.duration){audio.currentTime=resumeAt;audioResumeTime=resumeAt}};
   audio.onplay=function(){if(my!==run)return;mark();talk(true);$("status").textContent="Reproduciendo audio DIO"};
   audio.ontimeupdate=function(){if(my!==run||!isFinite(audio.duration)||audio.duration<=0)return;audioResumeTime=audio.currentTime;var fraction=Math.min(1,audio.currentTime/audio.duration);$("pbar").style.width=Math.round((si+(sk+fraction)/Math.max(1,parts.length))/steps.length*100)+"%";if(Date.now()-lastSave>5000)save(false)};
