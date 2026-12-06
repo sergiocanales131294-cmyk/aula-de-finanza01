@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Soporte · {{ thread.user_name }} · Administración{% endblock %}
+{% block wrapcls %}wrap wide{% endblock %}
+{% block body %}
+<style>
+.admin-support{max-width:1050px;margin:1.5rem auto 3rem;padding:0 1rem}
+.admin-support-head{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap;margin-bottom:1rem}
+.admin-support-head h1{font:600 clamp(1.8rem,4vw,2.45rem)/1.12 Fraunces,Georgia,serif;margin:.35rem 0}
+.admin-support-head p{color:var(--mute);margin:.35rem 0}
+.admin-support-card{padding:clamp(1rem,2.5vw,1.5rem);border:1px solid var(--line);border-radius:18px;background:var(--panel);margin:1rem 0}
+.admin-thread-messages{display:grid;gap:.9rem}
+.admin-thread-message{max-width:88%;padding:1rem;border-radius:14px;border:1px solid var(--line);background:var(--bg);white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6}
+.admin-thread-message.from-admin{margin-left:auto;border-color:rgba(198,155,69,.48);background:color-mix(in srgb,var(--gold) 8%,var(--bg))}
+.admin-thread-message .meta{display:flex;justify-content:space-between;gap:1rem;color:var(--mute);font-size:.78rem;margin-bottom:.45rem}
+.admin-reply label{display:block;font-weight:700;margin:.8rem 0 .35rem}
+.admin-reply textarea{width:100%;min-height:160px;padding:.8rem;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);font:inherit;resize:vertical}
+.admin-support-hint{color:var(--mute);font-size:.88rem}
+@media(max-width:600px){.admin-thread-message{max-width:100%}.admin-thread-message .meta{flex-direction:column;gap:.2rem}}
+</style>
+<main class="admin-support">
+<div class="admin-support-head"><div><a href="/admin/panel#soporte">← Volver a la bandeja</a><h1>{{ thread.subject }}</h1><p>{{ thread.user_name }} · <a href="/admin/usuario/{{ thread.user_id }}">{{ thread.user_email }}</a></p></div><span class="badge {{ 'bad' if thread.status == 'abierto' else ('gold' if thread.status == 'respondido' else 'ok') }}">{{ {'abierto':'Requiere atención','respondido':'Respondido','cerrado':'Cerrado'}.get(thread.status,thread.status) }}</span></div>
+<section class="admin-support-card"><div class="admin-thread-messages">
+{% for m in messages %}<article class="admin-thread-message {{ 'from-admin' if m.sender_role == 'admin' else '' }}"><div class="meta"><b>{{ 'Tú · Administración' if m.sender_role == 'admin' else thread.user_name }}</b><time>{{ (m.created_at or '')[:16]|replace('T',' ') }}</time></div><div>{{ m.body }}</div></article>{% endfor %}
+</div></section>
+<section class="admin-support-card"><h2 style="margin-top:0">Responder al estudiante</h2><p class="admin-support-hint">La respuesta quedará en el espacio de soporte de {{ thread.user_name }}.</p>
+<form class="admin-reply" method="post" action="/admin/soporte/{{ thread.id }}"><input type="hidden" name="csrf" value="{{ support_token }}"><input type="hidden" name="action" value="reply"><label for="replyBody">Tu respuesta</label><textarea id="replyBody" name="body" maxlength="5000" required placeholder="Escribe una respuesta clara y útil..."></textarea><p class="admin-support-hint">Máximo 5,000 caracteres. No solicites datos de tarjeta ni contraseñas.</p><button class="btn" type="submit">Enviar respuesta</button></form>
+{% if thread.status != 'cerrado' %}<form method="post" action="/admin/soporte/{{ thread.id }}" style="margin-top:1rem"><input type="hidden" name="csrf" value="{{ support_token }}"><input type="hidden" name="action" value="close"><button class="btn ghost" type="submit" onclick="return confirm('¿Cerrar esta conversación? El estudiante podrá reabrirla escribiendo de nuevo.')">Cerrar conversación</button></form>{% else %}<p class="admin-support-hint">La conversación está cerrada. Si respondes, se marcará como respondida.</p>{% endif %}
+</section>
+</main>
+{% endblock %}

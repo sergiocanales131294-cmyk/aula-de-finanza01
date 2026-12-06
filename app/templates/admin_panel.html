@@ -13,7 +13,6 @@
 .admin-hero-actions a{display:inline-flex;align-items:center;gap:.45rem;text-decoration:none}
 .admin-hero .hero-side{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:.7rem;align-content:center}
 .admin-hero .hero-metric{padding:1rem;border-radius:14px;border:1px solid rgba(160,180,210,.15);background:rgba(5,11,22,.42);min-height:94px}
-.admin-hero .hero-metric:first-child{grid-column:1/-1}
 .admin-hero .hero-metric small{display:block;color:var(--mute);font-size:.78rem;margin-bottom:.38rem}
 .admin-hero .hero-metric strong{font:600 clamp(1.15rem,2.2vw,1.65rem) Fraunces,Georgia,serif;color:#f1cb78}
 .admin-hero .hero-metric span{font-size:.77rem;color:var(--mute);margin-left:.25rem}
@@ -21,7 +20,8 @@
 .admin-section-nav a{flex:none;padding:.5rem .8rem;border:1px solid var(--line);border-radius:999px;color:var(--mute);text-decoration:none;font-size:.84rem;font-weight:700;background:rgba(15,24,40,.7)}
 .admin-section-nav a:hover{border-color:var(--gold);color:var(--ink)}
 .admin-console .card>b{font-size:1.05rem;letter-spacing:.01em}
-@media(max-width:760px){.admin-hero{grid-template-columns:1fr}.admin-hero .hero-side{grid-template-columns:1fr 1fr}.admin-hero .hero-metric:first-child{grid-column:1/-1}}
+.inbox-heading{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+@media(max-width:760px){.admin-hero{grid-template-columns:1fr}.admin-hero .hero-side{grid-template-columns:1fr 1fr}}
 </style>
 <div class="admin-console">
 <section class="admin-hero">
@@ -35,9 +35,22 @@
     <div class="hero-metric"><small>Ingresos confirmados · acumulado</small><strong>{{ '%.2f'|format(stats.income / 100) }} USD</strong><span>{{ stats.payments }} pagos</span></div>
     <div class="hero-metric"><small>Acceso activo</small><strong>{{ stats.active }}</strong><span>suscripciones</span></div>
     <div class="hero-metric"><small>Por atender</small><strong>{{ stats.payouts_pending }}</strong><span>retiros</span></div>
+    <div class="hero-metric"><small>Soporte sin leer</small><strong>{{ support_unread }}</strong><span>mensajes</span></div>
   </div>
 </section>
-<nav class="admin-section-nav" aria-label="Secciones del centro de operaciones"><a href="#pagos">Pagos</a><a href="#usuarios">Estudiantes</a><a href="#retiros">Retiros</a><a href="#afiliados">Afiliados</a><a href="#comisiones">Comisiones</a><a href="#auditoria">Auditoría</a><a href="/admin/contenido">Contenido</a><a href="/admin/editor">Editor CMS</a></nav>
+<nav class="admin-section-nav" aria-label="Secciones del centro de operaciones"><a href="#soporte">Soporte{% if support_unread %} · {{ support_unread }} nuevos{% endif %}</a><a href="#pagos">Pagos</a><a href="#usuarios">Estudiantes</a><a href="#retiros">Retiros</a><a href="#afiliados">Afiliados</a><a href="#comisiones">Comisiones</a><a href="#auditoria">Auditoría</a><a href="/admin/contenido">Contenido</a><a href="/admin/editor">Editor CMS</a></nav>
+<div class="card support-inbox" id="soporte">
+  <div class="inbox-heading"><div><b>Bandeja de soporte</b><p class="note" style="margin:.3rem 0 0">Conversaciones organizadas por estudiante. Abre una conversación para responder o cerrarla.</p></div><span class="badge {{ 'bad' if support_unread else 'ok' }}">{{ support_unread }} sin leer</span></div>
+  <div style="overflow-x:auto;margin-top:.8rem"><table class="tbl">
+  <thead><tr><th>Estudiante</th><th>Asunto</th><th>Último mensaje</th><th>Estado</th><th>Pendientes</th><th></th></tr></thead>
+  <tbody>{% for t in support_threads %}
+  <tr><td><b>{{ t.user_name }}</b><br><span class="note">{{ t.user_email }}</span></td><td>{{ t.subject }}</td>
+  <td><span class="note">{{ 'Respuesta tuya' if t.last_sender == 'admin' else 'Mensaje del estudiante' }} · </span>{{ (t.last_body or '')[:115] }}{% if (t.last_body or '')|length > 115 %}…{% endif %}</td>
+  <td><span class="tag {{ 'pagada' if t.status == 'respondido' else ('reversada' if t.status == 'cerrado' else 'pendiente') }}">{{ {'abierto':'Abierto','respondido':'Respondido','cerrado':'Cerrado'}.get(t.status,t.status) }}</span></td>
+  <td>{% if t.unread %}<span class="badge bad">{{ t.unread }} nuevo(s)</span>{% else %}<span class="note">—</span>{% endif %}</td>
+  <td><a class="btn ghost" href="/admin/soporte/{{ t.id }}">Abrir hilo</a></td></tr>
+  {% else %}<tr><td colspan="6" class="note">Todavía no hay mensajes. Cuando un estudiante escriba a soporte, la conversación aparecerá aquí.</td></tr>{% endfor %}</tbody></table></div>
+</div>
 <div class="panel-head">
   <div><span class="eyebrow">Vista en tiempo real</span><h2 style="margin:.2rem 0 .3rem">Indicadores generales</h2><p class="note" style="margin:0">Operación, estudiantes y finanzas en una sola vista.</p></div>
   <span class="badge gold">Panel privado</span>

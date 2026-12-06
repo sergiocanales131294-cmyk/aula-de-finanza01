@@ -38,7 +38,8 @@ with tempfile.TemporaryDirectory() as td:
         assert "Completa tu compra" in page.text and "Tu pedido" in page.text
         assert "Registro" in page.text and "Pago" in page.text  # pasos
         # Sin pago: el menú de estudiante NO aparece; solo "Completar mi compra"
-        assert "Completar mi compra" in page.text
+        assert "Completar mi compra" in page.text and 'href="/soporte"' in page.text
+        assert client.get("/soporte").status_code == 200  # soporte disponible también para consultas de acceso/facturación
         assert "Mi curso" not in page.text and "Mi panel" not in page.text
 
         # --- 2. Sin pago no se entra al aula ni al panel ---
@@ -70,7 +71,7 @@ with tempfile.TemporaryDirectory() as td:
         assert "¡Qué bueno verte de nuevo!" in home.text and "Ir a mi curso" in home.text
         nav = home.text.split("<nav class=\"top\">", 1)[1].split("</nav>", 1)[0]
         assert 'href="/muestra"' not in nav and 'href="/#temario"' not in nav
-        assert 'href="/panel"' in nav and 'href="/curso"' in nav
+        assert 'href="/panel"' in nav and 'href="/curso"' in nav and 'href="/soporte"' in nav
         assert "29 USD" not in home.text and "Comprar el curso" not in home.text
         assert "Crear cuenta" not in home.text and "Iniciar sesión" not in home.text
         assert 'href="/curso">Ir a mi curso' in home.text and 'href="/panel">Ver mi progreso' in home.text
@@ -80,6 +81,13 @@ with tempfile.TemporaryDirectory() as td:
         assert panel.status_code == 200 and "Tu progreso" in panel.text
         assert "Programa de referidos" in panel.text  # aún sin completar: progreso hacia el desbloqueo
         assert client.get("/perfil").status_code == 200
+        support_page = client.get("/soporte")
+        assert support_page.status_code == 200 and "Iniciar una conversación" in support_page.text
+        support_token = support_page.text.split('name="csrf" value="', 1)[1].split('"', 1)[0]
+        support_send = client.post("/soporte", headers=ORIGIN, data={
+            "csrf": support_token, "subject": "No puedo abrir una lección", "body": "La clase se queda cargando."
+        }, follow_redirects=False)
+        assert support_send.status_code == 303 and support_send.headers["location"] == "/soporte?enviado=1"
 
         # --- 5. Completar el curso -> enlace de referido en el panel ---
         with get_db() as c:
@@ -134,6 +142,16 @@ with tempfile.TemporaryDirectory() as td:
         assert client.get("/admin/contenido/1/1", follow_redirects=False).status_code == 200
         adm = client.get("/admin/panel").text
         assert "Avisos por correo de retiros (SMTP)" in adm
+        assert "Bandeja de soporte" in adm and "No puedo abrir una lección" in adm and "1 sin leer" in adm
+        with get_db() as c:
+            support_thread = c.execute("SELECT id FROM support_threads WHERE user_id=1").fetchone()
+        thread_page = client.get(f"/admin/soporte/{support_thread['id']}")
+        assert thread_page.status_code == 200 and "La clase se queda cargando." in thread_page.text
+        admin_support_token = thread_page.text.split('name="csrf" value="', 1)[1].split('"', 1)[0]
+        reply = client.post(f"/admin/soporte/{support_thread['id']}", headers=ORIGIN, data={
+            "csrf": admin_support_token, "action": "reply", "body": "Prueba con otra ventana del navegador."
+        }, follow_redirects=False)
+        assert reply.status_code == 303
         # El admin procesa el retiro
         pay = client.post(f"/admin/retiro/{p['id']}/pagar", headers=ORIGIN, data={"note": "tx-123"}, follow_redirects=False)
         assert pay.status_code == 303
@@ -143,6 +161,9 @@ with tempfile.TemporaryDirectory() as td:
         client.post("/salir", headers=ORIGIN)
         client.post("/login", headers=ORIGIN, data={
             "email": "alumno@example.com", "password": "ClaveSegura123"})
+        student_support = client.get("/soporte")
+        assert "Prueba con otra ventana del navegador." in student_support.text
+        assert "La clase se queda cargando." in student_support.text
 
         # --- 9. Perfil editable ---
         upd = client.post("/perfil", headers=ORIGIN, data={"name": "Alumno Nuevo Nombre", "country": "Costa Rica"}, follow_redirects=False)
