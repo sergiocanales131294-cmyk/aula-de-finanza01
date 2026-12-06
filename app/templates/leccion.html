@@ -22,7 +22,9 @@
 <button class="btn ghost" id="nextBtn" disabled title="Siguiente paso">Siguiente ⏭</button>
 <button class="btn ghost" id="repBtn" disabled title="Repetir la frase actual">↺ Repetir frase</button>
 <span class="sp"></span>
-<select id="voiceSel" aria-label="Voz masculina del navegador">
+<span class="voice-primary" aria-label="Voz principal DIO">🔊 DIO <small>principal</small></span>
+<span class="voice-fallback" aria-label="Respaldo automático">Respaldo automático del dispositivo</span>
+<select id="voiceSel" aria-label="Voz de respaldo del navegador" hidden>
 <option value="">Buscando voces del navegador…</option>
 </select>
 <button class="btn ghost" id="voiceTest" type="button" hidden>Probar voz</button>

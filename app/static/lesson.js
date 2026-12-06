@@ -44,17 +44,17 @@ function updateInstructor(voice){var female=!!voice&&voiceKind(voice)==="female"
  if(box)box.setAttribute("aria-label",female?"Instructora de la clase":"Instructor de la clase");
  if(label)label.textContent=female?"Instructora de Aula de Finanzas":"Instructor de Aula de Finanzas"}
 function updateVoiceTest(){var v=chosenVoice();$("voiceTest").hidden=!v;$("voiceTest").disabled=!v}
-function refreshNativeVoices(){if(!vsel)return;if(!window.speechSynthesis){vsel.disabled=true;vsel.innerHTML="<option value=''>Voz no disponible</option>";$("voiceNotice").textContent="Este navegador no ofrece voz. Prueba con un navegador actualizado y una voz española instalada en el teléfono.";$("voiceTest").hidden=true;return}
+function refreshNativeVoices(){if(!vsel)return;if(!window.speechSynthesis){vsel.disabled=true;vsel.innerHTML="<option value=''>Voz de respaldo no disponible</option>";$("voiceNotice").textContent="DIO es la voz principal; este dispositivo no ofrece voz de respaldo si falta un clip.";$("voiceTest").hidden=true;return}
  var previous="";try{previous=localStorage.getItem("vozNavegador")||""}catch(e){}
  var all=window.speechSynthesis.getVoices();nativeVoices=all.filter(function(v){return v.localService!==false&&/^es([_-]|$)/i.test(v.lang||"")});
  function rank(v){return voiceKind(v)==="male"?0:voiceKind(v)==="female"?1:2}
  nativeVoices.sort(function(a,b){return rank(a)-rank(b)});vsel.innerHTML="";
  if(!nativeVoices.length){var empty=document.createElement("option");empty.value="";empty.textContent="No hay voz en español";vsel.appendChild(empty);vsel.disabled=true;
-  $("voiceNotice").textContent="El curso reproducirá su audio cuando esté disponible; para el respaldo, instala una voz española en el teléfono.";$("voiceTest").hidden=true;return}
+  $("voiceNotice").textContent="DIO es la voz principal. Si un clip falta, el dispositivo intentará usar automáticamente una voz española.";$("voiceTest").hidden=true;return}
  vsel.disabled=false;var placeholder=document.createElement("option");placeholder.value="";placeholder.textContent="Elige una voz";vsel.appendChild(placeholder);
  nativeVoices.forEach(function(v,i){var o=document.createElement("option");o.value=String(i);var kind=voiceKind(v);o.textContent=v.name+" · "+v.lang+(kind==="male"?" (masculina)":kind==="female"?" (femenina)":"");vsel.appendChild(o)});
  var idx=nativeVoices.findIndex(function(v){return v.voiceURI===previous});if(idx<0)idx=nativeVoices.findIndex(function(v){return voiceKind(v)==="male"});if(idx<0)idx=nativeVoices.findIndex(function(v){return voiceKind(v)==="female"});if(idx<0&&nativeVoices.length)idx=0;vsel.value=idx>=0?String(idx):"";
- $("voiceNotice").textContent="Se usa el audio de la clase cuando está disponible; la voz elegida es el respaldo.";updateVoiceTest();updateInstructor(chosenVoice());
+ $("voiceNotice").textContent="DIO es la voz principal. El navegador solo se usa automáticamente como respaldo si falta un clip.";updateVoiceTest();updateInstructor(chosenVoice());
 }
 refreshNativeVoices();if(window.speechSynthesis)window.speechSynthesis.addEventListener?window.speechSynthesis.addEventListener("voiceschanged",refreshNativeVoices):window.speechSynthesis.onvoiceschanged=refreshNativeVoices;
 vsel.onchange=function(){var v=chosenVoice();if(v)try{localStorage.setItem("vozNavegador",v.voiceURI)}catch(e){}updateVoiceTest();updateInstructor(v);
@@ -104,7 +104,7 @@ function speak(my){if(my!==run)return;
   var audio=new Audio(audioUrl),failed=false,resumeAt=audioResumeTime;currentAudio=audio;audio.preload="auto";audio.playbackRate=parseFloat(rsel.value)||1;
   function fallback(){if(failed||my!==run)return;failed=true;audioUnavailableKey=audioKey;audioResumeTime=0;if(currentAudio===audio)currentAudio=null;speak(my)}
   audio.onloadedmetadata=function(){if(my!==run||currentAudio!==audio)return;if(resumeAt>0&&resumeAt<audio.duration){audio.currentTime=resumeAt;audioResumeTime=resumeAt}};
-  audio.onplay=function(){if(my!==run)return;mark();talk(true);$("status").textContent="Reproduciendo el audio de la clase"};
+  audio.onplay=function(){if(my!==run)return;mark();talk(true);$("status").textContent="Reproduciendo audio DIO"};
   audio.ontimeupdate=function(){if(my!==run||!isFinite(audio.duration)||audio.duration<=0)return;audioResumeTime=audio.currentTime;var fraction=Math.min(1,audio.currentTime/audio.duration);$("pbar").style.width=Math.round((si+(sk+fraction)/Math.max(1,parts.length))/steps.length*100)+"%";if(Date.now()-lastSave>5000)save(false)};
   audio.onended=function(){if(my!==run)return;if(currentAudio===audio)currentAudio=null;audioResumeTime=0;talk(false);sk++;audioAttemptedKey="";speak(my)};
   audio.onerror=fallback;
