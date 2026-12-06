@@ -21,7 +21,7 @@
 @media(max-width:600px){.support-message{max-width:100%}.support-message .meta{flex-direction:column;gap:.2rem}}
 </style>
 <main class="support-page">
-<section class="support-hero"><span class="eyebrow">Acompañamiento al estudiante</span><h1>{{ 'Conversación de soporte' if thread else 'Nueva conversación' }}</h1><p>Tu mensaje y las respuestas quedan guardados en esta conversación. Para tratar otro tema, inicia un asunto nuevo desde tu bandeja.</p><div class="actions" style="margin-top:1rem"><a class="btn ghost" href="/soporte">← Volver a la bandeja</a>{% if thread %}<a class="btn ghost" href="/soporte/nuevo">+ Nuevo asunto</a>{% endif %}</div></section>
+<section class="support-hero"><span class="eyebrow">Acompañamiento al estudiante</span><h1>{{ 'Conversación de soporte' if thread else 'Nueva conversación' }}</h1><p>Tu mensaje y las respuestas quedan guardados en esta conversación. Para tratar otro tema, inicia un asunto nuevo desde tu bandeja.</p><div class="actions" style="margin-top:1rem"><a class="btn ghost" href="/soporte">← Volver a la bandeja</a></div></section>
 {% if sent %}<div class="support-notice" role="status">Tu mensaje se envió y quedó guardado en la conversación.</div>{% endif %}
 {% if thread %}
 <section class="support-card"><div style="display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap"><div><span class="eyebrow">Tu conversación</span><h2 style="margin:.3rem 0">{{ thread.subject }}</h2></div><span class="badge {{ 'bad' if thread.status == 'abierto' else ('gold' if thread.status == 'respondido' else 'ok') }}">{{ {'abierto':'Esperando respuesta','respondido':'Respuesta recibida','cerrado':'Cerrado'}.get(thread.status,thread.status) }}</span></div>

@@ -516,12 +516,16 @@ def record_payment(uid, invoice_id, subscription_id, variant, kind, amount, curr
 def render(request, name, **ctx):
     u = current_user(request)
     support_unread = 0
-    if is_admin(u):
-        try:
-            with get_db() as c:
+    try:
+        with get_db() as c:
+            if is_admin(u):
                 support_unread = c.execute("SELECT COUNT(*) FROM support_messages WHERE sender_role='student' AND read_at IS NULL").fetchone()[0]
-        except sqlite3.OperationalError:
-            pass
+            elif u:
+                support_unread = c.execute("""SELECT COUNT(*) FROM support_messages m
+                    JOIN support_threads t ON t.id=m.thread_id
+                    WHERE t.user_id=? AND m.sender_role='admin' AND m.read_at IS NULL""", (u["id"],)).fetchone()[0]
+    except sqlite3.OperationalError:
+        pass
     return tpl.TemplateResponse(request, name, {
         "user": u, "support_unread": support_unread, "price": PRICE, "alumni_price": ALUMNI_PRICE, "dev": DEV, "asset_v": asset_v(),
         "ref_text": f"{REF_FIXED:g} USD" if REF_FIXED > 0 else f"{REF_PCT:g}%",
@@ -985,6 +989,18 @@ def check_support_csrf(request: Request, token: str):
     expected = request.session.get("support_csrf", "")
     if not expected or not token or not hmac.compare_digest(expected, token):
         raise HTTPException(403, "Formulario vencido. Recarga la página e inténtalo de nuevo.")
+
+@app.get("/soporte/no-leidos")
+def support_unread_endpoint(request: Request):
+    u = current_user(request)
+    if not u: raise HTTPException(401, "Inicia sesión para consultar tus mensajes.")
+    with get_db() as c:
+        if is_admin(u):
+            count = c.execute("SELECT COUNT(*) FROM support_messages WHERE sender_role='student' AND read_at IS NULL").fetchone()[0]
+        else:
+            count = c.execute("""SELECT COUNT(*) FROM support_messages m JOIN support_threads t ON t.id=m.thread_id
+                                WHERE t.user_id=? AND m.sender_role='admin' AND m.read_at IS NULL""", (u["id"],)).fetchone()[0]
+    return JSONResponse({"count": count}, headers={"Cache-Control": "no-store"})
 
 def _support_messages(c, thread_id):
     rows = c.execute("SELECT * FROM support_messages WHERE thread_id=? ORDER BY id", (thread_id,)).fetchall()
