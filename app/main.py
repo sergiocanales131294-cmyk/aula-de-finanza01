@@ -521,8 +521,11 @@ def home(request: Request):
         cta, cta_label = "/suscribirse", "Comprar el curso"
     else:
         cta, cta_label = "/registro", None
+    done_count = len(done_keys(u["id"])) if u and is_active(u) and not is_admin(u) else 0
+    total_lessons = len(CURSO) * LESSONS_PER_MODULE
     return render(request, "home.html", modules=CURSO, n=LESSONS_PER_MODULE, preview=True,
-                  cta=cta, cta_label=cta_label)
+                  cta=cta, cta_label=cta_label, done_count=done_count,
+                  total_lessons=total_lessons)
 
 @app.get("/muestra")
 def preview(request: Request):

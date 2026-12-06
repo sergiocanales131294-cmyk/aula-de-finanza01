@@ -67,6 +67,9 @@ with tempfile.TemporaryDirectory() as td:
 
         home = client.get("/")
         assert "Mi curso" in home.text and "Mi panel" in home.text  # menú aparece solo con pago
+        assert "¡Qué bueno verte de nuevo!" in home.text and "Ir a mi curso" in home.text
+        assert "29 USD" not in home.text and "Comprar el curso" not in home.text
+        assert "de 100 clases completadas" in home.text and "Tu progreso se guarda automáticamente" in home.text
         assert client.get("/curso").status_code == 200
         panel = client.get("/panel")
         assert panel.status_code == 200 and "Tu progreso" in panel.text
@@ -83,6 +86,9 @@ with tempfile.TemporaryDirectory() as td:
             c.execute("INSERT OR REPLACE INTO certs VALUES('ABC123FINAL',1,'final','Alumno Prueba',?)", (now(),))
             c.execute("UPDATE users SET course_completed_at=?, ref_window_until=?, ref_code='AUFN_00001' WHERE id=1",
                       (now(), "2030-01-01T00:00:00"))
+        home = client.get("/")
+        assert "100%" in home.text and "Comparte el curso" in home.text
+        assert "29 USD" not in home.text
         panel = client.get("/panel")
         assert "Tu enlace de referido" in panel.text and "AUFN_00001" in panel.text
         assert "http://testserver/?ref=AUFN_00001" in panel.text
