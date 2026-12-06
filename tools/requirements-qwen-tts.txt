@@ -1,0 +1,2 @@
+# Isolated GitHub Actions generation; do not install in the Render web service.
+qwen-tts==0.1.1

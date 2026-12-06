@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate Spanish MP3 clips per spoken sentence, conditioned on DIO's sample."""
+"""Generate DIO-cloned Spanish MP3 clips per complete narration sentence."""
 from __future__ import annotations
 
 import argparse
@@ -10,10 +10,18 @@ import subprocess
 import tempfile
 from pathlib import Path
 
+DIO_REFERENCE_TRANSCRIPT = (
+    "Bienvenido al módulo uno, Finanzas personales. "
+    "En esta primera clase vamos a construir la base sobre la que se apoya todo el curso. "
+    "Más adelante hablaremos de inversiones, de negocios digitales, de sociedades y de impuestos, "
+    "pero nada de eso funciona si no entiendes cómo se mueve tu dinero todos los días."
+)
+MODEL_ID = "Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+
 
 def split_sentences(text: str) -> list[str]:
-    """Split at sentence and clause punctuation, matching the player's captions."""
-    return [part.strip() for part in re.findall(r"[^,.!?;]+[,;.!?]*", text) if part.strip()]
+    """Keep generated clips aligned with the exact sentence captions in the player."""
+    return [part.strip() for part in re.findall(r"[^.!?]+[.!?]*", text) if part.strip()]
 
 
 def main() -> int:
@@ -37,8 +45,7 @@ def main() -> int:
         for step_index, step in enumerate(steps, start=1):
             if not isinstance(step, dict):
                 raise ValueError(f"Step {step_index} must be an object.")
-            text = str(step.get("say", "")).strip()
-            sentences = split_sentences(text)
+            sentences = split_sentences(str(step.get("say", "")).strip())
             if not sentences:
                 raise ValueError(f"Step {step_index} has no narration sentences.")
             phrases.extend((step_index, phrase_index, sentence)
@@ -47,37 +54,48 @@ def main() -> int:
         raise SystemExit(f"Invalid lesson JSON: {exc}") from exc
 
     try:
-        from scipy.io.wavfile import write as write_wav
-        from pocket_tts import TTSModel
+        import soundfile as sf
+        import torch
+        from qwen_tts import Qwen3TTSModel
     except ImportError as exc:
-        raise SystemExit("Install tools/requirements-pocket-tts-preview.txt first.") from exc
+        raise SystemExit("Install tools/requirements-qwen-tts.txt first.") from exc
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    model = TTSModel.load_model(language="spanish")
-    voice_state = model.get_state_for_audio_prompt(str(args.voice_audio))
+    model = Qwen3TTSModel.from_pretrained(
+        MODEL_ID,
+        device_map="cpu",
+        dtype=torch.float32,
+    )
+    voice_prompt = model.create_voice_clone_prompt(
+        ref_audio=str(args.voice_audio),
+        ref_text=DIO_REFERENCE_TRANSCRIPT,
+        x_vector_only_mode=False,
+    )
 
-    with tempfile.TemporaryDirectory(prefix="aula-tts-") as temp_dir:
+    with tempfile.TemporaryDirectory(prefix="aula-qwen-tts-") as temp_dir:
         temp = Path(temp_dir)
         for step_index, phrase_index, text in phrases:
-            generated = model.generate_audio(voice_state, text)
-            samples = generated.detach().cpu().numpy()
+            waveforms, sample_rate = model.generate_voice_clone(
+                text=text,
+                language="Spanish",
+                voice_clone_prompt=voice_prompt,
+            )
             wav_path = temp / f"step{step_index:02d}_phrase{phrase_index:02d}.wav"
             mp3_path = args.output_dir / f"step{step_index:02d}_phrase{phrase_index:02d}.mp3"
-            write_wav(str(wav_path), model.sample_rate, samples)
+            sf.write(str(wav_path), waveforms[0], sample_rate)
             subprocess.run(
                 [
                     "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
-                    "-i", str(wav_path), "-ac", "1",
-                    "-af", "asetrate=25400,aresample=24000,atempo=0.9449,highpass=f=90,equalizer=f=220:t=q:w=1:g=-3,adelay=100:all=1,apad=pad_dur=0.25",
-                    "-ar", "24000", "-codec:a", "libmp3lame", "-b:a", "64k", str(mp3_path),
+                    "-i", str(wav_path), "-ac", "1", "-ar", "24000",
+                    "-codec:a", "libmp3lame", "-b:a", "64k", str(mp3_path),
                 ],
                 check=True,
                 stdout=subprocess.DEVNULL,
                 stderr=subprocess.PIPE,
             )
-            del generated, samples
+            del waveforms
 
-    print(f"Generated {len(phrases)} sentence audio clips across {len(steps)} steps in {args.output_dir}.")
+    print(f"Generated {len(phrases)} Qwen/DIO sentence clips across {len(steps)} steps in {args.output_dir}.")
     return 0
 
 

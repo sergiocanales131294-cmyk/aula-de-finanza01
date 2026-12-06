@@ -84,7 +84,7 @@ function setMain(){mainBtn.textContent=!started?"▶ Iniciar clase":finished?"�
 
 /* pizarra y subtítulo sincronizados con la voz */
 function showStep(){var s=steps[si];audioAttemptedKey="";audioUnavailableKey="";audioResumeTime=0;$("board").innerHTML=s.board;
- parts=(s.say.match(/[^,.!?;]+[,;.!?]*/g)||[s.say]).map(function(x){return x.trim()}).filter(Boolean);
+ parts=(s.say.match(/[^.!?]+[.!?]*/g)||[s.say]).map(function(x){return x.trim()}).filter(Boolean);
  items=[].slice.call($("board").querySelectorAll(".coins span,.bars>div"));
  var stop={"para":1,"como":1,"desde":1,"sobre":1,"entre":1,"tus":1,"sus":1,"todo":1,"cada":1,"porque":1,"cuando":1,"donde":1,"tambien":1,"hacia":1,"antes":1,"despues":1};
  var numberWords={"0":"cero","1":"uno una un","2":"dos","3":"tres","4":"cuatro","5":"cinco","6":"seis","7":"siete","8":"ocho","9":"nueve","10":"diez","12":"doce","15":"quince","20":"veinte","24":"veinticuatro","30":"treinta","50":"cincuenta","100":"cien ciento","200":"doscientos","250":"doscientos cincuenta","300":"trescientos","400":"cuatrocientos","800":"ochocientos","1000":"mil","1100":"mil cien","3000":"tres mil","3500":"tres mil quinientos"};

@@ -52,13 +52,12 @@ jobs:
     if: github.event_name != 'pull_request'
     name: Generate and store private lesson audio
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     env:
       LESSON_MODULE: ${{ github.event.client_payload.module || inputs.module || '1' }}
       LESSON_NUMBER: ${{ github.event.client_payload.lesson || inputs.lesson || '1' }}
       RENDER_APP_URL: ${{ vars.RENDER_APP_URL }}
       AUDIO_PIPELINE_TOKEN: ${{ secrets.AUDIO_PIPELINE_TOKEN }}
-      HF_TOKEN: ${{ secrets.HF_TOKEN }}
       HF_HUB_DISABLE_TELEMETRY: "1"
       HF_HUB_DISABLE_PROGRESS_BARS: "1"
     steps:
@@ -79,13 +78,13 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
-          cache-dependency-path: tools/requirements-pocket-tts-preview.txt
+          cache-dependency-path: tools/requirements-qwen-tts.txt
 
       - name: Install isolated CPU dependencies
         run: >-
           python -m pip install --extra-index-url
           https://download.pytorch.org/whl/cpu
-          -r tools/requirements-pocket-tts-preview.txt
+          -r tools/requirements-qwen-tts.txt
 
       - name: Ensure MP3 encoder is available
         run: |
@@ -113,7 +112,7 @@ jobs:
             -o "$RUNNER_TEMP/lesson.json"
           test -s "$RUNNER_TEMP/lesson.json"
 
-      - name: Generate DIO MP3 clips aligned to narration sentences
+      - name: Generate sentence clips with Qwen and DIO reference
         run: >-
           python tools/generate_lesson_audio.py
           --lesson-json "$RUNNER_TEMP/lesson.json"

@@ -24,7 +24,7 @@ class LandingStructureCheck(HTMLParser):
 assert first_sentences("Una frase. Dos! Tres?", 2) == "Una frase. Dos!"
 assert lesson_sample(1, 1, 1).startswith("Bienvenido al módulo uno")
 from tools.generate_lesson_audio import split_sentences
-assert split_sentences("Primera frase. Otra más, y sigue! ¿Una pregunta? Sí.") == ["Primera frase.", "Otra más,", "y sigue!", "¿Una pregunta?", "Sí."]
+assert split_sentences("Primera frase. Otra más, y sigue! ¿Una pregunta? Sí.") == ["Primera frase.", "Otra más, y sigue!", "¿Una pregunta?", "Sí."]
 
 with tempfile.TemporaryDirectory() as td:
     os.environ["DB_PATH"] = str(Path(td) / "smoke.db")
