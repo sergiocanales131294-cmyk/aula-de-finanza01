@@ -469,6 +469,7 @@ def render(request, name, **ctx):
         "stripe_ready": STRIPE_READY, "stripe_alumni_ready": bool(STRIPE_KEY and STRIPE_ALUMNI_PRICE and STRIPE_HOOK),
         "adm": is_admin(u), "editorok": is_editor(u), "refok": ref_eligible(u),
         "active": bool(u) and is_active(u), "mail_ready": MAIL_READY,
+        "renewal_drop": bool(STRIPE_ALUMNI_PRICE),
         "completed": course_complete(u), "site": site_content(True), **ctx})
 
 def gate(request):
@@ -665,6 +666,9 @@ def pay_stripe(request: Request, kind: str = Form("principal")):
     if kind == "alumni":
         if not (course_complete(u) or is_admin(u)): return RedirectResponse("/curso", 303)
         if alumni_active(u): return RedirectResponse("/referidos", 303)
+        # Con suscripción principal activa ya paga la renovación (10 USD):
+        # no se crea una segunda suscripción alumni (doble cobro).
+        if u["sub_status"] in ("active", "on_trial"): return RedirectResponse("/referidos", 303)
     elif is_active(u):
         return RedirectResponse("/curso", 303)
     if not LEGAL_READY:
@@ -736,6 +740,39 @@ def _stripe_apply(uid, invoice_id, subscription_id, kind, amount_cents, currency
     record_payment(uid, invoice_id, subscription_id, price_id, kind, amount_cents, currency)
     return True
 
+def _stripe_ensure_renewal_schedule(subscription_id):
+    """Programa la renovación automática de la suscripción principal: 29 USD
+    el primer mes y el precio alumni (10 USD) a partir del segundo mes,
+    mediante un schedule de suscripción de Stripe.
+
+    Idempotente: si la suscripción ya tiene schedule, no hace nada. Solo se
+    activa si STRIPE_ALUMNI_PRICE_ID está configurado; sin él la suscripción
+    renueva a 29 USD. Nunca lanza excepciones (el webhook debe responder 200)."""
+    if not (STRIPE_KEY and STRIPE_PRICE and STRIPE_ALUMNI_PRICE and subscription_id):
+        return False
+    h = {"Authorization": f"Bearer {STRIPE_KEY}"}
+    try:
+        r = httpx.get(f"https://api.stripe.com/v1/subscriptions/{subscription_id}", headers=h, timeout=20)
+        r.raise_for_status()
+        sub = r.json()
+        if sub.get("schedule"):
+            return True  # ya tiene schedule (p. ej. reintento del webhook)
+        items = ((sub.get("items") or {}).get("data") or [])
+        period_end = items[0].get("current_period_end") if items else None
+        if not period_end:
+            return False
+        form = {
+            "subscription": subscription_id,
+            "phases[0][end_date]": str(period_end),
+            "phases[0][items][0][price]": STRIPE_PRICE,
+            "phases[1][items][0][price]": STRIPE_ALUMNI_PRICE,
+        }
+        r2 = httpx.post("https://api.stripe.com/v1/subscription_schedules", data=form, headers=h, timeout=20)
+        r2.raise_for_status()
+        return True
+    except (httpx.HTTPError, KeyError, ValueError, TypeError):
+        return False
+
 @app.post("/webhooks/stripe")
 async def stripe_webhook(request: Request):
     raw = await request.body()
@@ -774,6 +811,9 @@ async def stripe_webhook(request: Request):
             _stripe_apply(uid, str(obj.get("payment_intent") or obj.get("id")), obj.get("subscription"),
                           kind, int(obj.get("amount_total") or 0), (obj.get("currency") or "USD").upper(),
                           STRIPE_ALUMNI_PRICE if kind == "alumni" else STRIPE_PRICE)
+            if kind == "principal":
+                # 29 USD el primer mes; desde el segundo, renovación a 10 USD.
+                _stripe_ensure_renewal_schedule(obj.get("subscription"))
     elif ev == "invoice.paid":
         if uid:
             price_id = ""
@@ -781,9 +821,20 @@ async def stripe_webhook(request: Request):
                 price_id = obj["lines"]["data"][0]["price"]["id"]
             except (KeyError, TypeError, IndexError):
                 pass
-            kind = "alumni" if STRIPE_ALUMNI_PRICE and price_id == STRIPE_ALUMNI_PRICE else "principal"
+            sub_id = str(obj.get("subscription") or "")
+            kind = "principal"
+            if STRIPE_ALUMNI_PRICE and price_id == STRIPE_ALUMNI_PRICE:
+                # El precio de 10 USD también es la renovación automática de la
+                # suscripción principal: solo es "alumni" si viene de OTRA
+                # suscripción distinta de la principal del usuario.
+                with get_db() as c:
+                    row = c.execute("SELECT sub_id FROM users WHERE id=?", (uid,)).fetchone()
+                if not row or (row["sub_id"] or "") != sub_id:
+                    kind = "alumni"
             _stripe_apply(uid, str(obj.get("payment_intent") or obj.get("id")), obj.get("subscription"),
                           kind, int(obj.get("amount_paid") or 0), (obj.get("currency") or "USD").upper(), price_id)
+            if kind == "principal" and obj.get("billing_reason") == "subscription_create":
+                _stripe_ensure_renewal_schedule(sub_id)  # respaldo si falló en el checkout
     elif ev == "charge.refunded":
         pi = str(obj.get("payment_intent") or "")
         if pi:
