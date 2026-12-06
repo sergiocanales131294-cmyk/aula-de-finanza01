@@ -83,6 +83,9 @@ if LESSON_AUDIO_DIR == MEDIA_DIR or MEDIA_DIR in LESSON_AUDIO_DIR.parents:
     raise RuntimeError("LESSON_AUDIO_DIR debe estar fuera del directorio público /media")
 LESSON_AUDIO_DIR.mkdir(parents=True, exist_ok=True)
 LESSON_AUDIO_MAX_BYTES = 20 * 1024 * 1024
+AUDIO_PIPELINE_TOKEN = os.getenv("AUDIO_PIPELINE_TOKEN", "")
+GITHUB_TTS_DISPATCH_TOKEN = os.getenv("GITHUB_TTS_DISPATCH_TOKEN", "")
+GITHUB_TTS_REPOSITORY = os.getenv("GITHUB_TTS_REPOSITORY", "sergiocanales131294-cmyk/aula-de-finanza01")
 
 # Lifespan: inicializa DB y ejecuta migraciones al arranque.
 # Garantiza que las tablas existan en el primer deploy del volumen vacío.
@@ -107,7 +110,9 @@ app.add_middleware(SessionMiddleware, secret_key=SECRET_KEY, same_site="lax",
 async def security_headers_and_csrf(request: Request, call_next):
     # Los POST del navegador deben proceder del mismo origen. Stripe llama
     # al webhook servidor-a-servidor y se valida con su firma HMAC.
-    if request.method in {"POST", "PUT", "PATCH", "DELETE"} and request.url.path not in ("/webhooks/stripe",):
+    if (request.method in {"POST", "PUT", "PATCH", "DELETE"}
+            and request.url.path != "/webhooks/stripe"
+            and not request.url.path.startswith("/internal/audio-pipeline/")):
         source = request.headers.get("origin") or request.headers.get("referer")
         if not source or urlsplit(source).netloc.lower() != request.headers.get("host", "").lower():
             return JSONResponse({"detail": "Solicitud de origen no permitido"}, status_code=403)
@@ -1267,6 +1272,79 @@ def lesson(request: Request, m: int, l: int):
 def _lesson_audio_path(m: int, l: int, step: int) -> Path:
     return LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}" / f"step{step:02d}.mp3"
 
+def _clear_lesson_audio(m: int, l: int):
+    folder = LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}"
+    if folder.is_dir():
+        for path in folder.glob("step*.mp3"):
+            path.unlink(missing_ok=True)
+        try: folder.rmdir()
+        except OSError: pass
+
+def _audio_pipeline_authorized(request: Request) -> bool:
+    supplied = request.headers.get("authorization", "")
+    expected = f"Bearer {AUDIO_PIPELINE_TOKEN}" if AUDIO_PIPELINE_TOKEN else ""
+    return bool(expected) and hmac.compare_digest(supplied, expected)
+
+def _queue_lesson_audio(m: int, l: int) -> bool:
+    if not GITHUB_TTS_DISPATCH_TOKEN: return False
+    url = f"https://api.github.com/repos/{GITHUB_TTS_REPOSITORY}/dispatches"
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "Authorization": f"Bearer {GITHUB_TTS_DISPATCH_TOKEN}",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    try:
+        response = httpx.post(url, headers=headers, json={
+            "event_type": "generate_lesson_audio",
+            "client_payload": {"module": int(m), "lesson": int(l)},
+        }, timeout=8.0)
+        if response.status_code != 204:
+            audit("system", "audio_dispatch_failed", f"{m}-{l}", f"GitHub HTTP {response.status_code}")
+            return False
+    except httpx.HTTPError as exc:
+        audit("system", "audio_dispatch_failed", f"{m}-{l}", type(exc).__name__)
+        return False
+    audit("system", "audio_generation_queued", f"{m}-{l}")
+    return True
+
+@app.get("/internal/audio-pipeline/source/{m}/{l}")
+def audio_pipeline_source(request: Request, m: int, l: int):
+    if not _audio_pipeline_authorized(request): raise HTTPException(404)
+    data = lesson_data(m, l)
+    if not data: raise HTTPException(404, "Lección no disponible.")
+    return JSONResponse({"module": m, "lesson": l,
+                         "steps": [{"say": str(step.get("say", ""))} for step in data["steps"]]},
+                        headers={"Cache-Control": "no-store"})
+
+@app.post("/internal/audio-pipeline/audio/{m}/{l}/{step}")
+async def audio_pipeline_upload(request: Request, m: int, l: int, step: int):
+    if not _audio_pipeline_authorized(request): raise HTTPException(404)
+    data = lesson_data(m, l)
+    if not data or not 1 <= step <= len(data.get("steps", [])):
+        raise HTTPException(404, "Lección o paso no encontrado.")
+    content_length = request.headers.get("content-length", "")
+    if content_length.isdigit() and int(content_length) > LESSON_AUDIO_MAX_BYTES:
+        raise HTTPException(413, "El MP3 supera el límite de 20 MB.")
+    chunks = []
+    received = 0
+    async for chunk in request.stream():
+        received += len(chunk)
+        if received > LESSON_AUDIO_MAX_BYTES:
+            raise HTTPException(413, "El MP3 supera el límite de 20 MB.")
+        chunks.append(chunk)
+    raw = b"".join(chunks)
+    is_mp3 = raw.startswith(b"ID3") or (len(raw) >= 2 and raw[0] == 0xFF and (raw[1] & 0xE0) == 0xE0)
+    if not is_mp3: raise HTTPException(400, "El contenido recibido no parece ser un MP3 válido.")
+    destination = _lesson_audio_path(m, l, step)
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    temporary = destination.with_name(destination.name + "." + secrets.token_hex(8) + ".tmp")
+    try:
+        temporary.write_bytes(raw)
+        os.replace(temporary, destination)
+    finally:
+        temporary.unlink(missing_ok=True)
+    return JSONResponse({"ok": True, "size_bytes": len(raw)}, headers={"Cache-Control": "no-store"})
+
 @app.get("/api/audio/{m}/{l}/{step}")
 def lesson_audio(request: Request, m: int, l: int, step: int):
     """Entrega audio solo a estudiantes activos con acceso a esa lección."""
@@ -1868,7 +1946,8 @@ def admin_lesson_edit(request: Request, m: int, l: int):
     current = lesson_data(m, l)
     raw = ov["data_json"] if ov and ov["data_json"] else json.dumps(current, ensure_ascii=False, indent=1) if current else ""
     return render(request, "admin_leccion.html", m=m, l=l, mod=CURSO[m - 1], raw=raw,
-                  published=ov["published"] if ov else 1, has_override=bool(ov and ov["data_json"]))
+                  published=ov["published"] if ov else 1, has_override=bool(ov and ov["data_json"]),
+                  audio_status=request.query_params.get("audio", ""))
 
 @app.post("/admin/contenido/{m}/{l}")
 def admin_lesson_save(request: Request, m: int, l: int, content_json: str = Form(...)):
@@ -1892,7 +1971,9 @@ def admin_lesson_save(request: Request, m: int, l: int, content_json: str = Form
                      updated_at=excluded.updated_at, updated_by=excluded.updated_by""",
                   (f"{m}-{l}", json.dumps(data, ensure_ascii=False), now(), u["email"]))
     audit(u["email"], "editar_leccion", f"{m}-{l}")
-    return RedirectResponse(f"/admin/contenido/{m}/{l}", 303)
+    _clear_lesson_audio(m, l)
+    queued = _queue_lesson_audio(m, l)
+    return RedirectResponse(f"/admin/contenido/{m}/{l}?audio={'encolado' if queued else 'pendiente'}", 303)
 
 @app.post("/admin/contenido/{m}/{l}/publicar")
 def admin_lesson_toggle(request: Request, m: int, l: int):
@@ -1904,7 +1985,9 @@ def admin_lesson_toggle(request: Request, m: int, l: int):
                      ON CONFLICT(key) DO UPDATE SET published=excluded.published, updated_at=excluded.updated_at, updated_by=excluded.updated_by""",
                   (f"{m}-{l}", new_pub, now(), u["email"]))
     audit(u["email"], "publicar_leccion" if new_pub else "despublicar_leccion", f"{m}-{l}")
-    return RedirectResponse("/admin/contenido", 303)
+    _clear_lesson_audio(m, l)
+    queued = _queue_lesson_audio(m, l) if new_pub else False
+    return RedirectResponse(f"/admin/contenido/{m}/{l}?audio={'encolado' if queued else 'pendiente'}", 303)
 
 @app.post("/admin/contenido/{m}/{l}/restaurar")
 def admin_lesson_restore(request: Request, m: int, l: int):
@@ -1912,7 +1995,9 @@ def admin_lesson_restore(request: Request, m: int, l: int):
     with get_db() as c:
         c.execute("DELETE FROM lesson_overrides WHERE key=?", (f"{m}-{l}",))
     audit(u["email"], "restaurar_leccion", f"{m}-{l}")
-    return RedirectResponse("/admin/contenido", 303)
+    _clear_lesson_audio(m, l)
+    queued = _queue_lesson_audio(m, l)
+    return RedirectResponse(f"/admin/contenido/{m}/{l}?audio={'encolado' if queued else 'pendiente'}", 303)
 
 
 # ---------- CMS visual y roles ----------

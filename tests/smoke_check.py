@@ -27,6 +27,8 @@ assert lesson_sample(1, 1, 1).startswith("Bienvenido al módulo uno")
 with tempfile.TemporaryDirectory() as td:
     os.environ["DB_PATH"] = str(Path(td) / "smoke.db")
     os.environ["LESSON_AUDIO_DIR"] = str(Path(td) / "lesson_audio_private")
+    os.environ["AUDIO_PIPELINE_TOKEN"] = "test-audio-pipeline-token"
+    os.environ["GITHUB_TTS_DISPATCH_TOKEN"] = ""
     os.environ["SECRET_KEY"] = "smoke-test-secret-key-which-is-long-enough-123456"
     os.environ["ADMIN_EMAILS"] = "admin@example.com"
     os.environ["APP_URL"] = "http://testserver"
@@ -104,6 +106,14 @@ with tempfile.TemporaryDirectory() as td:
         assert protected_audio.status_code == 200 and protected_audio.content == fake_mp3
         assert protected_audio.headers["cache-control"] == "private, no-store"
         assert protected_audio.headers["content-type"].startswith("audio/mpeg")
+        assert client.get("/media/m01/l01/step01.mp3").status_code == 404
+        assert client.get("/internal/audio-pipeline/source/1/1").status_code == 404
+        pipeline_headers = {"Authorization": "Bearer test-audio-pipeline-token"}
+        source_response = client.get("/internal/audio-pipeline/source/1/1", headers=pipeline_headers)
+        assert source_response.status_code == 200 and source_response.json()["steps"][0]["say"].startswith("Bienvenido")
+        pipeline_upload = client.post("/internal/audio-pipeline/audio/1/1/1", headers={
+            **pipeline_headers, "Content-Type": "audio/mpeg"}, content=fake_mp3)
+        assert pipeline_upload.status_code == 200
         save = client.post("/admin/editor/guardar", headers={"Origin": "http://testserver"}, data={
             "csrf": csrf, "hero_title": "Landing de prueba", "hero_subtitle": "Descripción de prueba",
             "hero_cta": "Entrar", "announcement": "Aviso", "about_title": "Presentación",
