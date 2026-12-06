@@ -661,6 +661,10 @@ def pay_stripe(request: Request, kind: str = Form("principal")):
         "customer_email": u["email"],
         "line_items[0][price]": price_id,
         "line_items[0][quantity]": "1",
+        # Managed Payments (activado por defecto en algunas cuentas) exige
+        # código fiscal en el producto; se desactiva en la sesión para no
+        # bloquear el checkout.
+        "managed_payments[enabled]": "false",
         "metadata[kind]": kind,
         "metadata[user_id]": str(u["id"]),
         "subscription_data[metadata][kind]": kind,
