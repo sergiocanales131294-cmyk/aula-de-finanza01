@@ -22,30 +22,26 @@ function loadQuiz(){fetch("/api/examen/"+M+"/"+L).then(function(r){if(!r.ok)thro
 
 if($("vid")){$("vid").onended=function(){$("status").textContent="Clase terminada. Responde el examen.";loadQuiz()};return}
 
-var run=0,si=0,sk=0,reach=0,paused=false,started=false,finished=false,timer=null,voices=[],lastSave=0,parts=[],items=[],itemCues=[];
-var vsel=$("voiceSel"),rsel=$("rateSel"),mainBtn=$("mainBtn"),prevBtn=$("prevBtn"),nextBtn=$("nextBtn"),repBtn=$("repBtn"),ol=$("idx");
+var run=0,si=0,sk=0,reach=0,paused=false,started=false,finished=false,timer=null,lastSave=0,parts=[],items=[],itemCues=[];
+var piperModulePromise=null,piperSession=null,piperSessionVoice="",piperLoading=false,audioContext=null,audioSource=null;
+var vsel=$("voiceSel"),rsel=$("rateSel"),mainBtn=$("mainBtn"),prevBtn=$("prevBtn"),nextBtn=$("nextBtn"),repBtn=$("repBtn"),ol=$("idx"),ASSET=root.dataset.assets;
 var titles=steps.map(function(s,i){if(s.title)return s.title;var d=document.createElement("div");d.innerHTML=s.board;var b=d.querySelector(".big");return b?b.textContent:"Paso "+(i+1)});
 
 /* avatar */
 function talk(on){var a=$("avatar");a.classList.toggle("talk",on)}
-function halt(){clearTimeout(timer);run++;try{speechSynthesis.cancel()}catch(e){}talk(false)}
+function halt(){clearTimeout(timer);run++;if(audioSource){try{audioSource.onended=null;audioSource.stop()}catch(e){}audioSource=null}talk(false)}
 
-/* voces: solo ofrece voces españolas identificadas como masculinas. */
-var maleVoiceDetected=false;
-function normalizedName(v){return (v.name||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()}
-function isFemaleVoice(v){return /female|femin|mujer|helena|sabina|dalia|laura|monica|elvira|zira|paulina|sofia/.test(normalizedName(v))}
-function isMaleVoice(v){var n=normalizedName(v);if(isFemaleVoice(v))return false;
- return /(^|[^a-z])(male|mascul|hombre|pablo|jorge|alvaro|raul|enrique|diego|carlos|antonio|juan|andres|sergio|miguel|david|manuel|roberto|joel|leonardo)([^a-z]|$)/.test(n)}
-function loadVoices(){var all=speechSynthesis.getVoices().filter(function(v){return /^es/i.test(v.lang)}),men=all.filter(isMaleVoice);maleVoiceDetected=men.length>0;
- voices=men.length?men:all.filter(function(v){return !isFemaleVoice(v)});vsel.innerHTML="";
- voices.forEach(function(v,i){var o=document.createElement("option");o.value=i;o.textContent=v.name+(maleVoiceDetected?" · masculina":" · voz del dispositivo");vsel.appendChild(o)});
- var notice=$("voiceNotice");if(!maleVoiceDetected&&voices.length)notice.textContent="Este dispositivo no identifica una voz masculina en español; se usará su voz española disponible con tono grave. La voz puede variar entre dispositivos.";
- else if(!voices.length)notice.textContent="No hay una voz española masculina disponible en este dispositivo. Instala o activa una voz en español en sus ajustes de voz.";
- else notice.textContent="";
- if(!voices.length){var none=document.createElement("option");none.value="";none.textContent="No hay voz masculina española";vsel.appendChild(none);vsel.disabled=true;return}vsel.disabled=false;
- var sv=null;try{sv=localStorage.getItem("voz")}catch(e){}voices.forEach(function(v,i){if(v.name===sv)vsel.value=i})}
-if("speechSynthesis" in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
-vsel.onchange=function(){var v=voices[vsel.value];if(v)try{localStorage.setItem("voz",v.name)}catch(e){}};
+/* Piper TTS: modelos españoles disponibles en el navegador; el texto no sale del dispositivo. */
+var voiceLabels={"es_MX-ald-medium":"Ald · Latinoamérica","es_ES-davefx-medium":"Davefx · España"};
+(function(){var saved=null;try{saved=localStorage.getItem("vozPiper")}catch(e){}if(saved&&voiceLabels[saved])vsel.value=saved})();
+vsel.onchange=function(){try{localStorage.setItem("vozPiper",vsel.value)}catch(e){};if(piperModulePromise){save(false);window.location.reload()}};
+function unlockAudio(){try{var C=window.AudioContext||window.webkitAudioContext;if(!C)return;if(!audioContext)audioContext=new C();if(audioContext.state==="suspended")audioContext.resume().catch(function(){})}catch(e){}}
+function getPiperSession(my){var voice=vsel.value;if(piperSession&&piperSessionVoice===voice)return Promise.resolve(piperSession);
+ piperLoading=true;$("status").textContent="Preparando voz "+(voiceLabels[voice]||"")+"…";
+ if(!piperModulePromise)piperModulePromise=import("/static/piper/piper_entry.js?v="+encodeURIComponent(ASSET));
+ return piperModulePromise.then(function(mod){return mod.TtsSession.create({voiceId:voice,progress:function(p){if(my!==run)return;
+  if(p&&p.total>0&&p.url&&p.url.endsWith(".onnx"))$("status").textContent="Descargando "+(voiceLabels[voice]||"voz")+": "+Math.round(p.loaded/p.total*100)+"%";
+ }})}).then(function(session){piperSession=session;piperSessionVoice=voice;piperLoading=false;return session}).catch(function(err){piperLoading=false;throw err})}
 
 /* progreso guardado en el servidor */
 function save(done){if(PREVIEW)return;var b=JSON.stringify({step:si,sent:sk,reach:reach,done:!!done});
@@ -79,12 +75,16 @@ function mark(){var n=parts.length;$("cap").textContent=parts[sk];
  if(Date.now()-lastSave>5000)save(false)}
 
 function speak(my){if(my!==run)return;
- if("speechSynthesis" in window&&!voices.length){talk(false);$("status").textContent="No se encontró una voz masculina en español en este dispositivo. Instala una voz masculina y recarga la clase.";return}
  if(sk>=parts.length){talk(false);timer=setTimeout(function(){next(my)},600);return}
- mark();
- if(!("speechSynthesis" in window)){talk(true);timer=setTimeout(function(){if(my!==run)return;talk(false);sk++;speak(my)},Math.max(2500,parts[sk].length*65));return}
- var u=new SpeechSynthesisUtterance(parts[sk]),v=voices[vsel.value];if(v){u.voice=v;u.lang=v.lang}else u.lang="es-ES";u.rate=parseFloat(rsel.value);u.pitch=maleVoiceDetected?0.94:0.78;
- u.onstart=function(){if(my===run)talk(true)};u.onend=function(){if(my===run){sk++;speak(my)}};u.onerror=function(){if(my===run){sk++;speak(my)}};speechSynthesis.speak(u)}
+ var phrase=parts[sk],voice=vsel.value;
+ $("status").textContent="Generando audio con "+(voiceLabels[voice]||"la voz elegida")+"…";
+ getPiperSession(my).then(function(session){if(my!==run)return null;return session.predict(phrase)}).then(function(blob){
+  if(!blob||my!==run)return;var C=window.AudioContext||window.webkitAudioContext;if(!C)throw new Error("Este navegador no admite audio local.");
+  if(!audioContext)audioContext=new C();return audioContext.resume().then(function(){return blob.arrayBuffer()}).then(function(data){return audioContext.decodeAudioData(data)}).then(function(buffer){
+   if(my!==run)return;mark();var source=audioContext.createBufferSource();source.buffer=buffer;source.playbackRate.value=parseFloat(rsel.value)||1;source.connect(audioContext.destination);audioSource=source;
+   source.onended=function(){if(my!==run)return;audioSource=null;talk(false);sk++;speak(my)};source.start(0);talk(true);
+  });
+ }).catch(function(err){if(my!==run)return;talk(false);$("status").textContent="No se pudo preparar la voz. Comprueba la conexión o prueba la otra voz.";console.error("Piper TTS:",err)})}
 function next(my){if(my!==run)return;si++;if(si>=steps.length){si=steps.length-1;finish();return}
  reach=Math.max(reach,si);sk=0;showStep();save(false);speak(my)}
 function finish(){finished=true;paused=false;reach=steps.length-1;talk(false);save(true);$("pbar").style.width="100%";
@@ -97,12 +97,12 @@ function previewEnd(){var q=$("quiz");q.innerHTML="";q.classList.remove("hide");
  var b=document.createElement("a");b.className="btn ghost";b.style.marginLeft=".6rem";b.href="/";b.textContent="Volver al inicio";q.appendChild(b);
  q.scrollIntoView({behavior:"smooth",block:"start"})}
 /* navegación */
-function jump(i,k){if(i<0||i>=steps.length||i>reach)return;var was=started&&paused;halt();si=i;sk=k||0;started=true;finished=false;paused=was;
- $("quiz").classList.add("hide");$("resume").classList.add("hide");showStep();mark();if(!paused)speak(run)}
+function jump(i,k){if(i<0||i>=steps.length||i>reach)return;unlockAudio();var was=started&&paused;halt();si=i;sk=k||0;started=true;finished=false;paused=was;
+ $("quiz").classList.add("hide");$("resume").classList.add("hide");showStep();if(paused)mark();else speak(run)}
 function toggle(){if(!started||finished){jump(0,0);return}
  if(!paused){paused=true;halt();setMain();$("status").textContent="En pausa (paso "+(si+1)+" de "+steps.length+")";save(false)}
  else{paused=false;setMain();$("status").textContent="Paso "+(si+1)+" de "+steps.length;speak(run)}}
-mainBtn.onclick=toggle;
+mainBtn.onclick=function(){unlockAudio();toggle()};
 prevBtn.onclick=function(){if(started)jump(sk>=2&&!finished?si:Math.max(0,si-1),0)};
 nextBtn.onclick=function(){if(started&&si<reach)jump(si+1,0)};
 repBtn.onclick=function(){if(started&&!finished)jump(si,sk)};
