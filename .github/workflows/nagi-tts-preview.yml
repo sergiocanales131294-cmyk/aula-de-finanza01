@@ -23,7 +23,7 @@ permissions:
 
 concurrency:
   group: lesson-audio-${{ github.event.client_payload.module || inputs.module || '1' }}-${{ github.event.client_payload.lesson || inputs.lesson || '1' }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   validate:
