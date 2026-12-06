@@ -51,6 +51,7 @@ with tempfile.TemporaryDirectory() as td:
         assert 'href="/muestra"' not in admin_nav and "Panel admin" not in admin_nav
         editor_page = client.get("/admin/editor")
         assert editor_page.status_code == 200 and "sectionsBuilder" in editor_page.text
+        assert 'form="cmsForm" formaction="/admin/editor/guardar" name="intent" value="publish"' in editor_page.text
         import re, json, hmac, hashlib
         csrf = re.search(r'name="csrf" value="([^"]+)"', editor_page.text).group(1)
         save = client.post("/admin/editor/guardar", headers={"Origin": "http://testserver"}, data={
@@ -60,11 +61,17 @@ with tempfile.TemporaryDirectory() as td:
             "sections_json": json.dumps([{"title":"Sección de prueba","text":"Texto de prueba","image_url":"","button_text":"","button_url":""}])
         }, follow_redirects=False)
         assert save.status_code == 303
-        pub = client.post("/admin/editor/publicar", headers={"Origin": "http://testserver"}, data={"csrf": csrf}, follow_redirects=False)
-        assert pub.status_code == 303
+        pub = client.post("/admin/editor/guardar", headers={"Origin": "http://testserver"}, data={
+            "csrf": csrf, "hero_title": "Landing publicada", "hero_subtitle": "Descripción publicada",
+            "hero_cta": "Entrar", "announcement": "Aviso", "about_title": "Presentación",
+            "about_text": "Texto publicado", "image_url": "", "theme_accent": "#c69b45",
+            "sections_json": json.dumps([{"title":"Sección publicada","text":"Texto publicado","image_url":"","button_text":"","button_url":""}]),
+            "testimonials_json": "[]", "faqs_json": "[]", "intent": "publish"
+        }, follow_redirects=False)
+        assert pub.status_code == 303 and pub.headers["location"] == "/admin/editor?publicado=1"
         assert client.get("/", follow_redirects=False).headers["location"] == "/admin/panel"
         with TestClient(app) as visitor:
-            assert "Sección de prueba" in visitor.get("/").text
+            assert "Sección publicada" in visitor.get("/").text and "Landing publicada" in visitor.get("/").text
         from PIL import Image
         from io import BytesIO
         img_buf = BytesIO(); Image.new("RGB", (12, 12), (200, 150, 80)).save(img_buf, format="PNG")

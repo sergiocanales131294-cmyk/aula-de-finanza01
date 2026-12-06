@@ -1708,10 +1708,12 @@ def cms_save(request: Request, csrf: str = Form(...), hero_title: str = Form(...
              about_title: str = Form(...), about_text: str = Form(...), image_url: str = Form(""),
              theme_accent: str = Form("#c69b45"), sections_json: str = Form("[]"),
              testimonials_json: str = Form("[]"), faqs_json: str = Form("[]"),
-             promo_text: str = Form(""), price_label: str = Form(""), alumni_price_label: str = Form("")):
+             promo_text: str = Form(""), price_label: str = Form(""), alumni_price_label: str = Form(""),
+             intent: str = Form("draft")):
     u = current_user(request)
     if not is_editor(u): raise HTTPException(403)
     check_cms_csrf(request, csrf)
+    if intent not in {"draft", "publish"}: raise HTTPException(400, "Acción de guardado no válida.")
     image_url = image_url.strip()
     if image_url and not (image_url.startswith("https://") or image_url.startswith("/static/") or image_url.startswith("/media/")):
         raise HTTPException(400, "La imagen debe usar HTTPS o una ruta /static/ o /media/ local.")
@@ -1756,6 +1758,12 @@ def cms_save(request: Request, csrf: str = Form(...), hero_title: str = Form(...
         c.execute("INSERT INTO site_content(id,draft_json,published_json,updated_at) VALUES(1,?,?,?) "
                   "ON CONFLICT(id) DO UPDATE SET draft_json=excluded.draft_json,updated_at=excluded.updated_at",
                   (raw, json.dumps(DEFAULT_SITE_CONTENT, ensure_ascii=False), now()))
+        if intent == "publish":
+            c.execute("UPDATE site_content SET published_json=?,updated_at=? WHERE id=1", (raw, now()))
+            c.execute("INSERT INTO site_versions(json,created_at,created_by) VALUES(?,?,?)", (raw, now(), u["email"]))
+    if intent == "publish":
+        audit(u["email"], "publicar_cms", 1)
+        return RedirectResponse("/admin/editor?publicado=1", 303)
     return RedirectResponse("/admin/editor?guardado=1", 303)
 
 @app.post("/admin/editor/subir-imagen")
@@ -1794,7 +1802,7 @@ def cms_publish(request: Request, csrf: str = Form(...)):
     check_cms_csrf(request, csrf)
     with get_db() as c:
         row = c.execute("SELECT draft_json FROM site_content WHERE id=1").fetchone()
-        if not row: raise HTTPException(400, "Primero guarda un borrador.")
+        if not row: return RedirectResponse("/admin/editor?error=borrador", 303)
         c.execute("UPDATE site_content SET published_json=?,updated_at=? WHERE id=1", (row["draft_json"], now()))
         c.execute("INSERT INTO site_versions(json,created_at,created_by) VALUES(?,?,?)", (row["draft_json"], now(), u["email"]))
     audit(u["email"], "publicar_cms", 1)
