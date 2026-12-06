@@ -2057,7 +2057,6 @@ def admin_lesson_restore(request: Request, m: int, l: int):
     with get_db() as c:
         c.execute("DELETE FROM lesson_overrides WHERE key=?", (f"{m}-{l}",))
     audit(u["email"], "restaurar_leccion", f"{m}-{l}")
-    _clear_lesson_audio(m, l)
     queued = _queue_lesson_audio(m, l)
     return RedirectResponse(f"/admin/contenido/{m}/{l}?audio={'encolado' if queued else 'pendiente'}", 303)
 
