@@ -299,6 +299,8 @@ class _BoardSanitizer(HTMLParser):
         for key, value in attrs:
             if key == "class" and value in self.CLASSES:
                 clean.append(f'class="{escape(value, quote=True)}"')
+            elif key == "data-at" and value and re.fullmatch(r"\d{1,2}", value):
+                clean.append(f'data-at="{value}"')
             elif key == "style" and tag == "div":
                 rules = []
                 for rule in (value or "").split(";"):
