@@ -1,0 +1,136 @@
+{% extends "base.html" %}{% block title %}Mi panel{% endblock %}{% block body %}
+<div class="panel-head">
+  <div>
+    <span class="eyebrow">Mi panel</span>
+    <h1 style="margin:.2rem 0 .3rem">Hola, {{ user.name }}</h1>
+    <p class="note" style="margin:0">{{ user.email }}{% if user.country %} · {{ user.country }}{% endif %}</p>
+  </div>
+  <span class="badge ok">{{ sub_label }}</span>
+</div>
+
+<div class="panel-grid">
+  <div class="card progress-card">
+    <b>Tu progreso</b>
+    <div class="ring" style="--p:{{ pct }}"><span>{{ pct }}%</span></div>
+    <p class="note" style="text-align:center;margin:.6rem 0 0">{{ approved }} de {{ total }} clases aprobadas</p>
+    <p style="text-align:center;margin:.8rem 0 0"><a class="btn" href="/curso">Continuar el curso</a></p>
+  </div>
+
+  <div class="card" style="grid-column:span 2">
+    <b>Progreso por módulo</b>
+    {% for m in mods %}
+    <div style="margin-top:.7rem">
+      <div style="display:flex;justify-content:space-between;font-size:.92rem"><span>{{ m.n }}. {{ m.title }}</span><span class="note">{{ m.count }}/{{ n }} clases</span></div>
+      <div class="bar"><i style="width:{{ m.pct }}%"></i></div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+{% if completed and code %}
+<div class="card refbox">
+  <div class="refbox-head">
+    <div><span class="eyebrow">Programa de referidos</span><h2 style="margin:.2rem 0 0">Tu enlace de referido</h2></div>
+    <span class="badge gold">Curso completado</span>
+  </div>
+  <p class="note">Comparte este enlace: cuando alguien se registre con tu código y pague su suscripción, recibes <b>{{ ref_text }}</b> {{ ref_when }}.</p>
+  <div class="copyrow">
+    <input id="lnk" readonly value="{{ link }}" aria-label="Tu enlace de referido">
+    <button class="btn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('lnk').value);this.textContent='Copiado ✓'">Copiar enlace</button>
+  </div>
+  <p class="note" style="margin:.5rem 0 0">Tu código personal: <b style="color:var(--gold-l)">{{ code }}</b> · <a href="/referidos">Ver panel completo de referidos</a> · <a href="/referidos/herramientas">Herramientas publicitarias</a></p>
+
+  <div class="statgrid" style="margin-top:1rem">
+    <div class="stat"><div class="n">{{ '%.2f'|format(pend / 100) }} USD</div><div class="l">Saldo disponible</div></div>
+    <div class="stat"><div class="n">{{ '%.2f'|format(solic / 100) }} USD</div><div class="l">Retiro en proceso</div></div>
+    <div class="stat"><div class="n">{{ '%.2f'|format(paid / 100) }} USD</div><div class="l">Ya pagado</div></div>
+    <div class="stat"><div class="n">{{ ref_min }} USD</div><div class="l">Mínimo de retiro</div></div>
+  </div>
+
+  {% if pend >= ref_min_cents %}
+  <div class="withdraw">
+    <b>Solicitar retiro</b>
+    <p class="note">Elige cómo quieres recibir tu pago y escribe tus datos. El responsable te pagará manualmente y te avisará por correo.</p>
+    <form method="post" action="/referidos/retiro">
+      <label for="method">Método de retiro</label>
+      <select id="method" name="method" required>
+        <option value="paypal">PayPal</option>
+        <option value="binance_usdt">Binance (USDT)</option>
+        <option value="transferencia">Transferencia bancaria</option>
+      </select>
+      <label for="account" id="accountLabel">Correo de tu cuenta PayPal</label>
+      <input id="account" name="account" type="text" required maxlength="200" placeholder="tucorreo@ejemplo.com">
+      <div id="networkWrap" style="display:none">
+        <label for="network">Red USDT (debe coincidir con la de tu billetera Binance)</label>
+        <select id="network" name="network">
+          <option value="BEP20">BEP20 (BSC)</option>
+          <option value="TRC20">TRC20 (Tron)</option>
+          <option value="ERC20">ERC20 (Ethereum)</option>
+          <option value="Solana">Solana</option>
+        </select>
+        <p class="note" style="margin:.3rem 0 0">Envía solo USDT por la red indicada: usar otra red puede perder los fondos.</p>
+      </div>
+      <label for="amount">Monto a retirar (USD)</label>
+      <input id="amount" name="amount" type="number" step="0.01" min="{{ ref_min }}" max="{{ '%.2f'|format(pend / 100) }}" value="{{ '%.2f'|format(pend / 100) }}" required>
+      <p style="margin:1rem 0 0"><button class="btn" type="submit">Solicitar retiro</button></p>
+    </form>
+    <script>
+    (function(){var m=document.getElementById('method'),a=document.getElementById('account'),l=document.getElementById('accountLabel'),w=document.getElementById('networkWrap');
+    function upd(){var v=m.value;w.style.display=v==='binance_usdt'?'block':'none';
+    l.textContent=v==='paypal'?'Correo de tu cuenta PayPal':(v==='binance_usdt'?'Dirección USDT de Binance':'Datos bancarios (banco, tipo de cuenta y número)');
+    a.placeholder=v==='paypal'?'tucorreo@ejemplo.com':(v==='binance_usdt'?'Ej.: dirección USDT (verifica la red)':'Ej.: Banco X · Ahorros · 123456789');}
+    m.addEventListener('change',upd);upd();})();
+    </script>
+  </div>
+  {% else %}
+  <p class="note" style="margin-top:1rem">Tu saldo disponible es <b>{{ '%.2f'|format(pend / 100) }} USD</b>. Al alcanzar <b>{{ ref_min }} USD</b> podrás solicitar tu retiro aquí mismo.</p>
+  {% endif %}
+
+  {% if payouts %}
+  <div style="overflow-x:auto;margin-top:1rem"><table class="tbl">
+    <thead><tr><th>Fecha</th><th>Método</th><th>Destino</th><th>Monto</th><th>Estado</th></tr></thead>
+    <tbody>{% for p in payouts %}<tr><td>{{ (p.created or '')[:10] }}</td><td>{{ {'paypal':'PayPal','binance_usdt':'Binance (USDT)','transferencia':'Transferencia'}.get(p.method, p.method or '—') }}{% if p.network %} · {{ p.network }}{% endif %}</td><td>{{ p.account or '—' }}</td><td>{{ '%.2f'|format(p.amount / 100) }} {{ p.currency }}</td><td><span class="tag {{ p.status }}">{{ p.status }}</span></td></tr>{% endfor %}</tbody></table></div>
+  {% endif %}
+</div>
+{% elif completed %}
+<div class="card"><b>Completaste el curso.</b>
+<p class="note">Tu código de referido se activa automáticamente. <a href="/referidos">Ir a mi panel de referidos</a>.</p></div>
+{% else %}
+<div class="card">
+  <b>Programa de referidos</b>
+  <p class="note">Al completar las {{ total }} clases y generar tu certificado final, se desbloquea aquí tu enlace de referido con tu código personal y una ventana gratuita de {{ ref_window_days }} días para empezar a referir.</p>
+  <div class="bar"><i style="width:{{ pct }}%"></i></div>
+  <span class="note">{{ approved }} de {{ total }} clases aprobadas</span>
+</div>
+{% endif %}
+
+<div class="panel-grid">
+  <div class="card">
+    <b>Mis pagos</b>
+    {% if payments %}
+    <div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
+      <thead><tr><th>Fecha</th><th>Tipo</th><th>Monto</th><th>Estado</th></tr></thead>
+      <tbody>{% for p in payments %}<tr><td>{{ (p.created or '')[:10] }}</td><td>{{ 'Alumni' if p.kind == 'alumni' else ('Reembolso' if p.kind == 'reembolso' else 'Suscripción') }}</td><td>{{ '%.2f'|format(p.amount / 100) }} {{ p.currency }}</td><td><span class="tag {{ 'pagada' if p.status == 'pagado' else 'reversada' }}">{{ p.status }}</span></td></tr>{% endfor %}</tbody></table></div>
+    {% else %}<p class="note" style="margin:.6rem 0 0">Aún no tienes pagos registrados.</p>{% endif %}
+  </div>
+
+  <div class="card">
+    <b>Mis certificados</b>
+    {% if certs %}
+    <ul class="ck" style="margin-top:.6rem">
+      {% for c in certs %}<li>{{ 'Curso completo de Finanzas' if c.scope == 'final' else 'Módulo ' ~ c.scope }} · {{ (c.issued or '')[:10] }} · <a href="/verificar/{{ c.code }}">verificar</a></li>{% endfor %}
+    </ul>
+    {% else %}<p class="note" style="margin:.6rem 0 0">Al aprobar cada módulo y el curso completo, tus certificados aparecerán aquí.</p>{% endif %}
+  </div>
+</div>
+
+<div class="card">
+  <b>Últimos exámenes</b>
+  {% if attempts %}
+  <div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
+    <thead><tr><th>Clase</th><th>Nota</th><th>Resultado</th><th>Fecha</th></tr></thead>
+    <tbody>{% for a in attempts %}<tr><td>{{ a.key }}</td><td>{{ a.score }}%</td><td><span class="tag {{ 'pagada' if a.passed else 'reversada' }}">{{ 'Aprobado' if a.passed else 'Reprobado' }}</span></td><td>{{ (a.at or '')[:10] }}</td></tr>{% endfor %}</tbody></table></div>
+  {% else %}<p class="note" style="margin:.6rem 0 0">Todavía no has hecho exámenes. <a href="/curso">Ir al curso</a>.</p>{% endif %}
+  <p style="margin:1rem 0 0"><a class="btn ghost" href="/perfil">Editar mi perfil y contraseña</a></p>
+</div>
+{% endblock %}

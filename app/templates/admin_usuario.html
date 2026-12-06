@@ -1,0 +1,101 @@
+{% extends "base.html" %}{% block title %}Detalle de usuario{% endblock %}{% block body %}
+<div class="panel-head">
+  <div>
+    <span class="eyebrow">Administración · Usuario #{{ target.id }}</span>
+    <h1 style="margin:.2rem 0 .3rem">{{ target.name }}</h1>
+    <p class="note" style="margin:0">{{ target.email }}{% if target.country %} · {{ target.country }}{% endif %} · Registrado el {{ (target.created or '')[:10] }}</p>
+  </div>
+  <div style="display:flex;gap:.5rem;flex-wrap:wrap">
+    <span class="badge {{ 'ok' if not target.admin_suspended else 'bad' }}">{{ 'Suspendido' if target.admin_suspended else 'Acceso normal' }}</span>
+    <form method="post" action="/admin/usuario/{{ target.id }}/suspender" style="display:inline"><button class="btn ghost" type="submit" onclick="return confirm('¿Cambiar el estado de acceso de este usuario?')">{{ 'Reactivar' if target.admin_suspended else 'Suspender' }}</button></form>
+  </div>
+</div>
+
+<div class="panel-grid">
+  <div class="card">
+    <b>Suscripción y estado</b>
+    <ul class="ck" style="margin-top:.6rem">
+      <li>Estado: <b>{{ target.sub_status or 'none' }}</b></li>
+      <li>Acceso hasta: {{ (target.ends_at or '—')[:10] }}</li>
+      <li>Alumni hasta: {{ (target.alumni_until or '—')[:10] }}</li>
+      <li>Curso completado: {{ (target.course_completed_at or '—')[:10] }}</li>
+      <li>Ventana de referidos hasta: {{ (target.ref_window_until or '—')[:10] }}</li>
+      <li>Código de referido: <b>{{ target.ref_code or '—' }}</b></li>
+      <li>Referido por: {{ target.referred_by or '—' }}</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <b>Progreso del curso</b>
+    <p class="note" style="margin:.4rem 0 0">{{ approved }} de {{ total }} clases aprobadas</p>
+    {% for m in mods %}
+    <div style="margin-top:.6rem">
+      <div style="display:flex;justify-content:space-between;font-size:.9rem"><span>{{ m.n }}. {{ m.title }}</span><span class="note">{{ m.count }}/{{ n }} clases</span></div>
+      <div class="bar"><i style="width:{{ m.count * 100 // n }}%"></i></div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<div class="panel-grid">
+  <div class="card">
+    <b>Pagos</b>
+    {% if payments %}
+    <div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
+      <thead><tr><th>Fecha</th><th>Tipo</th><th>Monto</th><th>Estado</th></tr></thead>
+      <tbody>{% for p in payments %}<tr><td>{{ (p.created or '')[:10] }}</td><td>{{ 'Alumni' if p.kind == 'alumni' else ('Reembolso' if p.kind == 'reembolso' else 'Suscripción') }}</td><td>{{ '%.2f'|format(p.amount / 100) }} {{ p.currency }}</td><td><span class="tag {{ 'pagada' if p.status == 'pagado' else 'reversada' }}">{{ p.status }}</span></td></tr>{% endfor %}</tbody></table></div>
+    {% else %}<p class="note" style="margin:.6rem 0 0">Sin pagos registrados.</p>{% endif %}
+  </div>
+
+  <div class="card">
+    <b>Certificados</b>
+    {% if certs %}
+    <ul class="ck" style="margin-top:.6rem">
+      {% for c in certs %}<li>{{ 'Curso completo de Finanzas' if c.scope == 'final' else 'Módulo ' ~ c.scope }} · {{ (c.issued or '')[:10] }} · <a href="/verificar/{{ c.code }}">verificar</a></li>{% endfor %}
+    </ul>
+    {% else %}<p class="note" style="margin:.6rem 0 0">Sin certificados.</p>{% endif %}
+  </div>
+</div>
+
+<div class="panel-grid">
+  <div class="card">
+    <b>Comisiones como referidor</b>
+    {% if comms_ref %}
+    <div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
+      <thead><tr><th>ID</th><th>Monto</th><th>Estado</th><th>Fecha</th></tr></thead>
+      <tbody>{% for cm in comms_ref %}<tr><td>{{ cm.id }}</td><td>{{ '%.2f'|format(cm.amount / 100) }} {{ cm.currency }}</td><td><span class="tag {{ cm.status }}">{{ cm.status }}</span></td><td>{{ (cm.created or '')[:10] }}</td></tr>{% endfor %}</tbody></table></div>
+    {% else %}<p class="note" style="margin:.6rem 0 0">Sin comisiones como referidor.</p>{% endif %}
+  </div>
+
+  <div class="card">
+    <b>Comisiones como referido</b>
+    {% if comms_referred %}
+    <div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
+      <thead><tr><th>ID</th><th>Monto</th><th>Estado</th><th>Fecha</th></tr></thead>
+      <tbody>{% for cm in comms_referred %}<tr><td>{{ cm.id }}</td><td>{{ '%.2f'|format(cm.amount / 100) }} {{ cm.currency }}</td><td><span class="tag {{ cm.status }}">{{ cm.status }}</span></td><td>{{ (cm.created or '')[:10] }}</td></tr>{% endfor %}</tbody></table></div>
+    {% else %}<p class="note" style="margin:.6rem 0 0">Sin comisiones como referido.</p>{% endif %}
+  </div>
+</div>
+
+<div class="panel-grid">
+  <div class="card">
+    <b>Retiros solicitados</b>
+    {% if payouts %}
+    <div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
+      <thead><tr><th>ID</th><th>Método</th><th>Destino</th><th>Monto</th><th>Estado</th></tr></thead>
+      <tbody>{% for p in payouts %}<tr><td>{{ p.id }}</td><td>{{ {'paypal':'PayPal','binance_usdt':'Binance (USDT)','transferencia':'Transferencia'}.get(p.method, p.method or '—') }}{% if p.network %} · {{ p.network }}{% endif %}</td><td>{{ p.account or '—' }}</td><td>{{ '%.2f'|format(p.amount / 100) }} {{ p.currency }}</td><td><span class="tag {{ p.status }}">{{ p.status }}</span></td></tr>{% endfor %}</tbody></table></div>
+    {% else %}<p class="note" style="margin:.6rem 0 0">Sin retiros solicitados.</p>{% endif %}
+  </div>
+
+  <div class="card">
+    <b>Últimos exámenes</b>
+    {% if attempts %}
+    <div style="overflow-x:auto;margin-top:.6rem"><table class="tbl">
+      <thead><tr><th>Clase</th><th>Nota</th><th>Resultado</th><th>Fecha</th></tr></thead>
+      <tbody>{% for a in attempts %}<tr><td>{{ a.key }}</td><td>{{ a.score }}%</td><td><span class="tag {{ 'pagada' if a.passed else 'reversada' }}">{{ 'Aprobado' if a.passed else 'Reprobado' }}</span></td><td>{{ (a.at or '')[:10] }}</td></tr>{% endfor %}</tbody></table></div>
+    {% else %}<p class="note" style="margin:.6rem 0 0">Sin exámenes registrados.</p>{% endif %}
+  </div>
+</div>
+
+<p><a class="btn ghost" href="/admin/panel#usuarios">← Volver a usuarios</a></p>
+{% endblock %}

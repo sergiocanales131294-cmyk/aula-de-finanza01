@@ -87,7 +87,8 @@ with tempfile.TemporaryDirectory() as td:
             }, follow_redirects=False)
             assert student_reg.status_code == 303
             subscribe_page = student.get("/suscribirse")
-            assert subscribe_page.status_code == 200 and "Las ventas todavía no están habilitadas" in subscribe_page.text
+            assert subscribe_page.status_code == 200 and "Los pagos se están habilitando" in subscribe_page.text
+            assert "Completar mi compra" in subscribe_page.text and "Mi curso" not in subscribe_page.text
             assert 'action="/pagar"' not in subscribe_page.text
             assert student.post("/pagar", headers={"Origin":"http://testserver"}, follow_redirects=False).status_code == 503
 print("OK: esquema, health check, landing, muestra pública limitada, aula privada, CSRF de origen, registro, CMS, subida de imagen, pagos bloqueados sin datos/configuración legal, webhook HMAC e idempotencia")

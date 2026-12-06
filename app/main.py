@@ -61,6 +61,16 @@ REFUND_POLICY = os.getenv("REFUND_POLICY", "")
 LEGAL_READY = all((CONTACT, BUSINESS_NAME, BUSINESS_COUNTRY, BUSINESS_ADDRESS, GOVERNING_LAW, REFUND_POLICY))
 PAYMENTS_READY = LEGAL_READY and all((LS_KEY, LS_STORE, LS_VARIANT, LS_HOOK))
 ADMINS = {e.strip().lower() for e in os.getenv("ADMIN_EMAILS", "").split(",") if e.strip()}
+# Notificaciones por correo al responsable (retiros de comisiones, avisos).
+# SMTP opcional: sin estas variables el aviso queda en audit_log y stdout,
+# nunca rompe el flujo del estudiante.
+SMTP_HOST = os.getenv("SMTP_HOST", "")
+SMTP_PORT = int(os.getenv("SMTP_PORT", "587") or 587)
+SMTP_USER = os.getenv("SMTP_USER", "")
+SMTP_PASS = os.getenv("SMTP_PASS", "")
+SMTP_FROM = os.getenv("SMTP_FROM", "") or SMTP_USER
+OWNER_NOTIFY = os.getenv("OWNER_NOTIFY_EMAIL", "") or (sorted(ADMINS)[0] if ADMINS else "")
+MAIL_READY = bool(SMTP_HOST and SMTP_USER and SMTP_PASS and OWNER_NOTIFY)
 PASS_RATIO, EXAM_SIZE, LESSONS_PER_MODULE = 0.8, 6, 10
 FONTS = BASE / "static" / "fonts"
 ADS = BASE / "static" / "ads"
@@ -167,7 +177,10 @@ def now(): return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 def parse_dt(s):
     if not s: return None
-    return datetime.fromisoformat(s.replace("Z", "+00:00"))
+    dt = datetime.fromisoformat(s.replace("Z", "+00:00"))
+    if dt.tzinfo is None:  # fechas sin zona horaria se interpretan como UTC
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt
 
 def remember_ref(request):
     code = (request.query_params.get("ref") or "").strip().upper()[:20]
@@ -385,6 +398,37 @@ def audit(admin_email, action, target="", detail=""):
     except sqlite3.OperationalError:
         pass
 
+def send_owner_email(subject, body):
+    """Avisa al responsable por correo (retiros de comisiones, etc.).
+
+    Nunca lanza excepciones: si el SMTP no está configurado o falla, deja
+    constancia en audit_log y en stdout para que el aviso no se pierda.
+    Devuelve True solo si el correo se envió de verdad."""
+    if not OWNER_NOTIFY:
+        return False
+    if not MAIL_READY:
+        audit("sistema", "aviso_sin_smtp", OWNER_NOTIFY, f"{subject} | {body[:240]}")
+        print(f"[aviso-sin-smtp] Para: {OWNER_NOTIFY} | Asunto: {subject}\n{body[:600]}", flush=True)
+        return False
+    import smtplib
+    from email.message import EmailMessage
+    msg = EmailMessage()
+    msg["Subject"] = subject
+    msg["From"] = SMTP_FROM
+    msg["To"] = OWNER_NOTIFY
+    msg.set_content(body)
+    try:
+        with smtplib.SMTP(SMTP_HOST, SMTP_PORT, timeout=20) as s:
+            s.starttls()
+            s.login(SMTP_USER, SMTP_PASS)
+            s.send_message(msg)
+        audit("sistema", "aviso_enviado", OWNER_NOTIFY, subject)
+        return True
+    except Exception as e:  # el flujo del estudiante nunca debe romperse por el correo
+        audit("sistema", "aviso_fallo", OWNER_NOTIFY, f"{subject} | {type(e).__name__}")
+        print(f"[aviso-fallo] {subject}: {e}", flush=True)
+        return False
+
 def record_ref_click(request, code):
     """Registra la visita a un enlace de referido (solo si el código existe)."""
     code = (code or "").strip().upper()[:20]
@@ -424,6 +468,7 @@ def render(request, name, **ctx):
         "refund_policy": REFUND_POLICY, "legal_ready": LEGAL_READY, "payments_ready": PAYMENTS_READY,
         "stripe_ready": STRIPE_READY, "stripe_alumni_ready": bool(STRIPE_KEY and STRIPE_ALUMNI_PRICE and STRIPE_HOOK),
         "adm": is_admin(u), "editorok": is_editor(u), "refok": ref_eligible(u),
+        "active": bool(u) and is_active(u), "mail_ready": MAIL_READY,
         "completed": course_complete(u), "site": site_content(True), **ctx})
 
 def gate(request):
@@ -542,7 +587,8 @@ def login(request: Request, email: str = Form(...), password: str = Form(...)):
     with get_db() as c:
         c.execute("DELETE FROM auth_attempts WHERE ip_hash=?", (auth_attempt_key(request),))
     request.session.clear(); request.session["uid"] = u["id"]
-    return RedirectResponse("/curso", 303)
+    # Sin pago confirmado no se entra al aula: directo a completar la compra.
+    return RedirectResponse("/curso" if is_active(u) else "/suscribirse", 303)
 
 @app.post("/salir")
 def logout(request: Request):
@@ -949,14 +995,23 @@ def student_panel(request: Request):
     done = done_keys(u["id"])
     total = len(CURSO) * LESSONS_PER_MODULE
     approved = len(done)
+    # Al completar el curso el código de referido se activa automáticamente:
+    # el panel lo muestra con su enlace y el formulario de retiro.
+    code = u["ref_code"]
+    if course_complete(u) and not code:
+        code = ensure_ref_code(u)
+    link = f"{public_base(request)}/?ref={code}" if code else ""
     with get_db() as c:
         scores = c.execute("SELECT key,score,at FROM progress WHERE user_id=? ORDER BY at DESC", (u["id"],)).fetchall()
         attempts = c.execute("SELECT key,score,passed,at FROM exam_attempts WHERE user_id=? ORDER BY id DESC LIMIT 15", (u["id"],)).fetchall()
         certs = c.execute("SELECT * FROM certs WHERE user_id=? ORDER BY issued DESC", (u["id"],)).fetchall()
         payments = c.execute("SELECT * FROM payments WHERE user_id=? ORDER BY created DESC", (u["id"],)).fetchall()
         payouts = []
-        if u["ref_code"]:
+        if code:
             payouts = c.execute("SELECT * FROM payout_requests WHERE user_id=? ORDER BY id DESC", (u["id"],)).fetchall()
+        sums = {r["status"]: r["s"] for r in c.execute(
+            "SELECT status, COALESCE(SUM(amount),0) s FROM commissions WHERE referrer_id=? GROUP BY status",
+            (u["id"],)).fetchall()}
     mods = []
     for m in CURSO:
         cnt = sum(1 for i in range(1, LESSONS_PER_MODULE + 1) if f"{m['n']}-{i}" in done)
@@ -968,7 +1023,9 @@ def student_panel(request: Request):
     return render(request, "panel.html", mods=mods, approved=approved, total=total,
                   pct=(approved * 100 // total if total else 0), scores=scores, attempts=attempts,
                   certs=certs, payments=payments, payouts=payouts, sub_label=sub_label,
-                  wstate=ref_window_state(u)[0])
+                  wstate=ref_window_state(u)[0], code=code, link=link,
+                  pend=sums.get("pendiente", 0), solic=sums.get("solicitada", 0),
+                  paid=sums.get("pagada", 0), ref_min_cents=int(float(REF_MIN) * 100), ref_min=REF_MIN)
 
 @app.get("/perfil")
 def profile_form(request: Request):
@@ -1158,6 +1215,16 @@ def request_payout(request: Request, amount: str = Form(...), method: str = Form
             if remaining <= 0: break
             c.execute("UPDATE commissions SET status='solicitada', updated_at=? WHERE id=?", (now(), row["id"]))
             remaining -= row["amount"]
+    # Aviso inmediato al responsable para que procese el pago manual.
+    send_owner_email(
+        f"[Aula de Finanzas] Nuevo retiro solicitado: {cents / 100:.2f} USD",
+        f"Un estudiante solicitó el retiro de sus comisiones.\n\n"
+        f"Estudiante: {u['name']} ({u['email']})\n"
+        f"Monto: {cents / 100:.2f} USD\n"
+        f"Método: {method}" + (f" · Red: {network}" if network else "") + f"\n"
+        f"Cuenta destino: {account}\n"
+        f"ID de solicitud: {pid}\n\n"
+        f"Procesa el pago manual en: {public_base(request)}/admin/panel#retiros\n")
     return RedirectResponse("/referidos", 303)
 
 @app.post("/referidos/activar")
@@ -1382,6 +1449,7 @@ def admin_panel(request: Request):
     return render(request, "admin_panel.html", users=users, comms=comms, certs=certs, stats=stats,
                   charts=charts, payouts=payouts, affiliates=affiliates, audit_rows=audit_rows,
                   q=q, status_f=status_f, modules_count=len(CURSO), public_base_hint=public_base(request),
+                  owner_notify=OWNER_NOTIFY,
                   lessons_total=len(CURSO) * LESSONS_PER_MODULE, lessons_published=published_lessons)
 
 @app.get("/admin/usuario/{uid}")
@@ -1401,6 +1469,7 @@ def admin_user_detail(request: Request, uid: int):
     total = len(CURSO) * LESSONS_PER_MODULE
     mods = [{**m, "count": sum(1 for i in range(1, LESSONS_PER_MODULE + 1) if f"{m['n']}-{i}" in done)} for m in CURSO]
     return render(request, "admin_usuario.html", target=target, mods=mods, approved=len(done), total=total,
+                  n=LESSONS_PER_MODULE,
                   attempts=attempts, certs=certs, payments=payments, comms_ref=comms_ref,
                   comms_referred=comms_referred, payouts=payouts)
 
