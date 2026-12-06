@@ -1,13 +1,19 @@
 #!/usr/bin/env python3
-"""Generate private, per-step Spanish MP3s from a lesson JSON and NAGI sample."""
+"""Generate Spanish MP3 clips per spoken sentence, conditioned on DIO's sample."""
 from __future__ import annotations
 
 import argparse
 import json
+import re
 import shutil
 import subprocess
 import tempfile
 from pathlib import Path
+
+
+def split_sentences(text: str) -> list[str]:
+    """Keep sentence segmentation identical to the course player's captions."""
+    return [part.strip() for part in re.findall(r"[^.!?]+[.!?]*", text) if part.strip()]
 
 
 def main() -> int:
@@ -18,21 +24,29 @@ def main() -> int:
     args = parser.parse_args()
 
     if not args.lesson_json.is_file() or not args.voice_audio.is_file():
-        raise SystemExit("Lesson JSON or NAGI reference file is missing.")
+        raise SystemExit("Lesson JSON or DIO reference file is missing.")
     if not shutil.which("ffmpeg"):
         raise SystemExit("ffmpeg is required to compress the generated lesson audio.")
 
     try:
         lesson = json.loads(args.lesson_json.read_text(encoding="utf-8"))
         steps = lesson["steps"]
-        texts = [str(step["say"]).strip() for step in steps]
-        if not texts or any(not text for text in texts):
-            raise ValueError("Each lesson step must include narration text.")
+        if not isinstance(steps, list) or not steps:
+            raise ValueError("Lesson must contain at least one step.")
+        phrases: list[tuple[int, int, str]] = []
+        for step_index, step in enumerate(steps, start=1):
+            if not isinstance(step, dict):
+                raise ValueError(f"Step {step_index} must be an object.")
+            text = str(step.get("say", "")).strip()
+            sentences = split_sentences(text)
+            if not sentences:
+                raise ValueError(f"Step {step_index} has no narration sentences.")
+            phrases.extend((step_index, phrase_index, sentence)
+                           for phrase_index, sentence in enumerate(sentences, start=1))
     except (OSError, UnicodeError, json.JSONDecodeError, KeyError, TypeError, ValueError) as exc:
         raise SystemExit(f"Invalid lesson JSON: {exc}") from exc
 
     try:
-        import numpy as np
         from scipy.io.wavfile import write as write_wav
         from pocket_tts import TTSModel
     except ImportError as exc:
@@ -44,11 +58,11 @@ def main() -> int:
 
     with tempfile.TemporaryDirectory(prefix="aula-tts-") as temp_dir:
         temp = Path(temp_dir)
-        for index, text in enumerate(texts, start=1):
+        for step_index, phrase_index, text in phrases:
             generated = model.generate_audio(voice_state, text)
             samples = generated.detach().cpu().numpy()
-            wav_path = temp / f"step{index:02d}.wav"
-            mp3_path = args.output_dir / f"step{index:02d}.mp3"
+            wav_path = temp / f"step{step_index:02d}_phrase{phrase_index:02d}.wav"
+            mp3_path = args.output_dir / f"step{step_index:02d}_phrase{phrase_index:02d}.mp3"
             write_wav(str(wav_path), model.sample_rate, samples)
             subprocess.run(
                 [
@@ -62,7 +76,7 @@ def main() -> int:
             )
             del generated, samples
 
-    print(f"Generated {len(texts)} step audio files in {args.output_dir}.")
+    print(f"Generated {len(phrases)} sentence audio clips across {len(steps)} steps in {args.output_dir}.")
     return 0
 
 

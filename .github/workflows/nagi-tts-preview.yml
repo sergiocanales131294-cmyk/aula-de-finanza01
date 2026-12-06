@@ -67,12 +67,12 @@ jobs:
         with:
           fetch-depth: 1
 
-      - name: Fetch NAGI reference from main
+      - name: Fetch DIO reference from main
         shell: bash
         run: |
           git fetch --no-tags --depth=1 origin main
-          git show "FETCH_HEAD:Nagi-2026-12-06-09-06-Un-arreglo-de-pago-[emphasis]-NUNCA-debe-ser-la.mp3" > "$RUNNER_TEMP/nagi-reference.mp3"
-          test -s "$RUNNER_TEMP/nagi-reference.mp3"
+          git show "FETCH_HEAD:Dio-Historias-2026-12-06-11-26-Bienvenido-al-módulo-uno,-[emphasis]-Finanzas-pe.mp3" > "$RUNNER_TEMP/dio-reference.mp3"
+          test -s "$RUNNER_TEMP/dio-reference.mp3"
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -113,35 +113,45 @@ jobs:
             -o "$RUNNER_TEMP/lesson.json"
           test -s "$RUNNER_TEMP/lesson.json"
 
-      - name: Generate MP3 clips with NAGI
+      - name: Generate DIO MP3 clips aligned to narration sentences
         run: >-
           python tools/generate_lesson_audio.py
           --lesson-json "$RUNNER_TEMP/lesson.json"
-          --voice-audio "$RUNNER_TEMP/nagi-reference.mp3"
+          --voice-audio "$RUNNER_TEMP/dio-reference.mp3"
           --output-dir "$RUNNER_TEMP/lesson-audio"
 
-      - name: Send MP3 clips to private Render storage
+      - name: Send sentence clips to private Render storage
         shell: bash
         run: |
           set -euo pipefail
           base="${RENDER_APP_URL%/}"
           count=0
-          for file in "$RUNNER_TEMP"/lesson-audio/step*.mp3; do
+          for file in "$RUNNER_TEMP"/lesson-audio/step*_phrase*.mp3; do
             [ -f "$file" ] || continue
-            name="${file##*/step}"
-            step="${name%.mp3}"
-            step=$((10#$step))
+            name="${file##*/}"
+            if [[ "$name" =~ ^step([0-9]+)_phrase([0-9]+)\.mp3$ ]]; then
+              step=$((10#${BASH_REMATCH[1]}))
+              phrase=$((10#${BASH_REMATCH[2]}))
+            else
+              echo "Unexpected generated clip name: $name"
+              exit 1
+            fi
             curl --fail --silent --show-error --max-time 120 \
               -X POST \
               -H "Authorization: Bearer $AUDIO_PIPELINE_TOKEN" \
               -H "Content-Type: audio/mpeg" \
               --data-binary "@$file" \
-              "$base/internal/audio-pipeline/audio/$LESSON_MODULE/$LESSON_NUMBER/$step" \
+              "$base/internal/audio-pipeline/audio/$LESSON_MODULE/$LESSON_NUMBER/$step/$phrase" \
               -o /dev/null
             count=$((count + 1))
           done
           if [ "$count" -eq 0 ]; then
-            echo "No MP3 clips were generated."
+            echo "No MP3 sentence clips were generated."
             exit 1
           fi
-          echo "Stored $count private audio clips for lesson $LESSON_MODULE-$LESSON_NUMBER."
+          curl --fail --silent --show-error --max-time 60 \
+            -X POST \
+            -H "Authorization: Bearer $AUDIO_PIPELINE_TOKEN" \
+            "$base/internal/audio-pipeline/complete/$LESSON_MODULE/$LESSON_NUMBER" \
+            -o /dev/null
+          echo "Stored and verified $count DIO sentence clips for lesson $LESSON_MODULE-$LESSON_NUMBER."

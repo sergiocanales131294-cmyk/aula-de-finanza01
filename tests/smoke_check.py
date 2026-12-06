@@ -23,6 +23,8 @@ class LandingStructureCheck(HTMLParser):
                 break
 assert first_sentences("Una frase. Dos! Tres?", 2) == "Una frase. Dos!"
 assert lesson_sample(1, 1, 1).startswith("Bienvenido al módulo uno")
+from tools.generate_lesson_audio import split_sentences
+assert split_sentences("Primera frase. Otra más! ¿Una pregunta? Sí.") == ["Primera frase.", "Otra más!", "¿Una pregunta?", "Sí."]
 
 with tempfile.TemporaryDirectory() as td:
     os.environ["DB_PATH"] = str(Path(td) / "smoke.db")
@@ -45,7 +47,8 @@ with tempfile.TemporaryDirectory() as td:
     assert required <= tables, required - tables
 
     from fastapi.testclient import TestClient
-    from app.main import app
+    from app import main as main_module
+    app = main_module.app
     with TestClient(app) as client:
         assert client.get("/healthz").status_code == 200
         assert client.get("/terminos").status_code == 200
@@ -71,11 +74,13 @@ with tempfile.TemporaryDirectory() as td:
         assert "function updateInstructor" in lesson_js and 'voiceKind(voice)==="female"' in lesson_js
         assert "/static/instructor-femenina.png" in sample.text
         assert "voiceTest" in lesson_js and "vozNavegador" in lesson_js
-        assert 'new Audio("/api/audio/"+M+"/"+L+"/"+(si+1))' in lesson_js
-        assert "audioUnavailableStep=si" in lesson_js and "window.speechSynthesis.speak(utterance)" in lesson_js
+        assert '"/api/audio/preview/"+(si+1)+"/"+(sk+1)' in lesson_js
+        assert '"/api/audio/"+M+"/"+L+"/"+(si+1)+"/"+(sk+1)' in lesson_js
+        assert "audioUnavailableKey=audioKey" in lesson_js and "window.speechSynthesis.speak(utterance)" in lesson_js
         assert "piper_entry.js" not in lesson_js and 'id="voiceConfirm"' not in sample.text
         assert "El navegador móvil no informa" not in lesson_js and "suena masculina" not in lesson_js
         assert client.get("/leccion/1/1", follow_redirects=False).status_code == 303
+        assert client.get("/api/audio/1/1/1/1").status_code == 403
         # El navegador debe enviar Origin/Referer en peticiones mutables.
         assert client.post("/salir", follow_redirects=False).status_code == 403
         assert client.post("/salir", headers={"Origin": "http://testserver"}, follow_redirects=False).status_code == 303
@@ -116,6 +121,27 @@ with tempfile.TemporaryDirectory() as td:
         pipeline_upload = client.post("/internal/audio-pipeline/audio/1/1/1", headers={
             **pipeline_headers, "Content-Type": "audio/mpeg"}, content=fake_mp3)
         assert pipeline_upload.status_code == 200
+        phrase_upload = client.post("/internal/audio-pipeline/audio/1/1/1/1", headers={
+            **pipeline_headers, "Content-Type": "audio/mpeg"}, content=fake_mp3)
+        assert phrase_upload.status_code == 200
+        source_lesson = main_module.lesson_data(1, 1)
+        expected_phrase_count = 0
+        for step_number, step_data in enumerate(source_lesson["steps"], start=1):
+            for phrase_number, _ in enumerate(main_module._lesson_audio_phrases(step_data["say"]), start=1):
+                clip_path = main_module._lesson_audio_phrase_path(1, 1, step_number, phrase_number)
+                clip_path.parent.mkdir(parents=True, exist_ok=True)
+                clip_path.write_bytes(fake_mp3)
+                expected_phrase_count += 1
+        legacy_clip = main_module._lesson_audio_path(1, 1, 1)
+        legacy_clip.parent.mkdir(parents=True, exist_ok=True)
+        legacy_clip.write_bytes(fake_mp3)
+        complete_response = client.post("/internal/audio-pipeline/complete/1/1", headers=pipeline_headers)
+        assert complete_response.status_code == 200
+        assert complete_response.json()["clips"] == expected_phrase_count and not legacy_clip.exists()
+        public_preview_audio = client.get("/api/audio/preview/1/1")
+        assert public_preview_audio.status_code == 200 and public_preview_audio.content == fake_mp3
+        assert public_preview_audio.headers["cache-control"] == "no-store"
+        assert client.get("/api/audio/preview/5/1").status_code == 404
         save = client.post("/admin/editor/guardar", headers={"Origin": "http://testserver"}, data={
             "csrf": csrf, "hero_title": "Landing de prueba", "hero_subtitle": "Descripción de prueba",
             "hero_cta": "Entrar", "announcement": "Aviso", "about_title": "Presentación",
