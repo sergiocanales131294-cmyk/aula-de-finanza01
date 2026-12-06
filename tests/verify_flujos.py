@@ -186,7 +186,7 @@ with tempfile.TemporaryDirectory() as td:
         student_support = client.get(f"/soporte/{support_thread['id']}")
         assert "Prueba con otra ventana del navegador." in student_support.text
         assert "La clase se queda cargando." in student_support.text and "pantalla.png" in student_support.text
-        assert "Soporte técnico de aula virtual" in student_support.text
+        assert "Soporte técnico de Aula de Finanzas" in student_support.text
         assert 'href="/soporte/nuevo"' not in student_support.text
         read_nav = student_support.text.split("<nav class=\"top\">", 1)[1].split("</nav>", 1)[0]
         assert 'class="unread-pill"' not in read_nav

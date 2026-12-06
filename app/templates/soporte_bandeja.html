@@ -23,8 +23,8 @@
 {% if sent %}<div class="support-inbox-flash" role="status">Tu mensaje se envió correctamente.</div>{% endif %}
 <section class="support-inbox-list" aria-label="Tus conversaciones de soporte"><div class="list-label">Conversaciones{% if unread_total %} · {{ unread_total }} respuesta(s) sin leer{% endif %}</div>
 {% for t in threads %}<a class="support-mail-row {{ 'unread' if t.unread else '' }}" href="/soporte/{{ t.id }}">
-<span class="mail-dot" aria-hidden="true"></span><span class="mail-from">{{ 'Tú' if t.last_sender == 'student' else 'Soporte técnico de aula virtual' }}</span>
-<span class="mail-content"><span class="mail-subject">{{ t.subject }}</span><span class="mail-preview">{{ 'Tú: ' if t.last_sender == 'student' else 'Soporte técnico de aula virtual: ' }}{{ (t.last_body or '')[:220] }}</span></span>
+<span class="mail-dot" aria-hidden="true"></span><span class="mail-from">{{ 'Tú' if t.last_sender == 'student' else 'Soporte técnico de Aula de Finanzas' }}</span>
+<span class="mail-content"><span class="mail-subject">{{ t.subject }}</span><span class="mail-preview">{{ 'Tú: ' if t.last_sender == 'student' else 'Soporte técnico de Aula de Finanzas: ' }}{{ (t.last_body or '')[:220] }}</span></span>
 <span class="mail-meta"><time>{{ (t.last_at or t.updated_at or '')[:16]|replace('T',' ') }}</time><span class="badge {{ 'gold' if t.status == 'respondido' else ('ok' if t.status == 'cerrado' else 'bad') }}">{{ {'abierto':'En espera','respondido':'Respondió soporte','cerrado':'Cerrado'}.get(t.status,t.status) }}</span>{% if t.unread %}<span class="badge bad">{{ t.unread }} nueva(s)</span>{% endif %}</span>
 </a>{% else %}<div class="support-inbox-empty"><h2>Aún no tienes conversaciones</h2><p>Si necesitas ayuda con una clase, tu cuenta o un pago, abre una conversación y te responderemos aquí.</p><a class="btn" href="/soporte/nuevo">Escribir a soporte</a></div>{% endfor %}
 </section>
