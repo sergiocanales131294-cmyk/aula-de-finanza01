@@ -12,8 +12,8 @@ from pathlib import Path
 
 
 def split_sentences(text: str) -> list[str]:
-    """Keep sentence segmentation identical to the course player's captions."""
-    return [part.strip() for part in re.findall(r"[^.!?]+[.!?]*", text) if part.strip()]
+    """Split at sentence and clause punctuation, matching the player's captions."""
+    return [part.strip() for part in re.findall(r"[^,.!?;]+[,;.!?]*", text) if part.strip()]
 
 
 def main() -> int:
@@ -67,8 +67,9 @@ def main() -> int:
             subprocess.run(
                 [
                     "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
-                    "-i", str(wav_path), "-ac", "1", "-ar", "24000",
-                    "-codec:a", "libmp3lame", "-b:a", "64k", str(mp3_path),
+                    "-i", str(wav_path), "-ac", "1",
+                    "-af", "asetrate=25400,aresample=24000,atempo=0.9449,highpass=f=90,equalizer=f=220:t=q:w=1:g=-3,adelay=100:all=1,apad=pad_dur=0.25",
+                    "-ar", "24000", "-codec:a", "libmp3lame", "-b:a", "64k", str(mp3_path),
                 ],
                 check=True,
                 stdout=subprocess.DEVNULL,
