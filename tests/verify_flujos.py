@@ -66,8 +66,11 @@ with tempfile.TemporaryDirectory() as td:
                            headers={"Stripe-Signature": f"t={ts},v1={sig}"}).status_code == 200
 
         home = client.get("/")
-        assert "Mi curso" in home.text and "Mi panel" in home.text  # menú aparece solo con pago
+        assert "Mi curso" in home.text and "Mi progreso" in home.text  # menú propio del estudiante con pago activo
         assert "¡Qué bueno verte de nuevo!" in home.text and "Ir a mi curso" in home.text
+        nav = home.text.split("<nav class=\"top\">", 1)[1].split("</nav>", 1)[0]
+        assert 'href="/muestra"' not in nav and 'href="/#temario"' not in nav
+        assert 'href="/panel"' in nav and 'href="/curso"' in nav
         assert "29 USD" not in home.text and "Comprar el curso" not in home.text
         assert "de 100 clases completadas" in home.text and "Tu progreso se guarda automáticamente" in home.text
         assert client.get("/curso").status_code == 200
