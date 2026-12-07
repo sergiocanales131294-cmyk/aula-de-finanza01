@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "¡Qué bueno que estés aquí! Vamos a avanzar con una idea útil. Nos toca conversar sobre «Agente registrado, dirección y sustancia». Al final tendrás una pauta para evaluar una decisión real. Un agente registrado recibe notificaciones; no demuestra oficina ni actividad operativa. Al terminar, podrás distinguir un agente para recibir notificaciones de una oficina operativa; evaluar presencia, actividad y obligaciones reales sin simular operaciones. En «Agente registrado, dirección y sustancia», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='4'>Un agente registrado recibe notificaciones; no</span></div>"
+   "say": "¡Bienvenido a la clase 8 del módulo 6! Hoy veremos «Agente registrado, dirección y sustancia». Al final tendrás una pauta para evaluar una decisión real. Un agente registrado recibe notificaciones; no demuestra oficina ni actividad operativa. Al terminar, podrás distinguir un agente para recibir notificaciones de una oficina operativa; evaluar presencia, actividad y obligaciones reales sin simular operaciones. En «Agente registrado, dirección y sustancia», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>Un agente registrado recibe notificaciones; no</span></div>"
   },
   {
    "title": "La idea central",

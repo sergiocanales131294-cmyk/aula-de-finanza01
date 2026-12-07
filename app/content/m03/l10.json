@@ -5,7 +5,7 @@
  "steps": [
   {
    "title": "Propósito y plazo",
-   "say": "Gracias por seguir avanzando; hoy nos espera una clase práctica. El tema que nos reúne es «Tu política de inversión (integrador)». Verás qué preguntas hacer antes de tomar una decisión. Una política comienza por qué objetivo financia la cartera, cuándo se usará el dinero y qué necesidades quedan fuera. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Escribe objetivo y fecha de uso. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
+   "say": "¡Bienvenido a la clase 10 del módulo 3! Hoy veremos «Tu política de inversión (integrador)». Verás qué preguntas hacer antes de tomar una decisión. Una política comienza por qué objetivo financia la cartera, cuándo se usará el dinero y qué necesidades quedan fuera. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Escribe objetivo y fecha de uso. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
    "board": "<div class='big'>Propósito y plazo</div><div class=\"coins\"><span data-at='6'>Escribe objetivo y fecha de uso</span><span data-at='6'>Ejemplo: Escribe objetivo y fecha de uso.</span><span data-at='7'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
   },
   {

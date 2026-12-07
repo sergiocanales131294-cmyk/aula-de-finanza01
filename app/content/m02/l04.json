@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "El lugar depende del propósito",
-   "say": "¡Qué bueno que estés aquí! Vamos a avanzar con una idea útil. Nos toca conversar sobre «Dónde guardar tu ahorro». Al final tendrás una pauta para evaluar una decisión real. No existe una única cuenta ideal para todo ahorro. Una reserva de emergencia necesita acceso oportuno y bajo riesgo de pérdida; una meta a varios años podría aceptar otras condiciones, si entiendes sus riesgos. Empieza por definir cuándo usarás el dinero y qué pérdida o demora podrías tolerar. Después compara entidades, moneda, costos, protección aplicable y condiciones de retiro. No elijas solo por una tasa anunciada. En esta clase usaremos criterios verificables y evitaremos tratar una plataforma o marca como recomendación universal.",
-   "board": "<div class='big'>El lugar depende del propósito</div><div class=\"coins\"><span data-at='6'>Empieza por definir cuándo usarás el dinero</span><span data-at='6'>Empieza por definir cuándo usarás el dinero y qué</span><span data-at='8'>No elijas solo por una tasa anunciada.</span></div>"
+   "say": "¡Bienvenido a la clase 4 del módulo 2! Hoy veremos «Dónde guardar tu ahorro». Al final tendrás una pauta para evaluar una decisión real. No existe una única cuenta ideal para todo ahorro. Una reserva de emergencia necesita acceso oportuno y bajo riesgo de pérdida; una meta a varios años podría aceptar otras condiciones, si entiendes sus riesgos. Empieza por definir cuándo usarás el dinero y qué pérdida o demora podrías tolerar. Después compara entidades, moneda, costos, protección aplicable y condiciones de retiro. No elijas solo por una tasa anunciada. En esta clase usaremos criterios verificables y evitaremos tratar una plataforma o marca como recomendación universal.",
+   "board": "<div class='big'>El lugar depende del propósito</div><div class=\"coins\"><span data-at='5'>Empieza por definir cuándo usarás el dinero</span><span data-at='5'>Empieza por definir cuándo usarás el dinero y qué</span><span data-at='7'>No elijas solo por una tasa anunciada.</span></div>"
   },
   {
    "title": "Cuenta bancaria o cooperativa",
