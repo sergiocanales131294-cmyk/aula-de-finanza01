@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "Mapa de entrega",
-   "say": "Dibuja pago, confirmación, acceso, bienvenida, uso, soporte y cancelación. Cada etapa debe tener responsable y respuesta ante fallo. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: De pago a resultado y soporte. Registra horas de creación además de pagos directos y costos de plataforma.",
-   "board": "<div class='big'>Mapa de entrega</div><div class=\"coins\"><span data-at='4'>De pago a resultado y soporte</span><span data-at='4'>Ejemplo: De pago a resultado y soporte.</span><span data-at='5'>Registra horas de creación además de pagos directos</span></div>"
+   "say": "¡Qué gusto tenerte aquí! Sigamos aprendiendo juntos. La clase de hoy gira en torno a «Entrega y automatización». Iremos del concepto a un cálculo o ejemplo que puedas revisar. Dibuja pago, confirmación, acceso, bienvenida, uso, soporte y cancelación. Cada etapa debe tener responsable y respuesta ante fallo. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: De pago a resultado y soporte. Registra horas de creación además de pagos directos y costos de plataforma.",
+   "board": "<div class='big'>Mapa de entrega</div><div class=\"coins\"><span data-at='8'>De pago a resultado y soporte</span><span data-at='8'>Ejemplo: De pago a resultado y soporte.</span><span data-at='9'>Registra horas de creación además de pagos directos</span></div>"
   },
   {
    "title": "Automatiza lo estable",

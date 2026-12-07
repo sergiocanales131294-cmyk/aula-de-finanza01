@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "Capital y propósito",
-   "say": "Invertir significa asignar recursos hoy con la expectativa de obtener un beneficio futuro, aceptando que el resultado puede ser menor o negativo. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Capital hoy → beneficio posible, no garantizado. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
-   "board": "<div class='big'>Capital y propósito</div><div class=\"coins\"><span data-at='3'>Capital hoy → beneficio posible, no garantizado</span><span data-at='3'>Ejemplo: Capital hoy → beneficio posible, no</span><span data-at='4'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
+   "say": "Hola, qué bueno volver a encontrarnos para esta clase. El foco de hoy será «Qué es invertir y qué no es». Conectaremos la idea con pasos que sí puedes aplicar. Invertir significa asignar recursos hoy con la expectativa de obtener un beneficio futuro, aceptando que el resultado puede ser menor o negativo. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Capital hoy → beneficio posible, no garantizado. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
+   "board": "<div class='big'>Capital y propósito</div><div class=\"coins\"><span data-at='6'>Capital hoy → beneficio posible, no garantizado</span><span data-at='6'>Ejemplo: Capital hoy → beneficio posible, no</span><span data-at='7'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
   },
   {
    "title": "Ahorro, inversión y especulación",

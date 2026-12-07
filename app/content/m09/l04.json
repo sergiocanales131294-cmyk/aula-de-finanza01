@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Repatriar utilidades legalmente». Transferir utilidades requiere vía permitida, solvencia, revisión de retenciones y reportes. Al terminar, podrás comparar vías permitidas para transferir fondos, como dividendos, pagos documentados o devolución de préstamos; considerar solvencia, retenciones, controles y reportes. En «Repatriar utilidades legalmente», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Repatriar utilidades legalmente».</span><span data-at='1'>Transferir utilidades requiere vía permitida</span></div>"
+   "say": "Me alegra que estés aquí; continuemos este recorrido con calma. Esta vez trabajaremos «Repatriar utilidades legalmente» y dónde aparece en la vida real. Toma en mente una situación cotidiana y la usaremos como guía. Transferir utilidades requiere vía permitida, solvencia, revisión de retenciones y reportes. Al terminar, podrás comparar vías permitidas para transferir fondos, como dividendos, pagos documentados o devolución de préstamos; considerar solvencia, retenciones, controles y reportes. En «Repatriar utilidades legalmente», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>Transferir utilidades requiere vía permitida</span></div>"
   },
   {
    "title": "La idea central",

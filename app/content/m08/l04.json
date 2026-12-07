@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Flujo de dividendos y regalías». Dividendos, regalías, intereses y servicios son pagos distintos con bases y tratamientos propios. Al terminar, podrás distinguir dividendos, regalías, intereses y pagos por servicios; documentar condiciones, aprobaciones, retenciones y tratamiento conforme a ley y convenios aplicables. En «Flujo de dividendos y regalías», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Flujo de dividendos y regalías».</span><span data-at='1'>Dividendos, regalías, intereses y servicios son</span></div>"
+   "say": "Te doy la bienvenida a esta sesión; será un gusto compartirla contigo. Hoy veremos cómo funciona «Flujo de dividendos y regalías» y qué conviene tener presente. La meta es comprenderlo, no memorizar términos. Dividendos, regalías, intereses y servicios son pagos distintos con bases y tratamientos propios. Al terminar, podrás distinguir dividendos, regalías, intereses y pagos por servicios; documentar condiciones, aprobaciones, retenciones y tratamiento conforme a ley y convenios aplicables. En «Flujo de dividendos y regalías», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>Dividendos, regalías, intereses y servicios son</span></div>"
   },
   {
    "title": "La idea central",

@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La bola empieza pequeña",
-   "say": "La imagen de una bola de nieve describe un hábito: comenzar con una cantidad manejable, repetir aportes y dejar que el saldo se acumule. El motor principal al principio suele ser el dinero que tú apartas, no un rendimiento extraordinario. Si ahorras veinte dólares por semana durante diez semanas, reúnes doscientos dólares antes de intereses. Esta cuenta simple hace visible el progreso. No necesitas esperar a tener una suma grande para empezar; sí necesitas que el aporte sea compatible con tus gastos esenciales y obligaciones.",
-   "board": "<div class='big'>La bola empieza pequeña</div><div class=\"coins\"><span data-at='2'>Si ahorras veinte dólares por semana durante diez</span></div>"
+   "say": "Qué gusto coincidir contigo. Empecemos por una idea clara. En esta sesión pondremos atención a «El ahorro como bola de nieve». Lo veremos sin prisa y cerraremos con un ejemplo práctico. La imagen de una bola de nieve describe un hábito: comenzar con una cantidad manejable, repetir aportes y dejar que el saldo se acumule. El motor principal al principio suele ser el dinero que tú apartas, no un rendimiento extraordinario. Si ahorras veinte dólares por semana durante diez semanas, reúnes doscientos dólares antes de intereses. Esta cuenta simple hace visible el progreso. No necesitas esperar a tener una suma grande para empezar; sí necesitas que el aporte sea compatible con tus gastos esenciales y obligaciones.",
+   "board": "<div class='big'>La bola empieza pequeña</div><div class=\"coins\"><span data-at='6'>Si ahorras veinte dólares por semana durante diez</span></div>"
   },
   {
    "title": "Define para qué ahorras",

@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Facturación y contabilidad entre países». Facturar entre países exige consistencia de moneda, fecha, conversión e impuestos. Al terminar, podrás alinear facturas, moneda, tipo de cambio, impuestos indirectos, cuentas intercompañía, conciliación y documentos soporte con las reglas locales. En «Facturación y contabilidad entre países», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Facturación y contabilidad entre</span><span data-at='1'>Facturar entre países exige consistencia de</span></div>"
+   "say": "Te doy la bienvenida a esta sesión; será un gusto compartirla contigo. Hoy veremos cómo funciona «Facturación y contabilidad entre países» y qué conviene tener presente. La meta es comprenderlo, no memorizar términos. Facturar entre países exige consistencia de moneda, fecha, conversión e impuestos. Al terminar, podrás alinear facturas, moneda, tipo de cambio, impuestos indirectos, cuentas intercompañía, conciliación y documentos soporte con las reglas locales. En «Facturación y contabilidad entre países», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>Facturar entre países exige consistencia de</span></div>"
   },
   {
    "title": "La idea central",

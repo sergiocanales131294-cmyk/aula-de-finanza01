@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "Propuesta de valor",
-   "say": "Explica usuario, problema, resultado y alcance en lenguaje claro. Evita prometer un resultado que depende de factores externos. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: Quién, problema y resultado. Registra horas de creación además de pagos directos y costos de plataforma.",
-   "board": "<div class='big'>Propuesta de valor</div><div class=\"coins\"><span data-at='4'>Quién, problema y resultado</span><span data-at='4'>Ejemplo: Quién, problema y resultado.</span><span data-at='5'>Registra horas de creación además de pagos directos</span></div>"
+   "say": "¡Qué bueno que estés aquí! Vamos a avanzar con una idea útil. Nos toca conversar sobre «Precio y propuesta de valor». Al final tendrás una pauta para evaluar una decisión real. Explica usuario, problema, resultado y alcance en lenguaje claro. Evita prometer un resultado que depende de factores externos. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: Quién, problema y resultado. Registra horas de creación además de pagos directos y costos de plataforma.",
+   "board": "<div class='big'>Propuesta de valor</div><div class=\"coins\"><span data-at='8'>Quién, problema y resultado</span><span data-at='8'>Ejemplo: Quién, problema y resultado.</span><span data-at='9'>Registra horas de creación además de pagos directos</span></div>"
   },
   {
    "title": "Costos completos",

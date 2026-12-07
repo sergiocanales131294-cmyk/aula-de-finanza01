@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Cómo elegir tu estructura (integrador)». Elegir una forma exige comparar costos recurrentes, responsabilidades, gobierno y obligaciones locales. Al terminar, podrás preparar una comparación de alternativas con objetivos, propiedad, riesgos, costos, jurisdicciones, cumplimiento y preguntas para profesionales cualificados. En «Cómo elegir tu estructura (integrador)», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Cómo elegir tu estructura</span><span data-at='1'>Elegir una forma exige comparar costos</span></div>"
+   "say": "Hola, sigamos paso a paso; no hace falta tener todo resuelto antes de empezar. Vamos a explorar «Cómo elegir tu estructura (integrador)» con ejemplos concretos. No necesitas experiencia previa; construiremos la idea desde cero. Elegir una forma exige comparar costos recurrentes, responsabilidades, gobierno y obligaciones locales. Al terminar, podrás preparar una comparación de alternativas con objetivos, propiedad, riesgos, costos, jurisdicciones, cumplimiento y preguntas para profesionales cualificados. En «Cómo elegir tu estructura (integrador)», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>Elegir una forma exige comparar costos</span></div>"
   },
   {
    "title": "La idea central",

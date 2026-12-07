@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Persona física y persona jurídica». Persona y entidad solo se separan como dispongan la ley y la operación real. Al terminar, podrás distinguir actividad realizada por una persona de una entidad reconocida por la ley; comprender que registro, responsabilidad e impuestos varían según jurisdicción. En «Persona física y persona jurídica», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Persona física y persona</span><span data-at='1'>Persona y entidad solo se separan como dispongan</span></div>"
+   "say": "Te doy la bienvenida a esta sesión; será un gusto compartirla contigo. Hoy veremos cómo funciona «Persona física y persona jurídica» y qué conviene tener presente. La meta es comprenderlo, no memorizar términos. Persona y entidad solo se separan como dispongan la ley y la operación real. Al terminar, podrás distinguir actividad realizada por una persona de una entidad reconocida por la ley; comprender que registro, responsabilidad e impuestos varían según jurisdicción. En «Persona física y persona jurídica», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>Persona y entidad solo se separan como dispongan</span></div>"
   },
   {
    "title": "La idea central",

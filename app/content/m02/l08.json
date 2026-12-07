@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "El riesgo no desaparece",
-   "say": "Una plataforma puede reducir algunos riesgos al organizar ofertas o custodiar un activo durante el intercambio, pero no puede borrar errores humanos, fraude, fallos bancarios ni cambios regulatorios. Evalúa cada etapa: quién paga, cómo confirmas, quién puede liberar fondos y cómo disputas. No asumas que una insignia o puntuación elimina el riesgo. La primera protección es no operar con dinero esencial y no aceptar una instrucción que te obligue a abandonar los pasos oficiales.",
-   "board": "<div class='big'>El riesgo no desaparece</div><div class=\"coins\"><span data-at='1'>Evalúa cada etapa: quién paga, cómo confirmas, quién</span><span data-at='3'>La primera protección es no operar con dinero</span></div>"
+   "say": "Te doy la bienvenida a esta sesión; será un gusto compartirla contigo. Hoy veremos cómo funciona «Riesgos del comercio P2P y cómo protegerte» y qué conviene tener presente. La meta es comprenderlo, no memorizar términos. Una plataforma puede reducir algunos riesgos al organizar ofertas o custodiar un activo durante el intercambio, pero no puede borrar errores humanos, fraude, fallos bancarios ni cambios regulatorios. Evalúa cada etapa: quién paga, cómo confirmas, quién puede liberar fondos y cómo disputas. No asumas que una insignia o puntuación elimina el riesgo. La primera protección es no operar con dinero esencial y no aceptar una instrucción que te obligue a abandonar los pasos oficiales.",
+   "board": "<div class='big'>El riesgo no desaparece</div><div class=\"coins\"><span data-at='4'>Evalúa cada etapa: quién paga, cómo confirmas, quién</span><span data-at='6'>La primera protección es no operar con dinero</span></div>"
   },
   {
    "title": "Pago desde un tercero",

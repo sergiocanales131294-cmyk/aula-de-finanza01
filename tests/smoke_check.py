@@ -22,9 +22,10 @@ class LandingStructureCheck(HTMLParser):
                 self.stack = self.stack[:i]
                 break
 assert first_sentences("Una frase. Dos! Tres?", 2) == "Una frase. Dos!"
-assert lesson_sample(1, 1, 1).startswith("Bienvenido al módulo uno")
+assert lesson_sample(1, 1, 1).startswith("Hola, me alegra acompañarte hoy.")
 from tools.generate_lesson_audio import batches, clip_name, parse_steps, split_sentences, step_specs, token_budget
 assert split_sentences("Primera frase. Otra más, y sigue! ¿Una pregunta? Sí.") == ["Primera frase.", "Otra más, y sigue!", "¿Una pregunta?", "Sí."]
+assert split_sentences("El saldo subió 1.5 puntos. Luego bajó 0.25.") == ["El saldo subió 1.5 puntos.", "Luego bajó 0.25."]
 assert list(batches([(1, 1, "A."), (1, 2, "B."), (2, 1, "C.")], 2)) == [
     [(1, 1, "A."), (1, 2, "B.")], [(2, 1, "C.")]
 ]
@@ -77,6 +78,7 @@ with tempfile.TemporaryDirectory() as td:
             published = main_module.lesson_data(module_no, lesson_no)
             assert published is not None, f"Falta M{module_no} clase {lesson_no}"
             assert len(published["steps"]) == 12 and len(published["questions"]) == 14
+    assert main_module._lesson_audio_phrases("El saldo subió 1.5 puntos. Luego bajó 0.25.") == ["El saldo subió 1.5 puntos.", "Luego bajó 0.25."]
     assert main_module.lesson_data(2, 1)["title"] == "Qué es el interés compuesto"
     assert main_module.lesson_data(3, 1)["title"] == "Qué es invertir y qué no es"
     assert main_module.lesson_data(4, 1)["title"] == "Economía de los productos digitales"
@@ -173,18 +175,29 @@ with tempfile.TemporaryDirectory() as td:
         assert client.get("/internal/audio-pipeline/source/1/1").status_code == 404
         pipeline_headers = {"Authorization": "Bearer test-audio-pipeline-token"}
         source_response = client.get("/internal/audio-pipeline/source/1/1", headers=pipeline_headers)
-        assert source_response.status_code == 200 and source_response.json()["steps"][0]["say"].startswith("Bienvenido")
+        assert source_response.status_code == 200 and source_response.json()["steps"][0]["say"].startswith("Hola, me alegra acompañarte hoy.")
         pipeline_upload = client.post("/internal/audio-pipeline/audio/1/1/1", headers={
             **pipeline_headers, "Content-Type": "audio/mpeg"}, content=fake_mp3)
         assert pipeline_upload.status_code == 200
-        phrase_upload = client.post("/internal/audio-pipeline/audio/1/1/1/1", headers={
+        # Una subida sin hash simula un runner viejo: queda aislada y no puede sonar como el texto actual.
+        legacy_phrase_upload = client.post("/internal/audio-pipeline/audio/1/1/1/1", headers={
             **pipeline_headers, "Content-Type": "audio/mpeg"}, content=fake_mp3)
+        assert legacy_phrase_upload.status_code == 200
+        assert client.get("/api/audio/1/1/1/1").status_code == 404
+        source_payload = source_response.json()
+        first_phrase = main_module._lesson_audio_phrases(source_payload["steps"][0]["say"])[0]
+        first_digest = hashlib.sha256(first_phrase.encode("utf-8")).hexdigest()
+        stale_digest_upload = client.post("/internal/audio-pipeline/audio/1/1/1/1", headers={
+            **pipeline_headers, "Content-Type": "audio/mpeg", "X-Audio-Text-SHA256": "0" * 64}, content=fake_mp3)
+        assert stale_digest_upload.status_code == 409
+        phrase_upload = client.post("/internal/audio-pipeline/audio/1/1/1/1", headers={
+            **pipeline_headers, "Content-Type": "audio/mpeg", "X-Audio-Text-SHA256": first_digest}, content=fake_mp3)
         assert phrase_upload.status_code == 200
-        # Progreso visible y reanudable: el pipeline consulta qué clips ya existen.
+        assert client.get("/api/audio/1/1/1/1").status_code == 200
+        # Progreso visible y reanudable: solo se consideran existentes los clips de la revisión de texto actual.
         clips_before = client.get("/internal/audio-pipeline/clips/1/1", headers=pipeline_headers)
         assert clips_before.status_code == 200 and clips_before.json()["storage"] == "local"
-        assert {"step01_phrase01.mp3", "step01.mp3"} <= set(clips_before.json()["clips"])
-        source_payload = source_response.json()
+        assert clips_before.json()["clips"] == ["step01_phrase01.mp3"]
         assert len(source_payload["expected_clips"]) > 50
         assert source_payload["expected_clips"][0] == "step01_phrase01.mp3"
         assert client.get("/internal/audio-pipeline/clips/1/1").status_code == 404
@@ -201,8 +214,8 @@ with tempfile.TemporaryDirectory() as td:
         source_lesson = main_module.lesson_data(1, 1)
         expected_phrase_count = 0
         for step_number, step_data in enumerate(source_lesson["steps"], start=1):
-            for phrase_number, _ in enumerate(main_module._lesson_audio_phrases(step_data["say"]), start=1):
-                clip_path = main_module._lesson_audio_phrase_path(1, 1, step_number, phrase_number)
+            for phrase_number, phrase_text in enumerate(main_module._lesson_audio_phrases(step_data["say"]), start=1):
+                clip_path = main_module._lesson_audio_phrase_path(1, 1, step_number, phrase_number, phrase_text)
                 clip_path.parent.mkdir(parents=True, exist_ok=True)
                 clip_path.write_bytes(fake_mp3)
                 expected_phrase_count += 1

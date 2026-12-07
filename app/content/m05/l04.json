@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Contabilidad básica de tu negocio». Los registros contables convierten transacciones respaldadas en información; ingreso, utilidad y saldo bancario no son sinónimos. Al terminar, podrás organizar comprobantes y clasificar ingresos, costos, gastos, activos, pasivos y movimientos de efectivo para producir registros útiles y comprobables. En «Contabilidad básica de tu negocio», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Contabilidad básica de tu</span><span data-at='1'>Los registros contables convierten transacciones</span></div>"
+   "say": "Hola, gracias por hacer un espacio para aprender. Vamos a poner en claro qué significa «Contabilidad básica de tu negocio». Empezamos por una explicación breve y luego la ponemos a prueba. Los registros contables convierten transacciones respaldadas en información; ingreso, utilidad y saldo bancario no son sinónimos. Al terminar, podrás organizar comprobantes y clasificar ingresos, costos, gastos, activos, pasivos y movimientos de efectivo para producir registros útiles y comprobables. En «Contabilidad básica de tu negocio», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>Los registros contables convierten transacciones</span></div>"
   },
   {
    "title": "La idea central",

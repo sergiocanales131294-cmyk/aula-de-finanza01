@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Errores y mitos frecuentes». Una promesa de impuestos cero o anonimato total no reemplaza ley ni obligaciones de transparencia. Al terminar, podrás corregir ideas de que una entidad elimina impuestos, protege actos fraudulentos, garantiza privacidad absoluta o sustituye permisos y obligaciones locales. En «Errores y mitos frecuentes», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Errores y mitos frecuentes».</span><span data-at='1'>Una promesa de impuestos cero o anonimato total</span></div>"
+   "say": "¡Qué gusto tenerte aquí! Sigamos aprendiendo juntos. La clase de hoy gira en torno a «Errores y mitos frecuentes». Iremos del concepto a un cálculo o ejemplo que puedas revisar. Una promesa de impuestos cero o anonimato total no reemplaza ley ni obligaciones de transparencia. Al terminar, podrás corregir ideas de que una entidad elimina impuestos, protege actos fraudulentos, garantiza privacidad absoluta o sustituye permisos y obligaciones locales. En «Errores y mitos frecuentes», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='4'>Una promesa de impuestos cero o anonimato total</span></div>"
   },
   {
    "title": "La idea central",

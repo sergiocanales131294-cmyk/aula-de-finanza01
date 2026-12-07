@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Deducciones y estructura de costos». La deducción requiere elegibilidad, relación con actividad y evidencia bajo la regla local. Al terminar, podrás evaluar que una deducción requiere elegibilidad, relación con actividad y respaldo según la ley local; clasificar con prudencia y no convertir gastos personales en costos comerciales. En «Deducciones y estructura de costos», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Deducciones y estructura de</span><span data-at='1'>La deducción requiere elegibilidad, relación con</span></div>"
+   "say": "¡Qué bueno que estés aquí! Vamos a avanzar con una idea útil. Nos toca conversar sobre «Deducciones y estructura de costos». Al final tendrás una pauta para evaluar una decisión real. La deducción requiere elegibilidad, relación con actividad y evidencia bajo la regla local. Al terminar, podrás evaluar que una deducción requiere elegibilidad, relación con actividad y respaldo según la ley local; clasificar con prudencia y no convertir gastos personales en costos comerciales. En «Deducciones y estructura de costos», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='4'>La deducción requiere elegibilidad, relación con</span></div>"
   },
   {
    "title": "La idea central",

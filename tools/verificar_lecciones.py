@@ -9,6 +9,7 @@ errors=[]
 checked=0
 lesson_fingerprints={module:set() for module in range(1,11)}
 quiz_fingerprints={module:set() for module in range(1,11)}
+opening_fingerprints=set()
 for module in range(1,11):
     for lesson_no in range(1,11):
         path=ROOT/f"m{module:02d}"/f"l{lesson_no:02d}.json"
@@ -30,6 +31,20 @@ for module in range(1,11):
             errors.append(f"{path.name}: contenido insuficiente ({words} palabras)")
         if any(len(step.get("say","").split()) < 20 for step in data.get("steps",[])):
             errors.append(f"{path.name}: un paso necesita más desarrollo oral")
+        if data.get("steps"):
+            first=data["steps"][0]
+            opening=first.get("say","")
+            opening_protected=re.sub(r"(?<=\d)\.(?=\d)","\x00",opening)
+            opening_parts=[p.replace("\x00",".").strip() for p in re.findall(r"[^.!?]+[.!?]*",opening_protected) if p.strip()]
+            if not re.match(r"(?i)^(?:hola|¡qué|te doy|me alegra|qué gusto|gracias)\b",opening):
+                errors.append(f"{path.name}: la apertura debe saludar de forma amable")
+            opening_topic=data["title"]
+            if opening_topic.lower() not in " ".join(opening_parts[:4]).lower():
+                errors.append(f"{path.name}: la apertura no presenta claramente el tema")
+            opening_fingerprint=" ".join(opening_parts[:4])
+            if opening_fingerprint in opening_fingerprints:
+                errors.append(f"{path.name}: la apertura repite literalmente otra clase")
+            opening_fingerprints.add(opening_fingerprint)
         fingerprint=" ".join(step.get("say","") for step in data.get("steps",[]))
         if fingerprint in lesson_fingerprints[module]:
             errors.append(f"{path.name}: narración duplicada dentro del módulo")

@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Plan operativo (integrador)». Un plan de 90 días necesita responsables, presupuesto, hitos y condiciones para ajustar o detener. Al terminar, podrás convertir la estrategia en un plan de 90 días con responsables, presupuesto, procesos, métricas, cumplimiento y criterios para ajustar o detener. En «Plan operativo (integrador)», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Plan operativo (integrador)».</span><span data-at='1'>Un plan de 90 días necesita responsables</span></div>"
+   "say": "Me alegra que estés aquí; continuemos este recorrido con calma. Esta vez trabajaremos «Plan operativo (integrador)» y dónde aparece en la vida real. Toma en mente una situación cotidiana y la usaremos como guía. Un plan de 90 días necesita responsables, presupuesto, hitos y condiciones para ajustar o detener. Al terminar, podrás convertir la estrategia en un plan de 90 días con responsables, presupuesto, procesos, métricas, cumplimiento y criterios para ajustar o detener. En «Plan operativo (integrador)», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>Un plan de 90 días necesita responsables</span></div>"
   },
   {
    "title": "La idea central",

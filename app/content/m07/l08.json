@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Evasión, elusión y planificación legal». Inventar facturas o esconder ingresos no es planificación legal. Al terminar, podrás separar ocultamiento o falsedad de planificación permitida y sustancia económica; evitar transacciones ficticias y documentar propósito y asesoría independiente. En «Evasión, elusión y planificación legal», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Evasión, elusión y planificación</span><span data-at='1'>Inventar facturas o esconder ingresos no es</span></div>"
+   "say": "Qué gusto coincidir contigo. Empecemos por una idea clara. En esta sesión pondremos atención a «Evasión, elusión y planificación legal». Lo veremos sin prisa y cerraremos con un ejemplo práctico. Inventar facturas o esconder ingresos no es planificación legal. Al terminar, podrás separar ocultamiento o falsedad de planificación permitida y sustancia económica; evitar transacciones ficticias y documentar propósito y asesoría independiente. En «Evasión, elusión y planificación legal», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='4'>Inventar facturas o esconder ingresos no es</span></div>"
   },
   {
    "title": "La idea central",

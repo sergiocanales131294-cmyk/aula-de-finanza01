@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "Hipótesis",
-   "say": "Escribe quién tiene el problema, qué resultado busca y qué conducta demostraría interés real. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: Hipótesis que se puede probar. Registra horas de creación además de pagos directos y costos de plataforma.",
-   "board": "<div class='big'>Hipótesis</div><div class=\"coins\"><span data-at='3'>Hipótesis que se puede probar</span><span data-at='3'>Ejemplo: Hipótesis que se puede probar.</span><span data-at='4'>Registra horas de creación además de pagos directos</span></div>"
+   "say": "Hola, gracias por hacer un espacio para aprender. Vamos a poner en claro qué significa «Validar antes de construir». Empezamos por una explicación breve y luego la ponemos a prueba. Escribe quién tiene el problema, qué resultado busca y qué conducta demostraría interés real. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: Hipótesis que se puede probar. Registra horas de creación además de pagos directos y costos de plataforma.",
+   "board": "<div class='big'>Hipótesis</div><div class=\"coins\"><span data-at='6'>Hipótesis que se puede probar</span><span data-at='6'>Ejemplo: Hipótesis que se puede probar.</span><span data-at='7'>Registra horas de creación además de pagos directos</span></div>"
   },
   {
    "title": "Entrevistas éticas",

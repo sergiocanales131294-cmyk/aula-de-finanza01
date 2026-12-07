@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Tu plan patrimonial (integrador)». Un plan patrimonial seguro asigna responsables y se actualiza cuando cambian activos o circunstancias. Al terminar, podrás crear un inventario seguro y un plan de revisión de propiedad, riesgos, sucesión, beneficiarios, responsables y cumplimiento con ayuda profesional cuando sea necesario. En «Tu plan patrimonial (integrador)», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Tu plan patrimonial</span><span data-at='1'>Un plan patrimonial seguro asigna responsables y</span></div>"
+   "say": "Hola, me alegra acompañarte hoy. Hoy nos enfocaremos en «Tu plan patrimonial (integrador)». Partiremos de lo esencial y lo llevaremos a un caso sencillo. Un plan patrimonial seguro asigna responsables y se actualiza cuando cambian activos o circunstancias. Al terminar, podrás crear un inventario seguro y un plan de revisión de propiedad, riesgos, sucesión, beneficiarios, responsables y cumplimiento con ayuda profesional cuando sea necesario. En «Tu plan patrimonial (integrador)», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>Un plan patrimonial seguro asigna responsables y</span></div>"
   },
   {
    "title": "La idea central",

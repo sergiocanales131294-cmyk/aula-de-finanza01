@@ -1280,8 +1280,14 @@ def lesson(request: Request, m: int, l: int):
 def _lesson_audio_path(m: int, l: int, step: int) -> Path:
     return LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}" / f"step{step:02d}.mp3"
 
-def _lesson_audio_phrase_path(m: int, l: int, step: int, phrase: int) -> Path:
-    return LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}" / f"step{step:02d}_phrase{phrase:02d}.mp3"
+def _lesson_audio_phrase_filename(step: int, phrase: int, text: str) -> str:
+    digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
+    return f"step{step:02d}_phrase{phrase:02d}_{digest}.mp3"
+
+def _lesson_audio_phrase_path(m: int, l: int, step: int, phrase: int, text: str | None = None) -> Path:
+    filename = (_lesson_audio_phrase_filename(step, phrase, text) if text is not None
+                else f"step{step:02d}_phrase{phrase:02d}.mp3")
+    return LESSON_AUDIO_DIR / f"m{m:02d}" / f"l{l:02d}" / filename
 
 def _audio_object_key(m: int, l: int, filename: str) -> str:
     return f"lesson-audio/m{m:02d}/l{l:02d}/{filename}"
@@ -1377,7 +1383,18 @@ def _delete_lesson_audio(m: int, l: int, filenames: set[str] | None = None) -> N
             pass
 
 def _lesson_audio_phrases(text: str) -> list[str]:
-    return [part.strip() for part in re.findall(r"[^.!?]+[.!?]*", str(text or "")) if part.strip()]
+    protected = re.sub(r"(?<=\d)\.(?=\d)", "\0", str(text or ""))
+    return [part.replace("\0", ".").strip()
+            for part in re.findall(r"[^.!?]+[.!?]*", protected) if part.strip()]
+
+def _lesson_audio_expected_map(data: dict) -> dict[str, str]:
+    """Logical clip name -> content-addressed storage name for the current narration."""
+    return {
+        f"step{step_number:02d}_phrase{phrase_number:02d}.mp3":
+            _lesson_audio_phrase_filename(step_number, phrase_number, phrase)
+        for step_number, step in enumerate(data.get("steps", []), start=1)
+        for phrase_number, phrase in enumerate(_lesson_audio_phrases(step.get("say", "")), start=1)
+    }
 
 def _clear_lesson_audio(m: int, l: int):
     _delete_lesson_audio(m, l)
@@ -1428,11 +1445,14 @@ def audio_pipeline_clips(request: Request, m: int, l: int):
     if not _audio_pipeline_authorized(request): raise HTTPException(404)
     if not lesson_data(m, l): raise HTTPException(404, "Lección no disponible.")
     try:
-        existing = sorted(_list_lesson_audio(m, l))
+        existing = _list_lesson_audio(m, l)
+        current = _lesson_audio_expected_map(lesson_data(m, l))
+        # Solo se reportan como reutilizables los clips generados desde el texto actual.
+        reusable = sorted(logical for logical, versioned in current.items() if versioned in existing)
     except Exception as exc:
         audit("system", "audio_storage_read_failed", f"{m}-{l}", type(exc).__name__)
         raise HTTPException(503, "No se pudo listar el almacenamiento de audio.")
-    return JSONResponse({"module": m, "lesson": l, "clips": existing, "storage": _r2_status()},
+    return JSONResponse({"module": m, "lesson": l, "clips": reusable, "storage": _r2_status()},
                         headers={"Cache-Control": "no-store"})
 
 async def _store_pipeline_audio(request: Request, m: int, l: int, step: int, phrase: int | None):
@@ -1440,9 +1460,15 @@ async def _store_pipeline_audio(request: Request, m: int, l: int, step: int, phr
     data = lesson_data(m, l)
     if not data or not 1 <= step <= len(data.get("steps", [])):
         raise HTTPException(404, "Lección o paso no encontrado.")
+    phrase_digest = ""
+    supplied_digest = ""
     if phrase is not None:
         phrases = _lesson_audio_phrases(data["steps"][step - 1].get("say", ""))
         if not 1 <= phrase <= len(phrases): raise HTTPException(404, "Frase no encontrada.")
+        phrase_digest = hashlib.sha256(phrases[phrase - 1].encode("utf-8")).hexdigest()
+        supplied_digest = request.headers.get("x-audio-text-sha256", "").strip().lower()
+        if supplied_digest and not hmac.compare_digest(supplied_digest, phrase_digest):
+            raise HTTPException(409, "El texto de origen cambió; no se guardó este audio desactualizado.")
     content_length = request.headers.get("content-length", "")
     if content_length.isdigit() and int(content_length) > LESSON_AUDIO_MAX_BYTES:
         raise HTTPException(413, "El MP3 supera el límite de 20 MB.")
@@ -1456,7 +1482,14 @@ async def _store_pipeline_audio(request: Request, m: int, l: int, step: int, phr
     raw = b"".join(chunks)
     is_mp3 = raw.startswith(b"ID3") or (len(raw) >= 2 and raw[0] == 0xFF and (raw[1] & 0xE0) == 0xE0)
     if not is_mp3: raise HTTPException(400, "El contenido recibido no parece ser un MP3 válido.")
-    filename = (f"step{step:02d}_phrase{phrase:02d}.mp3" if phrase is not None else f"step{step:02d}.mp3")
+    if phrase is None:
+        filename = f"step{step:02d}.mp3"
+    elif supplied_digest:
+        filename = _lesson_audio_phrase_filename(step, phrase, phrases[phrase - 1])
+    else:
+        # Versiones antiguas de Actions solo pueden escribir en el espacio legacy,
+        # que nunca se entrega al reproductor actual.
+        filename = f"step{step:02d}_phrase{phrase:02d}.mp3"
     try:
         _save_lesson_audio(m, l, filename, raw)
     except Exception as exc:
@@ -1477,16 +1510,12 @@ def audio_pipeline_complete(request: Request, m: int, l: int):
     if not _audio_pipeline_authorized(request): raise HTTPException(404)
     data = lesson_data(m, l)
     if not data: raise HTTPException(404, "Lección no encontrada.")
-    expected = {
-        f"step{step_number:02d}_phrase{phrase_number:02d}.mp3"
-        for step_number, step in enumerate(data.get("steps", []), start=1)
-        for phrase_number, _ in enumerate(_lesson_audio_phrases(step.get("say", "")), start=1)
-    }
+    expected = set(_lesson_audio_expected_map(data).values())
     try:
         existing = _list_lesson_audio(m, l)
         missing = sorted(name for name in expected if name not in existing)
         if missing:
-            raise HTTPException(409, f"Faltan {len(missing)} clips de audio; no se limpió la versión anterior.")
+            raise HTTPException(409, f"Faltan {len(missing)} clips de audio sincronizados; no se limpió la versión anterior.")
         _delete_lesson_audio(m, l, existing - expected)
     except HTTPException:
         raise
@@ -1502,7 +1531,7 @@ def lesson_audio_preview(step: int, phrase: int):
     if not data or not 1 <= step <= min(4, len(data.get("steps", []))): raise HTTPException(404)
     phrases = _lesson_audio_phrases(data["steps"][step - 1].get("say", ""))
     if not 1 <= phrase <= len(phrases): raise HTTPException(404)
-    filename = f"step{step:02d}_phrase{phrase:02d}.mp3"
+    filename = _lesson_audio_phrase_filename(step, phrase, phrases[phrase - 1])
     try:
         raw = _read_lesson_audio(1, 1, filename)
     except Exception as exc:
@@ -1523,7 +1552,7 @@ def lesson_audio_phrase(request: Request, m: int, l: int, step: int, phrase: int
     if not 1 <= step <= len(data.get("steps", [])): raise HTTPException(404)
     phrases = _lesson_audio_phrases(data["steps"][step - 1].get("say", ""))
     if not 1 <= phrase <= len(phrases): raise HTTPException(404)
-    filename = f"step{step:02d}_phrase{phrase:02d}.mp3"
+    filename = _lesson_audio_phrase_filename(step, phrase, phrases[phrase - 1])
     try:
         raw = _read_lesson_audio(m, l, filename)
     except Exception as exc:

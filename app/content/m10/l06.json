@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Testamento y sucesión». La sucesión depende de formalidades, activos, jurisdicciones y reglas familiares aplicables. Al terminar, podrás comprender el propósito de un testamento, designaciones, inventario y formalidades; confirmar reglas locales de validez, herencia forzosa, impuestos y jurisdicción. En «Testamento y sucesión», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Testamento y sucesión».</span><span data-at='1'>La sucesión depende de formalidades, activos</span></div>"
+   "say": "Te doy la bienvenida a esta sesión; será un gusto compartirla contigo. Hoy veremos cómo funciona «Testamento y sucesión» y qué conviene tener presente. La meta es comprenderlo, no memorizar términos. La sucesión depende de formalidades, activos, jurisdicciones y reglas familiares aplicables. Al terminar, podrás comprender el propósito de un testamento, designaciones, inventario y formalidades; confirmar reglas locales de validez, herencia forzosa, impuestos y jurisdicción. En «Testamento y sucesión», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>La sucesión depende de formalidades, activos</span></div>"
   },
   {
    "title": "La idea central",

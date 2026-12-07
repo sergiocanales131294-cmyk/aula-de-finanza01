@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Principios de los impuestos». Un análisis tributario identifica contribuyente, hecho, base, tasa, periodo y autoridad. Al terminar, podrás entender sujeto, hecho imponible, base, tasa, periodo, declaración y pago; identificar autoridad competente y consultar normas vigentes aplicables. En «Principios de los impuestos», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Principios de los impuestos».</span><span data-at='1'>Un análisis tributario identifica contribuyente</span></div>"
+   "say": "Hola, sigamos paso a paso; no hace falta tener todo resuelto antes de empezar. Vamos a explorar «Principios de los impuestos» con ejemplos concretos. No necesitas experiencia previa; construiremos la idea desde cero. Un análisis tributario identifica contribuyente, hecho, base, tasa, periodo y autoridad. Al terminar, podrás entender sujeto, hecho imponible, base, tasa, periodo, declaración y pago; identificar autoridad competente y consultar normas vigentes aplicables. En «Principios de los impuestos», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>Un análisis tributario identifica contribuyente</span></div>"
   },
   {
    "title": "La idea central",

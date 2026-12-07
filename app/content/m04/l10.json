@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "Alcance del lanzamiento",
-   "say": "Define producto, segmento, fecha y lo que queda fuera. Un lanzamiento pequeño reduce riesgo y facilita aprender. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: Alcance y límites por escrito. Registra horas de creación además de pagos directos y costos de plataforma.",
-   "board": "<div class='big'>Alcance del lanzamiento</div><div class=\"coins\"><span data-at='4'>Alcance y límites por escrito</span><span data-at='4'>Ejemplo: Alcance y límites por escrito.</span><span data-at='5'>Registra horas de creación además de pagos directos</span></div>"
+   "say": "Te doy la bienvenida a esta sesión; será un gusto compartirla contigo. Hoy veremos cómo funciona «Lanza tu primer producto (integrador)» y qué conviene tener presente. La meta es comprenderlo, no memorizar términos. Define producto, segmento, fecha y lo que queda fuera. Un lanzamiento pequeño reduce riesgo y facilita aprender. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: Alcance y límites por escrito. Registra horas de creación además de pagos directos y costos de plataforma.",
+   "board": "<div class='big'>Alcance del lanzamiento</div><div class=\"coins\"><span data-at='7'>Alcance y límites por escrito</span><span data-at='7'>Ejemplo: Alcance y límites por escrito.</span><span data-at='8'>Registra horas de creación además de pagos directos</span></div>"
   },
   {
    "title": "Presupuesto",

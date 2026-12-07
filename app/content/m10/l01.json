@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Qué es patrimonio y cómo se mide». El patrimonio neto estima activos menos deudas; no equivale a dinero líquido. Al terminar, podrás inventariar activos, pasivos, ingresos, titularidad y liquidez para estimar patrimonio neto sin confundir valor aproximado, precio de venta y efectivo disponible. En «Qué es patrimonio y cómo se mide», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Qué es patrimonio y cómo se</span><span data-at='1'>El patrimonio neto estima activos menos deudas</span></div>"
+   "say": "Qué gusto coincidir contigo. Empecemos por una idea clara. En esta sesión pondremos atención a «Qué es patrimonio y cómo se mide». Lo veremos sin prisa y cerraremos con un ejemplo práctico. El patrimonio neto estima activos menos deudas; no equivale a dinero líquido. Al terminar, podrás inventariar activos, pasivos, ingresos, titularidad y liquidez para estimar patrimonio neto sin confundir valor aproximado, precio de venta y efectivo disponible. En «Qué es patrimonio y cómo se mide», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='4'>El patrimonio neto estima activos menos deudas</span></div>"
   },
   {
    "title": "La idea central",

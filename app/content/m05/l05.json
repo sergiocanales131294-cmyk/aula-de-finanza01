@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Separar finanzas personales y del negocio». Una transferencia personal al negocio debe conservar su naturaleza; mover dinero no la convierte automáticamente en venta. Al terminar, podrás mantener cuentas, medios de pago y registros diferenciados; documentar aportes y retiros según la forma legal y las reglas aplicables. En «Separar finanzas personales y del negocio», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Separar finanzas personales y del</span><span data-at='1'>Una transferencia personal al negocio debe</span></div>"
+   "say": "Hola, me alegra acompañarte hoy. Hoy nos enfocaremos en «Separar finanzas personales y del negocio». Partiremos de lo esencial y lo llevaremos a un caso sencillo. Una transferencia personal al negocio debe conservar su naturaleza; mover dinero no la convierte automáticamente en venta. Al terminar, podrás mantener cuentas, medios de pago y registros diferenciados; documentar aportes y retiros según la forma legal y las reglas aplicables. En «Separar finanzas personales y del negocio», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>Una transferencia personal al negocio debe</span></div>"
   },
   {
    "title": "La idea central",
