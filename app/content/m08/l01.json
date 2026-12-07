@@ -4,220 +4,220 @@
  "video_url": "",
  "steps": [
   {
-   "title": "Propósito y problema",
-   "say": "En esta parte vamos a trabajar propósito y problema. Una holding es una entidad que puede poseer participaciones o activos; su utilidad depende de objetivos concretos como gobierno, inversión o continuidad, no de una promesa genérica de ahorro. En «Qué es una holding», conecta este paso con el objetivo de explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Escribe qué problema resolvería la matriz y compara con mantener la estructura actual. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe escribe qué problema resolvería la matriz y compara con mantener la estructura actual y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. No formes una entidad solo porque otra persona la recomienda; demuestra qué necesidad satisface y cómo se medirá el beneficio. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Propósito y problema</div><div class='coins'><span data-at='6'>Escribe qué problema resolvería la matriz y compara con mantener la estructura actual</span></div>"
+   "title": "La decisión que vamos a resolver",
+   "say": "Hoy nos ocupa «Qué es una holding». Una holding posee participaciones o activos; su utilidad depende de un propósito y costos justificables. Al terminar, podrás explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales. En «Qué es una holding», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Qué es una holding».</span><span data-at='1'>Una holding posee participaciones o activos; su</span></div>"
   },
   {
-   "title": "Mapa de propiedad",
-   "say": "En esta parte vamos a trabajar mapa de propiedad. Dibuja personas, entidades, porcentajes, derechos de voto y beneficiarios. Distingue propiedad legal, control efectivo y derechos económicos que pueden ser distintos. En «Qué es una holding», conecta este paso con el objetivo de explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Verifica cada nivel con documentos vigentes y registra fuente y fecha. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe verifica cada nivel con documentos vigentes y registra fuente y fecha y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Actualiza el mapa cuando cambien acciones, control, beneficiarios o acuerdos, y comprueba los requisitos de reporte. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Mapa de propiedad</div><div class='coins'><span data-at='7'>Verifica cada nivel con documentos vigentes y registra fuente y fecha</span></div>"
+   "title": "La idea central",
+   "say": "La meta de esta clase es explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales. Una holding posee participaciones o activos; su utilidad depende de un propósito y costos justificables. Al estudiar «Qué es una holding», no basta con que la idea suene atractiva: identifica qué hechos sostienen la decisión en tu caso. Explica «Qué es una holding» con tus palabras; una definición clara te ayuda a detectar cuándo falta un dato.",
+   "board": "<div class='big'>La idea central</div><div class=\"coins\"><span data-at='0'>La meta de esta clase es explicar una sociedad</span><span data-at='1'>Una holding posee participaciones o activos; su</span></div>"
   },
   {
-   "title": "Funciones por entidad",
-   "say": "En esta parte vamos a trabajar funciones por entidad. Define quién opera, contrata, posee activos, emplea personas y toma decisiones. Una entidad necesita función coherente, controles y registros propios. En «Qué es una holding», conecta este paso con el objetivo de explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Asigna responsables y actividades reales; evita duplicar entidades sin tarea. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe asigna responsables y actividades reales; evita duplicar entidades sin tarea y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Los contratos y libros deben describir operaciones reales, no una historia creada después para justificar pagos. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Funciones por entidad</div><div class='coins'><span data-at='7'>Asigna responsables y actividades reales; evita duplicar entidades sin tarea</span></div>"
+   "title": "Los datos del caso",
+   "say": "Trabajemos con esta situación: Dos empresas operativas comparten tres propietarios. En «Qué es una holding», distingue qué sabemos, qué falta y quién puede confirmar cada dato. Para «Qué es una holding», marca la fuente y fecha de cada estimación; no la presentes como comprobante.",
+   "board": "<div class='big'>Los datos del caso</div><div class=\"coins\"><span data-at='0'>Trabajemos con esta situación: Dos empresas</span><span data-at='1'>En «Qué es una holding», distingue qué sabemos</span></div>"
   },
   {
-   "title": "Riesgos separados",
-   "say": "En esta parte vamos a trabajar riesgos separados. La separación puede ayudar a delimitar riesgos bajo ciertas leyes, pero requiere respetar formalidades y no elimina garantías personales, fraude ni obligaciones propias. En «Qué es una holding», conecta este paso con el objetivo de explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Identifica qué riesgo se limita y qué riesgo permanece. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe identifica qué riesgo se limita y qué riesgo permanece y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. La responsabilidad limitada tiene excepciones y depende de conducta y ley; confirma garantías y obligaciones personales. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Riesgos separados</div><div class='coins'><span data-at='6'>Identifica qué riesgo se limita y qué riesgo permanece</span></div>"
+   "title": "Una ruta clara para analizarlo",
+   "say": "Primero identifica el objetivo; después ordena cifras, fechas y responsables. Al analizar «Qué es una holding», compara una alternativa y anota qué condición cambiaría la respuesta. Para «Qué es una holding», usa el mismo monto, periodo y criterio al comparar. Antes de comparar opciones para «Qué es una holding», define el criterio; no lo cambies después de ver cuál parece conveniente.",
+   "board": "<div class='big'>Una ruta clara para analizarlo</div><div class=\"coins\"><span data-at='0'>Primero identifica el objetivo; después ordena</span><span data-at='1'>Al analizar «Qué es una holding», compara una</span></div>"
   },
   {
-   "title": "Activos y titularidad",
-   "say": "En esta parte vamos a trabajar activos y titularidad. Comprueba quién posee marca, software, inmuebles, efectivo y contratos. El cambio de titular puede exigir consentimiento, valoración, impuestos o registro. En «Qué es una holding», conecta este paso con el objetivo de explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: No transfieras un activo hasta revisar títulos, restricciones y costos. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe no transfieras un activo hasta revisar títulos, restricciones y costos y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Antes de mover titularidad consulta consentimiento, impuestos, valoración y derechos existentes. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Activos y titularidad</div><div class='coins'><span data-at='7'>No transfieras un activo hasta revisar títulos, restricciones y costos</span></div>"
+   "title": "El ejemplo sobre la pizarra",
+   "say": "Miremos el caso otra vez: Dos empresas operativas comparten tres propietarios. En el ejemplo de «Qué es una holding», separa lo calculable de lo que exige verificar una regla o documento. Explica el ejemplo de «Qué es una holding» con tus palabras y nombra el supuesto que sostiene el resultado. En «Qué es una holding», conserva los datos que contradicen el supuesto; ocultarlos exageraría la seguridad del ejemplo.",
+   "board": "<div class='big'>El ejemplo sobre la pizarra</div><div class=\"coins\"><span data-at='0'>Miremos el caso otra vez: Dos empresas</span><span data-at='1'>En el ejemplo de «Qué es una holding», separa lo</span></div>"
   },
   {
-   "title": "Pagos y distribución",
-   "say": "En esta parte vamos a trabajar pagos y distribución. Dividendos, intereses, regalías y servicios tienen fundamentos distintos. Registra aprobación, contrato, solvencia, retenciones y tratamiento local antes de transferir fondos. En «Qué es una holding», conecta este paso con el objetivo de explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Relaciona cada pago con derecho, servicio o decisión documentada. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe relaciona cada pago con derecho, servicio o decisión documentada y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. No llames dividendo, regalía o servicio a un pago sin base contractual y aprobación correcta. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Pagos y distribución</div><div class='coins'><span data-at='7'>Relaciona cada pago con derecho, servicio o decisión documentada</span></div>"
+   "title": "Qué significa el resultado",
+   "say": "En la pizarra queda: Tres propietarios + dos operativas: dibuja propiedad antes de añadir una matriz. El cálculo de «Qué es una holding» describe este caso bajo ciertos supuestos; no es una promesa ni una respuesta universal. Antes de aplicar el cálculo de «Qué es una holding», comprueba unidades, signos, fechas y base. Al recalcular «Qué es una holding», conserva moneda y periodo; si cambia una unidad, vuelve a hacer la cuenta.",
+   "board": "<div class='big'>Qué significa el resultado</div><div class='formula' data-at='0'>Tres propietarios + dos operativas: dibuja propiedad antes de añadir una matriz</div><div class=\"coins\"><span data-at='1'>El cálculo de «Qué es una holding» describe este</span><span data-at='2'>Antes de aplicar el cálculo de «Qué es una</span></div>"
   },
   {
-   "title": "Licencias y valor",
-   "say": "En esta parte vamos a trabajar licencias y valor. Una licencia de propiedad intelectual define derechos, alcance, duración, territorio y contraprestación. Debe corresponder con uso y valor respaldables. En «Qué es una holding», conecta este paso con el objetivo de explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Documenta creación, titular, usuarios autorizados y método para fijar la tarifa. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe documenta creación, titular, usuarios autorizados y método para fijar la tarifa y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Valora propiedad intelectual con evidencia y consulta requisitos de precios entre vinculadas. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Licencias y valor</div><div class='coins'><span data-at='7'>Documenta creación, titular, usuarios autorizados y método para fijar la tarifa</span></div>"
+   "title": "El límite que evita una mala conclusión",
+   "say": "El caso de «Qué es una holding» ilustra una decisión, pero no demuestra que el resultado se repetirá en otro contexto. Una entidad o pago relacionado no produce un beneficio automático. Si falta sustancia o soporte, pausa y pide revisión profesional. En «Qué es una holding», si una consecuencia es difícil de revertir, solicita revisión antes de actuar.",
+   "board": "<div class='big'>El límite que evita una mala conclusión</div><div class=\"coins\"><span data-at='0'>El caso de «Qué es una holding» ilustra una</span><span data-at='1'>Una entidad o pago relacionado no produce un</span></div>"
   },
   {
-   "title": "Personas y sustancia",
-   "say": "En esta parte vamos a trabajar personas y sustancia. Compara funciones y decisiones que realmente ocurren con lo que dicen documentos y registros. No inventes empleados, oficinas o gestión. En «Qué es una holding», conecta este paso con el objetivo de explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Anota dónde se realiza cada actividad y quién tiene autoridad efectiva. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe anota dónde se realiza cada actividad y quién tiene autoridad efectiva y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. No declares actividad sustancial en una jurisdicción si las decisiones y operaciones ocurren en otra. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Personas y sustancia</div><div class='coins'><span data-at='7'>Anota dónde se realiza cada actividad y quién tiene autoridad efectiva</span></div>"
+   "title": "Qué evidencia guardar",
+   "say": "Archiva propósito, actas, contratos, aprobaciones y soporte de operaciones vinculadas. Para «Qué es una holding», vincula cada documento con una cifra, decisión, periodo o requisito; así otra persona puede reconstruir el análisis. Al archivar «Qué es una holding», evita guardar claves junto al expediente o compartirlo por un canal no verificado.",
+   "board": "<div class='big'>Qué evidencia guardar</div><div class=\"coins\"><span data-at='0'>Archiva propósito, actas, contratos</span><span data-at='1'>Para «Qué es una holding», vincula cada</span></div>"
   },
   {
-   "title": "Gobierno y decisiones",
-   "say": "En esta parte vamos a trabajar gobierno y decisiones. Define quién aprueba inversiones, transferencias, conflictos y operaciones vinculadas; conserva actas y revisa que la decisión haya sido tomada por quien corresponde. En «Qué es una holding», conecta este paso con el objetivo de explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Usa una matriz de autoridad con límites y evidencia de aprobación. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Caso de trabajo: Dos empresas operativas comparten tres propietarios. Una sociedad matriz podría facilitar una gobernanza común, pero agrega registro y mantenimiento que deben compararse con el beneficio concreto. Para aplicarlo, escribe usa una matriz de autoridad con límites y evidencia de aprobación y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Documenta conflictos y abstenciones; una aprobación formal no corrige un interés no revelado. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Gobierno y decisiones</div><div class='coins'><span data-at='6'>Caso de trabajo: Dos empresas operativas comparten tres propietarios.</span><span data-at='8'>Usa una matriz de autoridad con límites y evidencia de aprobación</span></div>"
+   "title": "Pausa: ahora te toca decidir",
+   "say": "En el caso de «Qué es una holding», haz una pausa: ¿qué comprobarías primero y qué dato te haría cambiar de decisión? Dibuja el flujo real de propiedad y pagos; justifica cada entidad con función, costo y requisito verificable. Para «Qué es una holding», ¿cuál sería tu primer paso y a quién pedirías confirmación si falta información?",
+   "board": "<div class='big'>Pausa: ahora te toca decidir</div><div class=\"coins\"><span data-at='0'>En el caso de «Qué es una holding», haz una</span><span data-at='1'>Dibuja el flujo real de propiedad y pagos</span></div>"
   },
   {
-   "title": "Transacciones vinculadas",
-   "say": "En esta parte vamos a trabajar transacciones vinculadas. Pagos entre partes relacionadas pueden requerir precio y documentación consistentes con funciones, activos y riesgos. Las reglas dependen de jurisdicción y umbrales. En «Qué es una holding», conecta este paso con el objetivo de explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Marca las operaciones vinculadas y consulta requisitos de reporte y valoración. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe marca las operaciones vinculadas y consulta requisitos de reporte y valoración y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Investiga umbrales y reglas actuales con fuentes de la autoridad y un profesional independiente. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Transacciones vinculadas</div><div class='coins'><span data-at='7'>Marca las operaciones vinculadas y consulta requisitos de reporte y valoración</span></div>"
+   "title": "El error frecuente",
+   "say": "Un error sería resolver «Qué es una holding» con una etiqueta, una cifra aislada o una recomendación sin contexto. Una entidad o pago relacionado no produce un beneficio automático. Si falta sustancia o soporte, pausa y pide revisión profesional. En «Qué es una holding», una promesa urgente o una garantía absoluta exige detenerse y verificar la fuente.",
+   "board": "<div class='big'>El error frecuente</div><div class=\"coins\"><span data-at='0'>Un error sería resolver «Qué es una holding» con</span><span data-at='1'>Una entidad o pago relacionado no produce un</span></div>"
   },
   {
-   "title": "Costo y alternativa",
-   "say": "En esta parte vamos a trabajar costo y alternativa. Suma constitución, contabilidad, declaraciones, banca, asesoría y tiempo para cada entidad. Si no hay beneficio suficiente, una estructura simple puede ser más adecuada. En «Qué es una holding», conecta este paso con el objetivo de explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Compara el costo anual con un propósito medible y alternativa. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe compara el costo anual con un propósito medible y alternativa y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Una matriz añade costos y obligaciones incluso cuando no genera ingresos. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Costo y alternativa</div><div class='coins'><span data-at='7'>Compara el costo anual con un propósito medible y alternativa</span></div>"
+   "title": "Lista antes de actuar",
+   "say": "Antes de ejecutar «Qué es una holding», comprueba dato y fecha, regla aplicable y responsable del siguiente paso. Para «Qué es una holding», si falta autorización, requisito local o protección de gastos esenciales, pausa antes de comprometerte. Si «Qué es una holding» no está claro, la decisión aún no está lista para ejecutarse.",
+   "board": "<div class='big'>Lista antes de actuar</div><div class=\"coins\"><span data-at='0'>Antes de ejecutar «Qué es una holding»</span><span data-at='1'>Para «Qué es una holding», si falta</span></div>"
   },
   {
-   "title": "Diseño y revisión",
-   "say": "En esta parte vamos a trabajar diseño y revisión. Antes de formar entidades, prepara diagrama, funciones, flujos, jurisdicciones, responsables y preguntas abiertas para revisión independiente legal, fiscal y financiera. En «Qué es una holding», conecta este paso con el objetivo de explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Asigna asesor, fecha y criterio de no avanzar si falta evidencia. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe asigna asesor, fecha y criterio de no avanzar si falta evidencia y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. El diseño es educativo; no sustituye opinión jurídica, fiscal, bancaria o contable local. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Diseño y revisión</div><div class='coins'><span data-at='6'>Asigna asesor, fecha y criterio de no avanzar si falta evidencia</span></div>"
+   "title": "Cierre: una acción concreta",
+   "say": "Quédate con esto: Una holding posee participaciones o activos; su utilidad depende de un propósito y costos justificables. Dibuja el flujo real de propiedad y pagos; justifica cada entidad con función, costo y requisito verificable. Para «Qué es una holding», programa una revisión con fecha y pregunta concreta, no solo con la intención de volver a verlo.",
+   "board": "<div class='big'>Cierre: una acción concreta</div><div class=\"coins\"><span data-at='0'>Quédate con esto: Una holding posee</span><span data-at='1'>Dibuja el flujo real de propiedad y pagos</span></div>"
   }
  ],
  "questions": [
   {
    "id": "1",
-   "q": "Al trabajar «Propósito y problema», ¿qué práctica es más prudente?",
+   "q": "¿Cuál es la idea central de «Qué es una holding»?",
    "options": [
-    "Escribe qué problema resolvería la matriz y compara con mantener la estructura actual",
-    "Crear entidades sin función real para ocultar propiedad",
-    "Suponer que separar nombres elimina toda responsabilidad"
+    "Una holding posee participaciones o activos; su utilidad depende de un propósito y costos justificables.",
+    "Asumir que «Qué es una holding» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Qué es una holding» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Escribe qué problema resolvería la matriz y compara con mantener la estructura actual",
-   "explanation": "Escribe qué problema resolvería la matriz y compara con mantener la estructura actual Esta práctica apoya el objetivo «Qué es una holding» y permite revisar decisiones con hechos y documentación."
+   "answer": "Una holding posee participaciones o activos; su utilidad depende de un propósito y costos justificables.",
+   "explanation": "Una holding posee participaciones o activos; su utilidad depende de un propósito y costos justificables. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Qué es una holding»."
   },
   {
    "id": "2",
-   "q": "Al trabajar «Mapa de propiedad», ¿qué práctica es más prudente?",
+   "q": "¿Qué muestra el ejemplo de «Qué es una holding»?",
    "options": [
-    "Crear entidades sin función real para ocultar propiedad",
-    "Verifica cada nivel con documentos vigentes y registra fuente y fecha",
-    "Suponer que separar nombres elimina toda responsabilidad"
+    "Asumir que «Qué es una holding» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Tres propietarios + dos operativas: dibuja propiedad antes de añadir una matriz.",
+    "Resolver «Qué es una holding» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Verifica cada nivel con documentos vigentes y registra fuente y fecha",
-   "explanation": "Verifica cada nivel con documentos vigentes y registra fuente y fecha Esta práctica apoya el objetivo «Qué es una holding» y permite revisar decisiones con hechos y documentación."
+   "answer": "Tres propietarios + dos operativas: dibuja propiedad antes de añadir una matriz.",
+   "explanation": "Tres propietarios + dos operativas: dibuja propiedad antes de añadir una matriz. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Qué es una holding»."
   },
   {
    "id": "3",
-   "q": "Al trabajar «Funciones por entidad», ¿qué práctica es más prudente?",
+   "q": "¿Qué respaldo permite revisar «Qué es una holding»?",
    "options": [
-    "Crear entidades sin función real para ocultar propiedad",
-    "Suponer que separar nombres elimina toda responsabilidad",
-    "Asigna responsables y actividades reales; evita duplicar entidades sin tarea"
+    "Asumir que «Qué es una holding» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Qué es una holding» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Archiva propósito, actas, contratos, aprobaciones y soporte de operaciones vinculadas."
    ],
-   "answer": "Asigna responsables y actividades reales; evita duplicar entidades sin tarea",
-   "explanation": "Asigna responsables y actividades reales; evita duplicar entidades sin tarea Esta práctica apoya el objetivo «Qué es una holding» y permite revisar decisiones con hechos y documentación."
+   "answer": "Archiva propósito, actas, contratos, aprobaciones y soporte de operaciones vinculadas.",
+   "explanation": "Archiva propósito, actas, contratos, aprobaciones y soporte de operaciones vinculadas. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Qué es una holding»."
   },
   {
    "id": "4",
-   "q": "Al trabajar «Riesgos separados», ¿qué práctica es más prudente?",
+   "q": "¿Qué límite de «Qué es una holding» no se debe ignorar?",
    "options": [
-    "Identifica qué riesgo se limita y qué riesgo permanece",
-    "Crear entidades sin función real para ocultar propiedad",
-    "Suponer que separar nombres elimina toda responsabilidad"
+    "Una entidad o pago relacionado no produce un beneficio automático. Si falta sustancia o soporte, pausa y pide revisión profesional.",
+    "Resolver «Qué es una holding» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Qué es una holding» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Identifica qué riesgo se limita y qué riesgo permanece",
-   "explanation": "Identifica qué riesgo se limita y qué riesgo permanece Esta práctica apoya el objetivo «Qué es una holding» y permite revisar decisiones con hechos y documentación."
+   "answer": "Una entidad o pago relacionado no produce un beneficio automático. Si falta sustancia o soporte, pausa y pide revisión profesional.",
+   "explanation": "Una entidad o pago relacionado no produce un beneficio automático. Si falta sustancia o soporte, pausa y pide revisión profesional. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Qué es una holding»."
   },
   {
    "id": "5",
-   "q": "Al trabajar «Activos y titularidad», ¿qué práctica es más prudente?",
+   "q": "¿Qué acción deja un resultado verificable en «Qué es una holding»?",
    "options": [
-    "Crear entidades sin función real para ocultar propiedad",
-    "No transfieras un activo hasta revisar títulos, restricciones y costos",
-    "Suponer que separar nombres elimina toda responsabilidad"
+    "Resolver «Qué es una holding» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Dibuja el flujo real de propiedad y pagos; justifica cada entidad con función, costo y requisito verificable.",
+    "Asumir que «Qué es una holding» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "No transfieras un activo hasta revisar títulos, restricciones y costos",
-   "explanation": "No transfieras un activo hasta revisar títulos, restricciones y costos Esta práctica apoya el objetivo «Qué es una holding» y permite revisar decisiones con hechos y documentación."
+   "answer": "Dibuja el flujo real de propiedad y pagos; justifica cada entidad con función, costo y requisito verificable.",
+   "explanation": "Dibuja el flujo real de propiedad y pagos; justifica cada entidad con función, costo y requisito verificable. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Qué es una holding»."
   },
   {
    "id": "6",
-   "q": "Al trabajar «Pagos y distribución», ¿qué práctica es más prudente?",
+   "q": "¿Cuál es la lectura prudente de «Qué es una holding»?",
    "options": [
-    "Crear entidades sin función real para ocultar propiedad",
-    "Suponer que separar nombres elimina toda responsabilidad",
-    "Relaciona cada pago con derecho, servicio o decisión documentada"
+    "Resolver «Qué es una holding» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Qué es una holding» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales"
    ],
-   "answer": "Relaciona cada pago con derecho, servicio o decisión documentada",
-   "explanation": "Relaciona cada pago con derecho, servicio o decisión documentada Esta práctica apoya el objetivo «Qué es una holding» y permite revisar decisiones con hechos y documentación."
+   "answer": "Explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales",
+   "explanation": "Explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Qué es una holding»."
   },
   {
    "id": "7",
-   "q": "Al trabajar «Licencias y valor», ¿qué práctica es más prudente?",
+   "q": "¿Qué conclusión permiten los datos de «Qué es una holding»?",
    "options": [
-    "Documenta creación, titular, usuarios autorizados y método para fijar la tarifa",
-    "Crear entidades sin función real para ocultar propiedad",
-    "Suponer que separar nombres elimina toda responsabilidad"
+    "Tres propietarios + dos operativas: dibuja propiedad antes de añadir una matriz.",
+    "Asumir que «Qué es una holding» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Qué es una holding» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Documenta creación, titular, usuarios autorizados y método para fijar la tarifa",
-   "explanation": "Documenta creación, titular, usuarios autorizados y método para fijar la tarifa Esta práctica apoya el objetivo «Qué es una holding» y permite revisar decisiones con hechos y documentación."
+   "answer": "Tres propietarios + dos operativas: dibuja propiedad antes de añadir una matriz.",
+   "explanation": "Tres propietarios + dos operativas: dibuja propiedad antes de añadir una matriz. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Qué es una holding»."
   },
   {
    "id": "8",
-   "q": "Al trabajar «Personas y sustancia», ¿qué práctica es más prudente?",
+   "q": "¿Qué conviene registrar al aplicar «Qué es una holding»?",
    "options": [
-    "Crear entidades sin función real para ocultar propiedad",
-    "Anota dónde se realiza cada actividad y quién tiene autoridad efectiva",
-    "Suponer que separar nombres elimina toda responsabilidad"
+    "Asumir que «Qué es una holding» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Archiva propósito, actas, contratos, aprobaciones y soporte de operaciones vinculadas.",
+    "Resolver «Qué es una holding» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Anota dónde se realiza cada actividad y quién tiene autoridad efectiva",
-   "explanation": "Anota dónde se realiza cada actividad y quién tiene autoridad efectiva Esta práctica apoya el objetivo «Qué es una holding» y permite revisar decisiones con hechos y documentación."
+   "answer": "Archiva propósito, actas, contratos, aprobaciones y soporte de operaciones vinculadas.",
+   "explanation": "Archiva propósito, actas, contratos, aprobaciones y soporte de operaciones vinculadas. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Qué es una holding»."
   },
   {
    "id": "9",
-   "q": "Al trabajar «Gobierno y decisiones», ¿qué práctica es más prudente?",
+   "q": "¿Qué afirmación sería demasiado amplia en «Qué es una holding»?",
    "options": [
-    "Crear entidades sin función real para ocultar propiedad",
-    "Suponer que separar nombres elimina toda responsabilidad",
-    "Usa una matriz de autoridad con límites y evidencia de aprobación"
+    "Asumir que «Qué es una holding» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Qué es una holding» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Una holding posee participaciones o activos; su utilidad depende de un propósito y costos justificables."
    ],
-   "answer": "Usa una matriz de autoridad con límites y evidencia de aprobación",
-   "explanation": "Usa una matriz de autoridad con límites y evidencia de aprobación Esta práctica apoya el objetivo «Qué es una holding» y permite revisar decisiones con hechos y documentación."
+   "answer": "Una holding posee participaciones o activos; su utilidad depende de un propósito y costos justificables.",
+   "explanation": "Una holding posee participaciones o activos; su utilidad depende de un propósito y costos justificables. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Qué es una holding»."
   },
   {
    "id": "10",
-   "q": "Al trabajar «Transacciones vinculadas», ¿qué práctica es más prudente?",
+   "q": "Si falta un dato sobre «Qué es una holding», ¿qué haces?",
    "options": [
-    "Marca las operaciones vinculadas y consulta requisitos de reporte y valoración",
-    "Crear entidades sin función real para ocultar propiedad",
-    "Suponer que separar nombres elimina toda responsabilidad"
+    "Dibuja el flujo real de propiedad y pagos; justifica cada entidad con función, costo y requisito verificable.",
+    "Resolver «Qué es una holding» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Qué es una holding» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Marca las operaciones vinculadas y consulta requisitos de reporte y valoración",
-   "explanation": "Marca las operaciones vinculadas y consulta requisitos de reporte y valoración Esta práctica apoya el objetivo «Qué es una holding» y permite revisar decisiones con hechos y documentación."
+   "answer": "Dibuja el flujo real de propiedad y pagos; justifica cada entidad con función, costo y requisito verificable.",
+   "explanation": "Dibuja el flujo real de propiedad y pagos; justifica cada entidad con función, costo y requisito verificable. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Qué es una holding»."
   },
   {
    "id": "11",
-   "q": "Al trabajar «Costo y alternativa», ¿qué práctica es más prudente?",
+   "q": "¿Qué no debes confundir al trabajar «Qué es una holding»?",
    "options": [
-    "Crear entidades sin función real para ocultar propiedad",
-    "Compara el costo anual con un propósito medible y alternativa",
-    "Suponer que separar nombres elimina toda responsabilidad"
+    "Resolver «Qué es una holding» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Una holding posee participaciones o activos; su utilidad depende de un propósito y costos justificables.",
+    "Asumir que «Qué es una holding» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Compara el costo anual con un propósito medible y alternativa",
-   "explanation": "Compara el costo anual con un propósito medible y alternativa Esta práctica apoya el objetivo «Qué es una holding» y permite revisar decisiones con hechos y documentación."
+   "answer": "Una holding posee participaciones o activos; su utilidad depende de un propósito y costos justificables.",
+   "explanation": "Una holding posee participaciones o activos; su utilidad depende de un propósito y costos justificables. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Qué es una holding»."
   },
   {
    "id": "12",
-   "q": "Al trabajar «Diseño y revisión», ¿qué práctica es más prudente?",
+   "q": "¿Qué requiere confirmación antes de actuar sobre «Qué es una holding»?",
    "options": [
-    "Crear entidades sin función real para ocultar propiedad",
-    "Suponer que separar nombres elimina toda responsabilidad",
-    "Asigna asesor, fecha y criterio de no avanzar si falta evidencia"
+    "Resolver «Qué es una holding» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Qué es una holding» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Tres propietarios + dos operativas: dibuja propiedad antes de añadir una matriz."
    ],
-   "answer": "Asigna asesor, fecha y criterio de no avanzar si falta evidencia",
-   "explanation": "Asigna asesor, fecha y criterio de no avanzar si falta evidencia Esta práctica apoya el objetivo «Qué es una holding» y permite revisar decisiones con hechos y documentación."
+   "answer": "Tres propietarios + dos operativas: dibuja propiedad antes de añadir una matriz.",
+   "explanation": "Tres propietarios + dos operativas: dibuja propiedad antes de añadir una matriz. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Qué es una holding»."
   },
   {
    "id": "13",
-   "q": "¿Qué justifica mantener una sociedad holding?",
+   "q": "¿Cómo preparas una revisión de «Qué es una holding»?",
    "options": [
-    "Un propósito real, gobierno claro y beneficio que compense sus costos y obligaciones",
-    "La promesa de que nunca habrá impuestos",
-    "El deseo de ocultar al propietario"
+    "Archiva propósito, actas, contratos, aprobaciones y soporte de operaciones vinculadas.",
+    "Asumir que «Qué es una holding» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Qué es una holding» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Un propósito real, gobierno claro y beneficio que compense sus costos y obligaciones",
-   "explanation": "La estructura debe tener una función documentada y cumplir reglas aplicables."
+   "answer": "Archiva propósito, actas, contratos, aprobaciones y soporte de operaciones vinculadas.",
+   "explanation": "Archiva propósito, actas, contratos, aprobaciones y soporte de operaciones vinculadas. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Qué es una holding»."
   },
   {
    "id": "14",
-   "q": "¿Cómo se documenta prudentemente un pago entre vinculadas?",
+   "q": "¿Qué resume la decisión responsable sobre «Qué es una holding»?",
    "options": [
-    "Con contrato, función real, aprobación, cálculo y registros conforme a reglas aplicables",
-    "Con una factura sin servicio ni soporte",
-    "Con un precio elegido solo para mover utilidades"
+    "Asumir que «Qué es una holding» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Una entidad o pago relacionado no produce un beneficio automático. Si falta sustancia o soporte, pausa y pide revisión profesional.",
+    "Resolver «Qué es una holding» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Con contrato, función real, aprobación, cálculo y registros conforme a reglas aplicables",
-   "explanation": "Las transacciones deben reflejar hechos y conservar justificación y evidencia."
+   "answer": "Una entidad o pago relacionado no produce un beneficio automático. Si falta sustancia o soporte, pausa y pide revisión profesional.",
+   "explanation": "Una entidad o pago relacionado no produce un beneficio automático. Si falta sustancia o soporte, pausa y pide revisión profesional. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Qué es una holding»."
   }
  ]
 }

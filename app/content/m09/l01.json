@@ -4,220 +4,220 @@
  "video_url": "",
  "steps": [
   {
-   "title": "Mapa internacional-local",
-   "say": "En esta parte vamos a trabajar mapa internacional-local. Representa dónde están dueños, dirección, personal, clientes, activos, proveedores y decisiones. Un registro extranjero no desplaza automáticamente las conexiones locales. En «Conectar estructura internacional y operación local», conecta este paso con el objetivo de mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Marca cada lugar de actividad y la evidencia que demuestra qué ocurre allí. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe marca cada lugar de actividad y la evidencia que demuestra qué ocurre allí y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. La ubicación real de las personas y operaciones puede importar más que la dirección del certificado de registro. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Mapa internacional-local</div><div class='coins'><span data-at='7'>Marca cada lugar de actividad y la evidencia que demuestra qué ocurre allí</span></div>"
+   "title": "La decisión que vamos a resolver",
+   "say": "Hoy nos ocupa «Conectar estructura internacional y operación local». Registrar una entidad fuera no elimina deberes donde se trabaja, contrata o vende. Al terminar, podrás mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación. En «Conectar estructura internacional y operación local», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Conectar estructura internacional</span><span data-at='1'>Registrar una entidad fuera no elimina deberes</span></div>"
   },
   {
-   "title": "Presencia y establecimiento",
-   "say": "En esta parte vamos a trabajar presencia y establecimiento. Una oficina, agente, personal o actividad sostenida podría crear obligaciones locales según leyes y convenios; el análisis depende de hechos y excepciones. En «Conectar estructura internacional y operación local», conecta este paso con el objetivo de mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Registra duración, facultades, contratos y lugar de trabajo antes de concluir. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe registra duración, facultades, contratos y lugar de trabajo antes de concluir y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. No hay una sola prueba universal de establecimiento permanente; consulta ley interna y convenio aplicable. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Presencia y establecimiento</div><div class='coins'><span data-at='6'>Registra duración, facultades, contratos y lugar de trabajo antes de concluir</span></div>"
+   "title": "La idea central",
+   "say": "La meta de esta clase es mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación. Registrar una entidad fuera no elimina deberes donde se trabaja, contrata o vende. Al estudiar «Conectar estructura internacional y operación local», no basta con que la idea suene atractiva: identifica qué hechos sostienen la decisión en tu caso. Explica «Conectar estructura internacional y operación local» con tus palabras; una definición clara te ayuda a detectar cuándo falta un dato.",
+   "board": "<div class='big'>La idea central</div><div class=\"coins\"><span data-at='0'>La meta de esta clase es mapear entidades</span><span data-at='1'>Registrar una entidad fuera no elimina deberes</span></div>"
   },
   {
-   "title": "Relación entre vinculadas",
-   "say": "En esta parte vamos a trabajar relación entre vinculadas. Contratos entre matriz y filial deben describir servicio, licencia, financiación o suministro real, con alcance, fecha, responsables y mecanismo de aceptación. En «Conectar estructura internacional y operación local», conecta este paso con el objetivo de mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Compara contrato con facturas, tareas y capacidad de quien presta. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe compara contrato con facturas, tareas y capacidad de quien presta y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Si el servicio no se prestó como dice el contrato, corrige el registro y busca orientación sobre la forma de hacerlo. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Relación entre vinculadas</div><div class='coins'><span data-at='6'>Compara contrato con facturas, tareas y capacidad de quien presta</span></div>"
+   "title": "Los datos del caso",
+   "say": "Trabajemos con esta situación: Una empresa internacional vende servicios y emplea a tres personas en el país donde trabaja su fundador. En «Conectar estructura internacional y operación local», distingue qué sabemos, qué falta y quién puede confirmar cada dato. Para «Conectar estructura internacional y operación local», marca la fuente y fecha de cada estimación; no la presentes como comprobante.",
+   "board": "<div class='big'>Los datos del caso</div><div class=\"coins\"><span data-at='0'>Trabajemos con esta situación: Una empresa</span><span data-at='1'>En «Conectar estructura internacional y</span></div>"
   },
   {
-   "title": "Precio y soporte",
-   "say": "En esta parte vamos a trabajar precio y soporte. Determina método apropiado de precios de transferencia según reglas aplicables y conserva funciones, comparables y cálculo. No elijas una tarifa solo para mover utilidad. En «Conectar estructura internacional y operación local», conecta este paso con el objetivo de mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Documenta hipótesis, fuente de datos, aprobación y revisión periódica. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe documenta hipótesis, fuente de datos, aprobación y revisión periódica y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. La política de precios entre vinculadas requiere análisis y evidencia; no uses cifras copiadas sin comparabilidad. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Precio y soporte</div><div class='coins'><span data-at='7'>Documenta hipótesis, fuente de datos, aprobación y revisión periódica</span></div>"
+   "title": "Una ruta clara para analizarlo",
+   "say": "Primero identifica el objetivo; después ordena cifras, fechas y responsables. Al analizar «Conectar estructura internacional y operación local», compara una alternativa y anota qué condición cambiaría la respuesta. Para «Conectar estructura internacional y operación local», usa el mismo monto, periodo y criterio al comparar. Antes de comparar opciones para «Conectar estructura internacional y operación local», define el criterio; no lo cambies después de ver cuál parece conveniente.",
+   "board": "<div class='big'>Una ruta clara para analizarlo</div><div class=\"coins\"><span data-at='0'>Primero identifica el objetivo; después ordena</span><span data-at='1'>Al analizar «Conectar estructura internacional y</span></div>"
   },
   {
-   "title": "Flujos de fondos",
-   "say": "En esta parte vamos a trabajar flujos de fondos. Dividendos, pagos y préstamos tienen requisitos distintos. Revisa distribución permitida, solvencia, retenciones, controles cambiarios y reportes antes de remitir. En «Conectar estructura internacional y operación local», conecta este paso con el objetivo de mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Confirma monto disponible, ruta bancaria y papeles requeridos. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe confirma monto disponible, ruta bancaria y papeles requeridos y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Una transferencia internacional puede requerir aprobación, reporte y soportes adicionales; confirma antes de ejecutarla. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Flujos de fondos</div><div class='coins'><span data-at='7'>Confirma monto disponible, ruta bancaria y papeles requeridos</span></div>"
+   "title": "El ejemplo sobre la pizarra",
+   "say": "Miremos el caso otra vez: Una empresa internacional vende servicios y emplea a tres personas en el país donde trabaja su fundador. En el ejemplo de «Conectar estructura internacional y operación local», separa lo calculable de lo que exige verificar una regla o documento. Explica el ejemplo de «Conectar estructura internacional y operación local» con tus palabras y nombra el supuesto que sostiene el resultado. En «Conectar estructura internacional y operación local», conserva los datos que contradicen el supuesto; ocultarlos exageraría la seguridad del ejemplo.",
+   "board": "<div class='big'>El ejemplo sobre la pizarra</div><div class=\"coins\"><span data-at='0'>Miremos el caso otra vez: Una empresa</span><span data-at='1'>En el ejemplo de «Conectar estructura</span></div>"
   },
   {
-   "title": "Factura y moneda",
-   "say": "En esta parte vamos a trabajar factura y moneda. Emite factura con partes, servicio, fechas, impuestos y moneda correctos; registra conversión y concilia saldos intercompañía en periodos acordados. En «Conectar estructura internacional y operación local», conecta este paso con el objetivo de mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Conserva tasa y fuente usada para cada conversión material. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe conserva tasa y fuente usada para cada conversión material y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Establece una política común de moneda y conciliación para evitar diferencias difíciles de explicar. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Factura y moneda</div><div class='coins'><span data-at='6'>Conserva tasa y fuente usada para cada conversión material</span></div>"
+   "title": "Qué significa el resultado",
+   "say": "En la pizarra queda: Empresa exterior + 3 empleados locales: revisa registros, nómina y obligaciones. El cálculo de «Conectar estructura internacional y operación local» describe este caso bajo ciertos supuestos; no es una promesa ni una respuesta universal. Antes de aplicar el cálculo de «Conectar estructura internacional y operación local», comprueba unidades, signos, fechas y base. Al recalcular «Conectar estructura internacional y operación local», conserva moneda y periodo; si cambia una unidad, vuelve a hacer la cuenta.",
+   "board": "<div class='big'>Qué significa el resultado</div><div class='formula' data-at='0'>Empresa exterior + 3 empleados locales: revisa registros, nómina y obligaciones</div><div class=\"coins\"><span data-at='1'>El cálculo de «Conectar estructura internacional</span><span data-at='2'>Antes de aplicar el cálculo de «Conectar</span></div>"
   },
   {
-   "title": "Permisos locales",
-   "say": "En esta parte vamos a trabajar permisos locales. La actividad puede requerir registro, licencia, protección al consumidor, privacidad o autorización profesional. Verifica cada obligación en fuente pública vigente. En «Conectar estructura internacional y operación local», conecta este paso con el objetivo de mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Relaciona producto y actividad con autoridad, permiso y fecha. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe relaciona producto y actividad con autoridad, permiso y fecha y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Las licencias cambian por sector y localidad; verifica que la actividad concreta esté autorizada. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Permisos locales</div><div class='coins'><span data-at='7'>Relaciona producto y actividad con autoridad, permiso y fecha</span></div>"
+   "title": "El límite que evita una mala conclusión",
+   "say": "El caso de «Conectar estructura internacional y operación local» ilustra una decisión, pero no demuestra que el resultado se repetirá en otro contexto. No asumas que el registro extranjero desplaza deberes locales. Confirma licencias, contratos y reportes antes de operar. En «Conectar estructura internacional y operación local», si una consecuencia es difícil de revertir, solicita revisión antes de actuar.",
+   "board": "<div class='big'>El límite que evita una mala conclusión</div><div class=\"coins\"><span data-at='0'>El caso de «Conectar estructura internacional y</span><span data-at='1'>No asumas que el registro extranjero desplaza</span></div>"
   },
   {
-   "title": "Banca y cumplimiento",
-   "say": "En esta parte vamos a trabajar banca y cumplimiento. El banco puede verificar beneficiarios, propósito y origen de fondos. Mantén consistencia documental y usa canales oficiales; nunca ocultes partes o falsifiques contratos. En «Conectar estructura internacional y operación local», conecta este paso con el objetivo de mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Prepara expediente claro y actualiza cambios de control. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe prepara expediente claro y actualiza cambios de control y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. No dividas ni describas transferencias para evadir controles; explica el propósito con información veraz. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Banca y cumplimiento</div><div class='coins'><span data-at='7'>Prepara expediente claro y actualiza cambios de control</span></div>"
+   "title": "Qué evidencia guardar",
+   "say": "Organiza contratos, facturas, nómina, licencias, conversión de moneda y reportes por país. Para «Conectar estructura internacional y operación local», vincula cada documento con una cifra, decisión, periodo o requisito; así otra persona puede reconstruir el análisis. Al archivar «Conectar estructura internacional y operación local», evita guardar claves junto al expediente o compartirlo por un canal no verificado.",
+   "board": "<div class='big'>Qué evidencia guardar</div><div class=\"coins\"><span data-at='0'>Organiza contratos, facturas, nómina, licencias</span><span data-at='1'>Para «Conectar estructura internacional y</span></div>"
   },
   {
-   "title": "Personas y clasificación",
-   "say": "En esta parte vamos a trabajar personas y clasificación. Evalúa lugar de trabajo, control, horario, herramientas y dependencia para determinar empleo o contratación según ley local. Considera nómina, seguridad social y protección laboral. En «Conectar estructura internacional y operación local», conecta este paso con el objetivo de mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Pide revisión antes de iniciar una relación transfronteriza estable. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Caso de trabajo: Una empresa internacional vende servicios y emplea a tres personas en el país donde trabaja su fundador. Antes de crecer, identifica registros, impuestos y permisos locales. Para aplicarlo, escribe pide revisión antes de iniciar una relación transfronteriza estable y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. La etiqueta contratista no determina por sí misma la clasificación legal de una relación laboral. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Personas y clasificación</div><div class='coins'><span data-at='7'>Caso de trabajo: Una empresa internacional vende servicios y emplea a tres personas en el país donde trabaja su fundador.</span><span data-at='9'>Pide revisión antes de iniciar una relación transfronteriza estable</span></div>"
+   "title": "Pausa: ahora te toca decidir",
+   "say": "En el caso de «Conectar estructura internacional y operación local», haz una pausa: ¿qué comprobarías primero y qué dato te haría cambiar de decisión? Lista personas, actividad y lugares; consulta los requisitos locales antes de contratar, facturar o transferir. Para «Conectar estructura internacional y operación local», ¿cuál sería tu primer paso y a quién pedirías confirmación si falta información?",
+   "board": "<div class='big'>Pausa: ahora te toca decidir</div><div class=\"coins\"><span data-at='0'>En el caso de «Conectar estructura internacional</span><span data-at='1'>Lista personas, actividad y lugares; consulta</span></div>"
   },
   {
-   "title": "Inspección y auditoría",
-   "say": "En esta parte vamos a trabajar inspección y auditoría. Designa responsable, conserva registros íntegros y responde con precisión dentro del plazo oficial. Si detectas error, averigua el procedimiento de corrección. En «Conectar estructura internacional y operación local», conecta este paso con el objetivo de mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Registra solicitudes, evidencia entregada, fecha y comunicaciones. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe registra solicitudes, evidencia entregada, fecha y comunicaciones y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Cumple plazos oficiales y conserva el expediente completo, no solo el documento final. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Inspección y auditoría</div><div class='coins'><span data-at='7'>Registra solicitudes, evidencia entregada, fecha y comunicaciones</span></div>"
+   "title": "El error frecuente",
+   "say": "Un error sería resolver «Conectar estructura internacional y operación local» con una etiqueta, una cifra aislada o una recomendación sin contexto. No asumas que el registro extranjero desplaza deberes locales. Confirma licencias, contratos y reportes antes de operar. En «Conectar estructura internacional y operación local», una promesa urgente o una garantía absoluta exige detenerse y verificar la fuente.",
+   "board": "<div class='big'>El error frecuente</div><div class=\"coins\"><span data-at='0'>Un error sería resolver «Conectar estructura</span><span data-at='1'>No asumas que el registro extranjero desplaza</span></div>"
   },
   {
-   "title": "Continuidad operativa",
-   "say": "En esta parte vamos a trabajar continuidad operativa. Planifica fallos de proveedor, restricciones de pagos, cambio regulatorio, ausencia de personal y pérdida de acceso a documentos. En «Conectar estructura internacional y operación local», conecta este paso con el objetivo de mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Define contacto, respaldo, proceso alternativo y comunicación a clientes. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe define contacto, respaldo, proceso alternativo y comunicación a clientes y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Prepara continuidad sin comprometer datos o fondos de clientes a un proveedor no verificado. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Continuidad operativa</div><div class='coins'><span data-at='6'>Define contacto, respaldo, proceso alternativo y comunicación a clientes</span></div>"
+   "title": "Lista antes de actuar",
+   "say": "Antes de ejecutar «Conectar estructura internacional y operación local», comprueba dato y fecha, regla aplicable y responsable del siguiente paso. Para «Conectar estructura internacional y operación local», si falta autorización, requisito local o protección de gastos esenciales, pausa antes de comprometerte. Si «Conectar estructura internacional y operación local» no está claro, la decisión aún no está lista para ejecutarse.",
+   "board": "<div class='big'>Lista antes de actuar</div><div class=\"coins\"><span data-at='0'>Antes de ejecutar «Conectar estructura</span><span data-at='1'>Para «Conectar estructura internacional y</span></div>"
   },
   {
-   "title": "Secuencia de implementación",
-   "say": "En esta parte vamos a trabajar secuencia de implementación. Prioriza análisis, asesoría, registros, contratos, permisos, banca, facturación y revisión. No ejecutes transferencias complejas antes de entender sus consecuencias. En «Conectar estructura internacional y operación local», conecta este paso con el objetivo de mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Asigna responsable, hito, presupuesto y condición para pausar cada etapa. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe asigna responsable, hito, presupuesto y condición para pausar cada etapa y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Pide revisión profesional coordinada si una operación afecta varios países o entidades. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Secuencia de implementación</div><div class='coins'><span data-at='7'>Asigna responsable, hito, presupuesto y condición para pausar cada etapa</span></div>"
+   "title": "Cierre: una acción concreta",
+   "say": "Quédate con esto: Registrar una entidad fuera no elimina deberes donde se trabaja, contrata o vende. Lista personas, actividad y lugares; consulta los requisitos locales antes de contratar, facturar o transferir. Para «Conectar estructura internacional y operación local», programa una revisión con fecha y pregunta concreta, no solo con la intención de volver a verlo.",
+   "board": "<div class='big'>Cierre: una acción concreta</div><div class=\"coins\"><span data-at='0'>Quédate con esto: Registrar una entidad fuera no</span><span data-at='1'>Lista personas, actividad y lugares; consulta</span></div>"
   }
  ],
  "questions": [
   {
    "id": "1",
-   "q": "Al trabajar «Mapa internacional-local», ¿qué práctica es más prudente?",
+   "q": "¿Cuál es la idea central de «Conectar estructura internacional y operación local»?",
    "options": [
-    "Marca cada lugar de actividad y la evidencia que demuestra qué ocurre allí",
-    "Asumir que registrar fuera elimina deberes del país de operación",
-    "Mover fondos sin contrato, soporte ni autorización"
+    "Registrar una entidad fuera no elimina deberes donde se trabaja, contrata o vende.",
+    "Asumir que «Conectar estructura internacional y operación local» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Conectar estructura internacional y operación local» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Marca cada lugar de actividad y la evidencia que demuestra qué ocurre allí",
-   "explanation": "Marca cada lugar de actividad y la evidencia que demuestra qué ocurre allí Esta práctica apoya el objetivo «Conectar estructura internacional y operación local» y permite revisar decisiones con hechos y documentación."
+   "answer": "Registrar una entidad fuera no elimina deberes donde se trabaja, contrata o vende.",
+   "explanation": "Registrar una entidad fuera no elimina deberes donde se trabaja, contrata o vende. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Conectar estructura internacional y operación local»."
   },
   {
    "id": "2",
-   "q": "Al trabajar «Presencia y establecimiento», ¿qué práctica es más prudente?",
+   "q": "¿Qué muestra el ejemplo de «Conectar estructura internacional y operación local»?",
    "options": [
-    "Asumir que registrar fuera elimina deberes del país de operación",
-    "Registra duración, facultades, contratos y lugar de trabajo antes de concluir",
-    "Mover fondos sin contrato, soporte ni autorización"
+    "Asumir que «Conectar estructura internacional y operación local» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Empresa exterior + 3 empleados locales: revisa registros, nómina y obligaciones.",
+    "Resolver «Conectar estructura internacional y operación local» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Registra duración, facultades, contratos y lugar de trabajo antes de concluir",
-   "explanation": "Registra duración, facultades, contratos y lugar de trabajo antes de concluir Esta práctica apoya el objetivo «Conectar estructura internacional y operación local» y permite revisar decisiones con hechos y documentación."
+   "answer": "Empresa exterior + 3 empleados locales: revisa registros, nómina y obligaciones.",
+   "explanation": "Empresa exterior + 3 empleados locales: revisa registros, nómina y obligaciones. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Conectar estructura internacional y operación local»."
   },
   {
    "id": "3",
-   "q": "Al trabajar «Relación entre vinculadas», ¿qué práctica es más prudente?",
+   "q": "¿Qué respaldo permite revisar «Conectar estructura internacional y operación local»?",
    "options": [
-    "Asumir que registrar fuera elimina deberes del país de operación",
-    "Mover fondos sin contrato, soporte ni autorización",
-    "Compara contrato con facturas, tareas y capacidad de quien presta"
+    "Asumir que «Conectar estructura internacional y operación local» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Conectar estructura internacional y operación local» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Organiza contratos, facturas, nómina, licencias, conversión de moneda y reportes por país."
    ],
-   "answer": "Compara contrato con facturas, tareas y capacidad de quien presta",
-   "explanation": "Compara contrato con facturas, tareas y capacidad de quien presta Esta práctica apoya el objetivo «Conectar estructura internacional y operación local» y permite revisar decisiones con hechos y documentación."
+   "answer": "Organiza contratos, facturas, nómina, licencias, conversión de moneda y reportes por país.",
+   "explanation": "Organiza contratos, facturas, nómina, licencias, conversión de moneda y reportes por país. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Conectar estructura internacional y operación local»."
   },
   {
    "id": "4",
-   "q": "Al trabajar «Precio y soporte», ¿qué práctica es más prudente?",
+   "q": "¿Qué límite de «Conectar estructura internacional y operación local» no se debe ignorar?",
    "options": [
-    "Documenta hipótesis, fuente de datos, aprobación y revisión periódica",
-    "Asumir que registrar fuera elimina deberes del país de operación",
-    "Mover fondos sin contrato, soporte ni autorización"
+    "No asumas que el registro extranjero desplaza deberes locales. Confirma licencias, contratos y reportes antes de operar.",
+    "Resolver «Conectar estructura internacional y operación local» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Conectar estructura internacional y operación local» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Documenta hipótesis, fuente de datos, aprobación y revisión periódica",
-   "explanation": "Documenta hipótesis, fuente de datos, aprobación y revisión periódica Esta práctica apoya el objetivo «Conectar estructura internacional y operación local» y permite revisar decisiones con hechos y documentación."
+   "answer": "No asumas que el registro extranjero desplaza deberes locales. Confirma licencias, contratos y reportes antes de operar.",
+   "explanation": "No asumas que el registro extranjero desplaza deberes locales. Confirma licencias, contratos y reportes antes de operar. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Conectar estructura internacional y operación local»."
   },
   {
    "id": "5",
-   "q": "Al trabajar «Flujos de fondos», ¿qué práctica es más prudente?",
+   "q": "¿Qué acción deja un resultado verificable en «Conectar estructura internacional y operación local»?",
    "options": [
-    "Asumir que registrar fuera elimina deberes del país de operación",
-    "Confirma monto disponible, ruta bancaria y papeles requeridos",
-    "Mover fondos sin contrato, soporte ni autorización"
+    "Resolver «Conectar estructura internacional y operación local» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Lista personas, actividad y lugares; consulta los requisitos locales antes de contratar, facturar o transferir.",
+    "Asumir que «Conectar estructura internacional y operación local» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Confirma monto disponible, ruta bancaria y papeles requeridos",
-   "explanation": "Confirma monto disponible, ruta bancaria y papeles requeridos Esta práctica apoya el objetivo «Conectar estructura internacional y operación local» y permite revisar decisiones con hechos y documentación."
+   "answer": "Lista personas, actividad y lugares; consulta los requisitos locales antes de contratar, facturar o transferir.",
+   "explanation": "Lista personas, actividad y lugares; consulta los requisitos locales antes de contratar, facturar o transferir. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Conectar estructura internacional y operación local»."
   },
   {
    "id": "6",
-   "q": "Al trabajar «Factura y moneda», ¿qué práctica es más prudente?",
+   "q": "¿Cuál es la lectura prudente de «Conectar estructura internacional y operación local»?",
    "options": [
-    "Asumir que registrar fuera elimina deberes del país de operación",
-    "Mover fondos sin contrato, soporte ni autorización",
-    "Conserva tasa y fuente usada para cada conversión material"
+    "Resolver «Conectar estructura internacional y operación local» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Conectar estructura internacional y operación local» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación"
    ],
-   "answer": "Conserva tasa y fuente usada para cada conversión material",
-   "explanation": "Conserva tasa y fuente usada para cada conversión material Esta práctica apoya el objetivo «Conectar estructura internacional y operación local» y permite revisar decisiones con hechos y documentación."
+   "answer": "Mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación",
+   "explanation": "Mapear entidades, personas, clientes, activos, contratos y actividades entre países; reconocer que registrar fuera no elimina deberes en el lugar real de operación Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Conectar estructura internacional y operación local»."
   },
   {
    "id": "7",
-   "q": "Al trabajar «Permisos locales», ¿qué práctica es más prudente?",
+   "q": "¿Qué conclusión permiten los datos de «Conectar estructura internacional y operación local»?",
    "options": [
-    "Relaciona producto y actividad con autoridad, permiso y fecha",
-    "Asumir que registrar fuera elimina deberes del país de operación",
-    "Mover fondos sin contrato, soporte ni autorización"
+    "Empresa exterior + 3 empleados locales: revisa registros, nómina y obligaciones.",
+    "Asumir que «Conectar estructura internacional y operación local» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Conectar estructura internacional y operación local» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Relaciona producto y actividad con autoridad, permiso y fecha",
-   "explanation": "Relaciona producto y actividad con autoridad, permiso y fecha Esta práctica apoya el objetivo «Conectar estructura internacional y operación local» y permite revisar decisiones con hechos y documentación."
+   "answer": "Empresa exterior + 3 empleados locales: revisa registros, nómina y obligaciones.",
+   "explanation": "Empresa exterior + 3 empleados locales: revisa registros, nómina y obligaciones. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Conectar estructura internacional y operación local»."
   },
   {
    "id": "8",
-   "q": "Al trabajar «Banca y cumplimiento», ¿qué práctica es más prudente?",
+   "q": "¿Qué conviene registrar al aplicar «Conectar estructura internacional y operación local»?",
    "options": [
-    "Asumir que registrar fuera elimina deberes del país de operación",
-    "Prepara expediente claro y actualiza cambios de control",
-    "Mover fondos sin contrato, soporte ni autorización"
+    "Asumir que «Conectar estructura internacional y operación local» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Organiza contratos, facturas, nómina, licencias, conversión de moneda y reportes por país.",
+    "Resolver «Conectar estructura internacional y operación local» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Prepara expediente claro y actualiza cambios de control",
-   "explanation": "Prepara expediente claro y actualiza cambios de control Esta práctica apoya el objetivo «Conectar estructura internacional y operación local» y permite revisar decisiones con hechos y documentación."
+   "answer": "Organiza contratos, facturas, nómina, licencias, conversión de moneda y reportes por país.",
+   "explanation": "Organiza contratos, facturas, nómina, licencias, conversión de moneda y reportes por país. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Conectar estructura internacional y operación local»."
   },
   {
    "id": "9",
-   "q": "Al trabajar «Personas y clasificación», ¿qué práctica es más prudente?",
+   "q": "¿Qué afirmación sería demasiado amplia en «Conectar estructura internacional y operación local»?",
    "options": [
-    "Asumir que registrar fuera elimina deberes del país de operación",
-    "Mover fondos sin contrato, soporte ni autorización",
-    "Pide revisión antes de iniciar una relación transfronteriza estable"
+    "Asumir que «Conectar estructura internacional y operación local» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Conectar estructura internacional y operación local» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Registrar una entidad fuera no elimina deberes donde se trabaja, contrata o vende."
    ],
-   "answer": "Pide revisión antes de iniciar una relación transfronteriza estable",
-   "explanation": "Pide revisión antes de iniciar una relación transfronteriza estable Esta práctica apoya el objetivo «Conectar estructura internacional y operación local» y permite revisar decisiones con hechos y documentación."
+   "answer": "Registrar una entidad fuera no elimina deberes donde se trabaja, contrata o vende.",
+   "explanation": "Registrar una entidad fuera no elimina deberes donde se trabaja, contrata o vende. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Conectar estructura internacional y operación local»."
   },
   {
    "id": "10",
-   "q": "Al trabajar «Inspección y auditoría», ¿qué práctica es más prudente?",
+   "q": "Si falta un dato sobre «Conectar estructura internacional y operación local», ¿qué haces?",
    "options": [
-    "Registra solicitudes, evidencia entregada, fecha y comunicaciones",
-    "Asumir que registrar fuera elimina deberes del país de operación",
-    "Mover fondos sin contrato, soporte ni autorización"
+    "Lista personas, actividad y lugares; consulta los requisitos locales antes de contratar, facturar o transferir.",
+    "Resolver «Conectar estructura internacional y operación local» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Conectar estructura internacional y operación local» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Registra solicitudes, evidencia entregada, fecha y comunicaciones",
-   "explanation": "Registra solicitudes, evidencia entregada, fecha y comunicaciones Esta práctica apoya el objetivo «Conectar estructura internacional y operación local» y permite revisar decisiones con hechos y documentación."
+   "answer": "Lista personas, actividad y lugares; consulta los requisitos locales antes de contratar, facturar o transferir.",
+   "explanation": "Lista personas, actividad y lugares; consulta los requisitos locales antes de contratar, facturar o transferir. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Conectar estructura internacional y operación local»."
   },
   {
    "id": "11",
-   "q": "Al trabajar «Continuidad operativa», ¿qué práctica es más prudente?",
+   "q": "¿Qué no debes confundir al trabajar «Conectar estructura internacional y operación local»?",
    "options": [
-    "Asumir que registrar fuera elimina deberes del país de operación",
-    "Define contacto, respaldo, proceso alternativo y comunicación a clientes",
-    "Mover fondos sin contrato, soporte ni autorización"
+    "Resolver «Conectar estructura internacional y operación local» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Registrar una entidad fuera no elimina deberes donde se trabaja, contrata o vende.",
+    "Asumir que «Conectar estructura internacional y operación local» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Define contacto, respaldo, proceso alternativo y comunicación a clientes",
-   "explanation": "Define contacto, respaldo, proceso alternativo y comunicación a clientes Esta práctica apoya el objetivo «Conectar estructura internacional y operación local» y permite revisar decisiones con hechos y documentación."
+   "answer": "Registrar una entidad fuera no elimina deberes donde se trabaja, contrata o vende.",
+   "explanation": "Registrar una entidad fuera no elimina deberes donde se trabaja, contrata o vende. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Conectar estructura internacional y operación local»."
   },
   {
    "id": "12",
-   "q": "Al trabajar «Secuencia de implementación», ¿qué práctica es más prudente?",
+   "q": "¿Qué requiere confirmación antes de actuar sobre «Conectar estructura internacional y operación local»?",
    "options": [
-    "Asumir que registrar fuera elimina deberes del país de operación",
-    "Mover fondos sin contrato, soporte ni autorización",
-    "Asigna responsable, hito, presupuesto y condición para pausar cada etapa"
+    "Resolver «Conectar estructura internacional y operación local» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Conectar estructura internacional y operación local» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Empresa exterior + 3 empleados locales: revisa registros, nómina y obligaciones."
    ],
-   "answer": "Asigna responsable, hito, presupuesto y condición para pausar cada etapa",
-   "explanation": "Asigna responsable, hito, presupuesto y condición para pausar cada etapa Esta práctica apoya el objetivo «Conectar estructura internacional y operación local» y permite revisar decisiones con hechos y documentación."
+   "answer": "Empresa exterior + 3 empleados locales: revisa registros, nómina y obligaciones.",
+   "explanation": "Empresa exterior + 3 empleados locales: revisa registros, nómina y obligaciones. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Conectar estructura internacional y operación local»."
   },
   {
    "id": "13",
-   "q": "¿Qué hacer antes de concluir que una entidad extranjera no tiene obligaciones locales?",
+   "q": "¿Cómo preparas una revisión de «Conectar estructura internacional y operación local»?",
    "options": [
-    "Revisar actividad, personas, contratos y reglas de cada jurisdicción relevante",
-    "Confiar solo en la dirección del registro",
-    "Evitar documentar las operaciones locales"
+    "Organiza contratos, facturas, nómina, licencias, conversión de moneda y reportes por país.",
+    "Asumir que «Conectar estructura internacional y operación local» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Conectar estructura internacional y operación local» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Revisar actividad, personas, contratos y reglas de cada jurisdicción relevante",
-   "explanation": "La presencia y obligaciones dependen de hechos y normas, no solo del lugar de constitución."
+   "answer": "Organiza contratos, facturas, nómina, licencias, conversión de moneda y reportes por país.",
+   "explanation": "Organiza contratos, facturas, nómina, licencias, conversión de moneda y reportes por país. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Conectar estructura internacional y operación local»."
   },
   {
    "id": "14",
-   "q": "¿Qué práctica apoya un flujo transfronterizo legítimo?",
+   "q": "¿Qué resume la decisión responsable sobre «Conectar estructura internacional y operación local»?",
    "options": [
-    "Contrato, propósito, autorización, registros y cumplimiento de requisitos bancarios y legales",
-    "Fraccionar pagos para evitar revisión",
-    "Usar datos de beneficiarios incompletos"
+    "Asumir que «Conectar estructura internacional y operación local» garantiza el resultado sin revisar hechos ni condiciones.",
+    "No asumas que el registro extranjero desplaza deberes locales. Confirma licencias, contratos y reportes antes de operar.",
+    "Resolver «Conectar estructura internacional y operación local» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Contrato, propósito, autorización, registros y cumplimiento de requisitos bancarios y legales",
-   "explanation": "La documentación veraz facilita cumplimiento y revisión posterior."
+   "answer": "No asumas que el registro extranjero desplaza deberes locales. Confirma licencias, contratos y reportes antes de operar.",
+   "explanation": "No asumas que el registro extranjero desplaza deberes locales. Confirma licencias, contratos y reportes antes de operar. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Conectar estructura internacional y operación local»."
   }
  ]
 }

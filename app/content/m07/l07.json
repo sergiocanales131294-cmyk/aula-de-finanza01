@@ -4,220 +4,220 @@
  "video_url": "",
  "steps": [
   {
-   "title": "Sujeto y hecho imponible",
-   "say": "En esta parte vamos a trabajar sujeto y hecho imponible. Para analizar un impuesto identifica quién tributa, qué hecho produce obligación, qué autoridad interviene, en qué periodo y qué evidencia respalda la operación. En «Reportes de sociedades y cuentas en el extranjero», conecta este paso con el objetivo de identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Formula la pregunta tributaria antes de buscar una tasa aislada. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe formula la pregunta tributaria antes de buscar una tasa aislada y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Las definiciones y tasas pueden cambiar; anota fecha de consulta y autoridad oficial que publica la regla. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Sujeto y hecho imponible</div><div class='coins'><span data-at='6'>Formula la pregunta tributaria antes de buscar una tasa aislada</span></div>"
+   "title": "La decisión que vamos a resolver",
+   "say": "Hoy nos ocupa «Reportes de sociedades y cuentas en el extranjero». Los reportes informativos pueden existir además del impuesto a pagar. Al terminar, podrás identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales. En «Reportes de sociedades y cuentas en el extranjero», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Reportes de sociedades y cuentas</span><span data-at='1'>Los reportes informativos pueden existir además</span></div>"
   },
   {
-   "title": "Residencia y presencia",
-   "say": "En esta parte vamos a trabajar residencia y presencia. Residencia fiscal puede depender de pruebas y reglas nacionales; nacionalidad, visa o dirección postal no resuelven por sí solas todos los casos. En «Reportes de sociedades y cuentas en el extranjero», conecta este paso con el objetivo de identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Registra fechas y conexiones relevantes y confirma los criterios oficiales aplicables. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe registra fechas y conexiones relevantes y confirma los criterios oficiales aplicables y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Días de presencia pueden ser relevantes, pero no siempre son la única prueba de residencia. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Residencia y presencia</div><div class='coins'><span data-at='6'>Registra fechas y conexiones relevantes y confirma los criterios oficiales aplicables</span></div>"
+   "title": "La idea central",
+   "say": "La meta de esta clase es identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales. Los reportes informativos pueden existir además del impuesto a pagar. Al estudiar «Reportes de sociedades y cuentas en el extranjero», no basta con que la idea suene atractiva: identifica qué hechos sostienen la decisión en tu caso. Explica «Reportes de sociedades y cuentas en el extranjero» con tus palabras; una definición clara te ayuda a detectar cuándo falta un dato.",
+   "board": "<div class='big'>La idea central</div><div class=\"coins\"><span data-at='0'>La meta de esta clase es identificar que pueden</span><span data-at='1'>Los reportes informativos pueden existir además</span></div>"
   },
   {
-   "title": "Fuente y alcance",
-   "say": "En esta parte vamos a trabajar fuente y alcance. Determina cómo define cada ley la fuente del ingreso y a quién alcanza. El lugar del cliente, servidor o banco puede no ser el único factor. En «Reportes de sociedades y cuentas en el extranjero», conecta este paso con el objetivo de identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: No infieras el tratamiento solo por la moneda o ubicación del pagador. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe no infieras el tratamiento solo por la moneda o ubicación del pagador y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Registra quién prestó el servicio, dónde se realizó y dónde están las partes, sin asumir una respuesta automática. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Fuente y alcance</div><div class='coins'><span data-at='7'>No infieras el tratamiento solo por la moneda o ubicación del pagador</span></div>"
+   "title": "Los datos del caso",
+   "say": "Trabajemos con esta situación: Un propietario tiene una participación en entidad extranjera y una cuenta de negocio. En «Reportes de sociedades y cuentas en el extranjero», distingue qué sabemos, qué falta y quién puede confirmar cada dato. Para «Reportes de sociedades y cuentas en el extranjero», marca la fuente y fecha de cada estimación; no la presentes como comprobante.",
+   "board": "<div class='big'>Los datos del caso</div><div class=\"coins\"><span data-at='0'>Trabajemos con esta situación: Un propietario</span><span data-at='1'>En «Reportes de sociedades y cuentas en el</span></div>"
   },
   {
-   "title": "Base, tasa y periodo",
-   "say": "En esta parte vamos a trabajar base, tasa y periodo. Separa monto bruto, base gravable, deducciones permitidas, tasa y periodo. Revisa reglas progresivas, umbrales y moneda con fuentes vigentes. En «Reportes de sociedades y cuentas en el extranjero», conecta este paso con el objetivo de identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Conserva el cálculo paso a paso y deja explícitos sus supuestos. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe conserva el cálculo paso a paso y deja explícitos sus supuestos y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Un ejemplo numérico ilustra método, no determina el importe real ni reemplaza una declaración. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Base, tasa y periodo</div><div class='coins'><span data-at='7'>Conserva el cálculo paso a paso y deja explícitos sus supuestos</span></div>"
+   "title": "Una ruta clara para analizarlo",
+   "say": "Primero identifica el objetivo; después ordena cifras, fechas y responsables. Al analizar «Reportes de sociedades y cuentas en el extranjero», compara una alternativa y anota qué condición cambiaría la respuesta. Para «Reportes de sociedades y cuentas en el extranjero», usa el mismo monto, periodo y criterio al comparar. Antes de comparar opciones para «Reportes de sociedades y cuentas en el extranjero», define el criterio; no lo cambies después de ver cuál parece conveniente.",
+   "board": "<div class='big'>Una ruta clara para analizarlo</div><div class=\"coins\"><span data-at='0'>Primero identifica el objetivo; después ordena</span><span data-at='1'>Al analizar «Reportes de sociedades y cuentas en</span></div>"
   },
   {
-   "title": "Utilidad y gastos",
-   "say": "En esta parte vamos a trabajar utilidad y gastos. Un gasto solo reduce base si cumple los requisitos legales y de documentación. Mantén uso comercial, comprobante y clasificación separados de la conveniencia económica. En «Reportes de sociedades y cuentas en el extranjero», conecta este paso con el objetivo de identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: No reclasifiques gastos personales para obtener una reducción. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe no reclasifiques gastos personales para obtener una reducción y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Exige comprobante legible y una descripción verdadera del uso del gasto. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Utilidad y gastos</div><div class='coins'><span data-at='7'>No reclasifiques gastos personales para obtener una reducción</span></div>"
+   "title": "El ejemplo sobre la pizarra",
+   "say": "Miremos el caso otra vez: Un propietario tiene una participación en entidad extranjera y una cuenta de negocio. En el ejemplo de «Reportes de sociedades y cuentas en el extranjero», separa lo calculable de lo que exige verificar una regla o documento. Explica el ejemplo de «Reportes de sociedades y cuentas en el extranjero» con tus palabras y nombra el supuesto que sostiene el resultado. En «Reportes de sociedades y cuentas en el extranjero», conserva los datos que contradicen el supuesto; ocultarlos exageraría la seguridad del ejemplo.",
+   "board": "<div class='big'>El ejemplo sobre la pizarra</div><div class=\"coins\"><span data-at='0'>Miremos el caso otra vez: Un propietario tiene</span><span data-at='1'>En el ejemplo de «Reportes de sociedades y</span></div>"
   },
   {
-   "title": "Ventas y consumo",
-   "say": "En esta parte vamos a trabajar ventas y consumo. Impuestos indirectos pueden exigir registro, cobro, facturación o reporte según producto, cliente, ubicación y umbral. Las reglas de plataformas y jurisdicciones cambian. En «Reportes de sociedades y cuentas en el extranjero», conecta este paso con el objetivo de identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Verifica la obligación antes de vender a una nueva región. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe verifica la obligación antes de vender a una nueva región y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Comprueba alcance de producto y ubicación del comprador con la evidencia permitida y necesaria. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Ventas y consumo</div><div class='coins'><span data-at='7'>Verifica la obligación antes de vender a una nueva región</span></div>"
+   "title": "Qué significa el resultado",
+   "say": "En la pizarra queda: Impuesto adeudado ≠ reporte informativo de entidad o cuenta. El cálculo de «Reportes de sociedades y cuentas en el extranjero» describe este caso bajo ciertos supuestos; no es una promesa ni una respuesta universal. Antes de aplicar el cálculo de «Reportes de sociedades y cuentas en el extranjero», comprueba unidades, signos, fechas y base. Al recalcular «Reportes de sociedades y cuentas en el extranjero», conserva moneda y periodo; si cambia una unidad, vuelve a hacer la cuenta.",
+   "board": "<div class='big'>Qué significa el resultado</div><div class='formula' data-at='0'>Impuesto adeudado ≠ reporte informativo de entidad o cuenta</div><div class=\"coins\"><span data-at='1'>El cálculo de «Reportes de sociedades y cuentas</span><span data-at='2'>Antes de aplicar el cálculo de «Reportes de</span></div>"
   },
   {
-   "title": "Convenios y alivio",
-   "say": "En esta parte vamos a trabajar convenios y alivio. Los convenios pueden asignar potestades o permitir alivio bajo condiciones y procedimientos; no son exención universal y suelen requerir documentación. En «Reportes de sociedades y cuentas en el extranjero», conecta este paso con el objetivo de identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Confirma residencia, tipo de ingreso, elegibilidad y solicitud formal. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe confirma residencia, tipo de ingreso, elegibilidad y solicitud formal y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Los beneficios de convenio suelen exigir formularios, plazos y prueba; consulta el texto vigente. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Convenios y alivio</div><div class='coins'><span data-at='6'>Confirma residencia, tipo de ingreso, elegibilidad y solicitud formal</span></div>"
+   "title": "El límite que evita una mala conclusión",
+   "say": "El caso de «Reportes de sociedades y cuentas en el extranjero» ilustra una decisión, pero no demuestra que el resultado se repetirá en otro contexto. Una guía general no determina residencia, base ni tasa. Confirma fuente oficial, periodo y requisitos de tu jurisdicción. En «Reportes de sociedades y cuentas en el extranjero», si una consecuencia es difícil de revertir, solicita revisión antes de actuar.",
+   "board": "<div class='big'>El límite que evita una mala conclusión</div><div class=\"coins\"><span data-at='0'>El caso de «Reportes de sociedades y cuentas en</span><span data-at='1'>Una guía general no determina residencia, base</span></div>"
   },
   {
-   "title": "Declaraciones informativas",
-   "say": "En esta parte vamos a trabajar declaraciones informativas. Una cuenta, sociedad o interés extranjero puede activar reportes separados del impuesto a pagar. Verifica quién reporta, umbrales, formato, fechas y sanciones. En «Reportes de sociedades y cuentas en el extranjero», conecta este paso con el objetivo de identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Mantén inventario de cuentas, entidades, saldos y beneficiarios reales. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe mantén inventario de cuentas, entidades, saldos y beneficiarios reales y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. No revelar una cuenta o control extranjero por desconocimiento no elimina una obligación de reporte. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Declaraciones informativas</div><div class='coins'><span data-at='7'>Mantén inventario de cuentas, entidades, saldos y beneficiarios reales</span></div>"
+   "title": "Qué evidencia guardar",
+   "say": "Conserva fuente oficial, periodo, cálculo, comprobante y versión de la regla consultada. Para «Reportes de sociedades y cuentas en el extranjero», vincula cada documento con una cifra, decisión, periodo o requisito; así otra persona puede reconstruir el análisis. Al archivar «Reportes de sociedades y cuentas en el extranjero», evita guardar claves junto al expediente o compartirlo por un canal no verificado.",
+   "board": "<div class='big'>Qué evidencia guardar</div><div class=\"coins\"><span data-at='0'>Conserva fuente oficial, periodo, cálculo</span><span data-at='1'>Para «Reportes de sociedades y cuentas en el</span></div>"
   },
   {
-   "title": "Planificación permitida",
-   "say": "En esta parte vamos a trabajar planificación permitida. Planificación legal parte de hechos reales, propósito y reglas vigentes. Transacciones ficticias, ocultamiento o documentos falsos pueden implicar sanciones civiles o penales. En «Reportes de sociedades y cuentas en el extranjero», conecta este paso con el objetivo de identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: No ejecutes esquemas prometidos como secretos o sin riesgo. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Caso de trabajo: Un propietario tiene una participación en entidad extranjera y una cuenta de negocio. Pregunta qué reportes aplican en cada jurisdicción y conserva saldos y documentos. Para aplicarlo, escribe no ejecutes esquemas prometidos como secretos o sin riesgo y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Una estructura legítima necesita hechos, propósito y cumplimiento; no existe un truco seguro para borrar obligaciones. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Planificación permitida</div><div class='coins'><span data-at='7'>Caso de trabajo: Un propietario tiene una participación en entidad extranjera y una cuenta de negocio.</span><span data-at='9'>No ejecutes esquemas prometidos como secretos o sin riesgo</span></div>"
+   "title": "Pausa: ahora te toca decidir",
+   "say": "En el caso de «Reportes de sociedades y cuentas en el extranjero», haz una pausa: ¿qué comprobarías primero y qué dato te haría cambiar de decisión? Anota jurisdicción, ingreso, periodo y pregunta concreta; confirma la respuesta en fuente oficial o con profesional habilitado. Para «Reportes de sociedades y cuentas en el extranjero», ¿cuál sería tu primer paso y a quién pedirías confirmación si falta información?",
+   "board": "<div class='big'>Pausa: ahora te toca decidir</div><div class=\"coins\"><span data-at='0'>En el caso de «Reportes de sociedades y cuentas</span><span data-at='1'>Anota jurisdicción, ingreso, periodo y pregunta</span></div>"
   },
   {
-   "title": "Evidencia y archivo",
-   "say": "En esta parte vamos a trabajar evidencia y archivo. Guarda facturas, contratos, estados, comprobantes, tipo de cambio y explicación de decisiones durante el plazo exigido por la ley pertinente. En «Reportes de sociedades y cuentas en el extranjero», conecta este paso con el objetivo de identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Usa repositorio seguro y reglas de acceso y retención. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe usa repositorio seguro y reglas de acceso y retención y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Protege información fiscal con copias, acceso restringido y tiempo de conservación adecuado. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Evidencia y archivo</div><div class='coins'><span data-at='6'>Usa repositorio seguro y reglas de acceso y retención</span></div>"
+   "title": "El error frecuente",
+   "say": "Un error sería resolver «Reportes de sociedades y cuentas en el extranjero» con una etiqueta, una cifra aislada o una recomendación sin contexto. Una guía general no determina residencia, base ni tasa. Confirma fuente oficial, periodo y requisitos de tu jurisdicción. En «Reportes de sociedades y cuentas en el extranjero», una promesa urgente o una garantía absoluta exige detenerse y verificar la fuente.",
+   "board": "<div class='big'>El error frecuente</div><div class=\"coins\"><span data-at='0'>Un error sería resolver «Reportes de sociedades</span><span data-at='1'>Una guía general no determina residencia, base</span></div>"
   },
   {
-   "title": "Calendario y provisión",
-   "say": "En esta parte vamos a trabajar calendario y provisión. Estima montos y fechas con prudencia, reserva liquidez y agenda declaraciones, pagos y renovaciones. Un aviso del proveedor no sustituye el calendario oficial. En «Reportes de sociedades y cuentas en el extranjero», conecta este paso con el objetivo de identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Asigna responsable y doble revisión para hitos relevantes. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe asigna responsable y doble revisión para hitos relevantes y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Reserva efectivo para obligaciones estimadas y ajusta cuando cambien ingresos o reglas. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Calendario y provisión</div><div class='coins'><span data-at='7'>Asigna responsable y doble revisión para hitos relevantes</span></div>"
+   "title": "Lista antes de actuar",
+   "say": "Antes de ejecutar «Reportes de sociedades y cuentas en el extranjero», comprueba dato y fecha, regla aplicable y responsable del siguiente paso. Para «Reportes de sociedades y cuentas en el extranjero», si falta autorización, requisito local o protección de gastos esenciales, pausa antes de comprometerte. Si «Reportes de sociedades y cuentas en el extranjero» no está claro, la decisión aún no está lista para ejecutarse.",
+   "board": "<div class='big'>Lista antes de actuar</div><div class=\"coins\"><span data-at='0'>Antes de ejecutar «Reportes de sociedades y</span><span data-at='1'>Para «Reportes de sociedades y cuentas en el</span></div>"
   },
   {
-   "title": "Revisión profesional",
-   "say": "En esta parte vamos a trabajar revisión profesional. Cuando intervienen varios países, empresas, residencia incierta o grandes importes, consulta profesionales habilitados. Lleva hechos completos, preguntas y fuentes; evita decisiones basadas en una promesa comercial. En «Reportes de sociedades y cuentas en el extranjero», conecta este paso con el objetivo de identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Anota qué debe confirmarse, con quién y antes de qué fecha. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe anota qué debe confirmarse, con quién y antes de qué fecha y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Esta explicación es educativa y general; pide asesoría fiscal local para decisiones y declaraciones reales. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Revisión profesional</div><div class='coins'><span data-at='7'>Anota qué debe confirmarse, con quién y antes de qué fecha</span></div>"
+   "title": "Cierre: una acción concreta",
+   "say": "Quédate con esto: Los reportes informativos pueden existir además del impuesto a pagar. Anota jurisdicción, ingreso, periodo y pregunta concreta; confirma la respuesta en fuente oficial o con profesional habilitado. Para «Reportes de sociedades y cuentas en el extranjero», programa una revisión con fecha y pregunta concreta, no solo con la intención de volver a verlo.",
+   "board": "<div class='big'>Cierre: una acción concreta</div><div class=\"coins\"><span data-at='0'>Quédate con esto: Los reportes informativos</span><span data-at='1'>Anota jurisdicción, ingreso, periodo y pregunta</span></div>"
   }
  ],
  "questions": [
   {
    "id": "1",
-   "q": "Al trabajar «Sujeto y hecho imponible», ¿qué práctica es más prudente?",
+   "q": "¿Cuál es la idea central de «Reportes de sociedades y cuentas en el extranjero»?",
    "options": [
-    "Formula la pregunta tributaria antes de buscar una tasa aislada",
-    "Usar una tasa aislada sin determinar sujeto, base ni jurisdicción",
-    "Suponer que ingresos extranjeros nunca se reportan"
+    "Los reportes informativos pueden existir además del impuesto a pagar.",
+    "Asumir que «Reportes de sociedades y cuentas en el extranjero» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Reportes de sociedades y cuentas en el extranjero» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Formula la pregunta tributaria antes de buscar una tasa aislada",
-   "explanation": "Formula la pregunta tributaria antes de buscar una tasa aislada Esta práctica apoya el objetivo «Reportes de sociedades y cuentas en el extranjero» y permite revisar decisiones con hechos y documentación."
+   "answer": "Los reportes informativos pueden existir además del impuesto a pagar.",
+   "explanation": "Los reportes informativos pueden existir además del impuesto a pagar. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Reportes de sociedades y cuentas en el extranjero»."
   },
   {
    "id": "2",
-   "q": "Al trabajar «Residencia y presencia», ¿qué práctica es más prudente?",
+   "q": "¿Qué muestra el ejemplo de «Reportes de sociedades y cuentas en el extranjero»?",
    "options": [
-    "Usar una tasa aislada sin determinar sujeto, base ni jurisdicción",
-    "Registra fechas y conexiones relevantes y confirma los criterios oficiales aplicables",
-    "Suponer que ingresos extranjeros nunca se reportan"
+    "Asumir que «Reportes de sociedades y cuentas en el extranjero» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Impuesto adeudado ≠ reporte informativo de entidad o cuenta.",
+    "Resolver «Reportes de sociedades y cuentas en el extranjero» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Registra fechas y conexiones relevantes y confirma los criterios oficiales aplicables",
-   "explanation": "Registra fechas y conexiones relevantes y confirma los criterios oficiales aplicables Esta práctica apoya el objetivo «Reportes de sociedades y cuentas en el extranjero» y permite revisar decisiones con hechos y documentación."
+   "answer": "Impuesto adeudado ≠ reporte informativo de entidad o cuenta.",
+   "explanation": "Impuesto adeudado ≠ reporte informativo de entidad o cuenta. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Reportes de sociedades y cuentas en el extranjero»."
   },
   {
    "id": "3",
-   "q": "Al trabajar «Fuente y alcance», ¿qué práctica es más prudente?",
+   "q": "¿Qué respaldo permite revisar «Reportes de sociedades y cuentas en el extranjero»?",
    "options": [
-    "Usar una tasa aislada sin determinar sujeto, base ni jurisdicción",
-    "Suponer que ingresos extranjeros nunca se reportan",
-    "No infieras el tratamiento solo por la moneda o ubicación del pagador"
+    "Asumir que «Reportes de sociedades y cuentas en el extranjero» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Reportes de sociedades y cuentas en el extranjero» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Conserva fuente oficial, periodo, cálculo, comprobante y versión de la regla consultada."
    ],
-   "answer": "No infieras el tratamiento solo por la moneda o ubicación del pagador",
-   "explanation": "No infieras el tratamiento solo por la moneda o ubicación del pagador Esta práctica apoya el objetivo «Reportes de sociedades y cuentas en el extranjero» y permite revisar decisiones con hechos y documentación."
+   "answer": "Conserva fuente oficial, periodo, cálculo, comprobante y versión de la regla consultada.",
+   "explanation": "Conserva fuente oficial, periodo, cálculo, comprobante y versión de la regla consultada. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Reportes de sociedades y cuentas en el extranjero»."
   },
   {
    "id": "4",
-   "q": "Al trabajar «Base, tasa y periodo», ¿qué práctica es más prudente?",
+   "q": "¿Qué límite de «Reportes de sociedades y cuentas en el extranjero» no se debe ignorar?",
    "options": [
-    "Conserva el cálculo paso a paso y deja explícitos sus supuestos",
-    "Usar una tasa aislada sin determinar sujeto, base ni jurisdicción",
-    "Suponer que ingresos extranjeros nunca se reportan"
+    "Una guía general no determina residencia, base ni tasa. Confirma fuente oficial, periodo y requisitos de tu jurisdicción.",
+    "Resolver «Reportes de sociedades y cuentas en el extranjero» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Reportes de sociedades y cuentas en el extranjero» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Conserva el cálculo paso a paso y deja explícitos sus supuestos",
-   "explanation": "Conserva el cálculo paso a paso y deja explícitos sus supuestos Esta práctica apoya el objetivo «Reportes de sociedades y cuentas en el extranjero» y permite revisar decisiones con hechos y documentación."
+   "answer": "Una guía general no determina residencia, base ni tasa. Confirma fuente oficial, periodo y requisitos de tu jurisdicción.",
+   "explanation": "Una guía general no determina residencia, base ni tasa. Confirma fuente oficial, periodo y requisitos de tu jurisdicción. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Reportes de sociedades y cuentas en el extranjero»."
   },
   {
    "id": "5",
-   "q": "Al trabajar «Utilidad y gastos», ¿qué práctica es más prudente?",
+   "q": "¿Qué acción deja un resultado verificable en «Reportes de sociedades y cuentas en el extranjero»?",
    "options": [
-    "Usar una tasa aislada sin determinar sujeto, base ni jurisdicción",
-    "No reclasifiques gastos personales para obtener una reducción",
-    "Suponer que ingresos extranjeros nunca se reportan"
+    "Resolver «Reportes de sociedades y cuentas en el extranjero» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Anota jurisdicción, ingreso, periodo y pregunta concreta; confirma la respuesta en fuente oficial o con profesional habilitado.",
+    "Asumir que «Reportes de sociedades y cuentas en el extranjero» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "No reclasifiques gastos personales para obtener una reducción",
-   "explanation": "No reclasifiques gastos personales para obtener una reducción Esta práctica apoya el objetivo «Reportes de sociedades y cuentas en el extranjero» y permite revisar decisiones con hechos y documentación."
+   "answer": "Anota jurisdicción, ingreso, periodo y pregunta concreta; confirma la respuesta en fuente oficial o con profesional habilitado.",
+   "explanation": "Anota jurisdicción, ingreso, periodo y pregunta concreta; confirma la respuesta en fuente oficial o con profesional habilitado. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Reportes de sociedades y cuentas en el extranjero»."
   },
   {
    "id": "6",
-   "q": "Al trabajar «Ventas y consumo», ¿qué práctica es más prudente?",
+   "q": "¿Cuál es la lectura prudente de «Reportes de sociedades y cuentas en el extranjero»?",
    "options": [
-    "Usar una tasa aislada sin determinar sujeto, base ni jurisdicción",
-    "Suponer que ingresos extranjeros nunca se reportan",
-    "Verifica la obligación antes de vender a una nueva región"
+    "Resolver «Reportes de sociedades y cuentas en el extranjero» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Reportes de sociedades y cuentas en el extranjero» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales"
    ],
-   "answer": "Verifica la obligación antes de vender a una nueva región",
-   "explanation": "Verifica la obligación antes de vender a una nueva región Esta práctica apoya el objetivo «Reportes de sociedades y cuentas en el extranjero» y permite revisar decisiones con hechos y documentación."
+   "answer": "Identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales",
+   "explanation": "Identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Reportes de sociedades y cuentas en el extranjero»."
   },
   {
    "id": "7",
-   "q": "Al trabajar «Convenios y alivio», ¿qué práctica es más prudente?",
+   "q": "¿Qué conclusión permiten los datos de «Reportes de sociedades y cuentas en el extranjero»?",
    "options": [
-    "Confirma residencia, tipo de ingreso, elegibilidad y solicitud formal",
-    "Usar una tasa aislada sin determinar sujeto, base ni jurisdicción",
-    "Suponer que ingresos extranjeros nunca se reportan"
+    "Impuesto adeudado ≠ reporte informativo de entidad o cuenta.",
+    "Asumir que «Reportes de sociedades y cuentas en el extranjero» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Reportes de sociedades y cuentas en el extranjero» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Confirma residencia, tipo de ingreso, elegibilidad y solicitud formal",
-   "explanation": "Confirma residencia, tipo de ingreso, elegibilidad y solicitud formal Esta práctica apoya el objetivo «Reportes de sociedades y cuentas en el extranjero» y permite revisar decisiones con hechos y documentación."
+   "answer": "Impuesto adeudado ≠ reporte informativo de entidad o cuenta.",
+   "explanation": "Impuesto adeudado ≠ reporte informativo de entidad o cuenta. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Reportes de sociedades y cuentas en el extranjero»."
   },
   {
    "id": "8",
-   "q": "Al trabajar «Declaraciones informativas», ¿qué práctica es más prudente?",
+   "q": "¿Qué conviene registrar al aplicar «Reportes de sociedades y cuentas en el extranjero»?",
    "options": [
-    "Usar una tasa aislada sin determinar sujeto, base ni jurisdicción",
-    "Mantén inventario de cuentas, entidades, saldos y beneficiarios reales",
-    "Suponer que ingresos extranjeros nunca se reportan"
+    "Asumir que «Reportes de sociedades y cuentas en el extranjero» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Conserva fuente oficial, periodo, cálculo, comprobante y versión de la regla consultada.",
+    "Resolver «Reportes de sociedades y cuentas en el extranjero» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Mantén inventario de cuentas, entidades, saldos y beneficiarios reales",
-   "explanation": "Mantén inventario de cuentas, entidades, saldos y beneficiarios reales Esta práctica apoya el objetivo «Reportes de sociedades y cuentas en el extranjero» y permite revisar decisiones con hechos y documentación."
+   "answer": "Conserva fuente oficial, periodo, cálculo, comprobante y versión de la regla consultada.",
+   "explanation": "Conserva fuente oficial, periodo, cálculo, comprobante y versión de la regla consultada. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Reportes de sociedades y cuentas en el extranjero»."
   },
   {
    "id": "9",
-   "q": "Al trabajar «Planificación permitida», ¿qué práctica es más prudente?",
+   "q": "¿Qué afirmación sería demasiado amplia en «Reportes de sociedades y cuentas en el extranjero»?",
    "options": [
-    "Usar una tasa aislada sin determinar sujeto, base ni jurisdicción",
-    "Suponer que ingresos extranjeros nunca se reportan",
-    "No ejecutes esquemas prometidos como secretos o sin riesgo"
+    "Asumir que «Reportes de sociedades y cuentas en el extranjero» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Reportes de sociedades y cuentas en el extranjero» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Los reportes informativos pueden existir además del impuesto a pagar."
    ],
-   "answer": "No ejecutes esquemas prometidos como secretos o sin riesgo",
-   "explanation": "No ejecutes esquemas prometidos como secretos o sin riesgo Esta práctica apoya el objetivo «Reportes de sociedades y cuentas en el extranjero» y permite revisar decisiones con hechos y documentación."
+   "answer": "Los reportes informativos pueden existir además del impuesto a pagar.",
+   "explanation": "Los reportes informativos pueden existir además del impuesto a pagar. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Reportes de sociedades y cuentas en el extranjero»."
   },
   {
    "id": "10",
-   "q": "Al trabajar «Evidencia y archivo», ¿qué práctica es más prudente?",
+   "q": "Si falta un dato sobre «Reportes de sociedades y cuentas en el extranjero», ¿qué haces?",
    "options": [
-    "Usa repositorio seguro y reglas de acceso y retención",
-    "Usar una tasa aislada sin determinar sujeto, base ni jurisdicción",
-    "Suponer que ingresos extranjeros nunca se reportan"
+    "Anota jurisdicción, ingreso, periodo y pregunta concreta; confirma la respuesta en fuente oficial o con profesional habilitado.",
+    "Resolver «Reportes de sociedades y cuentas en el extranjero» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Reportes de sociedades y cuentas en el extranjero» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Usa repositorio seguro y reglas de acceso y retención",
-   "explanation": "Usa repositorio seguro y reglas de acceso y retención Esta práctica apoya el objetivo «Reportes de sociedades y cuentas en el extranjero» y permite revisar decisiones con hechos y documentación."
+   "answer": "Anota jurisdicción, ingreso, periodo y pregunta concreta; confirma la respuesta en fuente oficial o con profesional habilitado.",
+   "explanation": "Anota jurisdicción, ingreso, periodo y pregunta concreta; confirma la respuesta en fuente oficial o con profesional habilitado. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Reportes de sociedades y cuentas en el extranjero»."
   },
   {
    "id": "11",
-   "q": "Al trabajar «Calendario y provisión», ¿qué práctica es más prudente?",
+   "q": "¿Qué no debes confundir al trabajar «Reportes de sociedades y cuentas en el extranjero»?",
    "options": [
-    "Usar una tasa aislada sin determinar sujeto, base ni jurisdicción",
-    "Asigna responsable y doble revisión para hitos relevantes",
-    "Suponer que ingresos extranjeros nunca se reportan"
+    "Resolver «Reportes de sociedades y cuentas en el extranjero» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Los reportes informativos pueden existir además del impuesto a pagar.",
+    "Asumir que «Reportes de sociedades y cuentas en el extranjero» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Asigna responsable y doble revisión para hitos relevantes",
-   "explanation": "Asigna responsable y doble revisión para hitos relevantes Esta práctica apoya el objetivo «Reportes de sociedades y cuentas en el extranjero» y permite revisar decisiones con hechos y documentación."
+   "answer": "Los reportes informativos pueden existir además del impuesto a pagar.",
+   "explanation": "Los reportes informativos pueden existir además del impuesto a pagar. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Reportes de sociedades y cuentas en el extranjero»."
   },
   {
    "id": "12",
-   "q": "Al trabajar «Revisión profesional», ¿qué práctica es más prudente?",
+   "q": "¿Qué requiere confirmación antes de actuar sobre «Reportes de sociedades y cuentas en el extranjero»?",
    "options": [
-    "Usar una tasa aislada sin determinar sujeto, base ni jurisdicción",
-    "Suponer que ingresos extranjeros nunca se reportan",
-    "Anota qué debe confirmarse, con quién y antes de qué fecha"
+    "Resolver «Reportes de sociedades y cuentas en el extranjero» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Reportes de sociedades y cuentas en el extranjero» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Impuesto adeudado ≠ reporte informativo de entidad o cuenta."
    ],
-   "answer": "Anota qué debe confirmarse, con quién y antes de qué fecha",
-   "explanation": "Anota qué debe confirmarse, con quién y antes de qué fecha Esta práctica apoya el objetivo «Reportes de sociedades y cuentas en el extranjero» y permite revisar decisiones con hechos y documentación."
+   "answer": "Impuesto adeudado ≠ reporte informativo de entidad o cuenta.",
+   "explanation": "Impuesto adeudado ≠ reporte informativo de entidad o cuenta. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Reportes de sociedades y cuentas en el extranjero»."
   },
   {
    "id": "13",
-   "q": "¿Qué hacer si una operación cruza fronteras y el tratamiento no está claro?",
+   "q": "¿Cómo preparas una revisión de «Reportes de sociedades y cuentas en el extranjero»?",
    "options": [
-    "Reunir hechos y consultar normas oficiales y profesionales habilitados",
-    "Elegir la tasa más baja anunciada",
-    "Omitirla hasta recibir una carta"
+    "Conserva fuente oficial, periodo, cálculo, comprobante y versión de la regla consultada.",
+    "Asumir que «Reportes de sociedades y cuentas en el extranjero» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Reportes de sociedades y cuentas en el extranjero» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Reunir hechos y consultar normas oficiales y profesionales habilitados",
-   "explanation": "La residencia, fuente, tipo de ingreso y reportes requieren analizar reglas aplicables."
+   "answer": "Conserva fuente oficial, periodo, cálculo, comprobante y versión de la regla consultada.",
+   "explanation": "Conserva fuente oficial, periodo, cálculo, comprobante y versión de la regla consultada. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Reportes de sociedades y cuentas en el extranjero»."
   },
   {
    "id": "14",
-   "q": "¿Qué caracteriza una planificación fiscal legal y prudente?",
+   "q": "¿Qué resume la decisión responsable sobre «Reportes de sociedades y cuentas en el extranjero»?",
    "options": [
-    "Hechos reales, documentación, propósito y cumplimiento de las reglas vigentes",
-    "Facturas por servicios inexistentes",
-    "Ocultar cuentas y propietarios"
+    "Asumir que «Reportes de sociedades y cuentas en el extranjero» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Una guía general no determina residencia, base ni tasa. Confirma fuente oficial, periodo y requisitos de tu jurisdicción.",
+    "Resolver «Reportes de sociedades y cuentas en el extranjero» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Hechos reales, documentación, propósito y cumplimiento de las reglas vigentes",
-   "explanation": "La planificación no debe basarse en falsedad, ocultamiento o transacciones simuladas."
+   "answer": "Una guía general no determina residencia, base ni tasa. Confirma fuente oficial, periodo y requisitos de tu jurisdicción.",
+   "explanation": "Una guía general no determina residencia, base ni tasa. Confirma fuente oficial, periodo y requisitos de tu jurisdicción. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Reportes de sociedades y cuentas en el extranjero»."
   }
  ]
 }

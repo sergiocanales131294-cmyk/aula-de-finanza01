@@ -4,220 +4,220 @@
  "video_url": "",
  "steps": [
   {
-   "title": "Objetivo y actividad",
-   "say": "En esta parte vamos a trabajar objetivo y actividad. La forma jurídica debe responder a actividad, participantes, riesgo, inversión y continuidad deseada. Escribe estos hechos antes de escoger una etiqueta o jurisdicción. En «Obligaciones de registro y mantenimiento», conecta este paso con el objetivo de identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Describe dónde se trabaja, quién decide y qué compromisos se asumirán. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe describe dónde se trabaja, quién decide y qué compromisos se asumirán y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. La estructura debe servir una actividad auténtica, no crear una apariencia que contradiga dónde y cómo se trabaja. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Objetivo y actividad</div><div class='coins'><span data-at='7'>Describe dónde se trabaja, quién decide y qué compromisos se asumirán</span></div>"
+   "title": "La decisión que vamos a resolver",
+   "say": "Hoy nos ocupa «Obligaciones de registro y mantenimiento». Constituir no termina el trabajo: informes, renovaciones, libros y licencias requieren seguimiento. Al terminar, podrás identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante. En «Obligaciones de registro y mantenimiento», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Obligaciones de registro y</span><span data-at='1'>Constituir no termina el trabajo: informes</span></div>"
   },
   {
-   "title": "Persona y entidad",
-   "say": "En esta parte vamos a trabajar persona y entidad. Una entidad puede tener personalidad y obligaciones separadas bajo ciertas leyes, pero la separación exige formalidad y conducta consistente. La protección no cubre cualquier acto ni elimina responsabilidad personal en todos los casos. En «Obligaciones de registro y mantenimiento», conecta este paso con el objetivo de identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Pregunta qué regla concreta crea la separación y qué actos pueden limitarla. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe pregunta qué regla concreta crea la separación y qué actos pueden limitarla y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Confirma el efecto con la ley pertinente; una etiqueta comercial no determina por sí sola el trato legal o fiscal. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Persona y entidad</div><div class='coins'><span data-at='7'>Pregunta qué regla concreta crea la separación y qué actos pueden limitarla</span></div>"
+   "title": "La idea central",
+   "say": "La meta de esta clase es identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante. Constituir no termina el trabajo: informes, renovaciones, libros y licencias requieren seguimiento. Al estudiar «Obligaciones de registro y mantenimiento», no basta con que la idea suene atractiva: identifica qué hechos sostienen la decisión en tu caso. Explica «Obligaciones de registro y mantenimiento» con tus palabras; una definición clara te ayuda a detectar cuándo falta un dato.",
+   "board": "<div class='big'>La idea central</div><div class=\"coins\"><span data-at='0'>La meta de esta clase es identificar registros</span><span data-at='1'>Constituir no termina el trabajo: informes</span></div>"
   },
   {
-   "title": "Propiedad y gobierno",
-   "say": "En esta parte vamos a trabajar propiedad y gobierno. Define propietarios, aportes, votos, administradores, distribución y procedimientos para desacuerdo, incapacidad o salida. Documenta acuerdos conforme a requisitos legales aplicables. En «Obligaciones de registro y mantenimiento», conecta este paso con el objetivo de identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Ensaya un desacuerdo importante y comprueba si los documentos indican cómo resolverlo. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe ensaya un desacuerdo importante y comprueba si los documentos indican cómo resolverlo y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Un acuerdo entre propietarios reduce ambigüedad, pero no puede invalidar normas obligatorias ni derechos de terceros. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Propiedad y gobierno</div><div class='coins'><span data-at='7'>Ensaya un desacuerdo importante y comprueba si los documentos indican cómo resolverlo</span></div>"
+   "title": "Los datos del caso",
+   "say": "Trabajemos con esta situación: Una entidad debe presentar un informe anual y pagar una tasa local antes de una fecha específica. En «Obligaciones de registro y mantenimiento», distingue qué sabemos, qué falta y quién puede confirmar cada dato. Para «Obligaciones de registro y mantenimiento», marca la fuente y fecha de cada estimación; no la presentes como comprobante.",
+   "board": "<div class='big'>Los datos del caso</div><div class=\"coins\"><span data-at='0'>Trabajemos con esta situación: Una entidad debe</span><span data-at='1'>En «Obligaciones de registro y mantenimiento»</span></div>"
   },
   {
-   "title": "Responsabilidad y límites",
-   "say": "En esta parte vamos a trabajar responsabilidad y límites. Comprende diferencias entre responsabilidad de la entidad, garantías personales, conducta propia y obligaciones regulatorias. Una estructura no es permiso para engañar, mezclar fondos o ignorar contratos. En «Obligaciones de registro y mantenimiento», conecta este paso con el objetivo de identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Enumera qué riesgo se pretende ordenar y cuál permanece incluso tras constituir. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe enumera qué riesgo se pretende ordenar y cuál permanece incluso tras constituir y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Mantén contratos, cuentas y decisiones de la entidad correctamente documentados, sin asumir que eso resuelve toda responsabilidad. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Responsabilidad y límites</div><div class='coins'><span data-at='7'>Enumera qué riesgo se pretende ordenar y cuál permanece incluso tras constituir</span></div>"
+   "title": "Una ruta clara para analizarlo",
+   "say": "Primero identifica el objetivo; después ordena cifras, fechas y responsables. Al analizar «Obligaciones de registro y mantenimiento», compara una alternativa y anota qué condición cambiaría la respuesta. Para «Obligaciones de registro y mantenimiento», usa el mismo monto, periodo y criterio al comparar. Antes de comparar opciones para «Obligaciones de registro y mantenimiento», define el criterio; no lo cambies después de ver cuál parece conveniente.",
+   "board": "<div class='big'>Una ruta clara para analizarlo</div><div class=\"coins\"><span data-at='0'>Primero identifica el objetivo; después ordena</span><span data-at='1'>Al analizar «Obligaciones de registro y</span></div>"
   },
   {
-   "title": "Jurisdicción y conexión real",
-   "say": "En esta parte vamos a trabajar jurisdicción y conexión real. La jurisdicción afecta registro, tribunales, informes, impuestos y costos. El lugar donde se administra o realiza actividad puede crear deberes adicionales aunque la entidad se haya formado fuera. En «Obligaciones de registro y mantenimiento», conecta este paso con el objetivo de identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Lista jurisdicciones conectadas con personas, oficinas, clientes y actividad antes de comparar. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe lista jurisdicciones conectadas con personas, oficinas, clientes y actividad antes de comparar y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Inscribirse fuera puede añadir registros locales; calcula el cumplimiento combinado antes de decidir. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Jurisdicción y conexión real</div><div class='coins'><span data-at='7'>Lista jurisdicciones conectadas con personas, oficinas, clientes y actividad antes de comparar</span></div>"
+   "title": "El ejemplo sobre la pizarra",
+   "say": "Miremos el caso otra vez: Una entidad debe presentar un informe anual y pagar una tasa local antes de una fecha específica. En el ejemplo de «Obligaciones de registro y mantenimiento», separa lo calculable de lo que exige verificar una regla o documento. Explica el ejemplo de «Obligaciones de registro y mantenimiento» con tus palabras y nombra el supuesto que sostiene el resultado. En «Obligaciones de registro y mantenimiento», conserva los datos que contradicen el supuesto; ocultarlos exageraría la seguridad del ejemplo.",
+   "board": "<div class='big'>El ejemplo sobre la pizarra</div><div class=\"coins\"><span data-at='0'>Miremos el caso otra vez: Una entidad debe</span><span data-at='1'>En el ejemplo de «Obligaciones de registro y</span></div>"
   },
   {
-   "title": "Formación y documentos",
-   "say": "En esta parte vamos a trabajar formación y documentos. Verifica nombre, agente, formulario, acuerdo interno, licencias y registros en fuentes oficiales. Un certificado de incorporación no reemplaza contratos internos ni permisos de operación. En «Obligaciones de registro y mantenimiento», conecta este paso con el objetivo de identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Guarda versión, fecha, autoridad emisora y comprobante de cada presentación. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe guarda versión, fecha, autoridad emisora y comprobante de cada presentación y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Evita enviar documentos personales por canales no verificados y limita su uso a la finalidad autorizada. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Formación y documentos</div><div class='coins'><span data-at='7'>Guarda versión, fecha, autoridad emisora y comprobante de cada presentación</span></div>"
+   "title": "Qué significa el resultado",
+   "say": "En la pizarra queda: Informe anual → autoridad + responsable + fecha límite + comprobante. El cálculo de «Obligaciones de registro y mantenimiento» describe este caso bajo ciertos supuestos; no es una promesa ni una respuesta universal. Antes de aplicar el cálculo de «Obligaciones de registro y mantenimiento», comprueba unidades, signos, fechas y base. Al recalcular «Obligaciones de registro y mantenimiento», conserva moneda y periodo; si cambia una unidad, vuelve a hacer la cuenta.",
+   "board": "<div class='big'>Qué significa el resultado</div><div class='formula' data-at='0'>Informe anual → autoridad + responsable + fecha límite + comprobante</div><div class=\"coins\"><span data-at='1'>El cálculo de «Obligaciones de registro y</span><span data-at='2'>Antes de aplicar el cálculo de «Obligaciones de</span></div>"
   },
   {
-   "title": "Obligaciones continuas",
-   "say": "En esta parte vamos a trabajar obligaciones continuas. Registra renovación, informes, tasas, cambios de propiedad, actas y declaraciones. La frecuencia y el contenido dependen de la jurisdicción; confirma calendarios y consecuencias en portales oficiales. En «Obligaciones de registro y mantenimiento», conecta este paso con el objetivo de identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Crea recordatorios con responsable y margen antes de cada vencimiento. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe crea recordatorios con responsable y margen antes de cada vencimiento y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Una obligación omitida puede afectar estado, multas o capacidad de operar; confirma el proceso oficial de corrección. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Obligaciones continuas</div><div class='coins'><span data-at='7'>Crea recordatorios con responsable y margen antes de cada vencimiento</span></div>"
+   "title": "El límite que evita una mala conclusión",
+   "say": "El caso de «Obligaciones de registro y mantenimiento» ilustra una decisión, pero no demuestra que el resultado se repetirá en otro contexto. No infieras el efecto jurídico por el nombre de una entidad. Confirma norma, documentos y operación real con asesoría local. En «Obligaciones de registro y mantenimiento», si una consecuencia es difícil de revertir, solicita revisión antes de actuar.",
+   "board": "<div class='big'>El límite que evita una mala conclusión</div><div class=\"coins\"><span data-at='0'>El caso de «Obligaciones de registro y</span><span data-at='1'>No infieras el efecto jurídico por el nombre de</span></div>"
   },
   {
-   "title": "Identidad, banca y beneficiarios",
-   "say": "En esta parte vamos a trabajar identidad, banca y beneficiarios. Bancos y servicios regulados pueden pedir identidad, propietarios, actividad, origen de fondos y documentos corporativos. Presenta información coherente y actualiza cambios de control. En «Obligaciones de registro y mantenimiento», conecta este paso con el objetivo de identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: No prestes identidad, inventes dirección ni uses documentos de terceros. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe no prestes identidad, inventes dirección ni uses documentos de terceros y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Las políticas contra lavado y sanciones protegen el sistema; responde honestamente a solicitudes legítimas de debida diligencia. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Identidad, banca y beneficiarios</div><div class='coins'><span data-at='7'>No prestes identidad, inventes dirección ni uses documentos de terceros</span></div>"
+   "title": "Qué evidencia guardar",
+   "say": "Conserva documentos constitutivos, acuerdos, actas, registro oficial y calendario de renovaciones. Para «Obligaciones de registro y mantenimiento», vincula cada documento con una cifra, decisión, periodo o requisito; así otra persona puede reconstruir el análisis. Al archivar «Obligaciones de registro y mantenimiento», evita guardar claves junto al expediente o compartirlo por un canal no verificado.",
+   "board": "<div class='big'>Qué evidencia guardar</div><div class=\"coins\"><span data-at='0'>Conserva documentos constitutivos, acuerdos</span><span data-at='1'>Para «Obligaciones de registro y mantenimiento»</span></div>"
   },
   {
-   "title": "Presencia y sustancia",
-   "say": "En esta parte vamos a trabajar presencia y sustancia. Distingue domicilio para notificaciones de sede, dirección de negocio y actividad económica. No describas empleados, oficina o gestión que no existen. En «Obligaciones de registro y mantenimiento», conecta este paso con el objetivo de identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Registra dónde ocurren decisiones y operaciones en realidad. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Caso de trabajo: Una entidad debe presentar un informe anual y pagar una tasa local antes de una fecha específica. El calendario se confirma en el portal oficial, no en un recordatorio comercial. Para aplicarlo, escribe registra dónde ocurren decisiones y operaciones en realidad y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. No confundas agente registrado, oficina virtual, residencia fiscal ni centro de administración. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Presencia y sustancia</div><div class='coins'><span data-at='7'>Caso de trabajo: Una entidad debe presentar un informe anual y pagar una tasa local antes de una fecha específica.</span><span data-at='9'>Registra dónde ocurren decisiones y operaciones en realidad</span></div>"
+   "title": "Pausa: ahora te toca decidir",
+   "say": "En el caso de «Obligaciones de registro y mantenimiento», haz una pausa: ¿qué comprobarías primero y qué dato te haría cambiar de decisión? Escribe qué actividad realizarás, dónde y quién decide; consulta esos hechos antes de registrar una entidad. Para «Obligaciones de registro y mantenimiento», ¿cuál sería tu primer paso y a quién pedirías confirmación si falta información?",
+   "board": "<div class='big'>Pausa: ahora te toca decidir</div><div class=\"coins\"><span data-at='0'>En el caso de «Obligaciones de registro y</span><span data-at='1'>Escribe qué actividad realizarás, dónde y quién</span></div>"
   },
   {
-   "title": "Costo total y alternativas",
-   "say": "En esta parte vamos a trabajar costo total y alternativas. Suma creación, asesoría, renovación, contabilidad, banca y cumplimiento en cada lugar. Una entidad adicional añade deberes; compara también la alternativa de no constituir todavía. En «Obligaciones de registro y mantenimiento», conecta este paso con el objetivo de identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Compara costos de varios años con una necesidad concreta. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe compara costos de varios años con una necesidad concreta y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. La tarifa inicial rara vez representa todos los costos de mantener una estructura en regla. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Costo total y alternativas</div><div class='coins'><span data-at='7'>Compara costos de varios años con una necesidad concreta</span></div>"
+   "title": "El error frecuente",
+   "say": "Un error sería resolver «Obligaciones de registro y mantenimiento» con una etiqueta, una cifra aislada o una recomendación sin contexto. No infieras el efecto jurídico por el nombre de una entidad. Confirma norma, documentos y operación real con asesoría local. En «Obligaciones de registro y mantenimiento», una promesa urgente o una garantía absoluta exige detenerse y verificar la fuente.",
+   "board": "<div class='big'>El error frecuente</div><div class=\"coins\"><span data-at='0'>Un error sería resolver «Obligaciones de</span><span data-at='1'>No infieras el efecto jurídico por el nombre de</span></div>"
   },
   {
-   "title": "Señales de riesgo",
-   "say": "En esta parte vamos a trabajar señales de riesgo. Desconfía de garantías de cero impuestos, anonimato total, protección absoluta o formación urgente. Verifica profesional, alcance, tarifa, licencia y fuentes legales sin depender del vendedor. En «Obligaciones de registro y mantenimiento», conecta este paso con el objetivo de identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Pausa si una oferta evita hablar de obligaciones y límites. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe pausa si una oferta evita hablar de obligaciones y límites y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Solicita el contrato y alcance por escrito; distingue un proveedor de formación de un asesor independiente. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Señales de riesgo</div><div class='coins'><span data-at='7'>Pausa si una oferta evita hablar de obligaciones y límites</span></div>"
+   "title": "Lista antes de actuar",
+   "say": "Antes de ejecutar «Obligaciones de registro y mantenimiento», comprueba dato y fecha, regla aplicable y responsable del siguiente paso. Para «Obligaciones de registro y mantenimiento», si falta autorización, requisito local o protección de gastos esenciales, pausa antes de comprometerte. Si «Obligaciones de registro y mantenimiento» no está claro, la decisión aún no está lista para ejecutarse.",
+   "board": "<div class='big'>Lista antes de actuar</div><div class=\"coins\"><span data-at='0'>Antes de ejecutar «Obligaciones de registro y</span><span data-at='1'>Para «Obligaciones de registro y mantenimiento»</span></div>"
   },
   {
-   "title": "Decisión con asesoría",
-   "say": "En esta parte vamos a trabajar decisión con asesoría. Prepara preguntas y hechos para un abogado, contador u otro profesional autorizado en la jurisdicción pertinente. Pide explicar opciones, costos, conflictos y pasos posteriores antes de firmar. En «Obligaciones de registro y mantenimiento», conecta este paso con el objetivo de identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Registra recomendación, supuestos, responsable de cumplimiento y próxima revisión. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe registra recomendación, supuestos, responsable de cumplimiento y próxima revisión y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. La decisión final debe reconocer incertidumbres, responsables y fechas; esta clase es informativa, no asesoría jurídica. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Decisión con asesoría</div><div class='coins'><span data-at='7'>Registra recomendación, supuestos, responsable de cumplimiento y próxima revisión</span></div>"
+   "title": "Cierre: una acción concreta",
+   "say": "Quédate con esto: Constituir no termina el trabajo: informes, renovaciones, libros y licencias requieren seguimiento. Escribe qué actividad realizarás, dónde y quién decide; consulta esos hechos antes de registrar una entidad. Para «Obligaciones de registro y mantenimiento», programa una revisión con fecha y pregunta concreta, no solo con la intención de volver a verlo.",
+   "board": "<div class='big'>Cierre: una acción concreta</div><div class=\"coins\"><span data-at='0'>Quédate con esto: Constituir no termina el</span><span data-at='1'>Escribe qué actividad realizarás, dónde y quién</span></div>"
   }
  ],
  "questions": [
   {
    "id": "1",
-   "q": "Al trabajar «Objetivo y actividad», ¿qué práctica es más prudente?",
+   "q": "¿Cuál es la idea central de «Obligaciones de registro y mantenimiento»?",
    "options": [
-    "Describe dónde se trabaja, quién decide y qué compromisos se asumirán",
-    "Asumir que formar una entidad elimina toda responsabilidad e impuesto",
-    "Elegir país solo por un anuncio de privacidad"
+    "Constituir no termina el trabajo: informes, renovaciones, libros y licencias requieren seguimiento.",
+    "Asumir que «Obligaciones de registro y mantenimiento» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Obligaciones de registro y mantenimiento» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Describe dónde se trabaja, quién decide y qué compromisos se asumirán",
-   "explanation": "Describe dónde se trabaja, quién decide y qué compromisos se asumirán Esta práctica apoya el objetivo «Obligaciones de registro y mantenimiento» y permite revisar decisiones con hechos y documentación."
+   "answer": "Constituir no termina el trabajo: informes, renovaciones, libros y licencias requieren seguimiento.",
+   "explanation": "Constituir no termina el trabajo: informes, renovaciones, libros y licencias requieren seguimiento. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Obligaciones de registro y mantenimiento»."
   },
   {
    "id": "2",
-   "q": "Al trabajar «Persona y entidad», ¿qué práctica es más prudente?",
+   "q": "¿Qué muestra el ejemplo de «Obligaciones de registro y mantenimiento»?",
    "options": [
-    "Asumir que formar una entidad elimina toda responsabilidad e impuesto",
-    "Pregunta qué regla concreta crea la separación y qué actos pueden limitarla",
-    "Elegir país solo por un anuncio de privacidad"
+    "Asumir que «Obligaciones de registro y mantenimiento» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Informe anual → autoridad + responsable + fecha límite + comprobante.",
+    "Resolver «Obligaciones de registro y mantenimiento» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Pregunta qué regla concreta crea la separación y qué actos pueden limitarla",
-   "explanation": "Pregunta qué regla concreta crea la separación y qué actos pueden limitarla Esta práctica apoya el objetivo «Obligaciones de registro y mantenimiento» y permite revisar decisiones con hechos y documentación."
+   "answer": "Informe anual → autoridad + responsable + fecha límite + comprobante.",
+   "explanation": "Informe anual → autoridad + responsable + fecha límite + comprobante. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Obligaciones de registro y mantenimiento»."
   },
   {
    "id": "3",
-   "q": "Al trabajar «Propiedad y gobierno», ¿qué práctica es más prudente?",
+   "q": "¿Qué respaldo permite revisar «Obligaciones de registro y mantenimiento»?",
    "options": [
-    "Asumir que formar una entidad elimina toda responsabilidad e impuesto",
-    "Elegir país solo por un anuncio de privacidad",
-    "Ensaya un desacuerdo importante y comprueba si los documentos indican cómo resolverlo"
+    "Asumir que «Obligaciones de registro y mantenimiento» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Obligaciones de registro y mantenimiento» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Conserva documentos constitutivos, acuerdos, actas, registro oficial y calendario de renovaciones."
    ],
-   "answer": "Ensaya un desacuerdo importante y comprueba si los documentos indican cómo resolverlo",
-   "explanation": "Ensaya un desacuerdo importante y comprueba si los documentos indican cómo resolverlo Esta práctica apoya el objetivo «Obligaciones de registro y mantenimiento» y permite revisar decisiones con hechos y documentación."
+   "answer": "Conserva documentos constitutivos, acuerdos, actas, registro oficial y calendario de renovaciones.",
+   "explanation": "Conserva documentos constitutivos, acuerdos, actas, registro oficial y calendario de renovaciones. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Obligaciones de registro y mantenimiento»."
   },
   {
    "id": "4",
-   "q": "Al trabajar «Responsabilidad y límites», ¿qué práctica es más prudente?",
+   "q": "¿Qué límite de «Obligaciones de registro y mantenimiento» no se debe ignorar?",
    "options": [
-    "Enumera qué riesgo se pretende ordenar y cuál permanece incluso tras constituir",
-    "Asumir que formar una entidad elimina toda responsabilidad e impuesto",
-    "Elegir país solo por un anuncio de privacidad"
+    "No infieras el efecto jurídico por el nombre de una entidad. Confirma norma, documentos y operación real con asesoría local.",
+    "Resolver «Obligaciones de registro y mantenimiento» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Obligaciones de registro y mantenimiento» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Enumera qué riesgo se pretende ordenar y cuál permanece incluso tras constituir",
-   "explanation": "Enumera qué riesgo se pretende ordenar y cuál permanece incluso tras constituir Esta práctica apoya el objetivo «Obligaciones de registro y mantenimiento» y permite revisar decisiones con hechos y documentación."
+   "answer": "No infieras el efecto jurídico por el nombre de una entidad. Confirma norma, documentos y operación real con asesoría local.",
+   "explanation": "No infieras el efecto jurídico por el nombre de una entidad. Confirma norma, documentos y operación real con asesoría local. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Obligaciones de registro y mantenimiento»."
   },
   {
    "id": "5",
-   "q": "Al trabajar «Jurisdicción y conexión real», ¿qué práctica es más prudente?",
+   "q": "¿Qué acción deja un resultado verificable en «Obligaciones de registro y mantenimiento»?",
    "options": [
-    "Asumir que formar una entidad elimina toda responsabilidad e impuesto",
-    "Lista jurisdicciones conectadas con personas, oficinas, clientes y actividad antes de comparar",
-    "Elegir país solo por un anuncio de privacidad"
+    "Resolver «Obligaciones de registro y mantenimiento» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Escribe qué actividad realizarás, dónde y quién decide; consulta esos hechos antes de registrar una entidad.",
+    "Asumir que «Obligaciones de registro y mantenimiento» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Lista jurisdicciones conectadas con personas, oficinas, clientes y actividad antes de comparar",
-   "explanation": "Lista jurisdicciones conectadas con personas, oficinas, clientes y actividad antes de comparar Esta práctica apoya el objetivo «Obligaciones de registro y mantenimiento» y permite revisar decisiones con hechos y documentación."
+   "answer": "Escribe qué actividad realizarás, dónde y quién decide; consulta esos hechos antes de registrar una entidad.",
+   "explanation": "Escribe qué actividad realizarás, dónde y quién decide; consulta esos hechos antes de registrar una entidad. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Obligaciones de registro y mantenimiento»."
   },
   {
    "id": "6",
-   "q": "Al trabajar «Formación y documentos», ¿qué práctica es más prudente?",
+   "q": "¿Cuál es la lectura prudente de «Obligaciones de registro y mantenimiento»?",
    "options": [
-    "Asumir que formar una entidad elimina toda responsabilidad e impuesto",
-    "Elegir país solo por un anuncio de privacidad",
-    "Guarda versión, fecha, autoridad emisora y comprobante de cada presentación"
+    "Resolver «Obligaciones de registro y mantenimiento» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Obligaciones de registro y mantenimiento» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante"
    ],
-   "answer": "Guarda versión, fecha, autoridad emisora y comprobante de cada presentación",
-   "explanation": "Guarda versión, fecha, autoridad emisora y comprobante de cada presentación Esta práctica apoya el objetivo «Obligaciones de registro y mantenimiento» y permite revisar decisiones con hechos y documentación."
+   "answer": "Identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante",
+   "explanation": "Identificar registros iniciales, renovaciones, informes, licencias, impuestos, libros y cambios que deben actualizarse en cada jurisdicción relevante Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Obligaciones de registro y mantenimiento»."
   },
   {
    "id": "7",
-   "q": "Al trabajar «Obligaciones continuas», ¿qué práctica es más prudente?",
+   "q": "¿Qué conclusión permiten los datos de «Obligaciones de registro y mantenimiento»?",
    "options": [
-    "Crea recordatorios con responsable y margen antes de cada vencimiento",
-    "Asumir que formar una entidad elimina toda responsabilidad e impuesto",
-    "Elegir país solo por un anuncio de privacidad"
+    "Informe anual → autoridad + responsable + fecha límite + comprobante.",
+    "Asumir que «Obligaciones de registro y mantenimiento» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Obligaciones de registro y mantenimiento» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Crea recordatorios con responsable y margen antes de cada vencimiento",
-   "explanation": "Crea recordatorios con responsable y margen antes de cada vencimiento Esta práctica apoya el objetivo «Obligaciones de registro y mantenimiento» y permite revisar decisiones con hechos y documentación."
+   "answer": "Informe anual → autoridad + responsable + fecha límite + comprobante.",
+   "explanation": "Informe anual → autoridad + responsable + fecha límite + comprobante. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Obligaciones de registro y mantenimiento»."
   },
   {
    "id": "8",
-   "q": "Al trabajar «Identidad, banca y beneficiarios», ¿qué práctica es más prudente?",
+   "q": "¿Qué conviene registrar al aplicar «Obligaciones de registro y mantenimiento»?",
    "options": [
-    "Asumir que formar una entidad elimina toda responsabilidad e impuesto",
-    "No prestes identidad, inventes dirección ni uses documentos de terceros",
-    "Elegir país solo por un anuncio de privacidad"
+    "Asumir que «Obligaciones de registro y mantenimiento» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Conserva documentos constitutivos, acuerdos, actas, registro oficial y calendario de renovaciones.",
+    "Resolver «Obligaciones de registro y mantenimiento» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "No prestes identidad, inventes dirección ni uses documentos de terceros",
-   "explanation": "No prestes identidad, inventes dirección ni uses documentos de terceros Esta práctica apoya el objetivo «Obligaciones de registro y mantenimiento» y permite revisar decisiones con hechos y documentación."
+   "answer": "Conserva documentos constitutivos, acuerdos, actas, registro oficial y calendario de renovaciones.",
+   "explanation": "Conserva documentos constitutivos, acuerdos, actas, registro oficial y calendario de renovaciones. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Obligaciones de registro y mantenimiento»."
   },
   {
    "id": "9",
-   "q": "Al trabajar «Presencia y sustancia», ¿qué práctica es más prudente?",
+   "q": "¿Qué afirmación sería demasiado amplia en «Obligaciones de registro y mantenimiento»?",
    "options": [
-    "Asumir que formar una entidad elimina toda responsabilidad e impuesto",
-    "Elegir país solo por un anuncio de privacidad",
-    "Registra dónde ocurren decisiones y operaciones en realidad"
+    "Asumir que «Obligaciones de registro y mantenimiento» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Obligaciones de registro y mantenimiento» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Constituir no termina el trabajo: informes, renovaciones, libros y licencias requieren seguimiento."
    ],
-   "answer": "Registra dónde ocurren decisiones y operaciones en realidad",
-   "explanation": "Registra dónde ocurren decisiones y operaciones en realidad Esta práctica apoya el objetivo «Obligaciones de registro y mantenimiento» y permite revisar decisiones con hechos y documentación."
+   "answer": "Constituir no termina el trabajo: informes, renovaciones, libros y licencias requieren seguimiento.",
+   "explanation": "Constituir no termina el trabajo: informes, renovaciones, libros y licencias requieren seguimiento. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Obligaciones de registro y mantenimiento»."
   },
   {
    "id": "10",
-   "q": "Al trabajar «Costo total y alternativas», ¿qué práctica es más prudente?",
+   "q": "Si falta un dato sobre «Obligaciones de registro y mantenimiento», ¿qué haces?",
    "options": [
-    "Compara costos de varios años con una necesidad concreta",
-    "Asumir que formar una entidad elimina toda responsabilidad e impuesto",
-    "Elegir país solo por un anuncio de privacidad"
+    "Escribe qué actividad realizarás, dónde y quién decide; consulta esos hechos antes de registrar una entidad.",
+    "Resolver «Obligaciones de registro y mantenimiento» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Obligaciones de registro y mantenimiento» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Compara costos de varios años con una necesidad concreta",
-   "explanation": "Compara costos de varios años con una necesidad concreta Esta práctica apoya el objetivo «Obligaciones de registro y mantenimiento» y permite revisar decisiones con hechos y documentación."
+   "answer": "Escribe qué actividad realizarás, dónde y quién decide; consulta esos hechos antes de registrar una entidad.",
+   "explanation": "Escribe qué actividad realizarás, dónde y quién decide; consulta esos hechos antes de registrar una entidad. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Obligaciones de registro y mantenimiento»."
   },
   {
    "id": "11",
-   "q": "Al trabajar «Señales de riesgo», ¿qué práctica es más prudente?",
+   "q": "¿Qué no debes confundir al trabajar «Obligaciones de registro y mantenimiento»?",
    "options": [
-    "Asumir que formar una entidad elimina toda responsabilidad e impuesto",
-    "Pausa si una oferta evita hablar de obligaciones y límites",
-    "Elegir país solo por un anuncio de privacidad"
+    "Resolver «Obligaciones de registro y mantenimiento» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Constituir no termina el trabajo: informes, renovaciones, libros y licencias requieren seguimiento.",
+    "Asumir que «Obligaciones de registro y mantenimiento» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Pausa si una oferta evita hablar de obligaciones y límites",
-   "explanation": "Pausa si una oferta evita hablar de obligaciones y límites Esta práctica apoya el objetivo «Obligaciones de registro y mantenimiento» y permite revisar decisiones con hechos y documentación."
+   "answer": "Constituir no termina el trabajo: informes, renovaciones, libros y licencias requieren seguimiento.",
+   "explanation": "Constituir no termina el trabajo: informes, renovaciones, libros y licencias requieren seguimiento. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Obligaciones de registro y mantenimiento»."
   },
   {
    "id": "12",
-   "q": "Al trabajar «Decisión con asesoría», ¿qué práctica es más prudente?",
+   "q": "¿Qué requiere confirmación antes de actuar sobre «Obligaciones de registro y mantenimiento»?",
    "options": [
-    "Asumir que formar una entidad elimina toda responsabilidad e impuesto",
-    "Elegir país solo por un anuncio de privacidad",
-    "Registra recomendación, supuestos, responsable de cumplimiento y próxima revisión"
+    "Resolver «Obligaciones de registro y mantenimiento» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Obligaciones de registro y mantenimiento» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Informe anual → autoridad + responsable + fecha límite + comprobante."
    ],
-   "answer": "Registra recomendación, supuestos, responsable de cumplimiento y próxima revisión",
-   "explanation": "Registra recomendación, supuestos, responsable de cumplimiento y próxima revisión Esta práctica apoya el objetivo «Obligaciones de registro y mantenimiento» y permite revisar decisiones con hechos y documentación."
+   "answer": "Informe anual → autoridad + responsable + fecha límite + comprobante.",
+   "explanation": "Informe anual → autoridad + responsable + fecha límite + comprobante. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Obligaciones de registro y mantenimiento»."
   },
   {
    "id": "13",
-   "q": "¿Qué determina si una estructura es adecuada?",
+   "q": "¿Cómo preparas una revisión de «Obligaciones de registro y mantenimiento»?",
    "options": [
-    "Actividad real, participantes, riesgos, jurisdicciones y obligaciones",
-    "Una promesa de cero impuestos",
-    "Solo el costo inicial de constitución"
+    "Conserva documentos constitutivos, acuerdos, actas, registro oficial y calendario de renovaciones.",
+    "Asumir que «Obligaciones de registro y mantenimiento» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Obligaciones de registro y mantenimiento» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Actividad real, participantes, riesgos, jurisdicciones y obligaciones",
-   "explanation": "La forma debe corresponder a hechos y reglas de las jurisdicciones implicadas."
+   "answer": "Conserva documentos constitutivos, acuerdos, actas, registro oficial y calendario de renovaciones.",
+   "explanation": "Conserva documentos constitutivos, acuerdos, actas, registro oficial y calendario de renovaciones. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Obligaciones de registro y mantenimiento»."
   },
   {
    "id": "14",
-   "q": "¿Qué debe verificarse antes de contratar una formación de entidad?",
+   "q": "¿Qué resume la decisión responsable sobre «Obligaciones de registro y mantenimiento»?",
    "options": [
-    "Alcance, precio total, fuente oficial, obligaciones y asesoría independiente cuando haga falta",
-    "Garantía de anonimato absoluto",
-    "Que el vendedor prometa protección total"
+    "Asumir que «Obligaciones de registro y mantenimiento» garantiza el resultado sin revisar hechos ni condiciones.",
+    "No infieras el efecto jurídico por el nombre de una entidad. Confirma norma, documentos y operación real con asesoría local.",
+    "Resolver «Obligaciones de registro y mantenimiento» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Alcance, precio total, fuente oficial, obligaciones y asesoría independiente cuando haga falta",
-   "explanation": "Una decisión informada incluye costos y deberes continuos, no solo el trámite inicial."
+   "answer": "No infieras el efecto jurídico por el nombre de una entidad. Confirma norma, documentos y operación real con asesoría local.",
+   "explanation": "No infieras el efecto jurídico por el nombre de una entidad. Confirma norma, documentos y operación real con asesoría local. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Obligaciones de registro y mantenimiento»."
   }
  ]
 }

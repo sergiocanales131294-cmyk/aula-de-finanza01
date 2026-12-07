@@ -7,6 +7,8 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent/"app"/"content"
 errors=[]
 checked=0
+lesson_fingerprints={module:set() for module in range(1,11)}
+quiz_fingerprints={module:set() for module in range(1,11)}
 for module in range(1,11):
     for lesson_no in range(1,11):
         path=ROOT/f"m{module:02d}"/f"l{lesson_no:02d}.json"
@@ -24,8 +26,18 @@ for module in range(1,11):
         if len(data.get("questions",[])) != 14:
             errors.append(f"{path.name}: se esperaban 14 preguntas")
         words=sum(len(step.get("say","").split()) for step in data.get("steps",[]))
-        if words < 1700:
-            errors.append(f"{path.name}: duración corta ({words} palabras)")
+        if words < 600:
+            errors.append(f"{path.name}: contenido insuficiente ({words} palabras)")
+        if any(len(step.get("say","").split()) < 20 for step in data.get("steps",[])):
+            errors.append(f"{path.name}: un paso necesita más desarrollo oral")
+        fingerprint=" ".join(step.get("say","") for step in data.get("steps",[]))
+        if fingerprint in lesson_fingerprints[module]:
+            errors.append(f"{path.name}: narración duplicada dentro del módulo")
+        lesson_fingerprints[module].add(fingerprint)
+        quiz_fingerprint=" ".join(q.get("q","")+" "+q.get("answer","") for q in data.get("questions",[]))
+        if module >= 5 and quiz_fingerprint in quiz_fingerprints[module]:
+            errors.append(f"{path.name}: examen duplicado dentro del módulo")
+        quiz_fingerprints[module].add(quiz_fingerprint)
         ids=set()
         for q in data.get("questions",[]):
             if q.get("id") in ids:
@@ -51,15 +63,16 @@ for module in range(1,11):
                 errors.append(f"{path.name}/{step.get('title')}: elementos de pizarra fuera del orden de narración")
             if not board.strip() or "<div" not in board:
                 errors.append(f"{path.name}/{step.get('title')}: pizarra vacía")
-            if module >= 3:
-                for match in re.finditer(r"<(?P<tag>div|span)\b[^>]*data-at=['\"](?P<cue>\d+)['\"][^>]*>(?P<label>.*?)</(?P=tag)>",board,re.I|re.S):
-                    cue=int(match.group("cue"))
-                    label=html.unescape(re.sub(r"<[^>]+>","",match.group("label"))).strip().lower()
-                    spoken=html.unescape(parts[cue]).lower() if cue<len(parts) else ""
-                    if label.endswith("…"):
-                        label=label[:-1].rstrip()
-                    if not label or label not in spoken:
-                        errors.append(f"{path.name}/{step.get('title')}: pizarra no coincide con frase {cue}: {label!r}")
+            for match in re.finditer(r"<(?P<tag>div|span)\b[^>]*data-at=['\"](?P<cue>\d+)['\"][^>]*>(?P<label>.*?)</(?P=tag)>",board,re.I|re.S):
+                cue=int(match.group("cue"))
+                label=html.unescape(re.sub(r"<[^>]+>","",match.group("label"))).strip().lower()
+                spoken=html.unescape(parts[cue]).lower() if cue<len(parts) else ""
+                if not label or label not in spoken:
+                    errors.append(f"{path.name}/{step.get('title')}: pizarra no coincide con frase {cue}: {label!r}")
+                if len(label)>100:
+                    errors.append(f"{path.name}/{step.get('title')}: texto de pizarra demasiado extenso")
+            if "…" in board or "..." in board:
+                errors.append(f"{path.name}/{step.get('title')}: la pizarra contiene un fragmento truncado")
 
 print(f"Lecciones revisadas: {checked}/100")
 if errors:

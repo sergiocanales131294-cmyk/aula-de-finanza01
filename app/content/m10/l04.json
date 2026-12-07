@@ -4,220 +4,220 @@
  "video_url": "",
  "steps": [
   {
-   "title": "Inventario de activos y deudas",
-   "say": "En esta parte vamos a trabajar inventario de activos y deudas. Incluye activos, pasivos, titulares, ubicación, valor aproximado, liquidez y fecha de actualización. Evita compartir claves o información sensible en documentos no seguros. En «Beneficiario final y transparencia», conecta este paso con el objetivo de identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Marca qué cifra es estimación y cuál tiene respaldo reciente. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe marca qué cifra es estimación y cuál tiene respaldo reciente y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. El valor neto es una fotografía, no una valoración garantizada ni una recomendación de venta. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Inventario de activos y deudas</div><div class='coins'><span data-at='7'>Marca qué cifra es estimación y cuál tiene respaldo reciente</span></div>"
+   "title": "La decisión que vamos a resolver",
+   "say": "Hoy nos ocupa «Beneficiario final y transparencia». El beneficiario final se identifica según definiciones de propiedad o control, incluso con sociedades intermedias. Al terminar, podrás identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas. En «Beneficiario final y transparencia», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Beneficiario final y</span><span data-at='1'>El beneficiario final se identifica según</span></div>"
   },
   {
-   "title": "Titularidad y control",
-   "say": "En esta parte vamos a trabajar titularidad y control. Una persona puede controlar activos directamente o mediante entidades; anota cadena, porcentajes, derechos y documentos sin confundir titular con beneficiario. En «Beneficiario final y transparencia», conecta este paso con el objetivo de identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Reconcilia el mapa con registros, contratos y estados disponibles. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe reconcilia el mapa con registros, contratos y estados disponibles y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Una cadena clara permite saber quién decide, quién recibe beneficios y qué debe reportarse. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Titularidad y control</div><div class='coins'><span data-at='6'>Reconcilia el mapa con registros, contratos y estados disponibles</span></div>"
+   "title": "La idea central",
+   "say": "La meta de esta clase es identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas. El beneficiario final se identifica según definiciones de propiedad o control, incluso con sociedades intermedias. Al estudiar «Beneficiario final y transparencia», no basta con que la idea suene atractiva: identifica qué hechos sostienen la decisión en tu caso. Explica «Beneficiario final y transparencia» con tus palabras; una definición clara te ayuda a detectar cuándo falta un dato.",
+   "board": "<div class='big'>La idea central</div><div class=\"coins\"><span data-at='0'>La meta de esta clase es identificar a las</span><span data-at='1'>El beneficiario final se identifica según</span></div>"
   },
   {
-   "title": "Herramientas fiduciarias",
-   "say": "En esta parte vamos a trabajar herramientas fiduciarias. Fideicomisos y fundaciones varían ampliamente por ley; pueden tener objetivos legítimos, pero exigen fiduciarios, costos, reportes y cumplimiento. En «Beneficiario final y transparencia», conecta este paso con el objetivo de identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Evalúa propósito, facultades, beneficiarios, jurisdicción y alternativa más sencilla. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe evalúa propósito, facultades, beneficiarios, jurisdicción y alternativa más sencilla y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Un fideicomiso o fundación puede no ser reconocido igual en todas partes; consulta antes de transferir. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Herramientas fiduciarias</div><div class='coins'><span data-at='6'>Evalúa propósito, facultades, beneficiarios, jurisdicción y alternativa más sencilla</span></div>"
+   "title": "Los datos del caso",
+   "say": "Trabajemos con esta situación: Una sociedad pertenece a otra sociedad y esta a dos personas. En «Beneficiario final y transparencia», distingue qué sabemos, qué falta y quién puede confirmar cada dato. Para «Beneficiario final y transparencia», marca la fuente y fecha de cada estimación; no la presentes como comprobante.",
+   "board": "<div class='big'>Los datos del caso</div><div class=\"coins\"><span data-at='0'>Trabajemos con esta situación: Una sociedad</span><span data-at='1'>En «Beneficiario final y transparencia»</span></div>"
   },
   {
-   "title": "Beneficiario final",
-   "say": "En esta parte vamos a trabajar beneficiario final. Identifica personas naturales con propiedad o control conforme a la definición legal aplicable y prepara información verdadera para autoridades y proveedores obligados. En «Beneficiario final y transparencia», conecta este paso con el objetivo de identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: No uses capas de sociedades para ocultar a quien controla realmente. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe no uses capas de sociedades para ocultar a quien controla realmente y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Reporta según definiciones vigentes aunque el titular registral sea otra entidad. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Beneficiario final</div><div class='coins'><span data-at='6'>No uses capas de sociedades para ocultar a quien controla realmente</span></div>"
+   "title": "Una ruta clara para analizarlo",
+   "say": "Primero identifica el objetivo; después ordena cifras, fechas y responsables. Al analizar «Beneficiario final y transparencia», compara una alternativa y anota qué condición cambiaría la respuesta. Para «Beneficiario final y transparencia», usa el mismo monto, periodo y criterio al comparar. Antes de comparar opciones para «Beneficiario final y transparencia», define el criterio; no lo cambies después de ver cuál parece conveniente.",
+   "board": "<div class='big'>Una ruta clara para analizarlo</div><div class=\"coins\"><span data-at='0'>Primero identifica el objetivo; después ordena</span><span data-at='1'>Al analizar «Beneficiario final y</span></div>"
   },
   {
-   "title": "Protección ante riesgos",
-   "say": "En esta parte vamos a trabajar protección ante riesgos. Combina prevención, reservas, contratos y seguros adecuados. Ninguna póliza cubre todo y ninguna transferencia elimina obligaciones existentes o derechos de acreedores. En «Beneficiario final y transparencia», conecta este paso con el objetivo de identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Relaciona cada riesgo con límite, exclusión y medida preventiva. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe relaciona cada riesgo con límite, exclusión y medida preventiva y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Revisa exclusiones, deducibles, beneficiarios y solvencia; no supongas que seguro equivale a protección completa. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Protección ante riesgos</div><div class='coins'><span data-at='7'>Relaciona cada riesgo con límite, exclusión y medida preventiva</span></div>"
+   "title": "El ejemplo sobre la pizarra",
+   "say": "Miremos el caso otra vez: Una sociedad pertenece a otra sociedad y esta a dos personas. En el ejemplo de «Beneficiario final y transparencia», separa lo calculable de lo que exige verificar una regla o documento. Explica el ejemplo de «Beneficiario final y transparencia» con tus palabras y nombra el supuesto que sostiene el resultado. En «Beneficiario final y transparencia», conserva los datos que contradicen el supuesto; ocultarlos exageraría la seguridad del ejemplo.",
+   "board": "<div class='big'>El ejemplo sobre la pizarra</div><div class=\"coins\"><span data-at='0'>Miremos el caso otra vez: Una sociedad pertenece</span><span data-at='1'>En el ejemplo de «Beneficiario final y</span></div>"
   },
   {
-   "title": "Voluntad y sucesión",
-   "say": "En esta parte vamos a trabajar voluntad y sucesión. Prepara instrucciones y revisa formalidades, testigos, capacidad, activos extranjeros y posibles derechos familiares bajo la ley relevante. En «Beneficiario final y transparencia», conecta este paso con el objetivo de identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Confirma que documentos estén firmados, localizables y actualizados. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe confirma que documentos estén firmados, localizables y actualizados y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Las formalidades testamentarias varían; documentos antiguos o mal firmados pueden no expresar una voluntad válida. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Voluntad y sucesión</div><div class='coins'><span data-at='6'>Confirma que documentos estén firmados, localizables y actualizados</span></div>"
+   "title": "Qué significa el resultado",
+   "say": "En la pizarra queda: Sociedad → sociedad → personas naturales: identifica control según definición legal. El cálculo de «Beneficiario final y transparencia» describe este caso bajo ciertos supuestos; no es una promesa ni una respuesta universal. Antes de aplicar el cálculo de «Beneficiario final y transparencia», comprueba unidades, signos, fechas y base. Al recalcular «Beneficiario final y transparencia», conserva moneda y periodo; si cambia una unidad, vuelve a hacer la cuenta.",
+   "board": "<div class='big'>Qué significa el resultado</div><div class='formula' data-at='0'>Sociedad → sociedad → personas naturales: identifica control según definición legal</div><div class=\"coins\"><span data-at='1'>El cálculo de «Beneficiario final y</span><span data-at='2'>Antes de aplicar el cálculo de «Beneficiario</span></div>"
   },
   {
-   "title": "Herederos y continuidad",
-   "say": "En esta parte vamos a trabajar herederos y continuidad. La transferencia de riqueza implica información y preparación; comunica responsabilidades, opciones y necesidades de efectivo sin imponer roles no acordados. En «Beneficiario final y transparencia», conecta este paso con el objetivo de identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Define quién aprende cada función y cómo puede pedir ayuda. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe define quién aprende cada función y cómo puede pedir ayuda y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Prepara a herederos con información segura y conversaciones apropiadas a su edad y situación. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Herederos y continuidad</div><div class='coins'><span data-at='6'>Define quién aprende cada función y cómo puede pedir ayuda</span></div>"
+   "title": "El límite que evita una mala conclusión",
+   "say": "El caso de «Beneficiario final y transparencia» ilustra una decisión, pero no demuestra que el resultado se repetirá en otro contexto. No compartas claves ni información sensible. Valida titularidad, exclusiones, formalidades y requisitos locales. En «Beneficiario final y transparencia», si una consecuencia es difícil de revertir, solicita revisión antes de actuar.",
+   "board": "<div class='big'>El límite que evita una mala conclusión</div><div class=\"coins\"><span data-at='0'>El caso de «Beneficiario final y transparencia»</span><span data-at='1'>No compartas claves ni información sensible.</span></div>"
   },
   {
-   "title": "Reglas familiares",
-   "say": "En esta parte vamos a trabajar reglas familiares. Acuerda principios de comunicación, conflicto, información y participación. Separa protocolo familiar, testamento, acuerdos de socios y documentos jurídicamente vinculantes. En «Beneficiario final y transparencia», conecta este paso con el objetivo de identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Indica qué documento expresa cada decisión y quién lo revisa. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe indica qué documento expresa cada decisión y quién lo revisa y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Un protocolo familiar puede orientar, pero no sustituye contratos o documentos legales requeridos. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Reglas familiares</div><div class='coins'><span data-at='7'>Indica qué documento expresa cada decisión y quién lo revisa</span></div>"
+   "title": "Qué evidencia guardar",
+   "say": "Mantén el inventario en lugar seguro; registra fuente, fecha y responsable de cada valor. Para «Beneficiario final y transparencia», vincula cada documento con una cifra, decisión, periodo o requisito; así otra persona puede reconstruir el análisis. Al archivar «Beneficiario final y transparencia», evita guardar claves junto al expediente o compartirlo por un canal no verificado.",
+   "board": "<div class='big'>Qué evidencia guardar</div><div class=\"coins\"><span data-at='0'>Mantén el inventario en lugar seguro; registra</span><span data-at='1'>Para «Beneficiario final y transparencia»</span></div>"
   },
   {
-   "title": "Impuestos y reportes",
-   "say": "En esta parte vamos a trabajar impuestos y reportes. Residencia y ubicación de activos pueden activar declaraciones, impuestos sucesorios o reportes. Confirma reglas locales, fechas, umbrales y documentación profesional. En «Beneficiario final y transparencia», conecta este paso con el objetivo de identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: No concluyas que un activo está exento por estar en otra jurisdicción. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Caso de trabajo: Una sociedad pertenece a otra sociedad y esta a dos personas. El equipo reconstruye la cadena y verifica umbrales y reglas de reporte oficiales. Para aplicarlo, escribe no concluyas que un activo está exento por estar en otra jurisdicción y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Las reglas de sucesión y reporte dependen de residencia, ubicación, tipo de activo y jurisdicción. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Impuestos y reportes</div><div class='coins'><span data-at='7'>Caso de trabajo: Una sociedad pertenece a otra sociedad y esta a dos personas.</span><span data-at='9'>No concluyas que un activo está exento por estar en otra jurisdicción</span></div>"
+   "title": "Pausa: ahora te toca decidir",
+   "say": "En el caso de «Beneficiario final y transparencia», haz una pausa: ¿qué comprobarías primero y qué dato te haría cambiar de decisión? Actualiza una sección del inventario sin incluir claves; verifica titular, deuda, fuente del valor y fecha de revisión. Para «Beneficiario final y transparencia», ¿cuál sería tu primer paso y a quién pedirías confirmación si falta información?",
+   "board": "<div class='big'>Pausa: ahora te toca decidir</div><div class=\"coins\"><span data-at='0'>En el caso de «Beneficiario final y</span><span data-at='1'>Actualiza una sección del inventario sin incluir</span></div>"
   },
   {
-   "title": "Privacidad y transparencia",
-   "say": "En esta parte vamos a trabajar privacidad y transparencia. Protege datos frente a acceso indebido y cumple reportes de propiedad, sucesión y cuentas. Privacidad no significa ocultar información legalmente exigible. En «Beneficiario final y transparencia», conecta este paso con el objetivo de identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Limita acceso interno y entrega datos oficiales por canales verificados. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe limita acceso interno y entrega datos oficiales por canales verificados y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. No envíes inventarios patrimoniales o identificaciones por un enlace no verificado. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Privacidad y transparencia</div><div class='coins'><span data-at='7'>Limita acceso interno y entrega datos oficiales por canales verificados</span></div>"
+   "title": "El error frecuente",
+   "say": "Un error sería resolver «Beneficiario final y transparencia» con una etiqueta, una cifra aislada o una recomendación sin contexto. No compartas claves ni información sensible. Valida titularidad, exclusiones, formalidades y requisitos locales. En «Beneficiario final y transparencia», una promesa urgente o una garantía absoluta exige detenerse y verificar la fuente.",
+   "board": "<div class='big'>El error frecuente</div><div class=\"coins\"><span data-at='0'>Un error sería resolver «Beneficiario final y</span><span data-at='1'>No compartas claves ni información sensible.</span></div>"
   },
   {
-   "title": "Revisión periódica",
-   "say": "En esta parte vamos a trabajar revisión periódica. Actualiza el plan tras nacimiento, matrimonio, separación, cambio de residencia, negocio, deuda o ley; conserva fecha y motivo de cada versión. En «Beneficiario final y transparencia», conecta este paso con el objetivo de identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Programa revisión y responsable en vez de depender de un evento imprevisto. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe programa revisión y responsable en vez de depender de un evento imprevisto y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Actualiza tras cambios importantes y guarda versiones anteriores con acceso restringido. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Revisión periódica</div><div class='coins'><span data-at='6'>Programa revisión y responsable en vez de depender de un evento imprevisto</span></div>"
+   "title": "Lista antes de actuar",
+   "say": "Antes de ejecutar «Beneficiario final y transparencia», comprueba dato y fecha, regla aplicable y responsable del siguiente paso. Para «Beneficiario final y transparencia», si falta autorización, requisito local o protección de gastos esenciales, pausa antes de comprometerte. Si «Beneficiario final y transparencia» no está claro, la decisión aún no está lista para ejecutarse.",
+   "board": "<div class='big'>Lista antes de actuar</div><div class=\"coins\"><span data-at='0'>Antes de ejecutar «Beneficiario final y</span><span data-at='1'>Para «Beneficiario final y transparencia», si</span></div>"
   },
   {
-   "title": "Plan coordinado",
-   "say": "En esta parte vamos a trabajar plan coordinado. Integra propiedad, riesgos, seguros, documentos, sucesión, obligaciones y responsables; pide revisión coordinada de profesionales según los países y activos involucrados. En «Beneficiario final y transparencia», conecta este paso con el objetivo de identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Resume decisiones, asuntos abiertos y próxima acción verificable. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe resume decisiones, asuntos abiertos y próxima acción verificable y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. La planificación patrimonial requiere asesoría local coordinada; esta lección es informativa, no asesoría legal o fiscal. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
-   "board": "<div class='big' data-at='0'>Plan coordinado</div><div class='coins'><span data-at='6'>Resume decisiones, asuntos abiertos y próxima acción verificable</span></div>"
+   "title": "Cierre: una acción concreta",
+   "say": "Quédate con esto: El beneficiario final se identifica según definiciones de propiedad o control, incluso con sociedades intermedias. Actualiza una sección del inventario sin incluir claves; verifica titular, deuda, fuente del valor y fecha de revisión. Para «Beneficiario final y transparencia», programa una revisión con fecha y pregunta concreta, no solo con la intención de volver a verlo.",
+   "board": "<div class='big'>Cierre: una acción concreta</div><div class=\"coins\"><span data-at='0'>Quédate con esto: El beneficiario final se</span><span data-at='1'>Actualiza una sección del inventario sin incluir</span></div>"
   }
  ],
  "questions": [
   {
    "id": "1",
-   "q": "Al trabajar «Inventario de activos y deudas», ¿qué práctica es más prudente?",
+   "q": "¿Cuál es la idea central de «Beneficiario final y transparencia»?",
    "options": [
-    "Marca qué cifra es estimación y cuál tiene respaldo reciente",
-    "Confundir privacidad con ocultar información exigible",
-    "Tratar valores estimados como efectivo disponible"
+    "El beneficiario final se identifica según definiciones de propiedad o control, incluso con sociedades intermedias.",
+    "Asumir que «Beneficiario final y transparencia» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Beneficiario final y transparencia» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Marca qué cifra es estimación y cuál tiene respaldo reciente",
-   "explanation": "Marca qué cifra es estimación y cuál tiene respaldo reciente Esta práctica apoya el objetivo «Beneficiario final y transparencia» y permite revisar decisiones con hechos y documentación."
+   "answer": "El beneficiario final se identifica según definiciones de propiedad o control, incluso con sociedades intermedias.",
+   "explanation": "El beneficiario final se identifica según definiciones de propiedad o control, incluso con sociedades intermedias. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Beneficiario final y transparencia»."
   },
   {
    "id": "2",
-   "q": "Al trabajar «Titularidad y control», ¿qué práctica es más prudente?",
+   "q": "¿Qué muestra el ejemplo de «Beneficiario final y transparencia»?",
    "options": [
-    "Confundir privacidad con ocultar información exigible",
-    "Reconcilia el mapa con registros, contratos y estados disponibles",
-    "Tratar valores estimados como efectivo disponible"
+    "Asumir que «Beneficiario final y transparencia» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Sociedad → sociedad → personas naturales: identifica control según definición legal.",
+    "Resolver «Beneficiario final y transparencia» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Reconcilia el mapa con registros, contratos y estados disponibles",
-   "explanation": "Reconcilia el mapa con registros, contratos y estados disponibles Esta práctica apoya el objetivo «Beneficiario final y transparencia» y permite revisar decisiones con hechos y documentación."
+   "answer": "Sociedad → sociedad → personas naturales: identifica control según definición legal.",
+   "explanation": "Sociedad → sociedad → personas naturales: identifica control según definición legal. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Beneficiario final y transparencia»."
   },
   {
    "id": "3",
-   "q": "Al trabajar «Herramientas fiduciarias», ¿qué práctica es más prudente?",
+   "q": "¿Qué respaldo permite revisar «Beneficiario final y transparencia»?",
    "options": [
-    "Confundir privacidad con ocultar información exigible",
-    "Tratar valores estimados como efectivo disponible",
-    "Evalúa propósito, facultades, beneficiarios, jurisdicción y alternativa más sencilla"
+    "Asumir que «Beneficiario final y transparencia» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Beneficiario final y transparencia» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Mantén el inventario en lugar seguro; registra fuente, fecha y responsable de cada valor."
    ],
-   "answer": "Evalúa propósito, facultades, beneficiarios, jurisdicción y alternativa más sencilla",
-   "explanation": "Evalúa propósito, facultades, beneficiarios, jurisdicción y alternativa más sencilla Esta práctica apoya el objetivo «Beneficiario final y transparencia» y permite revisar decisiones con hechos y documentación."
+   "answer": "Mantén el inventario en lugar seguro; registra fuente, fecha y responsable de cada valor.",
+   "explanation": "Mantén el inventario en lugar seguro; registra fuente, fecha y responsable de cada valor. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Beneficiario final y transparencia»."
   },
   {
    "id": "4",
-   "q": "Al trabajar «Beneficiario final», ¿qué práctica es más prudente?",
+   "q": "¿Qué límite de «Beneficiario final y transparencia» no se debe ignorar?",
    "options": [
-    "No uses capas de sociedades para ocultar a quien controla realmente",
-    "Confundir privacidad con ocultar información exigible",
-    "Tratar valores estimados como efectivo disponible"
+    "No compartas claves ni información sensible. Valida titularidad, exclusiones, formalidades y requisitos locales.",
+    "Resolver «Beneficiario final y transparencia» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Beneficiario final y transparencia» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "No uses capas de sociedades para ocultar a quien controla realmente",
-   "explanation": "No uses capas de sociedades para ocultar a quien controla realmente Esta práctica apoya el objetivo «Beneficiario final y transparencia» y permite revisar decisiones con hechos y documentación."
+   "answer": "No compartas claves ni información sensible. Valida titularidad, exclusiones, formalidades y requisitos locales.",
+   "explanation": "No compartas claves ni información sensible. Valida titularidad, exclusiones, formalidades y requisitos locales. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Beneficiario final y transparencia»."
   },
   {
    "id": "5",
-   "q": "Al trabajar «Protección ante riesgos», ¿qué práctica es más prudente?",
+   "q": "¿Qué acción deja un resultado verificable en «Beneficiario final y transparencia»?",
    "options": [
-    "Confundir privacidad con ocultar información exigible",
-    "Relaciona cada riesgo con límite, exclusión y medida preventiva",
-    "Tratar valores estimados como efectivo disponible"
+    "Resolver «Beneficiario final y transparencia» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Actualiza una sección del inventario sin incluir claves; verifica titular, deuda, fuente del valor y fecha de revisión.",
+    "Asumir que «Beneficiario final y transparencia» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Relaciona cada riesgo con límite, exclusión y medida preventiva",
-   "explanation": "Relaciona cada riesgo con límite, exclusión y medida preventiva Esta práctica apoya el objetivo «Beneficiario final y transparencia» y permite revisar decisiones con hechos y documentación."
+   "answer": "Actualiza una sección del inventario sin incluir claves; verifica titular, deuda, fuente del valor y fecha de revisión.",
+   "explanation": "Actualiza una sección del inventario sin incluir claves; verifica titular, deuda, fuente del valor y fecha de revisión. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Beneficiario final y transparencia»."
   },
   {
    "id": "6",
-   "q": "Al trabajar «Voluntad y sucesión», ¿qué práctica es más prudente?",
+   "q": "¿Cuál es la lectura prudente de «Beneficiario final y transparencia»?",
    "options": [
-    "Confundir privacidad con ocultar información exigible",
-    "Tratar valores estimados como efectivo disponible",
-    "Confirma que documentos estén firmados, localizables y actualizados"
+    "Resolver «Beneficiario final y transparencia» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Beneficiario final y transparencia» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas"
    ],
-   "answer": "Confirma que documentos estén firmados, localizables y actualizados",
-   "explanation": "Confirma que documentos estén firmados, localizables y actualizados Esta práctica apoya el objetivo «Beneficiario final y transparencia» y permite revisar decisiones con hechos y documentación."
+   "answer": "Identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas",
+   "explanation": "Identificar a las personas naturales que poseen o controlan una entidad según definiciones legales; preparar información veraz para registros y entidades obligadas Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Beneficiario final y transparencia»."
   },
   {
    "id": "7",
-   "q": "Al trabajar «Herederos y continuidad», ¿qué práctica es más prudente?",
+   "q": "¿Qué conclusión permiten los datos de «Beneficiario final y transparencia»?",
    "options": [
-    "Define quién aprende cada función y cómo puede pedir ayuda",
-    "Confundir privacidad con ocultar información exigible",
-    "Tratar valores estimados como efectivo disponible"
+    "Sociedad → sociedad → personas naturales: identifica control según definición legal.",
+    "Asumir que «Beneficiario final y transparencia» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Beneficiario final y transparencia» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Define quién aprende cada función y cómo puede pedir ayuda",
-   "explanation": "Define quién aprende cada función y cómo puede pedir ayuda Esta práctica apoya el objetivo «Beneficiario final y transparencia» y permite revisar decisiones con hechos y documentación."
+   "answer": "Sociedad → sociedad → personas naturales: identifica control según definición legal.",
+   "explanation": "Sociedad → sociedad → personas naturales: identifica control según definición legal. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Beneficiario final y transparencia»."
   },
   {
    "id": "8",
-   "q": "Al trabajar «Reglas familiares», ¿qué práctica es más prudente?",
+   "q": "¿Qué conviene registrar al aplicar «Beneficiario final y transparencia»?",
    "options": [
-    "Confundir privacidad con ocultar información exigible",
-    "Indica qué documento expresa cada decisión y quién lo revisa",
-    "Tratar valores estimados como efectivo disponible"
+    "Asumir que «Beneficiario final y transparencia» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Mantén el inventario en lugar seguro; registra fuente, fecha y responsable de cada valor.",
+    "Resolver «Beneficiario final y transparencia» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Indica qué documento expresa cada decisión y quién lo revisa",
-   "explanation": "Indica qué documento expresa cada decisión y quién lo revisa Esta práctica apoya el objetivo «Beneficiario final y transparencia» y permite revisar decisiones con hechos y documentación."
+   "answer": "Mantén el inventario en lugar seguro; registra fuente, fecha y responsable de cada valor.",
+   "explanation": "Mantén el inventario en lugar seguro; registra fuente, fecha y responsable de cada valor. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Beneficiario final y transparencia»."
   },
   {
    "id": "9",
-   "q": "Al trabajar «Impuestos y reportes», ¿qué práctica es más prudente?",
+   "q": "¿Qué afirmación sería demasiado amplia en «Beneficiario final y transparencia»?",
    "options": [
-    "Confundir privacidad con ocultar información exigible",
-    "Tratar valores estimados como efectivo disponible",
-    "No concluyas que un activo está exento por estar en otra jurisdicción"
+    "Asumir que «Beneficiario final y transparencia» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Beneficiario final y transparencia» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "El beneficiario final se identifica según definiciones de propiedad o control, incluso con sociedades intermedias."
    ],
-   "answer": "No concluyas que un activo está exento por estar en otra jurisdicción",
-   "explanation": "No concluyas que un activo está exento por estar en otra jurisdicción Esta práctica apoya el objetivo «Beneficiario final y transparencia» y permite revisar decisiones con hechos y documentación."
+   "answer": "El beneficiario final se identifica según definiciones de propiedad o control, incluso con sociedades intermedias.",
+   "explanation": "El beneficiario final se identifica según definiciones de propiedad o control, incluso con sociedades intermedias. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Beneficiario final y transparencia»."
   },
   {
    "id": "10",
-   "q": "Al trabajar «Privacidad y transparencia», ¿qué práctica es más prudente?",
+   "q": "Si falta un dato sobre «Beneficiario final y transparencia», ¿qué haces?",
    "options": [
-    "Limita acceso interno y entrega datos oficiales por canales verificados",
-    "Confundir privacidad con ocultar información exigible",
-    "Tratar valores estimados como efectivo disponible"
+    "Actualiza una sección del inventario sin incluir claves; verifica titular, deuda, fuente del valor y fecha de revisión.",
+    "Resolver «Beneficiario final y transparencia» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Beneficiario final y transparencia» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Limita acceso interno y entrega datos oficiales por canales verificados",
-   "explanation": "Limita acceso interno y entrega datos oficiales por canales verificados Esta práctica apoya el objetivo «Beneficiario final y transparencia» y permite revisar decisiones con hechos y documentación."
+   "answer": "Actualiza una sección del inventario sin incluir claves; verifica titular, deuda, fuente del valor y fecha de revisión.",
+   "explanation": "Actualiza una sección del inventario sin incluir claves; verifica titular, deuda, fuente del valor y fecha de revisión. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Beneficiario final y transparencia»."
   },
   {
    "id": "11",
-   "q": "Al trabajar «Revisión periódica», ¿qué práctica es más prudente?",
+   "q": "¿Qué no debes confundir al trabajar «Beneficiario final y transparencia»?",
    "options": [
-    "Confundir privacidad con ocultar información exigible",
-    "Programa revisión y responsable en vez de depender de un evento imprevisto",
-    "Tratar valores estimados como efectivo disponible"
+    "Resolver «Beneficiario final y transparencia» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "El beneficiario final se identifica según definiciones de propiedad o control, incluso con sociedades intermedias.",
+    "Asumir que «Beneficiario final y transparencia» garantiza el resultado sin revisar hechos ni condiciones."
    ],
-   "answer": "Programa revisión y responsable en vez de depender de un evento imprevisto",
-   "explanation": "Programa revisión y responsable en vez de depender de un evento imprevisto Esta práctica apoya el objetivo «Beneficiario final y transparencia» y permite revisar decisiones con hechos y documentación."
+   "answer": "El beneficiario final se identifica según definiciones de propiedad o control, incluso con sociedades intermedias.",
+   "explanation": "El beneficiario final se identifica según definiciones de propiedad o control, incluso con sociedades intermedias. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Beneficiario final y transparencia»."
   },
   {
    "id": "12",
-   "q": "Al trabajar «Plan coordinado», ¿qué práctica es más prudente?",
+   "q": "¿Qué requiere confirmación antes de actuar sobre «Beneficiario final y transparencia»?",
    "options": [
-    "Confundir privacidad con ocultar información exigible",
-    "Tratar valores estimados como efectivo disponible",
-    "Resume decisiones, asuntos abiertos y próxima acción verificable"
+    "Resolver «Beneficiario final y transparencia» solo por una etiqueta o una cifra, sin confirmar el contexto.",
+    "Asumir que «Beneficiario final y transparencia» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Sociedad → sociedad → personas naturales: identifica control según definición legal."
    ],
-   "answer": "Resume decisiones, asuntos abiertos y próxima acción verificable",
-   "explanation": "Resume decisiones, asuntos abiertos y próxima acción verificable Esta práctica apoya el objetivo «Beneficiario final y transparencia» y permite revisar decisiones con hechos y documentación."
+   "answer": "Sociedad → sociedad → personas naturales: identifica control según definición legal.",
+   "explanation": "Sociedad → sociedad → personas naturales: identifica control según definición legal. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Beneficiario final y transparencia»."
   },
   {
    "id": "13",
-   "q": "¿Qué debe incluir un plan patrimonial útil?",
+   "q": "¿Cómo preparas una revisión de «Beneficiario final y transparencia»?",
    "options": [
-    "Inventario actualizado, titularidad, riesgos, documentos, responsables y revisión profesional",
-    "Solo una estimación de valor sin documentos",
-    "Una estructura secreta que evita reportes"
+    "Mantén el inventario en lugar seguro; registra fuente, fecha y responsable de cada valor.",
+    "Asumir que «Beneficiario final y transparencia» garantiza el resultado sin revisar hechos ni condiciones.",
+    "Resolver «Beneficiario final y transparencia» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Inventario actualizado, titularidad, riesgos, documentos, responsables y revisión profesional",
-   "explanation": "El plan coordina activos y obligaciones y se actualiza cuando cambian los hechos."
+   "answer": "Mantén el inventario en lugar seguro; registra fuente, fecha y responsable de cada valor.",
+   "explanation": "Mantén el inventario en lugar seguro; registra fuente, fecha y responsable de cada valor. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Beneficiario final y transparencia»."
   },
   {
    "id": "14",
-   "q": "¿Cuál es una distinción importante sobre privacidad patrimonial?",
+   "q": "¿Qué resume la decisión responsable sobre «Beneficiario final y transparencia»?",
    "options": [
-    "Proteger datos de forma segura y cumplir los reportes legalmente exigidos",
-    "Ocultar siempre al beneficiario final",
-    "Compartir claves para facilitar la sucesión"
+    "Asumir que «Beneficiario final y transparencia» garantiza el resultado sin revisar hechos ni condiciones.",
+    "No compartas claves ni información sensible. Valida titularidad, exclusiones, formalidades y requisitos locales.",
+    "Resolver «Beneficiario final y transparencia» solo por una etiqueta o una cifra, sin confirmar el contexto."
    ],
-   "answer": "Proteger datos de forma segura y cumplir los reportes legalmente exigidos",
-   "explanation": "La seguridad de la información debe coexistir con transparencia y cumplimiento obligatorios."
+   "answer": "No compartas claves ni información sensible. Valida titularidad, exclusiones, formalidades y requisitos locales.",
+   "explanation": "No compartas claves ni información sensible. Valida titularidad, exclusiones, formalidades y requisitos locales. Contrasta esta respuesta con el caso, sus límites y la evidencia antes de aplicarla a «Beneficiario final y transparencia»."
   }
  ]
 }
