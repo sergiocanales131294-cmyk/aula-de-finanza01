@@ -1,0 +1,223 @@
+{
+ "title": "Ingresos, gastos y flujo de caja",
+ "objective": "Registrar y clasificar los movimientos de dinero para calcular el flujo neto, anticipar meses difíciles y tomar decisiones con datos.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "La fotografía del mes",
+   "say": "En la clase anterior vimos el dinero como un flujo. Hoy vamos a convertir esa idea en una fotografía que puedas leer y usar. El flujo de caja personal responde tres preguntas: cuánto dinero entra, cuánto sale y en qué fechas ocurre cada movimiento. No es una contabilidad complicada ni una evaluación moral. Es una herramienta para decidir antes de que el saldo te sorprenda. Imagina a Lucía, que recibe mil doscientos dólares al mes. Al mirar solo el saldo de hoy cree que va bien; cuando registra el mes completo descubre que sus gastos superan los ingresos por setenta dólares. Sin registro, ese déficit parece mala suerte. Con datos, puede identificar qué lo produce y corregirlo. En esta sesión aprenderás a construir el registro, clasificar movimientos, distinguir saldo de flujo y revisar el resultado con una rutina sencilla. Usa cifras de ejemplo o tuyas, sin compartir información sensible. Un dato pequeño, registrado correctamente, también puede cambiar tu decisión mensual.",
+   "board": "<div class='big' data-at='0'>La fotografía del mes</div><div class='coins'><span data-at='2'>El flujo de caja personal responde tres…</span><span data-at='6'>Al mirar solo el saldo de hoy…</span><span data-at='9'>En esta sesión aprenderás a construir el…</span></div>"
+  },
+  {
+   "title": "Entradas y salidas reales",
+   "say": "Empieza por anotar todas las entradas de dinero que efectivamente recibiste: salario neto, ventas cobradas, trabajos independientes, apoyos o rendimientos ya acreditados. Diferencia lo recibido de lo esperado. Una factura pendiente no paga la compra de hoy. Si un negocio vendió trescientos dólares pero todavía no cobró, registra la venta como pendiente y el efectivo como cero hasta que llegue. Luego anota salidas en la fecha en que se pagan, no solo cuando se planifican. Una compra con tarjeta puede ser un gasto del día de compra y el pago de la tarjeta una salida bancaria posterior; evita contarlo dos veces. Un registro confiable conserva fecha, descripción, categoría, monto y medio de pago. Puedes usar una hoja, una aplicación o una libreta. La mejor herramienta es la que actualizarás de manera consistente. Anota desde ahora cada método de pago para localizar diferencias durante la conciliación.",
+   "board": "<div class='big' data-at='0'>Entradas y salidas reales</div><div class='coins'><span data-at='2'>Una factura pendiente no paga la compra…</span><span data-at='5'>Una compra con tarjeta puede ser un…</span><span data-at='8'>La mejor herramienta es la que actualizarás…</span></div>"
+  },
+  {
+   "title": "Bruto, neto y disponible",
+   "say": "No confundas ingreso bruto con dinero disponible. El bruto es la cifra antes de deducciones; el neto es lo que recibes después de descuentos aplicables. En una actividad independiente quizá debas separar costos del servicio, reservas para obligaciones y dinero personal. Las reglas dependen del país y del tipo de ingreso, así que no asumiremos porcentajes universales. Si el sueldo bruto es mil quinientos y llegan mil doscientos a tu cuenta, tu presupuesto cotidiano debe partir de los mil doscientos. Si además recibes doscientos por una venta, anota cuándo se cobró y si tuvo costos asociados. Un ingreso extraordinario no debe convertirse automáticamente en gasto fijo recurrente: si recibiste un bono una sola vez, diseña un destino deliberado, como deuda, ahorro o una meta. Distinguir bruto, neto, pendiente y disponible evita gastar dinero que todavía no existe. En caso de ingreso irregular, conserva evidencia de cuándo se recibió realmente.",
+   "board": "<div class='big' data-at='0'>Bruto, neto y disponible</div><div class='coins'><span data-at='2'>En una actividad independiente quizá debas separar…</span><span data-at='4'>Si el sueldo bruto es mil quinientos…</span><span data-at='7'>Distinguir bruto, neto, pendiente y disponible evita…</span></div>"
+  },
+  {
+   "title": "Clasificar para entender",
+   "say": "Una lista larga de compras informa qué pasó; una clasificación ayuda a decidir qué hacer. Puedes ordenar los gastos por necesidad, frecuencia y posibilidad de ajuste. Vivienda, servicios básicos y alimentos son necesidades, aunque sus montos puedan revisarse. Transporte puede ser esencial para trabajar, pero hay distintas formas de pagarlo. Una salida es discrecional, aunque sea importante para tu bienestar. Añade periodicidad: semanal, mensual, trimestral o anual. Un seguro de ciento veinte dólares cada año equivale a diez dólares por mes para planificar, aunque el pago real llegue de una sola vez. También separa gastos personales y del negocio. Si los mezclas, no sabrás si una actividad genera margen ni cuánto cuesta sostener tu hogar. Las categorías deben ser pocas y claras; demasiadas etiquetas convierten el registro en una tarea pesada y terminan por abandonarse. Usa nombres consistentes para que una categoría no se disperse entre etiquetas.",
+   "board": "<div class='big' data-at='0'>Clasificar para entender</div><div class='coins'><span data-at='2'>Vivienda, servicios básicos y alimentos son necesidades…</span><span data-at='6'>Un seguro de ciento veinte dólares cada…</span><span data-at='8'>Si los mezclas, no sabrás si una…</span></div>"
+  },
+  {
+   "title": "Calendario de cobros y pagos",
+   "say": "El flujo no solo trata de totales; también importa el calendario. Una persona puede recibir mil dólares el día veinte, pagar alquiler el día uno y no tener reservas suficientes para cubrir el intervalo. Su presupuesto mensual parece equilibrado, pero su caja atraviesa una semana de tensión. Dibuja un calendario con fechas de ingreso, vencimientos y pagos previstos. Si es posible, solicita fechas de pago que se ajusten a tus cobros, negocia anticipadamente y conserva una reserva de operación. No retrases obligaciones sin revisar consecuencias, costos o acuerdos. Supongamos que recibes quinientos dólares cada dos semanas y la renta de seiscientos vence el día cinco. Apartar una parte de cada cobro crea el monto antes del vencimiento. Esta mirada temporal resulta especialmente importante para quienes trabajan por cuenta propia, reciben pagos variables o tienen ventas estacionales. Revisa además feriados y fines de semana, pues pueden mover fechas bancarias.",
+   "board": "<div class='big' data-at='0'>Calendario de cobros y pagos</div><div class='coins'><span data-at='2'>Su presupuesto mensual parece equilibrado, pero su…</span><span data-at='5'>No retrases obligaciones sin revisar consecuencias, costos…</span><span data-at='8'>Esta mirada temporal resulta especialmente importante para…</span></div>"
+  },
+  {
+   "title": "Calcular el flujo neto",
+   "say": "Una vez que clasificaste, calcula el flujo neto: entradas cobradas menos salidas pagadas durante el mismo periodo. Si durante abril entraron mil doscientos y salieron mil ciento cincuenta, el flujo fue positivo en cincuenta. Si las salidas fueron mil doscientos ochenta, hubo un déficit de ochenta. Un flujo positivo no garantiza que todas tus finanzas estén sanas: quizá aún existan deudas costosas o metas sin financiar. Un flujo negativo tampoco demuestra por sí solo irresponsabilidad; puede deberse a un gasto médico extraordinario o a una caída temporal de ingresos. La cifra es una señal para investigar, no una etiqueta sobre ti. Compárala con meses anteriores y anota circunstancias extraordinarias. Revisa también que la suma cuadre con los movimientos de tus cuentas y efectivo. La conciliación detecta omisiones, duplicados y cargos que no reconoces. Si el resultado preocupa, identifica primero causas antes de recortar cualquier necesidad.",
+   "board": "<div class='big' data-at='0'>Calcular el flujo neto</div><div class='coins'><span data-at='2'>Si las salidas fueron mil doscientos ochenta…</span><span data-at='5'>La cifra es una señal para investigar…</span><span data-at='8'>La conciliación detecta omisiones, duplicados y cargos…</span></div>"
+  },
+  {
+   "title": "Saldo no es lo mismo",
+   "say": "El saldo es lo que tienes en una cuenta en un momento concreto; el flujo es el movimiento a lo largo de un periodo. Tener setecientos dólares hoy no significa que puedas gastar setecientos: puede haber una factura ya comprometida, una transferencia pendiente o una reserva para un seguro. A la inversa, una cuenta puede mostrar poco saldo justo antes del día de pago aunque el mes termine con flujo positivo. Mantén tres conceptos: saldo observado, obligaciones comprometidas y dinero realmente disponible. Por ejemplo, con saldo de novecientos, una renta de seiscientos y facturas de ciento cincuenta, la cantidad libre antes de considerar ahorro es ciento cincuenta. No tomes decisiones solo mirando el número grande de la aplicación bancaria. La disponibilidad depende de fechas, obligaciones, reservas y del propósito que le asignaste al dinero. El flujo también puede medirse por cuenta y luego reunirse en una vista general.",
+   "board": "<div class='big' data-at='0'>Saldo no es lo mismo</div><div class='coins'><span data-at='1'>Tener setecientos dólares hoy no significa que…</span><span data-at='4'>Por ejemplo, con saldo de novecientos, una…</span><span data-at='6'>La disponibilidad depende de fechas, obligaciones, reservas…</span></div>"
+  },
+  {
+   "title": "Ingresos variables",
+   "say": "Con ingresos variables, el promedio puede ocultar riesgos. Si ganaste seiscientos, mil cuatrocientos y mil dólares en tres meses, el promedio es mil, pero comprometerte a gastos fijos por mil cada mes sería frágil. Observa varios meses, identifica el ingreso bajo que se repite razonablemente y organiza las necesidades esenciales alrededor de una base prudente. En meses buenos, primero cubre próximos vencimientos y fortalece reservas; luego asigna excedentes a metas o deuda según tu plan. No trates el mejor mes como un nuevo salario permanente. Para trabajadores independientes, registra también cuándo se factura y cuándo se cobra, además de costos directos. Un fondo de estabilización de ingresos puede suavizar temporadas flojas, pero se construye gradualmente y no reemplaza el seguro ni una evaluación profesional cuando el riesgo es complejo. Una tabla semanal revela si el problema es el total o la fecha específica.",
+   "board": "<div class='big' data-at='0'>Ingresos variables</div><div class='coins'><span data-at='1'>Si ganaste seiscientos, mil cuatrocientos y mil…</span><span data-at='4'>No trates el mejor mes como un…</span><span data-at='6'>Un fondo de estabilización de ingresos puede…</span></div>"
+  },
+  {
+   "title": "Detectar patrones y anomalías",
+   "say": "Después de uno o dos meses aparecerán patrones: compras pequeñas repetidas, tarifas, gastos de transporte o pagos que se juntan al inicio del mes. Busca cambios, no culpables, y pregúntate qué los explica. Compara categorías en dólares y como proporción del ingreso neto. Una categoría que creció de cien a ciento cincuenta merece una pregunta: ¿subió el precio, cambió la conducta o hubo un evento excepcional? Revisa estados de cuenta con cuidado y consulta a la entidad financiera si encuentras un cargo desconocido; no publiques números de tarjeta ni códigos. Distingue gasto evitable de gasto valioso para ti. Reducir una compra que no aporta puede liberar dinero; eliminar una necesidad puede generar problemas mayores. El objetivo del análisis es encontrar decisiones sostenibles y corregir errores de registro, no vivir con vigilancia angustiosa ni castigarte por cada gasto. Una variación temporal no siempre es una tendencia; confirma antes de cambiar hábitos.",
+   "board": "<div class='big' data-at='0'>Detectar patrones y anomalías</div><div class='coins'><span data-at='2'>Compara categorías en dólares y como proporción…</span><span data-at='4'>Revisa estados de cuenta con cuidado y…</span><span data-at='7'>El objetivo del análisis es encontrar decisiones…</span></div>"
+  },
+  {
+   "title": "Errores frecuentes al registrar",
+   "say": "Tres errores debilitan el flujo de caja. El primero es olvidar efectivo, pagos automáticos o ingresos pequeños; unos pocos movimientos omitidos cambian el resultado. El segundo es duplicar la compra y el pago de tarjeta como si fueran dos consumos. El tercero es mezclar transferencias internas con ingresos y gastos: mover cien dólares de una cuenta propia a otra no crea riqueza ni consumo, aunque sí puede afectar la disponibilidad en cada cuenta. Añade el cuarto error de registrar todo al final del mes desde la memoria; esa reconstrucción suele ser inexacta. Haz entradas breves al menos dos veces por semana. Usa comprobantes y estados de cuenta como apoyo, protegidos de forma segura. Si una cifra no se puede confirmar, márcala como estimada y verifica después, en lugar de fingir precisión. Un sistema sencillo y honesto vence a uno perfecto que no se mantiene. Protege el archivo con acceso seguro y una copia de respaldo periódica.",
+   "board": "<div class='big' data-at='0'>Errores frecuentes al registrar</div><div class='coins'><span data-at='2'>El segundo es duplicar la compra y…</span><span data-at='5'>Haz entradas breves al menos dos veces…</span><span data-at='8'>Un sistema sencillo y honesto vence a…</span></div>"
+  },
+  {
+   "title": "Caso práctico resuelto",
+   "say": "Resolvamos un mes simplificado de Andrés. Recibe mil dólares netos el día uno y doscientos de un trabajo adicional el día quince. Sus gastos pagados son: vivienda cuatrocientos, alimentación doscientos veinte, transporte ochenta, servicios setenta, ocio ciento diez y una factura anual de ciento veinte. Las salidas reales suman mil. El flujo del mes es positivo en doscientos. Sin embargo, la factura anual no ocurre todos los meses; para anticiparla, Andrés reserva diez dólares al mes. Si además decide ahorrar cien, quedan noventa disponibles para otras prioridades. Debe verificar si hay vencimientos próximos y si el trabajo adicional se repetirá. No debe convertir esos doscientos inciertos en una suscripción permanente. El caso muestra dos lecturas complementarias: el registro informa el mes real y la provisión mensual prepara gastos futuros. Son lentes distintos, ambos útiles para evitar sorpresas. Este cálculo es ilustrativo; los costos exactos dependen de contratos y fechas.",
+   "board": "<div class='big' data-at='0'>Caso práctico resuelto</div><div class='coins'><span data-at='2'>Sus gastos pagados son: vivienda cuatrocientos, alimentación…</span><span data-at='6'>Si además decide ahorrar cien, quedan noventa…</span><span data-at='9'>El caso muestra dos lecturas complementarias: el…</span></div>"
+  },
+  {
+   "title": "Rutina semanal y aplicación",
+   "say": "Tu rutina puede tomar quince minutos. Elige un día fijo, registra movimientos pendientes, clasifica los nuevos, revisa cargos y compara el total con tus cuentas. Al cierre de mes, calcula entradas, salidas, flujo neto y obligaciones próximas. Anota un hallazgo y una acción concreta, por ejemplo cancelar una tarifa que no usas o apartar cada semana una parte para una factura anual. Esta semana crea tu plantilla con cinco columnas: fecha, concepto, categoría, entrada y salida. Registra siete días sin intentar cambiar todo todavía. Luego revisa si hubo compras omitidas y calcula el flujo provisional. En la próxima clase usaremos este mapa para construir un presupuesto que asigne cada dólar a un propósito y pueda adaptarse a diferentes ingresos. La meta no es controlar cada centavo para siempre; es recuperar claridad suficiente para elegir con intención. La constancia del registro importa más que la herramienta o el formato escogido.",
+   "board": "<div class='big' data-at='0'>Rutina semanal y aplicación</div><div class='coins'><span data-at='2'>Al cierre de mes, calcula entradas, salidas…</span><span data-at='5'>Registra siete días sin intentar cambiar todo…</span><span data-at='8'>La meta no es controlar cada centavo…</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "¿Qué debe registrarse como ingreso cobrado?",
+   "options": [
+    "Una factura emitida pero aún no pagada",
+    "El dinero efectivamente recibido",
+    "Una venta futura estimada"
+   ],
+   "answer": "El dinero efectivamente recibido",
+   "explanation": "El flujo de caja registra efectivo recibido y evita presupuestar dinero aún pendiente."
+  },
+  {
+   "id": "2",
+   "q": "¿Qué base es más útil para el presupuesto cotidiano de una persona asalariada?",
+   "options": [
+    "El salario bruto antes de deducciones",
+    "El salario neto que realmente recibe",
+    "El salario más un bono hipotético"
+   ],
+   "answer": "El salario neto que realmente recibe",
+   "explanation": "El neto refleja el efectivo disponible después de las deducciones."
+  },
+  {
+   "id": "3",
+   "q": "Una factura anual de 240 dólares vence en diciembre. ¿Qué provisión mensual ayuda a anticiparla?",
+   "options": [
+    "20 dólares",
+    "120 dólares",
+    "240 dólares"
+   ],
+   "answer": "20 dólares",
+   "explanation": "Dividir el total entre doce distribuye su preparación a lo largo del año."
+  },
+  {
+   "id": "4",
+   "q": "¿Cuál descripción representa mejor el flujo neto mensual?",
+   "options": [
+    "Saldo de una cuenta al cierre",
+    "Entradas cobradas menos salidas pagadas del periodo",
+    "Total de compras con tarjeta"
+   ],
+   "answer": "Entradas cobradas menos salidas pagadas del periodo",
+   "explanation": "El flujo neto mide movimientos del mismo periodo."
+  },
+  {
+   "id": "5",
+   "q": "Recibes 900 dólares y tienes pagos comprometidos por 650. ¿Qué cifra evita tratar todo el saldo como libre?",
+   "options": [
+    "250 dólares antes de otras reservas",
+    "900 dólares completos",
+    "1,550 dólares"
+   ],
+   "answer": "250 dólares antes de otras reservas",
+   "explanation": "Se restan obligaciones comprometidas para estimar el dinero no asignado."
+  },
+  {
+   "id": "6",
+   "q": "¿Por qué un promedio de ingresos puede ser riesgoso si estos varían mucho?",
+   "options": [
+    "Porque no muestra los meses bajos y puede inducir compromisos fijos altos",
+    "Porque el promedio siempre es incorrecto",
+    "Porque impide registrar gastos"
+   ],
+   "answer": "Porque no muestra los meses bajos y puede inducir compromisos fijos altos",
+   "explanation": "Una media puede esconder la volatilidad y la presión de caja de meses flojos."
+  },
+  {
+   "id": "7",
+   "q": "Transferir 100 dólares entre dos cuentas propias debe tratarse como:",
+   "options": [
+    "Un ingreso nuevo",
+    "Un gasto de consumo",
+    "Una transferencia interna, no nuevo ingreso ni consumo"
+   ],
+   "answer": "Una transferencia interna, no nuevo ingreso ni consumo",
+   "explanation": "La transferencia cambia dónde está el dinero, pero no crea ingreso ni consumo."
+  },
+  {
+   "id": "8",
+   "q": "Pagas una compra con tarjeta y luego cancelas el saldo. ¿Qué cuidado evita duplicar el gasto?",
+   "options": [
+    "Registrar compra y pago como dos consumos separados",
+    "Reconocer el consumo una vez y conciliar el pago como liquidación",
+    "No revisar el estado de cuenta"
+   ],
+   "answer": "Reconocer el consumo una vez y conciliar el pago como liquidación",
+   "explanation": "El pago de la tarjeta liquida una obligación; no debe contabilizarse como una segunda compra."
+  },
+  {
+   "id": "9",
+   "q": "Un saldo bancario alto puede no estar disponible porque:",
+   "options": [
+    "Puede haber obligaciones próximas y reservas asignadas",
+    "El saldo siempre es ficticio",
+    "Los ingresos no se pueden gastar"
+   ],
+   "answer": "Puede haber obligaciones próximas y reservas asignadas",
+   "explanation": "El saldo no distingue fondos libres de compromisos y propósitos."
+  },
+  {
+   "id": "10",
+   "q": "¿Qué es una buena reacción ante un cargo desconocido?",
+   "options": [
+    "Publicar una captura completa en redes",
+    "Contactar de forma segura a la entidad financiera",
+    "Ignorarlo hasta el siguiente año"
+   ],
+   "answer": "Contactar de forma segura a la entidad financiera",
+   "explanation": "La consulta segura permite investigar sin exponer credenciales."
+  },
+  {
+   "id": "11",
+   "q": "¿Cuál es el propósito de clasificar gastos?",
+   "options": [
+    "Juzgar si una persona merece comprar algo",
+    "Encontrar patrones y decisiones posibles",
+    "Eliminar toda categoría de ocio"
+   ],
+   "answer": "Encontrar patrones y decisiones posibles",
+   "explanation": "La clasificación convierte una lista en información útil para actuar."
+  },
+  {
+   "id": "12",
+   "q": "Una venta de 300 dólares tiene 80 de costos directos. ¿Qué ayuda a entender esos datos?",
+   "options": [
+    "Separar ingreso y costos para estimar el margen antes de otros gastos",
+    "Llamar 300 dólares ganancia neta",
+    "Ignorar los costos porque ya se cobró"
+   ],
+   "answer": "Separar ingreso y costos para estimar el margen antes de otros gastos",
+   "explanation": "Las ventas no equivalen a ganancia; es necesario considerar costos."
+  },
+  {
+   "id": "13",
+   "q": "¿Qué hábito suele producir un registro más fiable?",
+   "options": [
+    "Reconstruir todo de memoria al final del trimestre",
+    "Actualizarlo brevemente varias veces por semana",
+    "Registrar solo compras grandes"
+   ],
+   "answer": "Actualizarlo brevemente varias veces por semana",
+   "explanation": "La frecuencia reduce omisiones y mejora la precisión."
+  },
+  {
+   "id": "14",
+   "q": "Si el flujo mensual fue positivo, ¿qué conclusión es prudente?",
+   "options": [
+    "Todas las finanzas están necesariamente resueltas",
+    "Hubo excedente de caja en ese periodo, pero aún conviene revisar deudas y metas",
+    "No hace falta planificar"
+   ],
+   "answer": "Hubo excedente de caja en ese periodo, pero aún conviene revisar deudas y metas",
+   "explanation": "El flujo positivo es una señal útil, no un diagnóstico financiero completo."
+  }
+ ]
+}

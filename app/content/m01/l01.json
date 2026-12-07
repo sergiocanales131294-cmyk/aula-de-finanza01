@@ -26,7 +26,7 @@
   {
    "title": "Gastos fijos, variables y discrecionales",
    "say": "Pasemos a los gastos, que se clasifican en tres grupos. Los gastos fijos se repiten con el mismo monto cada mes: el alquiler, la cuota de un préstamo, el internet. Los gastos variables cambian pero son necesarios: la comida, el transporte, la electricidad. Y los gastos discrecionales son los que decides tú, que podrías eliminar sin que tu vida corra peligro: salidas, ropa, suscripciones de entretenimiento, compras impulsivas. Esta clasificación importa porque cada grupo se maneja distinto. Los fijos se pueden renegociar o reducir, pero cambiarlos cuesta esfuerzo, como mudarte o cambiar de plan, y cuando lo logras el ahorro dura mucho tiempo. Los variables se controlan con planificación, por ejemplo comprando con lista. Los discrecionales se controlan con decisiones conscientes. Un ejemplo con números: si ganas mil, tus fijos suman cuatrocientos, tus variables doscientos cincuenta y tus discrecionales trescientos, entonces te quedan cincuenta. Con esta foto ya sabes dónde puedes actuar, en lugar de sentir que el dinero simplemente desaparece.",
-   "board": "<div class='coins'><span>Fijos: 400</span><span>Variables: 250</span><span>Discrecionales: 300</span></div><div class='big'>Te quedan 50</div>"
+   "board": "<div class='coins'><span data-at='1'>Fijos: 400</span><span data-at='2'>Variables: 250</span><span data-at='3'>Discrecionales: 300</span></div><div class='big' data-at='8'>Te quedan 50</div>"
   },
   {
    "title": "Subir ingresos o bajar gastos",
@@ -67,135 +67,157 @@
  "questions": [
   {
    "id": "1",
-   "q": "¿Qué representa ingresos menos gastos?",
+   "q": "Al cerrar el mes, una persona recibió 1,200 dólares y pagó 1,100. ¿Qué muestra la diferencia antes de asignar ese dinero?",
    "options": [
-    "Tu ahorro",
-    "Tus impuestos",
-    "Tu deuda total"
+    "Un margen de 100 dólares",
+    "Una deuda de 1,100 dólares",
+    "Un ingreso de 2,300 dólares"
    ],
-   "answer": "Tu ahorro",
-   "explanation": "Es el resultado del flujo mensual; si es positivo, es ahorro."
+   "answer": "Un margen de 100 dólares",
+   "explanation": "El flujo del mes es ingreso recibido menos gastos pagados: 1,200 menos 1,100."
   },
   {
    "id": "2",
-   "q": "Si gastas más de lo que ganas, ¿cómo se cubre la diferencia?",
+   "q": "Una trabajadora independiente ganó 500, 900 y 600 dólares en los últimos tres meses. ¿Qué base le da más prudencia al presupuesto?",
    "options": [
-    "Con deuda o reservas previas",
-    "Se cubre sola",
-    "Con los impuestos"
+    "Un ingreso bajo habitual y reservar parte de los meses mejores",
+    "Comprometer gastos usando el mes de 900",
+    "Asumir que recibirá 2,000 dólares cada mes"
    ],
-   "answer": "Con deuda o reservas previas",
-   "explanation": "El déficit debe financiarse de alguna parte."
+   "answer": "Un ingreso bajo habitual y reservar parte de los meses mejores",
+   "explanation": "Con ingresos variables, presupuestar desde un nivel prudente reduce el riesgo de compromisos que no se puedan cubrir."
   },
   {
    "id": "3",
-   "q": "Una persona que gana 3000 y gasta 3500 está:",
+   "q": "Una persona recibe 1,000 dólares y sus gastos del mes suman 1,200. ¿Qué describe mejor la situación?",
    "options": [
-    "Peor que quien gana 1000 y gasta 800",
-    "Mejor que quien gana 1000 y gasta 800",
-    "Igual de bien"
+    "Hay un déficit de 200 que debe cubrirse con reservas o financiación",
+    "Hay un ahorro de 200",
+    "El presupuesto está equilibrado"
    ],
-   "answer": "Peor que quien gana 1000 y gasta 800",
-   "explanation": "Lo que importa es la distancia entre ingresos y gastos, no el tamaño del sueldo."
+   "answer": "Hay un déficit de 200 que debe cubrirse con reservas o financiación",
+   "explanation": "Cuando las salidas superan las entradas, la diferencia debe financiarse y conviene identificar su causa."
   },
   {
    "id": "4",
-   "q": "¿Qué tipo de ingreso depende directamente de tus horas de trabajo?",
+   "q": "El pago del alquiler tiene el mismo monto y vence cada mes. ¿Cómo se clasifica para el registro?",
    "options": [
-    "Activo",
-    "De capital",
-    "Ninguno"
+    "Como gasto fijo y periódico",
+    "Como gasto discrecional",
+    "Como ingreso variable"
    ],
-   "answer": "Activo",
-   "explanation": "El ingreso activo se recibe a cambio de tu tiempo."
+   "answer": "Como gasto fijo y periódico",
+   "explanation": "Se repite con regularidad y normalmente mantiene un monto similar, por eso se planifica como gasto fijo."
   },
   {
    "id": "5",
-   "q": "Si tus ingresos son variables, ¿con qué mes conviene armar el presupuesto?",
+   "q": "Un freelancer tuvo un mes excepcionalmente alto. ¿Qué decisión evita depender de que se repita?",
    "options": [
-    "Con el mes más bajo típico",
-    "Con el mejor mes",
-    "Con el promedio de todos los meses sin reservas"
+    "Mantener gastos fijos dentro de una base prudente y asignar el excedente a reservas o metas",
+    "Aumentar de inmediato todos sus gastos mensuales",
+    "Contar el ingreso pendiente como si ya estuviera cobrado"
    ],
-   "answer": "Con el mes más bajo típico",
-   "explanation": "Así evitas gastar de más; los meses buenos van a reservas."
+   "answer": "Mantener gastos fijos dentro de una base prudente y asignar el excedente a reservas o metas",
+   "explanation": "Un ingreso excepcional no debe convertirse automáticamente en un compromiso mensual recurrente."
   },
   {
    "id": "6",
-   "q": "La cuota de un préstamo que se repite igual cada mes es un gasto:",
+   "q": "Una aplicación que ya no se usa cobra 8 dólares al mes. ¿Qué revisión ayuda a detectar el costo?",
    "options": [
-    "Fijo",
-    "Variable",
-    "Discrecional"
+    "Multiplicar el cargo mensual por los meses y decidir si el servicio aporta valor",
+    "Ignorar el cargo porque es pequeño",
+    "Contarlo como ingreso de inversión"
    ],
-   "answer": "Fijo",
-   "explanation": "Se repite con el mismo monto cada periodo."
+   "answer": "Multiplicar el cargo mensual por los meses y decidir si el servicio aporta valor",
+   "explanation": "Los cargos pequeños y repetidos se vuelven relevantes al observar su costo acumulado."
   },
   {
    "id": "7",
-   "q": "¿Por qué subir ingresos tiene más potencial que solo recortar gastos?",
+   "q": "Una persona gana 1,200 dólares netos y ensaya la guía 50/30/20. ¿Qué distribución de referencia corresponde?",
    "options": [
-    "Los gastos no bajan de cero y los ingresos no tienen techo",
-    "Los ingresos no pagan impuestos",
-    "Los gastos no se pueden reducir"
+    "600 para necesidades, 360 para deseos y 240 para metas",
+    "500 para necesidades, 300 para deseos y 400 para metas",
+    "720 para necesidades, 240 para deseos y 240 para metas"
    ],
-   "answer": "Los gastos no bajan de cero y los ingresos no tienen techo",
-   "explanation": "El recorte tiene un límite natural; los ingresos pueden crecer."
+   "answer": "600 para necesidades, 360 para deseos y 240 para metas",
+   "explanation": "La guía aplica 50, 30 y 20 por ciento al ingreso neto, pero puede adaptarse a la realidad del hogar."
   },
   {
    "id": "8",
-   "q": "Si ganas 5 dólares por hora, un objeto de 50 dólares te cuesta:",
+   "q": "Si alguien gana 5 dólares por hora y considera una compra de 50 dólares, ¿qué cálculo ilustra el costo en tiempo?",
    "options": [
-    "10 horas de trabajo",
-    "5 horas de trabajo",
-    "50 horas de trabajo"
+    "Equivale a 10 horas de trabajo",
+    "Equivale a 5 horas de trabajo",
+    "Equivale a 50 horas de trabajo"
    ],
-   "answer": "10 horas de trabajo",
-   "explanation": "50 dividido entre 5 son 10 horas."
+   "answer": "Equivale a 10 horas de trabajo",
+   "explanation": "Dividir el precio entre el ingreso por hora da 50 dividido entre 5, es decir, 10 horas."
   },
   {
    "id": "9",
-   "q": "¿Qué es una fuga invisible?",
+   "q": "¿Qué acción representa mejor “pagarte a ti primero”?",
    "options": [
-    "Un gasto pequeño y repetido que casi no notas",
-    "Un gasto único muy grande",
-    "Un ingreso extra"
+    "Apartar una cantidad para ahorro cuando recibes el ingreso y luego organizar el resto",
+    "Esperar al final del mes y ahorrar solo si sobra",
+    "Pedir prestado para aparentar que aumentó el ahorro"
    ],
-   "answer": "Un gasto pequeño y repetido que casi no notas",
-   "explanation": "Suscripciones, comisiones e intereses son ejemplos típicos."
+   "answer": "Apartar una cantidad para ahorro cuando recibes el ingreso y luego organizar el resto",
+   "explanation": "El método cambia el orden: asigna el ahorro al recibir el ingreso, antes de que el gasto absorba todo."
   },
   {
    "id": "10",
-   "q": "En la regla 50/30/20, ¿qué porcentaje va a ahorro e inversión?",
+   "q": "El seguro del vehículo cuesta 360 dólares al año. ¿Cómo se puede planificar sin tratarlo como sorpresa?",
    "options": [
-    "20%",
-    "30%",
-    "50%"
+    "Reservar 30 dólares al mes en una categoría para ese gasto previsto",
+    "Usar siempre el fondo de emergencia cuando venza",
+    "Registrar 360 dólares como gasto cada semana"
    ],
-   "answer": "20%",
-   "explanation": "50% necesidades, 30% deseos y 20% ahorro."
+   "answer": "Reservar 30 dólares al mes en una categoría para ese gasto previsto",
+   "explanation": "Dividir 360 entre 12 prepara el pago gradualmente; es un gasto previsible, no necesariamente una emergencia."
   },
   {
    "id": "11",
-   "q": "¿Qué significa pagarte a ti primero?",
+   "q": "¿Cuál situación es un ejemplo de fuga de dinero que conviene investigar?",
    "options": [
-    "Apartar el ahorro apenas cobras",
-    "Ahorrar lo que sobre a fin de mes",
-    "Gastar primero en lo que quieres"
+    "Varias comisiones o suscripciones pequeñas que se repiten y no aportan valor",
+    "Una reparación única e inesperada",
+    "Un ingreso cobrado por un servicio"
    ],
-   "answer": "Apartar el ahorro apenas cobras",
-   "explanation": "Se invierte el orden: primero ahorro, luego gasto."
+   "answer": "Varias comisiones o suscripciones pequeñas que se repiten y no aportan valor",
+   "explanation": "Revisar movimientos ayuda a detectar pagos repetidos que pasan inadvertidos."
   },
   {
    "id": "12",
-   "q": "¿Cómo conviene manejar un gasto anual como un seguro?",
+   "q": "En el ejemplo de la clase, los gastos suman 400, 250 y 300 dólares sobre un ingreso de 1,000. ¿Cuánto queda?",
    "options": [
-    "Dividirlo entre 12 y apartar esa fracción cada mes",
-    "Olvidarlo hasta que llegue",
-    "Pagarlo con tarjeta de crédito"
+    "50 dólares",
+    "150 dólares",
+    "950 dólares"
    ],
-   "answer": "Dividirlo entre 12 y apartar esa fracción cada mes",
-   "explanation": "Así no te sorprende cuando llega."
+   "answer": "50 dólares",
+   "explanation": "Los gastos suman 950; restarlos de 1,000 deja un margen de 50 dólares."
+  },
+  {
+   "id": "13",
+   "q": "¿Por qué no basta con comparar el sueldo de dos personas para saber cuál tiene más margen?",
+   "options": [
+    "También importa cuánto gasta cada una y qué obligaciones tiene",
+    "Porque el sueldo no es un ingreso",
+    "Porque quien gana más siempre ahorra más"
+   ],
+   "answer": "También importa cuánto gasta cada una y qué obligaciones tiene",
+   "explanation": "El margen depende de la diferencia entre entradas y salidas, no solo del ingreso bruto."
+  },
+  {
+   "id": "14",
+   "q": "Si las necesidades de un hogar superan el 50 por ciento de su ingreso, ¿qué uso es más sensato de la guía 50/30/20?",
+   "options": [
+    "Adaptar las proporciones a sus costos reales y revisar opciones sostenibles",
+    "Recortar una necesidad esencial para forzar el porcentaje",
+    "Abandonar todo registro de gastos"
+   ],
+   "answer": "Adaptar las proporciones a sus costos reales y revisar opciones sostenibles",
+   "explanation": "Es una guía flexible; cumplirla exactamente no debe poner en riesgo necesidades esenciales."
   }
  ]
 }

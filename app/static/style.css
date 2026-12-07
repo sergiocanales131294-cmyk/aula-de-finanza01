@@ -66,7 +66,7 @@ svg.m1 .s0,svg.m2 .s0,svg.m3 .s0{display:none}svg.m1 .s1{display:block}svg.m2 .s
 .idx li button{display:flex;gap:.5rem;width:100%;text-align:left;background:transparent;border:0;border-radius:6px;padding:.45rem .5rem;color:var(--ink);font:inherit;font-size:.92rem;cursor:pointer}
 .idx li button:disabled{color:var(--mute);cursor:not-allowed;opacity:.6}.idx li.act button{background:color-mix(in srgb,var(--acc) 20%,transparent);font-weight:600}.idx .n{min-width:1.4rem;color:var(--acc);font-weight:700}
 .banner{background:color-mix(in srgb,var(--acc) 14%,var(--panel));border:1px solid var(--acc);border-radius:10px;padding:.8rem 1rem;margin-bottom:.8rem;display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}.banner .t{flex:1;min-width:200px;font-weight:600}
-.board .pend{opacity:0;transform:translateY(8px)}.board .coins span,.board .bars>div{transition:opacity .5s,transform .5s}
+.board .pend{opacity:0;transform:translateY(8px);pointer-events:none}.board .big,.board>div:not(.big):not(.coins):not(.bars){transition:opacity .45s ease,transform .45s ease}.board .coins span,.board .bars>div{transition:opacity .45s ease,transform .45s ease}
 @media(prefers-reduced-motion:reduce){.board .coins span,.board .bars>div{transition:none}}
 .banner.hide,.cap.hide{display:none}
 

@@ -1,0 +1,223 @@
+{
+ "title": "Plan financiero personal (integrador)",
+ "objective": "Integrar flujo de caja, presupuesto, deuda, reserva, protección y metas en un plan financiero claro y revisable.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "Un sistema conectado",
+   "say": "Llegaste a la clase integradora. Un plan financiero personal no es una predicción perfecta ni una lista de productos para comprar. Es un sistema conectado de decisiones: cómo entra y sale el dinero, qué obligaciones existen, qué riesgos podrían interrumpir tus planes y qué objetivos quieres financiar. Un presupuesto sin metas puede sentirse vacío; una meta sin flujo realista puede llevar a deuda; una reserva sin criterio puede quedarse corta o usarse para gastos previsibles. Hoy armaremos una versión inicial con datos suficientes y pocos pasos. No tienes que compartir información sensible ni tomar decisiones de inversión durante esta sesión. El plan debe ser comprensible, ejecutable y adaptable. Las normas, impuestos, crédito y productos financieros dependen de cada país, así que verificaremos localmente lo que requiera asesoría profesional. La línea de base debe indicar periodo y fuente para que puedas compararla de manera consistente. Usa el mismo periodo y moneda al comparar datos entre meses consecutivos. Elige una fecha de corte para la fotografía y actualízala tras eventos importantes o cambios de ingreso.",
+   "board": "<div class='big' data-at='0'>Un sistema conectado</div><div class='coins'><span data-at='2'>Es un sistema conectado de decisiones: cómo…</span><span data-at='6'>El plan debe ser comprensible, ejecutable y…</span><span data-at='8'>La línea de base debe indicar periodo…</span></div>"
+  },
+  {
+   "title": "Fotografía actual",
+   "say": "Empieza con una fotografía financiera. Registra ingresos netos recibidos, gastos de los últimos meses, saldo disponible, deudas, pagos mínimos, ahorros y obligaciones anuales próximas. Separa dinero personal y de negocio. No incluyas como efectivo una factura todavía no cobrada ni cuentes el límite de crédito como patrimonio. Anota fechas de cobro y vencimiento para ver liquidez del mes. Si una cifra es aproximada, márcala y define cómo verificarla. La privacidad importa: guarda el documento con protección y no escribas contraseñas. La foto no es un juicio; es una línea de base. Sin ella podrías fijar metas incompatibles con tu realidad o pasar por alto una factura importante. Confirma estados de cuenta, porque pequeñas diferencias pueden alterar prioridades. Identifica la semana de mayor presión de caja, no solo el total mensual. Incluye pagos pendientes y confirma cuáles salen antes del siguiente ingreso. Compara el calendario de pagos con la llegada efectiva del dinero para evitar déficits temporales.",
+   "board": "<div class='big' data-at='0'>Fotografía actual</div><div class='coins'><span data-at='2'>Separa dinero personal y de negocio.</span><span data-at='7'>La foto no es un juicio; es…</span><span data-at='10'>Identifica la semana de mayor presión de…</span></div>"
+  },
+  {
+   "title": "Estabiliza el flujo",
+   "say": "Calcula entradas menos salidas y observa si el resultado es positivo, neutro o negativo. Si hay déficit, identifica gastos y fechas que explican la diferencia; no asumas que todo puede recortarse. Revisa cargos repetidos, costos negociables y posibilidades sostenibles de elevar ingreso. Si el déficit es persistente o amenaza necesidades básicas, busca apoyo o asesoría local antes de comprometerte con crédito adicional. Si el flujo es positivo, asígnalo por adelantado a reserva, deuda, metas y disfrute. En ingresos variables, crea una base prudente y asigna excedentes cuando se cobran. Programa una revisión semanal corta y una mensual más completa. El indicador clave no es solo el saldo final, sino si puedes cubrir obligaciones sin depender de dinero que aún no ha llegado. Un flujo positivo no elimina la necesidad de reservas ni garantiza que la deuda sea sostenible. Anota si el excedente depende de un ingreso excepcional que no se repetirá. No uses promedios de meses buenos si ingresos variables exigen presupuestar con una base menor.",
+   "board": "<div class='big' data-at='0'>Estabiliza el flujo</div><div class='coins'><span data-at='2'>Revisa cargos repetidos, costos negociables y posibilidades…</span><span data-at='6'>Programa una revisión semanal corta y una…</span><span data-at='8'>Un flujo positivo no elimina la necesidad…</span></div>"
+  },
+  {
+   "title": "Define prioridades",
+   "say": "Escribe tus prioridades en orden razonado. Primero atiende vivienda, comida, salud, seguridad y compromisos mínimos. Después define una reserva inicial para imprevistos, una estrategia para deudas y una o dos metas importantes. El orden puede variar por riesgo y costo: una deuda garantizada, un pago urgente o un ingreso inestable puede cambiar la secuencia. No hay que financiar diez metas simultáneamente. Elige una prioridad principal para los próximos tres meses y un indicador de avance. Si compartes finanzas del hogar, acuerda responsabilidades, acceso y decisiones grandes. No ocultes obligaciones para evitar conversación; transparencia protege el plan. Si una prioridad afecta derechos legales, impuestos, seguridad o salud, valida decisiones con profesionales autorizados en tu jurisdicción. Ordena prioridades con las personas afectadas y registra cualquier desacuerdo por resolver. Una prioridad debe poder expresarse como decisión concreta y fecha de revisión. Registra qué persona toma cada acción y cuándo volverán a evaluar el acuerdo. Las decisiones compartidas deben respetar privacidad y autonomía; acuerda quién puede consultar y modificar cada cuenta. Si hay desacuerdo, anota qué información falta y cuándo volverán a conversar.",
+   "board": "<div class='big' data-at='0'>Define prioridades</div><div class='coins'><span data-at='3'>El orden puede variar por riesgo y…</span><span data-at='7'>No ocultes obligaciones para evitar conversación; transparencia…</span><span data-at='11'>Registra qué persona toma cada acción y…</span></div>"
+  },
+  {
+   "title": "Planifica el presupuesto",
+   "say": "Elige un método que puedas mantener: categorías flexibles, porcentajes adaptados o presupuesto base cero. Usa ingreso neto y gastos reales. Incluye provisiones para pagos anuales y un monto deliberado para bienestar. Si aplicas cincuenta, treinta y veinte, comprueba si se ajusta; no sacrifiques necesidades para cumplir proporciones. Define ahorro y pago extra con montos concretos y fechas, cuidando no provocar sobregiros. Si el ingreso varía, usa un presupuesto base y reglas para excedentes. Deja margen para desviaciones normales. Un presupuesto debe indicar qué hacer cuando aparece un gasto distinto: actualizar, usar una categoría flexible o acudir a reserva según el motivo. Anota por qué elegiste esos montos para revisar con evidencia y no solo memoria. Incluye categorías para gastos anuales y una cantidad razonable para cambios imprevistos menores. Cada categoría puede tener un monto objetivo y una tolerancia realista. Una categoría de margen evita que cada desviación menor obligue a rehacer el presupuesto completo.",
+   "board": "<div class='big' data-at='0'>Planifica el presupuesto</div><div class='coins'><span data-at='2'>Incluye provisiones para pagos anuales y un…</span><span data-at='6'>Deja margen para desviaciones normales.</span><span data-at='9'>Incluye categorías para gastos anuales y una…</span></div>"
+  },
+  {
+   "title": "Controla deuda",
+   "say": "Reúne saldos, tasas, mínimos, fechas y condiciones. Mantén pagos mínimos según contrato cuando sea posible y escoge un método de pago adicional: avalancha para priorizar costos altos o bola de nieve para aprovechar avances tempranos. Entiende el posible costo y la motivación de tu elección. No consolides ni refinancies sin comparar tasa efectiva, tarifas, plazo, garantías y costo total. Si no puedes cubrir pagos, contacta al acreedor por vías verificadas y pide alternativas escritas antes de firmar. No uses un préstamo costoso para ocultar un problema de flujo. Revisa cada mes que los saldos bajen como esperas. Si la deuda implica cobranza, litigio o insolvencia, consulta asesoría acreditada local; las protecciones varían por país. Pide un cálculo de saldo de liquidación; puede diferir del saldo visto en una aplicación. Confirma el costo de prepago antes de acelerar una obligación contractual. Confirma tasa variable y vencimiento promocional antes de escoger la deuda prioritaria.",
+   "board": "<div class='big' data-at='0'>Controla deuda</div><div class='coins'><span data-at='2'>Entiende el posible costo y la motivación…</span><span data-at='6'>Revisa cada mes que los saldos bajen…</span><span data-at='8'>Pide un cálculo de saldo de liquidación…</span></div>"
+  },
+  {
+   "title": "Construye resiliencia",
+   "say": "Define una reserva de emergencia según gastos esenciales, estabilidad de ingreso y dependientes. Comienza con un nivel alcanzable y aumenta por etapas. Mantén el dinero en un lugar líquido y revisa costos, acceso y protección de depósitos local. Separa gastos previsibles en otras categorías. Haz un mapa de riesgos: salud, ingresos, responsabilidad, vivienda y bienes necesarios. Revisa coberturas existentes, deducibles, exclusiones y límites. El seguro debe transferir riesgos que no puedes absorber razonablemente; no compres por presión ni asumas cobertura sin leer contrato. Combina prevención, reserva y seguro. Si ocurre un evento, prioriza seguridad, notifica por canales oficiales y conserva documentación veraz. Revisa este mapa cuando cambie el empleo, hogar, salud o responsabilidades. La reserva se mantiene separada de las provisiones para mantenimiento o cuotas previstas. Verifica acceso y titularidad de la cuenta donde mantienes la reserva. La reserva necesita acceso disponible y controles de seguridad compatibles con el uso previsto.",
+   "board": "<div class='big' data-at='0'>Construye resiliencia</div><div class='coins'><span data-at='2'>Mantén el dinero en un lugar líquido…</span><span data-at='7'>Combina prevención, reserva y seguro.</span><span data-at='10'>La reserva se mantiene separada de las…</span></div>"
+  },
+  {
+   "title": "Formula metas",
+   "say": "Elige una o dos metas con propósito, monto, plazo, aporte y fecha de revisión. Cotiza costos completos, incluyendo materiales, mantenimiento, cargos y transporte. Resta los fondos disponibles y divide la diferencia por los periodos restantes. Si el aporte no cabe, cambia plazo, alcance o fuente de ingreso; no dependas de rendimiento incierto ni de crédito caro para cumplir una fecha arbitraria. Guarda fondos de corto plazo de forma coherente con su necesidad de disponibilidad. Para metas de largo plazo, evalúa tolerancia al riesgo, comisiones, impuestos y regulación antes de invertir. Escribe una alternativa si hay un mes de menor ingreso. La meta debe tener un primer paso calendarizado, no solo una fecha futura. Una meta es más sólida si conoces el costo total y verificas la opción elegida. Los fondos para metas próximas suelen necesitar liquidez y estabilidad. Escribe la fecha y condición que justificarían revisar o posponer el objetivo elegido.",
+   "board": "<div class='big' data-at='0'>Formula metas</div><div class='coins'><span data-at='2'>Resta los fondos disponibles y divide la…</span><span data-at='6'>Escribe una alternativa si hay un mes…</span><span data-at='8'>Una meta es más sólida si conoces…</span></div>"
+  },
+  {
+   "title": "Protege datos y decisiones",
+   "say": "Un plan puede ser bueno en papel y fallar si una estafa o error de datos desvía el dinero. Usa contraseñas únicas, autenticación adicional, alertas y canales oficiales. Nunca compartas códigos de un solo uso ni claves para recibir ayuda. Revisa estados de cuenta, reportes disponibles y comunicaciones de proveedores. Antes de firmar, verifica identidad, licencia, costos completos y condiciones por escrito. Desconfía de garantías de alto rendimiento, eliminación de deuda o enriquecimiento rápido. Para decisiones fiscales, jurídicas, de seguros o inversión compleja, busca una persona profesional autorizada en el país y pregunta por honorarios y conflictos de interés. Guarda documentos en lugar seguro y limita acceso según necesidad. La protección preserva recursos y mantiene la capacidad de ejecutar el plan. Comprueba dominios y teléfonos oficiales antes de responder a un mensaje sobre tus cuentas. Un mensaje legítimo nunca requiere que reveles tu contraseña o código de acceso. No envíes documentos financieros por enlaces no solicitados; confirma primero el contacto oficial.",
+   "board": "<div class='big' data-at='0'>Protege datos y decisiones</div><div class='coins'><span data-at='2'>Nunca compartas códigos de un solo uso…</span><span data-at='6'>Para decisiones fiscales, jurídicas, de seguros o…</span><span data-at='9'>Comprueba dominios y teléfonos oficiales antes de…</span></div>"
+  },
+  {
+   "title": "Calendario de revisión",
+   "say": "Pon el plan en un calendario. Una revisión semanal de diez minutos sirve para actualizar gastos y próximos pagos. Cada mes, calcula el flujo, revisa tus deudas y registra los aportes. Cada trimestre, comprueba las metas, los costos y la reserva. Una vez al año, o cuando haya cambios importantes, revisa seguros, beneficiarios, ingresos y objetivos. No necesitas revisar cada inversión todos los días. Define tres indicadores simples: flujo neto, saldo de deuda prioritaria y avance de meta. Añade fecha y acción para cada indicador. Si no avanzas, investiga causa antes de cambiar todo. Un plan puede pausarse durante una emergencia; restablece prioridades cuando la situación se estabilice. Mantén una versión actualizada y registra cambios importantes para aprender qué decisiones funcionaron. En cada revisión asigna una acción, responsable y fecha en lugar de solo observar cifras. Registra tanto el resultado como el motivo de un cambio en el plan. Compara indicadores a lo largo de varios periodos y evita sacar conclusiones de una semana atípica.",
+   "board": "<div class='big' data-at='0'>Calendario de revisión</div><div class='coins'><span data-at='3'>Cada trimestre, comprueba las metas, los costos…</span><span data-at='7'>Añade fecha y acción para cada indicador.</span><span data-at='11'>En cada revisión asigna una acción, responsable…</span></div>"
+  },
+  {
+   "title": "Caso integrador",
+   "say": "Sofía recibe mil quinientos dólares netos, gasta mil trescientos veinte y tiene un flujo de ciento ochenta. Debe setecientos en una tarjeta de tasa alta, mantiene solo cien de reserva y quiere pagar una formación de seiscientos dólares en un año. Primero verifica pagos mínimos y fechas; luego separa una reserva inicial que pueda evitar nueva deuda, mientras dirige una parte del excedente a la tarjeta. Revisa si la formación tiene beca o fecha flexible y calcula el aporte mensual después de estabilizar flujo. Comprueba qué cobertura de salud ya tiene. Evita contratar otra póliza sin entender qué riesgo adicional cubriría. Fija en el calendario una revisión mensual para comparar el plan con tus gastos reales. No hay división exacta universal: Sofía debe elegir montos compatibles con obligaciones y riesgo. El ejemplo muestra cómo una decisión afecta otras prioridades. El ejemplo de Sofía muestra dependencias entre metas, deuda y liquidez, no una receta exacta. Evita interpretar la secuencia del ejemplo como recomendación individual para tu caso. Una estrategia personal cambia con liquidez, costo, seguridad e ingreso; documenta las razones del orden. Sofía también revisa el costo real y cualquier deducible de la póliza disponible antes de ajustar la reserva. Así evita duplicar protección y mantiene dinero accesible para riesgos no cubiertos.",
+   "board": "<div class='big' data-at='0'>Caso integrador</div><div class='coins'><span data-at='3'>Revisa si la formación tiene beca o…</span><span data-at='7'>No hay división exacta universal: Sofía debe…</span><span data-at='11'>Una estrategia personal cambia con liquidez, costo…</span></div>"
+  },
+  {
+   "title": "Plan de una página",
+   "say": "Crea una página con ingreso neto y fecha, gastos esenciales, flujo estimado, tres obligaciones principales, reserva actual y meta inicial, estrategia de deuda, dos objetivos como máximo, riesgos que revisarás y fechas de seguimiento. Añade una acción para las próximas cuarenta y ocho horas, como registrar pagos o pedir el contrato actualizado. No escribas datos de acceso ni compartas el archivo públicamente. Lleva el plan a una persona de confianza o profesional autorizado si necesitas otra mirada, teniendo cuidado con conflictos de interés. El plan no tiene que predecir el futuro; necesita permitirte actuar y adaptarte. Al cerrar esta primera etapa del curso, conserva herramientas y revísalas cada mes. El siguiente módulo profundizará en ahorro, interés compuesto y comercio P2P con atención a riesgos y reglas locales. Una versión de una página ayuda a conversar sin divulgar credenciales ni datos innecesarios. Conserva una copia fechada para reconocer avances y cambios de circunstancias. Actualiza el plan después de completar la acción y fija la siguiente revisión en el calendario.",
+   "board": "<div class='big' data-at='0'>Plan de una página</div><div class='coins'><span data-at='2'>No escribas datos de acceso ni compartas…</span><span data-at='5'>Al cerrar esta primera etapa del curso…</span><span data-at='8'>Conserva una copia fechada para reconocer avances…</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "¿Qué describe mejor un plan financiero personal?",
+   "options": [
+    "Un sistema conectado de decisiones y revisiones",
+    "Una predicción exacta del futuro",
+    "Una lista fija de inversiones"
+   ],
+   "answer": "Un sistema conectado de decisiones y revisiones",
+   "explanation": "El plan conecta flujo, obligaciones, riesgos y metas y se ajusta según cambian."
+  },
+  {
+   "id": "2",
+   "q": "¿Qué dato no debe contarse como dinero disponible?",
+   "options": [
+    "Una factura emitida que todavía no se cobró",
+    "Un ingreso ya recibido",
+    "Un saldo confirmado"
+   ],
+   "answer": "Una factura emitida que todavía no se cobró",
+   "explanation": "Un cobro pendiente no puede financiar gastos de hoy."
+  },
+  {
+   "id": "3",
+   "q": "Si el flujo es negativo de manera persistente y amenaza necesidades, ¿qué acción es prudente?",
+   "options": [
+    "Revisar causas y buscar apoyo antes de asumir nueva deuda",
+    "Ignorarlo y confiar en el próximo mes",
+    "Invertir el dinero que falta"
+   ],
+   "answer": "Revisar causas y buscar apoyo antes de asumir nueva deuda",
+   "explanation": "Un déficit persistente requiere entender opciones y proteger necesidades esenciales."
+  },
+  {
+   "id": "4",
+   "q": "¿Cuántas metas principales puede ser práctico priorizar al inicio?",
+   "options": [
+    "Una o dos para enfocar recursos",
+    "Todas las metas simultáneamente",
+    "Ninguna meta medible"
+   ],
+   "answer": "Una o dos para enfocar recursos",
+   "explanation": "Enfocar pocas prioridades aumenta claridad y evita dispersar aportes."
+  },
+  {
+   "id": "5",
+   "q": "¿Qué método presupuestario es mejor?",
+   "options": [
+    "El que refleje datos reales y puedas mantener",
+    "Siempre 50/30/20 sin ajustes",
+    "El más complejo disponible"
+   ],
+   "answer": "El que refleje datos reales y puedas mantener",
+   "explanation": "Los métodos son herramientas y deben ajustarse a circunstancias reales."
+  },
+  {
+   "id": "6",
+   "q": "¿Qué debe incluir una evaluación de refinanciamiento?",
+   "options": [
+    "Tasa, cargos, plazo, garantías y costo total",
+    "Solo la cuota del primer mes",
+    "El nombre comercial"
+   ],
+   "answer": "Tasa, cargos, plazo, garantías y costo total",
+   "explanation": "Una cuota baja puede ocultar mayor costo o riesgo por plazo y garantías."
+  },
+  {
+   "id": "7",
+   "q": "¿Cómo puede comenzar una persona a construir resiliencia financiera?",
+   "options": [
+    "Con una reserva inicial alcanzable y revisión de riesgos",
+    "Esperando a tener miles para ahorrar",
+    "Comprando cualquier póliza ofrecida"
+   ],
+   "answer": "Con una reserva inicial alcanzable y revisión de riesgos",
+   "explanation": "Una reserva pequeña y un mapa de riesgos son pasos graduales."
+  },
+  {
+   "id": "8",
+   "q": "Una meta requiere 600 dólares en 12 meses y no hay saldo inicial. ¿Qué aporte mensual simple se necesita?",
+   "options": [
+    "50 dólares",
+    "12 dólares",
+    "600 dólares"
+   ],
+   "answer": "50 dólares",
+   "explanation": "Se divide el monto objetivo entre doce meses."
+  },
+  {
+   "id": "9",
+   "q": "¿Qué regla protege frente a ofertas sospechosas?",
+   "options": [
+    "Verificar identidad, licencia y condiciones por canales independientes",
+    "Compartir claves si prometen acelerar el trámite",
+    "Pagar primero para no perder la oportunidad"
+   ],
+   "answer": "Verificar identidad, licencia y condiciones por canales independientes",
+   "explanation": "La verificación y lectura reducen la exposición a fraude y presión."
+  },
+  {
+   "id": "10",
+   "q": "¿Qué frecuencia sirve para revisar flujo y deuda?",
+   "options": [
+    "Mensual, con revisiones más amplias en otros intervalos",
+    "Cada minuto",
+    "Solo después de un problema"
+   ],
+   "answer": "Mensual, con revisiones más amplias en otros intervalos",
+   "explanation": "La rutina mensual permite detectar cambios sin exigir monitoreo constante."
+  },
+  {
+   "id": "11",
+   "q": "¿Qué hacer si el aporte de una meta no cabe en el presupuesto?",
+   "options": [
+    "Ajustar plazo, alcance o fuente de ingreso",
+    "Suponer un rendimiento garantizado",
+    "Usar deuda cara automáticamente"
+   ],
+   "answer": "Ajustar plazo, alcance o fuente de ingreso",
+   "explanation": "Ajustar variables produce un plan viable y evita depender de resultados inciertos."
+  },
+  {
+   "id": "12",
+   "q": "¿Qué información debe evitarse en el plan guardado?",
+   "options": [
+    "Contraseñas y códigos de acceso",
+    "Fechas de revisión",
+    "Objetivo mensual"
+   ],
+   "answer": "Contraseñas y códigos de acceso",
+   "explanation": "Las credenciales no deben guardarse en un documento financiero general."
+  },
+  {
+   "id": "13",
+   "q": "¿Por qué el ejemplo de Sofía no da una división universal exacta?",
+   "options": [
+    "Sus montos dependen de obligaciones, riesgos y opciones verificadas",
+    "Porque los planes nunca incluyen números",
+    "Porque los ejemplos no sirven"
+   ],
+   "answer": "Sus montos dependen de obligaciones, riesgos y opciones verificadas",
+   "explanation": "La asignación debe ajustarse a circunstancias individuales."
+  },
+  {
+   "id": "14",
+   "q": "¿Qué acción convierte un plan en algo ejecutable?",
+   "options": [
+    "Calendarizar un primer paso concreto y una revisión",
+    "Esperar a que todo sea perfecto",
+    "Cambiar prioridades a diario"
+   ],
+   "answer": "Calendarizar un primer paso concreto y una revisión",
+   "explanation": "La acción y la revisión conectan la intención con el seguimiento."
+  }
+ ]
+}

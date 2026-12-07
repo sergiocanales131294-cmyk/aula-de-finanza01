@@ -85,14 +85,14 @@ function setMain(){mainBtn.textContent=!started?"▶ Iniciar clase":finished?"�
 /* pizarra y subtítulo sincronizados con la voz */
 function showStep(){var s=steps[si];audioAttemptedKey="";audioUnavailableKey="";audioResumeTime=0;$("board").innerHTML=s.board;
  parts=(s.say.match(/[^.!?]+[.!?]*/g)||[s.say]).map(function(x){return x.trim()}).filter(Boolean);
- items=[].slice.call($("board").querySelectorAll(".coins span,.bars>div"));
+ items=[].slice.call($("board").querySelectorAll(".big,.coins span,.bars>div,.board>div:not(.big):not(.coins):not(.bars)"));
  var stop={"para":1,"como":1,"desde":1,"sobre":1,"entre":1,"tus":1,"sus":1,"todo":1,"cada":1,"porque":1,"cuando":1,"donde":1,"tambien":1,"hacia":1,"antes":1,"despues":1};
  var numberWords={"0":"cero","1":"uno una un","2":"dos","3":"tres","4":"cuatro","5":"cinco","6":"seis","7":"siete","8":"ocho","9":"nueve","10":"diez","12":"doce","15":"quince","20":"veinte","24":"veinticuatro","30":"treinta","50":"cincuenta","100":"cien ciento","200":"doscientos","250":"doscientos cincuenta","300":"trescientos","400":"cuatrocientos","800":"ochocientos","1000":"mil","1100":"mil cien","3000":"tres mil","3500":"tres mil quinientos"};
  function words(t){var raw=(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().match(/[a-z0-9]+/g)||[];return raw.reduce(function(out,w){return out.concat(numberWords[w]?numberWords[w].split(" "):[w])},[])}
  itemCues=items.map(function(e,j){var explicit=parseInt(e.getAttribute("data-at"),10);if(Number.isFinite(explicit))return Math.max(0,Math.min(parts.length-1,explicit));
-  var label=words(e.textContent).filter(function(w){return w.length>3&&!stop[w]}),best=-1,bscore=0;
-  parts.forEach(function(p,k){var sentence=words(p),hits=label.filter(function(w){return sentence.indexOf(w)>=0}).length,score=label.length?hits/label.length:0;if(score>bscore){bscore=score;best=k}});
-  return best>=0&&bscore>=.34?best:Math.floor(j*parts.length/Math.max(1,items.length))});
+  var label=words(e.textContent).filter(function(w){return w.length>3&&!stop[w]}),cue=-1;
+  parts.forEach(function(p,k){var sentence=words(p),hits=label.filter(function(w){return sentence.indexOf(w)>=0}).length,score=label.length?hits/label.length:0;if(cue<0&&score>=.32)cue=k});
+  return cue>=0?cue:Math.floor(j*parts.length/Math.max(1,items.length))});
  items.forEach(function(e){e.classList.add("pend")});
  if(sk>=parts.length)sk=0;$("status").textContent="Paso "+(si+1)+" de "+steps.length;setMain()}
 function mark(){var n=parts.length;$("cap").textContent=parts[sk];
