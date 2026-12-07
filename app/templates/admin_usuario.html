@@ -7,6 +7,7 @@
   </div>
   <div style="display:flex;gap:.5rem;flex-wrap:wrap">
     <span class="badge {{ 'ok' if not target.admin_suspended else 'bad' }}">{{ 'Suspendido' if target.admin_suspended else 'Acceso normal' }}</span>
+    {% if test_access_allowed %}<span class="badge {{ 'ok' if target.test_access else 'bad' }}">{{ 'Estudiante de prueba: acceso completo' if target.test_access else 'Estudiante de prueba: sin acceso' }}</span>{% endif %}
     <form method="post" action="/admin/usuario/{{ target.id }}/suspender" style="display:inline"><button class="btn ghost" type="submit" onclick="return confirm('¿Cambiar el estado de acceso de este usuario?')">{{ 'Reactivar' if target.admin_suspended else 'Suspender' }}</button></form>
   </div>
 </div>
@@ -36,6 +37,17 @@
     {% endfor %}
   </div>
 </div>
+
+{% if test_access_allowed %}
+<div class="card" style="margin:1rem 0">
+  <b>Cuenta estudiante de pruebas</b>
+  <p class="note" style="margin:.4rem 0 .8rem">Esta cuenta es la única autorizada para pruebas. Al habilitarla, podrá recorrer todas las clases sin suscripción ni alterar el acceso de otras personas. Su progreso sigue siendo independiente y se puede revocar desde aquí.</p>
+  <form method="post" action="/admin/usuario/{{ target.id }}/acceso-prueba">
+    <input type="hidden" name="enabled" value="{{ 0 if target.test_access else 1 }}">
+    <button class="btn {{ 'ghost' if target.test_access else '' }}" type="submit">{{ 'Revocar acceso de prueba' if target.test_access else 'Habilitar curso completo para pruebas' }}</button>
+  </form>
+</div>
+{% endif %}
 
 <div class="panel-grid">
   <div class="card">

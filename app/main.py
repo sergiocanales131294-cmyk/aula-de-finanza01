@@ -48,6 +48,9 @@ REF_MONTHS = int(os.getenv("REFERRAL_MONTHS", "1"))         # cuantos pagos de c
 REF_MIN = os.getenv("REFERRAL_MIN_PAYOUT", "60")            # saldo minimo para retirar (USD)
 REF_WINDOW_DAYS = int(os.getenv("REFERRAL_WINDOW_DAYS", "30"))  # dias gratis para referir tras completar el curso
 CONTACT = os.getenv("CONTACT_EMAIL", "")
+# Único correo elegible para una cuenta de pruebas de estudiante; el acceso
+# se concede manualmente desde administración después de que la persona se registre.
+TEST_STUDENT_EMAIL = (os.getenv("TEST_STUDENT_EMAIL") or "serch6069@gmail.com").strip().lower()
 BUSINESS_NAME = os.getenv("BUSINESS_NAME", "")
 BUSINESS_COUNTRY = os.getenv("BUSINESS_COUNTRY", "")
 BUSINESS_ADDRESS = os.getenv("BUSINESS_ADDRESS", "")
@@ -140,7 +143,7 @@ def db():
 # Migraciones de columnas (idempotentes). Se ejecutan en lifespan al arranque.
 _MIGRATION_COLS = ("ref_code TEXT", "referred_by TEXT", "course_completed_at TEXT",
                    "alumni_until TEXT", "ref_window_until TEXT", "admin_suspended INTEGER NOT NULL DEFAULT 0",
-                   "alumni_sub_id TEXT")
+                   "alumni_sub_id TEXT", "test_access INTEGER NOT NULL DEFAULT 0")
 _MIGRATION_COMMISSION_COLS = ("paid_at TEXT", "updated_at TEXT")
 _MIGRATION_PAYOUT_COLS = ("account TEXT", "network TEXT")
 
@@ -292,7 +295,10 @@ def current_user(request):
 
 def is_admin(u): return bool(u) and u["email"] in ADMINS
 
-def can_open(u, done, m, l): return is_admin(u) or lesson_open(done, m, l)
+def is_test_student(u):
+    return bool(u) and (u["email"] or "").strip().lower() == TEST_STUDENT_EMAIL and bool(u["test_access"])
+
+def can_open(u, done, m, l): return is_admin(u) or is_test_student(u) or lesson_open(done, m, l)
 
 def done_keys(uid):
     with get_db() as c:
@@ -386,7 +392,8 @@ def alumni_active(u):
 
 def is_active(u):
     if is_admin(u): return True
-    if u["admin_suspended"]: return False
+    if not u or u["admin_suspended"]: return False
+    if is_test_student(u): return True
     if alumni_active(u): return True
     if u["sub_status"] in ("active", "on_trial"): return True
     if u["sub_status"] == "cancelled" and u["ends_at"]:
@@ -397,9 +404,9 @@ def is_active(u):
     return False
 
 def ref_eligible(u):
-    """Acceso al menu de referidos: admin, o curso completo + (ventana gratis o alumni o suscripcion)."""
+    """Acceso al menú de referidos: excluye cuentas de prueba de estudiante."""
     if is_admin(u): return True
-    if not u or not course_complete(u): return False
+    if not u or is_test_student(u) or not course_complete(u): return False
     return window_active(u) or alumni_active(u) or is_active(u)
 
 def ref_window_state(u):
@@ -987,10 +994,11 @@ def dashboard(request: Request):
                     ("soon" if can_open(u, done, n, i) and not has else "locked"))
             title = m["lessons"][i - 1] if i <= len(m["lessons"]) else f"Clase {i}"
             lessons.append({"i": i, "title": title, "state": state})
-        mods.append({**m, "open": adm or module_open(done, n), "done": module_done(done, n),
+        mods.append({**m, "open": adm or is_test_student(u) or module_open(done, n), "done": module_done(done, n),
                      "count": sum(1 for x in lessons if x["state"] == "done"), "lessons": lessons})
     return render(request, "curso.html", mods=mods, n=LESSONS_PER_MODULE,
-                  all_done=all(x["done"] for x in mods), admin=adm, has_final_cert=bool(u["course_completed_at"]))
+                  all_done=all(x["done"] for x in mods), admin=adm, test_student=is_test_student(u),
+                  has_final_cert=bool(u["course_completed_at"]))
 
 def support_csrf(request: Request):
     token = request.session.get("support_csrf")
@@ -2003,8 +2011,9 @@ def admin_user_detail(request: Request, uid: int):
         payouts = c.execute("SELECT * FROM payout_requests WHERE user_id=? ORDER BY id DESC", (uid,)).fetchall()
     total = len(CURSO) * LESSONS_PER_MODULE
     mods = [{**m, "count": sum(1 for i in range(1, LESSONS_PER_MODULE + 1) if f"{m['n']}-{i}" in done)} for m in CURSO]
+    test_access_allowed = (target["email"].strip().lower() == TEST_STUDENT_EMAIL and not is_admin(target))
     return render(request, "admin_usuario.html", target=target, mods=mods, approved=len(done), total=total,
-                  n=LESSONS_PER_MODULE,
+                  test_access_allowed=test_access_allowed, n=LESSONS_PER_MODULE,
                   attempts=attempts, certs=certs, payments=payments, comms_ref=comms_ref,
                   comms_referred=comms_referred, payouts=payouts)
 
@@ -2093,6 +2102,22 @@ def admin_toggle_user_suspension(request: Request, uid: int):
         c.execute("UPDATE users SET admin_suspended=? WHERE id=?", (0 if row["admin_suspended"] else 1, uid))
     audit(admin["email"], "reactivar_usuario" if row["admin_suspended"] else "suspender_usuario", uid)
     return RedirectResponse("/admin/panel#usuarios", 303)
+
+@app.post("/admin/usuario/{uid}/acceso-prueba")
+def admin_set_test_student_access(request: Request, uid: int, enabled: str = Form(...)):
+    admin = current_user(request)
+    if not is_admin(admin): raise HTTPException(403)
+    if enabled not in {"0", "1"}: raise HTTPException(400, "Estado de acceso inválido.")
+    with get_db() as c:
+        target = c.execute("SELECT id,email,admin_suspended FROM users WHERE id=?", (uid,)).fetchone()
+        if not target: raise HTTPException(404, "Usuario no encontrado.")
+        if target["email"].strip().lower() != TEST_STUDENT_EMAIL or is_admin(target):
+            raise HTTPException(403, "Solo se puede administrar la cuenta de estudiante de pruebas configurada.")
+        if enabled == "1" and target["admin_suspended"]:
+            raise HTTPException(400, "Reactiva la cuenta antes de dar acceso de prueba.")
+        c.execute("UPDATE users SET test_access=? WHERE id=?", (int(enabled), uid))
+    audit(admin["email"], "habilitar_acceso_estudiante_prueba" if enabled == "1" else "revocar_acceso_estudiante_prueba", uid, TEST_STUDENT_EMAIL)
+    return RedirectResponse(f"/admin/usuario/{uid}", 303)
 
 
 # ---------- gestión educativa (contenido de lecciones) ----------
