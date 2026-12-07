@@ -1,0 +1,223 @@
+{
+ "title": "Fondos indexados y ETF",
+ "objective": "Entender índices, fondos que los siguen, ETF, diversificación interna, método de réplica, custodia y riesgos que permanecen.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "Qué es un índice",
+   "say": "En esta parte vamos a trabajar qué es un índice. Un índice aplica reglas para seleccionar y ponderar activos. Revisa quién lo mantiene, qué contiene y con qué frecuencia cambia. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Llévalo a una decisión concreta: Índice = reglas de selección y ponderación. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe índice = reglas de selección y ponderación y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Prueba el escenario contrario: imagina que el precio cae, que nadie compra o que el proveedor se retrasa. Decide qué harías antes de comprometer recursos. Si una alternativa no tiene salida razonable, reduce alcance o pospón la acción. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
+   "board": "<div class='big' data-at='0'>Qué es un índice</div><div class='coins'><span data-at='5'>Índice = reglas de selección y ponderación</span><span data-at='7'>Para aplicarlo, escribe índice = reglas de selección y ponderación y revísalo frente al objetivo de la clase.</span><span data-at='12'>Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.</span></div>"
+  },
+  {
+   "title": "Fondo indexado",
+   "say": "En esta parte vamos a trabajar fondo indexado. Un fondo intenta seguir un índice antes o después de costos, según su método. Puede desviarse y sufrir las mismas caídas del mercado. Separa el hecho verificable de tu interpretación y de lo que todavía supones. Anota fuente, moneda, plazo y fecha. Esa disciplina evita que una cifra de publicidad se convierta en una conclusión personal. Llévalo a una decisión concreta: Seguir un índice no elimina pérdidas. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe seguir un índice no elimina pérdidas y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Habla de resultados con precisión. Distingue lo que observaste, lo que calculaste y lo que esperas. Esa separación protege a quien toma decisiones y evita presentar una proyección como garantía o un experimento pequeño como prueba definitiva. Guarda la fuente de la tasa y la fecha en que consultaste sus condiciones.",
+   "board": "<div class='big' data-at='0'>Fondo indexado</div><div class='coins'><span data-at='6'>Seguir un índice no elimina pérdidas</span><span data-at='8'>Para aplicarlo, escribe seguir un índice no elimina pérdidas y revísalo frente al objetivo de la clase.</span><span data-at='13'>Guarda la fuente de la tasa y la fecha en que consultaste sus condiciones.</span></div>"
+  },
+  {
+   "title": "ETF como formato",
+   "say": "En esta parte vamos a trabajar etf como formato. Un ETF se negocia en bolsa durante el día; el precio puede diferir del valor de sus activos y hay costos de operación. Compara opciones en condiciones equivalentes. Usa el mismo monto, periodo, moneda y costos, e incluye un escenario desfavorable. Un cálculo exacto bajo supuestos débiles sigue siendo una estimación frágil. Llévalo a una decisión concreta: ETF describe negociación, no garantía. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe etf describe negociación, no garantía y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. El ejercicio puede hacerse con números ficticios. No publiques saldos, claves, contactos ni información de clientes. Si una decisión involucra dinero importante, impuestos o contratos, confirma los requisitos con una fuente oficial o una persona profesional local. Escribe qué pérdida puedes tolerar sin afectar obligaciones cercanas ni reserva.",
+   "board": "<div class='big' data-at='0'>ETF como formato</div><div class='coins'><span data-at='5'>ETF describe negociación, no garantía</span><span data-at='7'>Para aplicarlo, escribe etf describe negociación, no garantía y revísalo frente al objetivo de la clase.</span><span data-at='12'>Escribe qué pérdida puedes tolerar sin afectar obligaciones cercanas ni reserva.</span></div>"
+  },
+  {
+   "title": "Composición",
+   "say": "En esta parte vamos a trabajar composición. Lee principales posiciones, sectores, países y moneda. Un fondo con cientos de títulos puede estar muy concentrado en unas pocas empresas. Al revisar el ejemplo, pregunta quién paga, por qué y bajo qué condiciones. Si la respuesta depende de encontrar a otra persona que compre más caro, identifica la contraparte y la posibilidad de no poder salir. Llévalo a una decisión concreta: Número de títulos no mide concentración. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe número de títulos no mide concentración y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Al final, formula una acción que puedas completar esta semana y una condición para detenerte. Una acción pequeña y revisable genera evidencia; una promesa grande sin presupuesto ni responsable solo aumenta la presión. Compara el costo total con una alternativa sencilla de liquidez conocida.",
+   "board": "<div class='big' data-at='0'>Composición</div><div class='coins'><span data-at='5'>Número de títulos no mide concentración</span><span data-at='7'>Para aplicarlo, escribe número de títulos no mide concentración y revísalo frente al objetivo de la clase.</span><span data-at='11'>Compara el costo total con una alternativa sencilla de liquidez conocida.</span></div>"
+  },
+  {
+   "title": "Método de réplica",
+   "say": "En esta parte vamos a trabajar método de réplica. La réplica puede ser física o usar derivados; la estructura altera contraparte, seguimiento y riesgos. Revisa el folleto oficial. La información histórica puede ilustrar variaciones, pero no establece qué ocurrirá. Revisa periodo, muestra y método; no extrapoles una racha favorable como si fuera una regla del activo. Llévalo a una decisión concreta: Comprueba cómo sigue el índice. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe comprueba cómo sigue el índice y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Compara la opción con lo que haces actualmente, incluido no hacer nada. Cambiar tiene costos de tiempo, aprendizaje y riesgo. La alternativa nueva debe resolver un problema real, no solo parecer novedosa o sofisticada. Revisa posiciones superpuestas antes de afirmar que la cartera está diversificada.",
+   "board": "<div class='big' data-at='0'>Método de réplica</div><div class='coins'><span data-at='5'>Comprueba cómo sigue el índice</span><span data-at='7'>Para aplicarlo, escribe comprueba cómo sigue el índice y revísalo frente al objetivo de la clase.</span><span data-at='12'>Revisa posiciones superpuestas antes de afirmar que la cartera está diversificada.</span></div>"
+  },
+  {
+   "title": "Costo total",
+   "say": "En esta parte vamos a trabajar costo total. Suma comisión anual, operación, diferencial, custodia y cambio de moneda. Compara el mismo monto y plazo. Piensa en la liquidez como una condición, no como un beneficio abstracto. Si aparece una necesidad urgente, vender puede implicar demora, descuento o penalidad; mantén una alternativa para obligaciones cercanas. Llévalo a una decisión concreta: Incluye costos visibles e implícitos. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe incluye costos visibles e implícitos y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Una métrica necesita denominador y periodo. Especifica cuántas personas, cuántas operaciones o cuánto tiempo representa. Sin ese contexto, un porcentaje puede parecer impresionante y ocultar que la muestra es demasiado pequeña. Marca la fecha de uso del dinero y calcula cuánto acceso necesitas.",
+   "board": "<div class='big' data-at='0'>Costo total</div><div class='coins'><span data-at='5'>Incluye costos visibles e implícitos</span><span data-at='7'>Para aplicarlo, escribe incluye costos visibles e implícitos y revísalo frente al objetivo de la clase.</span><span data-at='12'>Marca la fecha de uso del dinero y calcula cuánto acceso necesitas.</span></div>"
+  },
+  {
+   "title": "Ejemplo de comisión",
+   "say": "En esta parte vamos a trabajar ejemplo de comisión. Sobre 10,000 dólares, 0.20 por ciento anual equivale a 20 dólares antes de otras tarifas y variaciones. Evalúa también costos de conducta: una estrategia que requiere reaccionar cada hora puede inducir errores o no ser sostenible. Elige un proceso que puedas entender, registrar y revisar con calma. Llévalo a una decisión concreta: $10,000 × 0.20% = $20/año. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe $10,000 × 0.20% = $20/año y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Pide permiso antes de registrar conversaciones, usar testimonios o compartir un caso. Quita datos que identifiquen a una persona y ofrece una forma simple de retirar consentimiento cuando corresponda. Espera el intervalo definido antes de responder a una subida o caída.",
+   "board": "<div class='big' data-at='0'>Ejemplo de comisión</div><div class='coins'><span data-at='4'>$10,000 × 0.20% = $20/año</span><span data-at='6'>Para aplicarlo, escribe $10,000 × 0.20% = $20/año y revísalo frente al objetivo de la clase.</span><span data-at='10'>Espera el intervalo definido antes de responder a una subida o caída.</span></div>"
+  },
+  {
+   "title": "Seguimiento",
+   "say": "En esta parte vamos a trabajar seguimiento. La diferencia entre el resultado del fondo y el índice puede surgir de costos, efectivo, muestreo e impuestos. No esperes una réplica perfecta. Antes de actuar, comprueba quién custodia los fondos y qué recurso tienes si surge una disputa. Un intermediario puede fallar, cambiar términos o limitar retiros; verifica documentos y jurisdicción. Llévalo a una decisión concreta: Revisa error de seguimiento. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe revisa error de seguimiento y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Revisa el plan cuando cambie una condición importante, no solo cuando el resultado sea favorable. Actualizar una decisión con nueva evidencia es una señal de criterio, no una falta de constancia. Incluye cargos e impuestos aplicables en el registro de cada operación.",
+   "board": "<div class='big' data-at='0'>Seguimiento</div><div class='coins'><span data-at='5'>Revisa error de seguimiento</span><span data-at='7'>Para aplicarlo, escribe revisa error de seguimiento y revísalo frente al objetivo de la clase.</span><span data-at='11'>Incluye cargos e impuestos aplicables en el registro de cada operación.</span></div>"
+  },
+  {
+   "title": "Riesgos de mercado",
+   "say": "En esta parte vamos a trabajar riesgos de mercado. Un ETF puede caer aunque sea diversificado; además existen riesgos de liquidez, horario, precio y moneda. No busques una respuesta universal. Dos personas con ingresos, dependientes, deudas y fechas distintas pueden necesitar decisiones diferentes. Este material enseña criterios generales, no reemplaza una recomendación regulada personalizada. Llévalo a una decisión concreta: Diversificación no evita caída general. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe diversificación no evita caída general y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Haz una pausa y revisa una pregunta concreta: qué dato respalda la afirmación, qué información falta y quién se beneficia si aceptas la propuesta. Una respuesta verificable es más útil que una cifra redondeada o una promesa convincente. Verifica licencias y custodia sin usar enlaces enviados por el promotor.",
+   "board": "<div class='big' data-at='0'>Riesgos de mercado</div><div class='coins'><span data-at='5'>Diversificación no evita caída general</span><span data-at='7'>Para aplicarlo, escribe diversificación no evita caída general y revísalo frente al objetivo de la clase.</span><span data-at='11'>Verifica licencias y custodia sin usar enlaces enviados por el promotor.</span></div>"
+  },
+  {
+   "title": "Selección responsable",
+   "say": "En esta parte vamos a trabajar selección responsable. Verifica símbolo, bolsa, moneda, clase de participación, domicilio y documentos. Dos fondos con nombres parecidos pueden tener condiciones distintas. Una vez definida la regla, registra por qué la elegiste y qué evento la cambiaría. No conviertas cada variación pequeña en una orden; revisa cuando haya nueva información relevante o cambie tu situación. Un fondo de 10,000 dólares cobra 0.20 por ciento anual: el costo ilustrativo es 20 dólares antes de otros cargos y variaciones. Llévalo a una decisión concreta: Confirma el instrumento exacto. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe confirma el instrumento exacto y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Mantén un registro sencillo con fecha, fuente, costo y decisión. Si más adelante corriges una hipótesis, conserva el motivo del cambio. La trazabilidad te ayudará a aprender sin culparte por un resultado que no podías conocer de antemano. Registra los límites de tu política y quién está autorizado a modificarlos.",
+   "board": "<div class='big' data-at='0'>Selección responsable</div><div class='coins'><span data-at='5'>Un fondo de 10,000 dólares cobra 0.20 por ciento anual: el costo ilustrativo es 20 dólares antes de otros cargos y variaciones.</span><span data-at='6'>Confirma el instrumento exacto</span><span data-at='8'>Para aplicarlo, escribe confirma el instrumento exacto y revísalo frente al objetivo de la clase.</span><span data-at='13'>Registra los límites de tu política y quién está autorizado a modificarlos.</span></div>"
+  },
+  {
+   "title": "Caso de análisis",
+   "say": "En esta parte vamos a trabajar caso de análisis. Compara dos fondos del mismo índice observando costo anual, diferencial, seguimiento y custodia; la tasa más baja no decide todo por sí sola. Al cerrar, explica la decisión en una frase y señala el riesgo principal. Si necesitas usar palabras que no entiendes o no puedes describir la posible pérdida, todavía falta investigar. Llévalo a una decisión concreta: Compara costo, réplica y condiciones. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe compara costo, réplica y condiciones y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Prueba el escenario contrario: imagina que el precio cae, que nadie compra o que el proveedor se retrasa. Decide qué harías antes de comprometer recursos. Si una alternativa no tiene salida razonable, reduce alcance o pospón la acción. Revisa la decisión con datos nuevos, no con una promesa de rendimiento.",
+   "board": "<div class='big' data-at='0'>Caso de análisis</div><div class='coins'><span data-at='4'>Compara costo, réplica y condiciones</span><span data-at='6'>Para aplicarlo, escribe compara costo, réplica y condiciones y revísalo frente al objetivo de la clase.</span><span data-at='11'>Revisa la decisión con datos nuevos, no con una promesa de rendimiento.</span></div>"
+  },
+  {
+   "title": "Cierre",
+   "say": "En esta parte vamos a trabajar cierre. Un fondo indexado puede facilitar diversificación y un ETF puede facilitar negociación; ninguno garantiza ganancia. Lee documentos y encaja el producto con la meta. La práctica de hoy es educativa. Puedes usar cifras ficticias y no hace falta invertir ni compartir datos personales para completar el ejercicio. La prioridad es entender el proceso y reconocer límites. Llévalo a una decisión concreta: Comprende estructura, riesgos y costos. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe comprende estructura, riesgos y costos y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Habla de resultados con precisión. Distingue lo que observaste, lo que calculaste y lo que esperas. Esa separación protege a quien toma decisiones y evita presentar una proyección como garantía o un experimento pequeño como prueba definitiva. Conserva una alternativa si el resultado o el acceso no cumplen lo esperado.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='coins'><span data-at='6'>Comprende estructura, riesgos y costos</span><span data-at='8'>Para aplicarlo, escribe comprende estructura, riesgos y costos y revísalo frente al objetivo de la clase.</span><span data-at='13'>Conserva una alternativa si el resultado o el acceso no cumplen lo esperado.</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "Al trabajar «Qué es un índice», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Índice = reglas de selección y ponderación",
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Índice = reglas de selección y ponderación",
+   "explanation": "Índice = reglas de selección y ponderación. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "2",
+   "q": "Al trabajar «Fondo indexado», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Seguir un índice no elimina pérdidas",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Seguir un índice no elimina pérdidas",
+   "explanation": "Seguir un índice no elimina pérdidas. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "3",
+   "q": "Al trabajar «ETF como formato», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida",
+    "ETF describe negociación, no garantía"
+   ],
+   "answer": "ETF describe negociación, no garantía",
+   "explanation": "ETF describe negociación, no garantía. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "4",
+   "q": "Al trabajar «Composición», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Número de títulos no mide concentración",
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Número de títulos no mide concentración",
+   "explanation": "Número de títulos no mide concentración. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "5",
+   "q": "Al trabajar «Método de réplica», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Comprueba cómo sigue el índice",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Comprueba cómo sigue el índice",
+   "explanation": "Comprueba cómo sigue el índice. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "6",
+   "q": "Al trabajar «Costo total», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida",
+    "Incluye costos visibles e implícitos"
+   ],
+   "answer": "Incluye costos visibles e implícitos",
+   "explanation": "Incluye costos visibles e implícitos. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "7",
+   "q": "Al trabajar «Ejemplo de comisión», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "$10,000 × 0.20% = $20/año",
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "$10,000 × 0.20% = $20/año",
+   "explanation": "$10,000 × 0.20% = $20/año. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "8",
+   "q": "Al trabajar «Seguimiento», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Revisa error de seguimiento",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Revisa error de seguimiento",
+   "explanation": "Revisa error de seguimiento. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "9",
+   "q": "Al trabajar «Riesgos de mercado», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida",
+    "Diversificación no evita caída general"
+   ],
+   "answer": "Diversificación no evita caída general",
+   "explanation": "Diversificación no evita caída general. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "10",
+   "q": "Al trabajar «Selección responsable», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Confirma el instrumento exacto",
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Confirma el instrumento exacto",
+   "explanation": "Confirma el instrumento exacto. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "11",
+   "q": "Al trabajar «Caso de análisis», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Compara costo, réplica y condiciones",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Compara costo, réplica y condiciones",
+   "explanation": "Compara costo, réplica y condiciones. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "12",
+   "q": "Al trabajar «Cierre», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida",
+    "Comprende estructura, riesgos y costos"
+   ],
+   "answer": "Comprende estructura, riesgos y costos",
+   "explanation": "Comprende estructura, riesgos y costos. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "13",
+   "q": "¿Qué documento ayuda a mantener un proceso coherente ante subidas y caídas?",
+   "options": [
+    "Una política de inversión con objetivo, horizonte, límites y revisión",
+    "Una predicción de precios diaria",
+    "Una lista de activos recomendados por redes"
+   ],
+   "answer": "Una política de inversión con objetivo, horizonte, límites y revisión",
+   "explanation": "La política organiza decisiones bajo supuestos y límites personales; no predice el mercado."
+  },
+  {
+   "id": "14",
+   "q": "¿Qué debe hacerse si no se entiende la custodia o el costo de salida?",
+   "options": [
+    "Pausar y verificar condiciones con fuentes independientes",
+    "Transferir para probar con dinero esencial",
+    "Confiar en una captura del promotor"
+   ],
+   "answer": "Pausar y verificar condiciones con fuentes independientes",
+   "explanation": "Comprender custodia, cargos y retiros es necesario antes de comprometer capital."
+  }
+ ]
+}

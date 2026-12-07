@@ -51,7 +51,9 @@ def normalize(text: str) -> str:
 
 
 def sentences(text: str) -> list[str]:
-    return [part.strip() for part in re.findall(r"[^.!?]+[.!?]*", text) if part.strip()]
+    # A decimal point is not a sentence boundary (for example, 0.20%).
+    protected = re.sub(r"(?<=\d)\.(?=\d)", "\x00", text)
+    return [part.replace("\x00", ".").strip() for part in re.findall(r"[^.!?]+[.!?]*", protected) if part.strip()]
 
 
 def number_value(words: list[str]) -> int | None:

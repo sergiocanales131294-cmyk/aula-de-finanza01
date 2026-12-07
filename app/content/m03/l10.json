@@ -1,0 +1,223 @@
+{
+ "title": "Tu política de inversión (integrador)",
+ "objective": "Redactar una política personal con objetivos, horizonte, liquidez, límites de pérdida, diversificación, costos y reglas de revisión.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "Propósito y plazo",
+   "say": "En esta parte vamos a trabajar propósito y plazo. Una política comienza por qué objetivo financia la cartera, cuándo se usará el dinero y qué necesidades quedan fuera. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Llévalo a una decisión concreta: Escribe objetivo y fecha de uso. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe escribe objetivo y fecha de uso y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Haz una pausa y revisa una pregunta concreta: qué dato respalda la afirmación, qué información falta y quién se beneficia si aceptas la propuesta. Una respuesta verificable es más útil que una cifra redondeada o una promesa convincente. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
+   "board": "<div class='big' data-at='0'>Propósito y plazo</div><div class='coins'><span data-at='4'>Escribe objetivo y fecha de uso</span><span data-at='6'>Para aplicarlo, escribe escribe objetivo y fecha de uso y revísalo frente al objetivo de la clase.</span><span data-at='10'>Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.</span></div>"
+  },
+  {
+   "title": "Situación y capacidad",
+   "say": "En esta parte vamos a trabajar situación y capacidad. Describe ingresos, deudas, reserva, dependientes y capacidad de pérdida sin incluir contraseñas ni datos que no sean necesarios. Separa el hecho verificable de tu interpretación y de lo que todavía supones. Anota fuente, moneda, plazo y fecha. Esa disciplina evita que una cifra de publicidad se convierta en una conclusión personal. Llévalo a una decisión concreta: Evalúa capacidad real de pérdida. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe evalúa capacidad real de pérdida y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Mantén un registro sencillo con fecha, fuente, costo y decisión. Si más adelante corriges una hipótesis, conserva el motivo del cambio. La trazabilidad te ayudará a aprender sin culparte por un resultado que no podías conocer de antemano. Guarda la fuente de la tasa y la fecha en que consultaste sus condiciones.",
+   "board": "<div class='big' data-at='0'>Situación y capacidad</div><div class='coins'><span data-at='5'>Evalúa capacidad real de pérdida</span><span data-at='7'>Para aplicarlo, escribe evalúa capacidad real de pérdida y revísalo frente al objetivo de la clase.</span><span data-at='12'>Guarda la fuente de la tasa y la fecha en que consultaste sus condiciones.</span></div>"
+  },
+  {
+   "title": "Asignación",
+   "say": "En esta parte vamos a trabajar asignación. Define una mezcla objetivo que entiendas y por qué sirve a la meta. No existe una asignación universal. Compara opciones en condiciones equivalentes. Usa el mismo monto, periodo, moneda y costos, e incluye un escenario desfavorable. Un cálculo exacto bajo supuestos débiles sigue siendo una estimación frágil. Llévalo a una decisión concreta: Porcentaje elegido con motivo y riesgo. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe porcentaje elegido con motivo y riesgo y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Prueba el escenario contrario: imagina que el precio cae, que nadie compra o que el proveedor se retrasa. Decide qué harías antes de comprometer recursos. Si una alternativa no tiene salida razonable, reduce alcance o pospón la acción. Escribe qué pérdida puedes tolerar sin afectar obligaciones cercanas ni reserva.",
+   "board": "<div class='big' data-at='0'>Asignación</div><div class='coins'><span data-at='6'>Porcentaje elegido con motivo y riesgo</span><span data-at='8'>Para aplicarlo, escribe porcentaje elegido con motivo y riesgo y revísalo frente al objetivo de la clase.</span><span data-at='13'>Escribe qué pérdida puedes tolerar sin afectar obligaciones cercanas ni reserva.</span></div>"
+  },
+  {
+   "title": "Límite de riesgo",
+   "say": "En esta parte vamos a trabajar límite de riesgo. Describe una pérdida o condición que te haría revisar. El límite debe basarse en capacidad, no en adivinar el mercado. Al revisar el ejemplo, pregunta quién paga, por qué y bajo qué condiciones. Si la respuesta depende de encontrar a otra persona que compre más caro, identifica la contraparte y la posibilidad de no poder salir. Llévalo a una decisión concreta: Define una condición para revisar. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe define una condición para revisar y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Habla de resultados con precisión. Distingue lo que observaste, lo que calculaste y lo que esperas. Esa separación protege a quien toma decisiones y evita presentar una proyección como garantía o un experimento pequeño como prueba definitiva. Compara el costo total con una alternativa sencilla de liquidez conocida.",
+   "board": "<div class='big' data-at='0'>Límite de riesgo</div><div class='coins'><span data-at='5'>Define una condición para revisar</span><span data-at='7'>Para aplicarlo, escribe define una condición para revisar y revísalo frente al objetivo de la clase.</span><span data-at='12'>Compara el costo total con una alternativa sencilla de liquidez conocida.</span></div>"
+  },
+  {
+   "title": "Liquidez",
+   "say": "En esta parte vamos a trabajar liquidez. Separa dinero para obligaciones cercanas y especifica cuánto debe estar disponible sin vender activos volátiles. La información histórica puede ilustrar variaciones, pero no establece qué ocurrirá. Revisa periodo, muestra y método; no extrapoles una racha favorable como si fuera una regla del activo. Llévalo a una decisión concreta: Reserva y cartera tienen funciones distintas. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe reserva y cartera tienen funciones distintas y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. El ejercicio puede hacerse con números ficticios. No publiques saldos, claves, contactos ni información de clientes. Si una decisión involucra dinero importante, impuestos o contratos, confirma los requisitos con una fuente oficial o una persona profesional local. Revisa posiciones superpuestas antes de afirmar que la cartera está diversificada.",
+   "board": "<div class='big' data-at='0'>Liquidez</div><div class='coins'><span data-at='4'>Reserva y cartera tienen funciones distintas</span><span data-at='6'>Para aplicarlo, escribe reserva y cartera tienen funciones distintas y revísalo frente al objetivo de la clase.</span><span data-at='11'>Revisa posiciones superpuestas antes de afirmar que la cartera está diversificada.</span></div>"
+  },
+  {
+   "title": "Diversificación",
+   "say": "En esta parte vamos a trabajar diversificación. Establece límites de concentración por activo, sector, región o moneda y revisa las posiciones que se superponen. Piensa en la liquidez como una condición, no como un beneficio abstracto. Si aparece una necesidad urgente, vender puede implicar demora, descuento o penalidad; mantén una alternativa para obligaciones cercanas. Llévalo a una decisión concreta: Límite claro por fuente de riesgo. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe límite claro por fuente de riesgo y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Al final, formula una acción que puedas completar esta semana y una condición para detenerte. Una acción pequeña y revisable genera evidencia; una promesa grande sin presupuesto ni responsable solo aumenta la presión. Marca la fecha de uso del dinero y calcula cuánto acceso necesitas.",
+   "board": "<div class='big' data-at='0'>Diversificación</div><div class='coins'><span data-at='4'>Límite claro por fuente de riesgo</span><span data-at='6'>Para aplicarlo, escribe límite claro por fuente de riesgo y revísalo frente al objetivo de la clase.</span><span data-at='10'>Marca la fecha de uso del dinero y calcula cuánto acceso necesitas.</span></div>"
+  },
+  {
+   "title": "Costos",
+   "say": "En esta parte vamos a trabajar costos. Anota costos máximos aceptables y cómo comprobarás comisiones, impuestos y conflictos antes de cada operación. Evalúa también costos de conducta: una estrategia que requiere reaccionar cada hora puede inducir errores o no ser sostenible. Elige un proceso que puedas entender, registrar y revisar con calma. Llévalo a una decisión concreta: Revisa costo neto antes de operar. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe revisa costo neto antes de operar y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Compara la opción con lo que haces actualmente, incluido no hacer nada. Cambiar tiene costos de tiempo, aprendizaje y riesgo. La alternativa nueva debe resolver un problema real, no solo parecer novedosa o sofisticada. Espera el intervalo definido antes de responder a una subida o caída.",
+   "board": "<div class='big' data-at='0'>Costos</div><div class='coins'><span data-at='4'>Revisa costo neto antes de operar</span><span data-at='6'>Para aplicarlo, escribe revisa costo neto antes de operar y revísalo frente al objetivo de la clase.</span><span data-at='11'>Espera el intervalo definido antes de responder a una subida o caída.</span></div>"
+  },
+  {
+   "title": "Aportes",
+   "say": "En esta parte vamos a trabajar aportes. Define frecuencia y monto que caben en el flujo real; permite pausarlos si cambian ingresos u obligaciones. Antes de actuar, comprueba quién custodia los fondos y qué recurso tienes si surge una disputa. Un intermediario puede fallar, cambiar términos o limitar retiros; verifica documentos y jurisdicción. Llévalo a una decisión concreta: Aporte sostenible y revisable. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe aporte sostenible y revisable y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Una métrica necesita denominador y periodo. Especifica cuántas personas, cuántas operaciones o cuánto tiempo representa. Sin ese contexto, un porcentaje puede parecer impresionante y ocultar que la muestra es demasiado pequeña. Incluye cargos e impuestos aplicables en el registro de cada operación.",
+   "board": "<div class='big' data-at='0'>Aportes</div><div class='coins'><span data-at='4'>Aporte sostenible y revisable</span><span data-at='6'>Para aplicarlo, escribe aporte sostenible y revisable y revísalo frente al objetivo de la clase.</span><span data-at='11'>Incluye cargos e impuestos aplicables en el registro de cada operación.</span></div>"
+  },
+  {
+   "title": "Rebalanceo",
+   "say": "En esta parte vamos a trabajar rebalanceo. Elige frecuencia o umbral para revisar y documenta efectos fiscales y costos antes de vender. No busques una respuesta universal. Dos personas con ingresos, dependientes, deudas y fechas distintas pueden necesitar decisiones diferentes. Este material enseña criterios generales, no reemplaza una recomendación regulada personalizada. Llévalo a una decisión concreta: Regla de rebalanceo antes de actuar. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe regla de rebalanceo antes de actuar y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Pide permiso antes de registrar conversaciones, usar testimonios o compartir un caso. Quita datos que identifiquen a una persona y ofrece una forma simple de retirar consentimiento cuando corresponda. Verifica licencias y custodia sin usar enlaces enviados por el promotor.",
+   "board": "<div class='big' data-at='0'>Rebalanceo</div><div class='coins'><span data-at='5'>Regla de rebalanceo antes de actuar</span><span data-at='7'>Para aplicarlo, escribe regla de rebalanceo antes de actuar y revísalo frente al objetivo de la clase.</span><span data-at='11'>Verifica licencias y custodia sin usar enlaces enviados por el promotor.</span></div>"
+  },
+  {
+   "title": "Caso: cartera de $5,000",
+   "say": "En esta parte vamos a trabajar caso: cartera de $5,000. Con 5,000 dólares y una meta a ocho años, la persona define una reserva separada y un rango de riesgo que pueda sostener. Una vez definida la regla, registra por qué la elegiste y qué evento la cambiaría. No conviertas cada variación pequeña en una orden; revisa cuando haya nueva información relevante o cambie tu situación. Una persona con 5,000 dólares, una meta a ocho años y reserva separada define aportes, límites de riesgo y una revisión trimestral. Llévalo a una decisión concreta: $5,000: asignación según meta y reserva. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe $5,000: asignación según meta y reserva y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Revisa el plan cuando cambie una condición importante, no solo cuando el resultado sea favorable. Actualizar una decisión con nueva evidencia es una señal de criterio, no una falta de constancia. Registra los límites de tu política y quién está autorizado a modificarlos.",
+   "board": "<div class='big' data-at='0'>Caso: cartera de $5,000</div><div class='coins'><span data-at='4'>Una persona con 5,000 dólares, una meta a ocho años y reserva separada define aportes, límites de riesgo y una revisión trimestral.</span><span data-at='5'>$5,000: asignación según meta y reserva</span><span data-at='7'>Para aplicarlo, escribe $5,000: asignación según meta y reserva y revísalo frente al objetivo de la clase.</span><span data-at='11'>Registra los límites de tu política y quién está autorizado a modificarlos.</span></div>"
+  },
+  {
+   "title": "Frecuencia y disciplina",
+   "say": "En esta parte vamos a trabajar frecuencia y disciplina. Programa revisiones trimestrales o ante cambios relevantes, no reacciones a cada movimiento diario. Al cerrar, explica la decisión en una frase y señala el riesgo principal. Si necesitas usar palabras que no entiendes o no puedes describir la posible pérdida, todavía falta investigar. Llévalo a una decisión concreta: Calendario de revisión. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe calendario de revisión y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Haz una pausa y revisa una pregunta concreta: qué dato respalda la afirmación, qué información falta y quién se beneficia si aceptas la propuesta. Una respuesta verificable es más útil que una cifra redondeada o una promesa convincente. Revisa la decisión con datos nuevos, no con una promesa de rendimiento.",
+   "board": "<div class='big' data-at='0'>Frecuencia y disciplina</div><div class='coins'><span data-at='4'>Calendario de revisión</span><span data-at='6'>Para aplicarlo, escribe calendario de revisión y revísalo frente al objetivo de la clase.</span><span data-at='10'>Revisa la decisión con datos nuevos, no con una promesa de rendimiento.</span></div>"
+  },
+  {
+   "title": "Cierre",
+   "say": "En esta parte vamos a trabajar cierre. Firma una política simple, guarda fecha y versión y consulta a un profesional regulado si necesitas orientación personalizada. La práctica de hoy es educativa. Puedes usar cifras ficticias y no hace falta invertir ni compartir datos personales para completar el ejercicio. La prioridad es entender el proceso y reconocer límites. Llévalo a una decisión concreta: Política clara, escrita y revisable. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe política clara, escrita y revisable y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Mantén un registro sencillo con fecha, fuente, costo y decisión. Si más adelante corriges una hipótesis, conserva el motivo del cambio. La trazabilidad te ayudará a aprender sin culparte por un resultado que no podías conocer de antemano. Conserva una alternativa si el resultado o el acceso no cumplen lo esperado.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='coins'><span data-at='5'>Política clara, escrita y revisable</span><span data-at='7'>Para aplicarlo, escribe política clara, escrita y revisable y revísalo frente al objetivo de la clase.</span><span data-at='12'>Conserva una alternativa si el resultado o el acceso no cumplen lo esperado.</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "Al trabajar «Propósito y plazo», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Escribe objetivo y fecha de uso",
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Escribe objetivo y fecha de uso",
+   "explanation": "Escribe objetivo y fecha de uso. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "2",
+   "q": "Al trabajar «Situación y capacidad», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Evalúa capacidad real de pérdida",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Evalúa capacidad real de pérdida",
+   "explanation": "Evalúa capacidad real de pérdida. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "3",
+   "q": "Al trabajar «Asignación», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida",
+    "Porcentaje elegido con motivo y riesgo"
+   ],
+   "answer": "Porcentaje elegido con motivo y riesgo",
+   "explanation": "Porcentaje elegido con motivo y riesgo. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "4",
+   "q": "Al trabajar «Límite de riesgo», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Define una condición para revisar",
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Define una condición para revisar",
+   "explanation": "Define una condición para revisar. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "5",
+   "q": "Al trabajar «Liquidez», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Reserva y cartera tienen funciones distintas",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Reserva y cartera tienen funciones distintas",
+   "explanation": "Reserva y cartera tienen funciones distintas. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "6",
+   "q": "Al trabajar «Diversificación», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida",
+    "Límite claro por fuente de riesgo"
+   ],
+   "answer": "Límite claro por fuente de riesgo",
+   "explanation": "Límite claro por fuente de riesgo. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "7",
+   "q": "Al trabajar «Costos», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Revisa costo neto antes de operar",
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Revisa costo neto antes de operar",
+   "explanation": "Revisa costo neto antes de operar. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "8",
+   "q": "Al trabajar «Aportes», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Aporte sostenible y revisable",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Aporte sostenible y revisable",
+   "explanation": "Aporte sostenible y revisable. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "9",
+   "q": "Al trabajar «Rebalanceo», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida",
+    "Regla de rebalanceo antes de actuar"
+   ],
+   "answer": "Regla de rebalanceo antes de actuar",
+   "explanation": "Regla de rebalanceo antes de actuar. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "10",
+   "q": "Al trabajar «Caso: cartera de $5,000», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "$5,000: asignación según meta y reserva",
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "$5,000: asignación según meta y reserva",
+   "explanation": "$5,000: asignación según meta y reserva. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "11",
+   "q": "Al trabajar «Frecuencia y disciplina», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Calendario de revisión",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Calendario de revisión",
+   "explanation": "Calendario de revisión. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "12",
+   "q": "Al trabajar «Cierre», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida",
+    "Política clara, escrita y revisable"
+   ],
+   "answer": "Política clara, escrita y revisable",
+   "explanation": "Política clara, escrita y revisable. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "13",
+   "q": "¿Qué documento ayuda a mantener un proceso coherente ante subidas y caídas?",
+   "options": [
+    "Una política de inversión con objetivo, horizonte, límites y revisión",
+    "Una predicción de precios diaria",
+    "Una lista de activos recomendados por redes"
+   ],
+   "answer": "Una política de inversión con objetivo, horizonte, límites y revisión",
+   "explanation": "La política organiza decisiones bajo supuestos y límites personales; no predice el mercado."
+  },
+  {
+   "id": "14",
+   "q": "¿Qué debe hacerse si no se entiende la custodia o el costo de salida?",
+   "options": [
+    "Pausar y verificar condiciones con fuentes independientes",
+    "Transferir para probar con dinero esencial",
+    "Confiar en una captura del promotor"
+   ],
+   "answer": "Pausar y verificar condiciones con fuentes independientes",
+   "explanation": "Comprender custodia, cargos y retiros es necesario antes de comprometer capital."
+  }
+ ]
+}

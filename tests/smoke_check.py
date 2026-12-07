@@ -72,12 +72,20 @@ with tempfile.TemporaryDirectory() as td:
     from fastapi.testclient import TestClient
     from app import main as main_module
     app = main_module.app
-    for module_no in (1, 2):
+    for module_no in range(1, 11):
         for lesson_no in range(1, 11):
             published = main_module.lesson_data(module_no, lesson_no)
             assert published is not None, f"Falta M{module_no} clase {lesson_no}"
             assert len(published["steps"]) == 12 and len(published["questions"]) == 14
     assert main_module.lesson_data(2, 1)["title"] == "Qué es el interés compuesto"
+    assert main_module.lesson_data(3, 1)["title"] == "Qué es invertir y qué no es"
+    assert main_module.lesson_data(4, 1)["title"] == "Economía de los productos digitales"
+    assert main_module.lesson_data(5, 1)["title"] == "Modelo de negocio y flujo de caja"
+    assert main_module.lesson_data(6, 1)["title"] == "Por qué existen las estructuras legales"
+    assert main_module.lesson_data(7, 1)["title"] == "Principios de los impuestos"
+    assert main_module.lesson_data(8, 1)["title"] == "Qué es una holding"
+    assert main_module.lesson_data(9, 1)["title"] == "Conectar estructura internacional y operación local"
+    assert main_module.lesson_data(10, 1)["title"] == "Qué es patrimonio y cómo se mide"
     with TestClient(app) as client:
         assert client.get("/healthz").status_code == 200
         assert client.get("/terminos").status_code == 200

@@ -11,7 +11,7 @@
   {
    "title": "Metas con plazos diferentes",
    "say": "Una factura que vence en tres meses y una meta a cinco años tienen horizontes distintos. El dinero de corto plazo suele requerir disponibilidad y estabilidad; una meta lejana puede permitir considerar opciones diferentes solo si comprendes riesgo, costos y posibilidad de pérdida. Escribe fecha, monto y flexibilidad de cada propósito. No pongas todo en una misma estrategia. El plazo no elimina el riesgo; ayuda a determinar cuánto tiempo podrías esperar antes de usar el dinero. Al explicar el resultado a otra persona, separa el cálculo de la recomendación. El cálculo dice qué pasa bajo ciertos supuestos; la decisión requiere considerar necesidades, plazo y tolerancia al riesgo. Esta distinción evita convertir un ejemplo didáctico en una promesa o consejo personalizado. La misma cifra puede ser aceptable para una meta flexible y demasiado arriesgada cuando se necesita una fecha de pago inamovible.",
-   "board": "<div class='big' data-at='0'>Metas con plazos diferentes</div><div class='coins'><span data-at='1'>El dinero de corto plazo suele requerir disponibilidad y…</span></div>"
+   "board": "<div class='big' data-at='0'>Metas con plazos diferentes</div><div class='coins'><span data-at='1'>El dinero de corto plazo suele requerir disponibilidad…</span><span data-at='4'>El plazo no elimina el riesgo; ayuda a…</span><span data-at='7'>Esta distinción evita convertir un ejemplo didáctico en…</span></div>"
   },
   {
    "title": "Qué diversificar",
@@ -46,7 +46,7 @@
   {
    "title": "Caso de dos objetivos",
    "say": "Luis recibe ingresos mensuales y tiene dos metas: una reparación de cuatrocientos dólares en ocho meses y estudios de dos mil dólares en cuatro años. Puede calcular cincuenta al mes para la primera y una cantidad menor para empezar la segunda, revisando si caben juntas. Mantiene la reparación accesible y no asume que ambas metas deben usar el mismo producto. Programa el aporte después de cobrar y revisa el saldo antes de la siguiente transferencia. Si el presupuesto no alcanza, ajusta plazo o monto en vez de generar deuda. Contrasta la explicación con documentos oficiales y condiciones escritas del proveedor. La publicidad resume beneficios, pero los límites suelen estar en tarifas, requisitos, excepciones y fechas. Si la información no está disponible o no puedes comprobarla, deja la decisión pendiente y pide orientación independiente en tu jurisdicción. Revisa la fecha del documento: una condición antigua puede haber sido reemplazada aunque siga circulando en una página o captura.",
-   "board": "<div class='big' data-at='0'>Caso de dos objetivos</div><div class='coins'><span data-at='0'>Luis recibe ingresos mensuales y tiene dos metas: una…</span></div>"
+   "board": "<div class='big' data-at='0'>Caso de dos objetivos</div><div class='coins'><span data-at='0'>Luis recibe ingresos mensuales y tiene dos metas: una reparación de cuatrocientos dólares en ocho meses y estudios de dos mil dólares en cuatro…</span></div>"
   },
   {
    "title": "Automatización con ingresos variables",

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Valida estructura, quizzes y sincronía entre frases y pizarras de M1 y M2."""
+"""Valida estructura, quizzes y sincronía entre frases y pizarras de M1 a M10."""
 from __future__ import annotations
 import html, json, re, sys
 from pathlib import Path
@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent/"app"/"content"
 errors=[]
 checked=0
-for module in (1,2):
+for module in range(1,11):
     for lesson_no in range(1,11):
         path=ROOT/f"m{module:02d}"/f"l{lesson_no:02d}.json"
         if not path.exists():
@@ -40,15 +40,28 @@ for module in (1,2):
                 errors.append(f"{path.name}: falta explicación en pregunta {q.get('id')}")
         for step in data.get("steps",[]):
             say=step.get("say","")
-            parts=[p.strip() for p in re.findall(r"[^.!?]+[.!?]*",say) if p.strip()]
+            protected=re.sub(r"(?<=\d)\.(?=\d)","\x00",say)
+            parts=[p.replace("\x00",".").strip() for p in re.findall(r"[^.!?]+[.!?]*",protected) if p.strip()]
             board=step.get("board","")
-            for cue in re.findall(r"data-at=['\"](\d+)['\"]",board):
-                if int(cue)>=len(parts):
+            cues=[int(cue) for cue in re.findall(r"data-at=['\"](\d+)['\"]",board)]
+            for cue in cues:
+                if cue>=len(parts):
                     errors.append(f"{path.name}/{step.get('title')}: data-at={cue} excede {len(parts)} frases")
+            if cues != sorted(cues):
+                errors.append(f"{path.name}/{step.get('title')}: elementos de pizarra fuera del orden de narración")
             if not board.strip() or "<div" not in board:
                 errors.append(f"{path.name}/{step.get('title')}: pizarra vacía")
+            if module >= 3:
+                for match in re.finditer(r"<(?P<tag>div|span)\b[^>]*data-at=['\"](?P<cue>\d+)['\"][^>]*>(?P<label>.*?)</(?P=tag)>",board,re.I|re.S):
+                    cue=int(match.group("cue"))
+                    label=html.unescape(re.sub(r"<[^>]+>","",match.group("label"))).strip().lower()
+                    spoken=html.unescape(parts[cue]).lower() if cue<len(parts) else ""
+                    if label.endswith("…"):
+                        label=label[:-1].rstrip()
+                    if not label or label not in spoken:
+                        errors.append(f"{path.name}/{step.get('title')}: pizarra no coincide con frase {cue}: {label!r}")
 
-print(f"Lecciones revisadas: {checked}/20")
+print(f"Lecciones revisadas: {checked}/100")
 if errors:
     print("Errores:")
     for error in errors: print(f"- {error}")

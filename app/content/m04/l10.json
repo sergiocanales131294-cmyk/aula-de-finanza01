@@ -1,0 +1,223 @@
+{
+ "title": "Lanza tu primer producto (integrador)",
+ "objective": "Coordinar problema, MVP, precio, canal, entrega, métricas, soporte y presupuesto en un lanzamiento con límites y criterios de pausa.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "Alcance del lanzamiento",
+   "say": "En esta parte vamos a trabajar alcance del lanzamiento. Define producto, segmento, fecha y lo que queda fuera. Un lanzamiento pequeño reduce riesgo y facilita aprender. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Llévalo a una decisión concreta: Alcance y límites por escrito. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe alcance y límites por escrito y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Haz una pausa y revisa una pregunta concreta: qué dato respalda la afirmación, qué información falta y quién se beneficia si aceptas la propuesta. Una respuesta verificable es más útil que una cifra redondeada o una promesa convincente. Registra horas de creación además de pagos directos y costos de plataforma.",
+   "board": "<div class='big' data-at='0'>Alcance del lanzamiento</div><div class='coins'><span data-at='5'>Alcance y límites por escrito</span><span data-at='7'>Para aplicarlo, escribe alcance y límites por escrito y revísalo frente al objetivo de la clase.</span><span data-at='11'>Registra horas de creación además de pagos directos y costos de plataforma.</span></div>"
+  },
+  {
+   "title": "Presupuesto",
+   "say": "En esta parte vamos a trabajar presupuesto. Asigna límite a creación, canal, cobros y soporte; conserva margen para reembolsos y errores. Describe un caso reciente con contexto, frecuencia y consecuencia. Pregunta qué intentó la persona y qué le costó. Evita preguntar si compraría una idea hipotética sin mostrar condiciones reales. Llévalo a una decisión concreta: Presupuesto con reserva operativa. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe presupuesto con reserva operativa y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Mantén un registro sencillo con fecha, fuente, costo y decisión. Si más adelante corriges una hipótesis, conserva el motivo del cambio. La trazabilidad te ayudará a aprender sin culparte por un resultado que no podías conocer de antemano. Anota quién experimenta el problema y cuándo volvió a ocurrir.",
+   "board": "<div class='big' data-at='0'>Presupuesto</div><div class='coins'><span data-at='5'>Presupuesto con reserva operativa</span><span data-at='7'>Para aplicarlo, escribe presupuesto con reserva operativa y revísalo frente al objetivo de la clase.</span><span data-at='12'>Anota quién experimenta el problema y cuándo volvió a ocurrir.</span></div>"
+  },
+  {
+   "title": "Plan de cuatro semanas",
+   "say": "En esta parte vamos a trabajar plan de cuatro semanas. Cinco entrevistas, una prueba, una página y tope de 200 dólares: organiza tareas semanales y mide cada etapa. Registra lo que escuchas sin adornar. Distingue cita, patrón e interpretación; una anécdota ayuda a formular una hipótesis, pero no permite concluir que todo el mercado actúa igual. Llévalo a una decisión concreta: 4 semanas; tope de $200. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe 4 semanas; tope de $200 y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Prueba el escenario contrario: imagina que el precio cae, que nadie compra o que el proveedor se retrasa. Decide qué harías antes de comprometer recursos. Si una alternativa no tiene salida razonable, reduce alcance o pospón la acción. Guarda las respuestas sin datos personales y separa observación de interpretación.",
+   "board": "<div class='big' data-at='0'>Plan de cuatro semanas</div><div class='coins'><span data-at='4'>4 semanas; tope de $200</span><span data-at='6'>Para aplicarlo, escribe 4 semanas; tope de $200 y revísalo frente al objetivo de la clase.</span><span data-at='11'>Guarda las respuestas sin datos personales y separa observación de interpretación.</span></div>"
+  },
+  {
+   "title": "Página y mensaje",
+   "say": "En esta parte vamos a trabajar página y mensaje. Explica problema, público, resultado, precio, requisitos y soporte sin prometer resultados no controlables. Prueba la hipótesis más riesgosa primero. Si la demanda es incierta, un prototipo o una oferta transparente puede enseñar más que varias semanas construyendo funciones invisibles para usuarios. Llévalo a una decisión concreta: Propuesta clara antes de cobrar. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe propuesta clara antes de cobrar y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Habla de resultados con precisión. Distingue lo que observaste, lo que calculaste y lo que esperas. Esa separación protege a quien toma decisiones y evita presentar una proyección como garantía o un experimento pequeño como prueba definitiva. Define qué acción cuenta como evidencia y qué resultado sería insuficiente.",
+   "board": "<div class='big' data-at='0'>Página y mensaje</div><div class='coins'><span data-at='4'>Propuesta clara antes de cobrar</span><span data-at='6'>Para aplicarlo, escribe propuesta clara antes de cobrar y revísalo frente al objetivo de la clase.</span><span data-at='11'>Define qué acción cuenta como evidencia y qué resultado sería insuficiente.</span></div>"
+  },
+  {
+   "title": "Prueba previa",
+   "say": "En esta parte vamos a trabajar prueba previa. Simula compra y acceso; confirma móvil, pagos, correos, cancelación, privacidad y reembolso. Protege la confianza: explica qué funciona, qué está en prueba y qué soporte existe. Si recibes un pago, cumple lo anunciado y ofrece una salida clara cuando no puedas entregar. Llévalo a una decisión concreta: Ensaya recorrido de principio a fin. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe ensaya recorrido de principio a fin y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. El ejercicio puede hacerse con números ficticios. No publiques saldos, claves, contactos ni información de clientes. Si una decisión involucra dinero importante, impuestos o contratos, confirma los requisitos con una fuente oficial o una persona profesional local. Prueba que una persona completa la tarea antes de añadir funciones.",
+   "board": "<div class='big' data-at='0'>Prueba previa</div><div class='coins'><span data-at='4'>Ensaya recorrido de principio a fin</span><span data-at='6'>Para aplicarlo, escribe ensaya recorrido de principio a fin y revísalo frente al objetivo de la clase.</span><span data-at='11'>Prueba que una persona completa la tarea antes de añadir funciones.</span></div>"
+  },
+  {
+   "title": "Canal inicial",
+   "say": "En esta parte vamos a trabajar canal inicial. Elige uno o dos canales que puedas mantener y documenta costos, alcance pertinente y conversiones. El costo de adquirir clientes y atenderlos debe caber en el precio y en tu capacidad. No uses un supuesto de ventas altas para justificar un gasto que no podrías sostener. Llévalo a una decisión concreta: Canal manejable y medible. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe canal manejable y medible y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Al final, formula una acción que puedas completar esta semana y una condición para detenerte. Una acción pequeña y revisable genera evidencia; una promesa grande sin presupuesto ni responsable solo aumenta la presión. Incluye soporte, reembolsos e impuestos al estimar el margen por venta.",
+   "board": "<div class='big' data-at='0'>Canal inicial</div><div class='coins'><span data-at='4'>Canal manejable y medible</span><span data-at='6'>Para aplicarlo, escribe canal manejable y medible y revísalo frente al objetivo de la clase.</span><span data-at='10'>Incluye soporte, reembolsos e impuestos al estimar el margen por venta.</span></div>"
+  },
+  {
+   "title": "Soporte",
+   "say": "En esta parte vamos a trabajar soporte. Asigna quién responde, horario, guía y escalamiento. Prepara solución si el producto o proveedor falla. Mide acciones relacionadas con valor: tarea completada, acceso, uso, pago autorizado y resolución de problemas. Visitas y seguidores pueden ayudar a diagnosticar, pero no prueban por sí solos una empresa sostenible. Llévalo a una decisión concreta: Responsable y contingencia. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe responsable y contingencia y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Compara la opción con lo que haces actualmente, incluido no hacer nada. Cambiar tiene costos de tiempo, aprendizaje y riesgo. La alternativa nueva debe resolver un problema real, no solo parecer novedosa o sofisticada. Confirma el flujo de error y la salida manual antes de automatizar.",
+   "board": "<div class='big' data-at='0'>Soporte</div><div class='coins'><span data-at='5'>Responsable y contingencia</span><span data-at='7'>Para aplicarlo, escribe responsable y contingencia y revísalo frente al objetivo de la clase.</span><span data-at='12'>Confirma el flujo de error y la salida manual antes de automatizar.</span></div>"
+  },
+  {
+   "title": "Métricas",
+   "say": "En esta parte vamos a trabajar métricas. Define objetivo mínimo, periodo, denominador, reembolso y señal de pausa antes de abrir ventas. Una herramienta automática es útil cuando sus excepciones están previstas. Diseña estados de error, avisos y una vía humana de recuperación; un flujo rápido que abandona clientes no es una buena entrega. Llévalo a una decisión concreta: Criterio previo, no después. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe criterio previo, no después y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Una métrica necesita denominador y periodo. Especifica cuántas personas, cuántas operaciones o cuánto tiempo representa. Sin ese contexto, un porcentaje puede parecer impresionante y ocultar que la muestra es demasiado pequeña. Mide acciones de personas pertinentes, no solo el volumen de visitas.",
+   "board": "<div class='big' data-at='0'>Métricas</div><div class='coins'><span data-at='4'>Criterio previo, no después</span><span data-at='6'>Para aplicarlo, escribe criterio previo, no después y revísalo frente al objetivo de la clase.</span><span data-at='11'>Mide acciones de personas pertinentes, no solo el volumen de visitas.</span></div>"
+  },
+  {
+   "title": "Lanzamiento",
+   "say": "En esta parte vamos a trabajar lanzamiento. Publica información real y evita escasez falsa. Si hay cupos por capacidad, explica el límite verificable. Recoge solo información necesaria y comunica el uso. Protege cuentas, propiedad intelectual y datos de clientes; consulta normas de privacidad y venta digital vigentes en tu jurisdicción. Llévalo a una decisión concreta: Honestidad en la oferta. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe honestidad en la oferta y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Pide permiso antes de registrar conversaciones, usar testimonios o compartir un caso. Quita datos que identifiquen a una persona y ofrece una forma simple de retirar consentimiento cuando corresponda. Agrupa dudas repetidas y protege la identidad de quienes las plantearon.",
+   "board": "<div class='big' data-at='0'>Lanzamiento</div><div class='coins'><span data-at='5'>Honestidad en la oferta</span><span data-at='7'>Para aplicarlo, escribe honestidad en la oferta y revísalo frente al objetivo de la clase.</span><span data-at='11'>Agrupa dudas repetidas y protege la identidad de quienes las plantearon.</span></div>"
+  },
+  {
+   "title": "Revisión",
+   "say": "En esta parte vamos a trabajar revisión. Al terminar, compara hipótesis con datos, comentarios y costos. Decide continuar, ajustar o detener sin ocultar pérdidas. Los comentarios ayudan si vuelven a una decisión concreta. Agrupa patrones, prioriza por impacto y prueba una mejora. No persigas cada solicitud aislada ni escondas reseñas negativas legítimas. Un plan de cuatro semanas asigna 5 entrevistas, una prueba, una página y un presupuesto máximo de 200 dólares con revisiones semanales. Llévalo a una decisión concreta: Aprender también puede ser cerrar. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe aprender también puede ser cerrar y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Revisa el plan cuando cambie una condición importante, no solo cuando el resultado sea favorable. Actualizar una decisión con nueva evidencia es una señal de criterio, no una falta de constancia. Asigna presupuesto, responsable y condición de pausa antes de publicar.",
+   "board": "<div class='big' data-at='0'>Revisión</div><div class='coins'><span data-at='6'>Un plan de cuatro semanas asigna 5 entrevistas, una prueba, una página y un presupuesto máximo de 200 dólares con revisiones semanales.</span><span data-at='7'>Aprender también puede ser cerrar</span><span data-at='9'>Para aplicarlo, escribe aprender también puede ser cerrar y revísalo frente al objetivo de la clase.</span><span data-at='13'>Asigna presupuesto, responsable y condición de pausa antes de publicar.</span></div>"
+  },
+  {
+   "title": "Obligaciones",
+   "say": "En esta parte vamos a trabajar obligaciones. Revisa impuestos, privacidad, propiedad intelectual, términos y reglas de venta digital aplicables a tu país. Al revisar, incluye reembolsos, soporte, impuestos y tiempo propio. Ingreso bruto no es utilidad. Si la propuesta no cubre obligaciones y no resuelve una necesidad, cambiar o detenerse es válido. Llévalo a una decisión concreta: Cumple reglas locales. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe cumple reglas locales y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Haz una pausa y revisa una pregunta concreta: qué dato respalda la afirmación, qué información falta y quién se beneficia si aceptas la propuesta. Una respuesta verificable es más útil que una cifra redondeada o una promesa convincente. Compara el resultado con la hipótesis y conserva el periodo de medición.",
+   "board": "<div class='big' data-at='0'>Obligaciones</div><div class='coins'><span data-at='5'>Cumple reglas locales</span><span data-at='7'>Para aplicarlo, escribe cumple reglas locales y revísalo frente al objetivo de la clase.</span><span data-at='11'>Compara el resultado con la hipótesis y conserva el periodo de medición.</span></div>"
+  },
+  {
+   "title": "Cierre",
+   "say": "En esta parte vamos a trabajar cierre. Lanza una prueba acotada, atiende a compradores y revisa evidencia. El objetivo inicial es aprender y entregar valor, no aparentar escala. El propósito de un primer lanzamiento es entregar una solución pequeña y aprender con honestidad. No garantiza crecimiento; valida que puedes atender a alguien de forma útil y sostenible. Llévalo a una decisión concreta: Lanzamiento responsable y revisable. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe lanzamiento responsable y revisable y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Mantén un registro sencillo con fecha, fuente, costo y decisión. Si más adelante corriges una hipótesis, conserva el motivo del cambio. La trazabilidad te ayudará a aprender sin culparte por un resultado que no podías conocer de antemano. Programa una fecha de revisión para decidir si mejorar o detener el producto.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='coins'><span data-at='5'>Lanzamiento responsable y revisable</span><span data-at='7'>Para aplicarlo, escribe lanzamiento responsable y revisable y revísalo frente al objetivo de la clase.</span><span data-at='12'>Programa una fecha de revisión para decidir si mejorar o detener el producto.</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "Al trabajar «Alcance del lanzamiento», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Alcance y límites por escrito",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Alcance y límites por escrito",
+   "explanation": "Alcance y límites por escrito. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "2",
+   "q": "Al trabajar «Presupuesto», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Presupuesto con reserva operativa",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Presupuesto con reserva operativa",
+   "explanation": "Presupuesto con reserva operativa. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "3",
+   "q": "Al trabajar «Plan de cuatro semanas», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "4 semanas; tope de $200"
+   ],
+   "answer": "4 semanas; tope de $200",
+   "explanation": "4 semanas; tope de $200. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "4",
+   "q": "Al trabajar «Página y mensaje», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Propuesta clara antes de cobrar",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Propuesta clara antes de cobrar",
+   "explanation": "Propuesta clara antes de cobrar. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "5",
+   "q": "Al trabajar «Prueba previa», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Ensaya recorrido de principio a fin",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Ensaya recorrido de principio a fin",
+   "explanation": "Ensaya recorrido de principio a fin. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "6",
+   "q": "Al trabajar «Canal inicial», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Canal manejable y medible"
+   ],
+   "answer": "Canal manejable y medible",
+   "explanation": "Canal manejable y medible. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "7",
+   "q": "Al trabajar «Soporte», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Responsable y contingencia",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Responsable y contingencia",
+   "explanation": "Responsable y contingencia. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "8",
+   "q": "Al trabajar «Métricas», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Criterio previo, no después",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Criterio previo, no después",
+   "explanation": "Criterio previo, no después. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "9",
+   "q": "Al trabajar «Lanzamiento», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Honestidad en la oferta"
+   ],
+   "answer": "Honestidad en la oferta",
+   "explanation": "Honestidad en la oferta. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "10",
+   "q": "Al trabajar «Revisión», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Aprender también puede ser cerrar",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Aprender también puede ser cerrar",
+   "explanation": "Aprender también puede ser cerrar. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "11",
+   "q": "Al trabajar «Obligaciones», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Cumple reglas locales",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Cumple reglas locales",
+   "explanation": "Cumple reglas locales. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "12",
+   "q": "Al trabajar «Cierre», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Lanzamiento responsable y revisable"
+   ],
+   "answer": "Lanzamiento responsable y revisable",
+   "explanation": "Lanzamiento responsable y revisable. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "13",
+   "q": "¿Qué señal justifica ampliar el producto más allá del MVP?",
+   "options": [
+    "Evidencia de que el segmento completa la tarea y existe capacidad para sostener soporte",
+    "Una lista extensa de funciones imaginadas",
+    "Muchos clics sin observar uso ni pagos"
+   ],
+   "answer": "Evidencia de que el segmento completa la tarea y existe capacidad para sostener soporte",
+   "explanation": "La ampliación debe responder a evidencia de valor y capacidad operativa."
+  },
+  {
+   "id": "14",
+   "q": "¿Qué decisión es válida si la prueba muestra poca demanda o costos insostenibles?",
+   "options": [
+    "Ajustar la hipótesis o detener el proyecto",
+    "Ocultar el resultado y aumentar publicidad sin límite",
+    "Asegurar ventas futuras sin datos"
+   ],
+   "answer": "Ajustar la hipótesis o detener el proyecto",
+   "explanation": "Cambiar o detener es parte de validar con evidencia y proteger recursos."
+  }
+ ]
+}

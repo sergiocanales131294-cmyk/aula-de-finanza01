@@ -16,7 +16,7 @@
   {
    "title": "Elige una meta medible",
    "say": "Define qué quieres financiar, cuánto cuesta hoy y cuándo necesitas el dinero. Supón una meta de mil doscientos dólares en dos años. Si partes de cero y no cuentas rendimientos, una división simple da cincuenta dólares mensuales. Esa cifra es una base para probar, no una obligación si no cabe en tu presupuesto. Confirma el precio con el proveedor y actualiza la fecha. Si el objetivo es flexible, puedes cambiar monto o plazo; si es esencial, quizá convenga priorizarlo frente a una meta discrecional. Antes de avanzar, comprueba que la palabra clave se refiere a una cifra observada y no a una promesa futura. En una decisión cotidiana, anota el dato, la fecha y la fuente. Esa pequeña disciplina permite volver a revisar el supuesto y cambiarlo sin confundir una estimación con un hecho. Pregúntate qué evidencia te haría modificar la conclusión y dónde guardarías esa evidencia para consultarla después.",
-   "board": "<div class='big' data-at='0'>Elige una meta medible</div><div class='coins'><span data-at='1'>Supón una meta de mil doscientos dólares en dos…</span><span data-at='2'>Si partes de cero y no cuentas rendimientos, una…</span></div>"
+   "board": "<div class='big' data-at='0'>Elige una meta medible</div><div class='coins'><span data-at='1'>Supón una meta de mil doscientos dólares en dos años.</span></div>"
   },
   {
    "title": "Primero las obligaciones",
@@ -41,7 +41,7 @@
   {
    "title": "Ajusta por inflación",
    "say": "Si la meta está lejos, su costo puede cambiar. Consulta el precio actual y usa escenarios de inflación, sin tratar un porcentaje histórico como pronóstico seguro. Si un curso cuesta mil doscientos hoy y supones un aumento anual de tres por ciento, la referencia de dos años sería aproximadamente mil doscientos setenta y tres. Verifica el precio real cuando se acerque la fecha. Ajustar la meta puede requerir aumentar aportes o extender plazo; no necesariamente asumir más riesgo. Registra también lo que no sabes. Puedes marcar una cifra como provisional y establecer cuándo la confirmarás. Es mejor reconocer la incertidumbre que completar una hoja con números inventados. Una revisión breve, hecha con datos más recientes, suele ser más útil que una proyección extensa que nadie actualiza. Si una decisión depende de ese dato, espera a confirmarlo o prepara una alternativa que no requiera adivinar.",
-   "board": "<div class='big' data-at='0'>Ajusta por inflación</div><div class='coins'><span data-at='2'>Si un curso cuesta mil doscientos hoy y supones…</span></div>"
+   "board": "<div class='big' data-at='0'>Ajusta por inflación</div><div class='coins'><span data-at='2'>Si un curso cuesta mil doscientos hoy y…</span><span data-at='4'>Ajustar la meta puede requerir aumentar aportes o…</span><span data-at='7'>Es mejor reconocer la incertidumbre que completar una…</span></div>"
   },
   {
    "title": "Plan de aportes",

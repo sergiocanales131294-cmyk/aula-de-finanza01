@@ -11,12 +11,12 @@
   {
    "title": "Capital de trabajo",
    "say": "El capital de trabajo es el dinero que necesitas para sostener la actividad mientras cobros y pagos ocurren en momentos distintos. Si compras un activo por quinientos dólares, ese monto puede quedar inmovilizado mientras esperas el pago de la contraparte o la confirmación de la plataforma. Un negocio con margen esperado positivo puede quedarse sin liquidez si los fondos se retrasan. Calcula cuánto debe permanecer disponible para completar órdenes abiertas y cubrir gastos, sin tratar ese monto como ganancia o ahorro personal. Considera los efectos secundarios: cargos, impuestos, pérdida de acceso, tiempo de gestión y seguridad de la información. El costo no siempre aparece como una comisión visible. Antes de comparar alternativas, usa el mismo monto, plazo, moneda y condiciones para que la diferencia observada tenga sentido. Incluye también el costo de corregir un error, recuperar el acceso o presentar una reclamación si el proceso falla.",
-   "board": "<div class='big' data-at='0'>Capital de trabajo</div><div class='coins'><span data-at='1'>Si compras un activo por quinientos dólares, ese monto…</span></div>"
+   "board": "<div class='big' data-at='0'>Capital de trabajo</div><div class='coins'><span data-at='1'>Si compras un activo por quinientos dólares, ese…</span><span data-at='4'>Considera los efectos secundarios: cargos, impuestos, pérdida de…</span><span data-at='6'>Antes de comparar alternativas, usa el mismo monto…</span></div>"
   },
   {
    "title": "Margen antes y después de costos",
    "say": "Supón que una operación de quinientos dólares ofrece una diferencia bruta de cinco dólares. Si la transferencia cuesta dos, la conversión uno y el retiro otro dólar, el margen restante es uno antes de impuestos, tiempo y riesgo de disputa. Registra cada cargo y usa el importe efectivamente recibido. No compares precio publicado con precio de referencia sin incluir el costo de mover fondos. Una operación puede tener margen negativo aunque el precio de venta sea superior al de compra. No necesitas cambiar todas tus decisiones a la vez. Elige una acción pequeña, observa el resultado y revisa si se ajusta a tu vida. Si la acción aumenta estrés o compromete gastos esenciales, deténla y busca otra opción. La consistencia sostenible vale más que una meta ambiciosa que no puedes mantener. Para cerrar, anota una fecha concreta para volver al plan y una señal observable que te indique si la estrategia sigue funcionando.",
-   "board": "<div class='big' data-at='0'>Margen antes y después de costos</div><div class='coins'><span data-at='0'>una operación de quinientos dólares ofrece una diferencia bruta…</span></div>"
+   "board": "<div class='big' data-at='0'>Margen antes y después de costos</div><div class='coins'><span data-at='0'>una operación de quinientos dólares ofrece una diferencia bruta de cinco dólares.</span></div>"
   },
   {
    "title": "Tiempo del ciclo",
@@ -36,7 +36,7 @@
   {
    "title": "Capital no es ganancia",
    "say": "Separa saldo propio, activos en tránsito, órdenes pendientes, pagos recibidos sin conciliar, comisiones y ganancia neta. Si empezaste con mil dólares y el saldo actual muestra mil veinte, no concluyas que ganaste veinte hasta restar obligaciones, retiros, costos y diferencias de valoración. Un registro por operación permite reconciliar el resultado. Mantén cuentas personales y de actividad separadas cuando corresponda y consulta obligaciones locales. No uses fondos de terceros ni mezcles depósitos cuya procedencia no puedes verificar. Contrasta la explicación con documentos oficiales y condiciones escritas del proveedor. La publicidad resume beneficios, pero los límites suelen estar en tarifas, requisitos, excepciones y fechas. Si la información no está disponible o no puedes comprobarla, deja la decisión pendiente y pide orientación independiente en tu jurisdicción. Revisa la fecha del documento: una condición antigua puede haber sido reemplazada aunque siga circulando en una página o captura.",
-   "board": "<div class='big' data-at='0'>Capital no es ganancia</div><div class='coins'><span data-at='1'>Si empezaste con mil dólares y el saldo actual…</span></div>"
+   "board": "<div class='big' data-at='0'>Capital no es ganancia</div><div class='coins'><span data-at='1'>Si empezaste con mil dólares y el saldo actual muestra mil veinte, no concluyas que ganaste veinte hasta restar obligaciones, retiros, costos y diferencias…</span></div>"
   },
   {
    "title": "Prueba pequeña y controles",
@@ -51,7 +51,7 @@
   {
    "title": "Caso de ciclo completo",
    "say": "Un comerciante usa quinientos dólares, espera dos horas y recibe un margen bruto de cinco. Paga dos dólares de transferencia y uno de retiro; su margen queda en dos, sin valorar aún tiempo ni impuestos. Si el siguiente ciclo demora un día, no puede contar esos quinientos como disponibles durante la espera. Anota capital, hora, costo, evidencia y saldo conciliado. Si una sola disputa supera los dos dólares, la operación repetida puede terminar en pérdida. El cálculo ilustra por qué importan los datos, no solo el volumen. Considera los efectos secundarios: cargos, impuestos, pérdida de acceso, tiempo de gestión y seguridad de la información. El costo no siempre aparece como una comisión visible. Antes de comparar alternativas, usa el mismo monto, plazo, moneda y condiciones para que la diferencia observada tenga sentido. Incluye también el costo de corregir un error, recuperar el acceso o presentar una reclamación si el proceso falla.",
-   "board": "<div class='big' data-at='0'>Caso de ciclo completo</div><div class='coins'><span data-at='0'>Un comerciante usa quinientos dólares, espera dos horas y…</span></div>"
+   "board": "<div class='big' data-at='0'>Caso de ciclo completo</div><div class='coins'><span data-at='0'>Un comerciante usa quinientos dólares, espera dos horas y recibe un margen bruto de cinco.</span><span data-at='1'>Paga dos dólares de transferencia y uno de retiro; su margen queda en dos, sin valorar aún tiempo ni impuestos.</span></div>"
   },
   {
    "title": "Indicadores útiles",

@@ -1,0 +1,223 @@
+{
+ "title": "Seguros y protección de patrimonio",
+ "objective": "Evaluar riesgos asegurables, límites, exclusiones, beneficiarios, costo, solvencia del proveedor y coordinación con otras medidas; una póliza no elimina todos los riesgos.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "Inventario de activos y deudas",
+   "say": "En esta parte vamos a trabajar inventario de activos y deudas. Incluye activos, pasivos, titulares, ubicación, valor aproximado, liquidez y fecha de actualización. Evita compartir claves o información sensible en documentos no seguros. En «Seguros y protección de patrimonio», conecta este paso con el objetivo de evaluar riesgos asegurables, límites, exclusiones, beneficiarios, costo, solvencia del proveedor y coordinación con otras medidas; una póliza no elimina todos los riesgos. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Marca qué cifra es estimación y cuál tiene respaldo reciente. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe marca qué cifra es estimación y cuál tiene respaldo reciente y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. El valor neto es una fotografía, no una valoración garantizada ni una recomendación de venta. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Inventario de activos y deudas</div><div class='coins'><span data-at='7'>Marca qué cifra es estimación y cuál tiene respaldo reciente</span></div>"
+  },
+  {
+   "title": "Titularidad y control",
+   "say": "En esta parte vamos a trabajar titularidad y control. Una persona puede controlar activos directamente o mediante entidades; anota cadena, porcentajes, derechos y documentos sin confundir titular con beneficiario. En «Seguros y protección de patrimonio», conecta este paso con el objetivo de evaluar riesgos asegurables, límites, exclusiones, beneficiarios, costo, solvencia del proveedor y coordinación con otras medidas; una póliza no elimina todos los riesgos. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Reconcilia el mapa con registros, contratos y estados disponibles. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe reconcilia el mapa con registros, contratos y estados disponibles y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Una cadena clara permite saber quién decide, quién recibe beneficios y qué debe reportarse. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Titularidad y control</div><div class='coins'><span data-at='6'>Reconcilia el mapa con registros, contratos y estados disponibles</span></div>"
+  },
+  {
+   "title": "Herramientas fiduciarias",
+   "say": "En esta parte vamos a trabajar herramientas fiduciarias. Fideicomisos y fundaciones varían ampliamente por ley; pueden tener objetivos legítimos, pero exigen fiduciarios, costos, reportes y cumplimiento. En «Seguros y protección de patrimonio», conecta este paso con el objetivo de evaluar riesgos asegurables, límites, exclusiones, beneficiarios, costo, solvencia del proveedor y coordinación con otras medidas; una póliza no elimina todos los riesgos. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Evalúa propósito, facultades, beneficiarios, jurisdicción y alternativa más sencilla. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe evalúa propósito, facultades, beneficiarios, jurisdicción y alternativa más sencilla y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Un fideicomiso o fundación puede no ser reconocido igual en todas partes; consulta antes de transferir. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Herramientas fiduciarias</div><div class='coins'><span data-at='6'>Evalúa propósito, facultades, beneficiarios, jurisdicción y alternativa más sencilla</span></div>"
+  },
+  {
+   "title": "Beneficiario final",
+   "say": "En esta parte vamos a trabajar beneficiario final. Identifica personas naturales con propiedad o control conforme a la definición legal aplicable y prepara información verdadera para autoridades y proveedores obligados. En «Seguros y protección de patrimonio», conecta este paso con el objetivo de evaluar riesgos asegurables, límites, exclusiones, beneficiarios, costo, solvencia del proveedor y coordinación con otras medidas; una póliza no elimina todos los riesgos. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: No uses capas de sociedades para ocultar a quien controla realmente. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe no uses capas de sociedades para ocultar a quien controla realmente y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Reporta según definiciones vigentes aunque el titular registral sea otra entidad. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Beneficiario final</div><div class='coins'><span data-at='6'>No uses capas de sociedades para ocultar a quien controla realmente</span></div>"
+  },
+  {
+   "title": "Protección ante riesgos",
+   "say": "En esta parte vamos a trabajar protección ante riesgos. Combina prevención, reservas, contratos y seguros adecuados. Ninguna póliza cubre todo y ninguna transferencia elimina obligaciones existentes o derechos de acreedores. En «Seguros y protección de patrimonio», conecta este paso con el objetivo de evaluar riesgos asegurables, límites, exclusiones, beneficiarios, costo, solvencia del proveedor y coordinación con otras medidas; una póliza no elimina todos los riesgos. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Relaciona cada riesgo con límite, exclusión y medida preventiva. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe relaciona cada riesgo con límite, exclusión y medida preventiva y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Revisa exclusiones, deducibles, beneficiarios y solvencia; no supongas que seguro equivale a protección completa. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Protección ante riesgos</div><div class='coins'><span data-at='7'>Relaciona cada riesgo con límite, exclusión y medida preventiva</span></div>"
+  },
+  {
+   "title": "Voluntad y sucesión",
+   "say": "En esta parte vamos a trabajar voluntad y sucesión. Prepara instrucciones y revisa formalidades, testigos, capacidad, activos extranjeros y posibles derechos familiares bajo la ley relevante. En «Seguros y protección de patrimonio», conecta este paso con el objetivo de evaluar riesgos asegurables, límites, exclusiones, beneficiarios, costo, solvencia del proveedor y coordinación con otras medidas; una póliza no elimina todos los riesgos. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Confirma que documentos estén firmados, localizables y actualizados. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe confirma que documentos estén firmados, localizables y actualizados y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Las formalidades testamentarias varían; documentos antiguos o mal firmados pueden no expresar una voluntad válida. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Voluntad y sucesión</div><div class='coins'><span data-at='6'>Confirma que documentos estén firmados, localizables y actualizados</span></div>"
+  },
+  {
+   "title": "Herederos y continuidad",
+   "say": "En esta parte vamos a trabajar herederos y continuidad. La transferencia de riqueza implica información y preparación; comunica responsabilidades, opciones y necesidades de efectivo sin imponer roles no acordados. En «Seguros y protección de patrimonio», conecta este paso con el objetivo de evaluar riesgos asegurables, límites, exclusiones, beneficiarios, costo, solvencia del proveedor y coordinación con otras medidas; una póliza no elimina todos los riesgos. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Define quién aprende cada función y cómo puede pedir ayuda. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe define quién aprende cada función y cómo puede pedir ayuda y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Prepara a herederos con información segura y conversaciones apropiadas a su edad y situación. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Herederos y continuidad</div><div class='coins'><span data-at='6'>Define quién aprende cada función y cómo puede pedir ayuda</span></div>"
+  },
+  {
+   "title": "Reglas familiares",
+   "say": "En esta parte vamos a trabajar reglas familiares. Acuerda principios de comunicación, conflicto, información y participación. Separa protocolo familiar, testamento, acuerdos de socios y documentos jurídicamente vinculantes. En «Seguros y protección de patrimonio», conecta este paso con el objetivo de evaluar riesgos asegurables, límites, exclusiones, beneficiarios, costo, solvencia del proveedor y coordinación con otras medidas; una póliza no elimina todos los riesgos. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Indica qué documento expresa cada decisión y quién lo revisa. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe indica qué documento expresa cada decisión y quién lo revisa y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Un protocolo familiar puede orientar, pero no sustituye contratos o documentos legales requeridos. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Reglas familiares</div><div class='coins'><span data-at='7'>Indica qué documento expresa cada decisión y quién lo revisa</span></div>"
+  },
+  {
+   "title": "Impuestos y reportes",
+   "say": "En esta parte vamos a trabajar impuestos y reportes. Residencia y ubicación de activos pueden activar declaraciones, impuestos sucesorios o reportes. Confirma reglas locales, fechas, umbrales y documentación profesional. En «Seguros y protección de patrimonio», conecta este paso con el objetivo de evaluar riesgos asegurables, límites, exclusiones, beneficiarios, costo, solvencia del proveedor y coordinación con otras medidas; una póliza no elimina todos los riesgos. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: No concluyas que un activo está exento por estar en otra jurisdicción. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Caso de trabajo: Una póliza cubre daños hasta 100,000 dólares pero excluye ciertos eventos. La familia compara cobertura, deducible, obligaciones de aviso y exposición residual. Para aplicarlo, escribe no concluyas que un activo está exento por estar en otra jurisdicción y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Las reglas de sucesión y reporte dependen de residencia, ubicación, tipo de activo y jurisdicción. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Impuestos y reportes</div><div class='coins'><span data-at='7'>Caso de trabajo: Una póliza cubre daños hasta 100,000 dólares pero excluye ciertos eventos.</span><span data-at='9'>No concluyas que un activo está exento por estar en otra jurisdicción</span></div>"
+  },
+  {
+   "title": "Privacidad y transparencia",
+   "say": "En esta parte vamos a trabajar privacidad y transparencia. Protege datos frente a acceso indebido y cumple reportes de propiedad, sucesión y cuentas. Privacidad no significa ocultar información legalmente exigible. En «Seguros y protección de patrimonio», conecta este paso con el objetivo de evaluar riesgos asegurables, límites, exclusiones, beneficiarios, costo, solvencia del proveedor y coordinación con otras medidas; una póliza no elimina todos los riesgos. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Limita acceso interno y entrega datos oficiales por canales verificados. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe limita acceso interno y entrega datos oficiales por canales verificados y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. No envíes inventarios patrimoniales o identificaciones por un enlace no verificado. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Privacidad y transparencia</div><div class='coins'><span data-at='7'>Limita acceso interno y entrega datos oficiales por canales verificados</span></div>"
+  },
+  {
+   "title": "Revisión periódica",
+   "say": "En esta parte vamos a trabajar revisión periódica. Actualiza el plan tras nacimiento, matrimonio, separación, cambio de residencia, negocio, deuda o ley; conserva fecha y motivo de cada versión. En «Seguros y protección de patrimonio», conecta este paso con el objetivo de evaluar riesgos asegurables, límites, exclusiones, beneficiarios, costo, solvencia del proveedor y coordinación con otras medidas; una póliza no elimina todos los riesgos. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Programa revisión y responsable en vez de depender de un evento imprevisto. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe programa revisión y responsable en vez de depender de un evento imprevisto y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Actualiza tras cambios importantes y guarda versiones anteriores con acceso restringido. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Revisión periódica</div><div class='coins'><span data-at='6'>Programa revisión y responsable en vez de depender de un evento imprevisto</span></div>"
+  },
+  {
+   "title": "Plan coordinado",
+   "say": "En esta parte vamos a trabajar plan coordinado. Integra propiedad, riesgos, seguros, documentos, sucesión, obligaciones y responsables; pide revisión coordinada de profesionales según los países y activos involucrados. En «Seguros y protección de patrimonio», conecta este paso con el objetivo de evaluar riesgos asegurables, límites, exclusiones, beneficiarios, costo, solvencia del proveedor y coordinación con otras medidas; una póliza no elimina todos los riesgos. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Resume decisiones, asuntos abiertos y próxima acción verificable. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe resume decisiones, asuntos abiertos y próxima acción verificable y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. La planificación patrimonial requiere asesoría local coordinada; esta lección es informativa, no asesoría legal o fiscal. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Plan coordinado</div><div class='coins'><span data-at='6'>Resume decisiones, asuntos abiertos y próxima acción verificable</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "Al trabajar «Inventario de activos y deudas», ¿qué práctica es más prudente?",
+   "options": [
+    "Marca qué cifra es estimación y cuál tiene respaldo reciente",
+    "Confundir privacidad con ocultar información exigible",
+    "Tratar valores estimados como efectivo disponible"
+   ],
+   "answer": "Marca qué cifra es estimación y cuál tiene respaldo reciente",
+   "explanation": "Marca qué cifra es estimación y cuál tiene respaldo reciente Esta práctica apoya el objetivo «Seguros y protección de patrimonio» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "2",
+   "q": "Al trabajar «Titularidad y control», ¿qué práctica es más prudente?",
+   "options": [
+    "Confundir privacidad con ocultar información exigible",
+    "Reconcilia el mapa con registros, contratos y estados disponibles",
+    "Tratar valores estimados como efectivo disponible"
+   ],
+   "answer": "Reconcilia el mapa con registros, contratos y estados disponibles",
+   "explanation": "Reconcilia el mapa con registros, contratos y estados disponibles Esta práctica apoya el objetivo «Seguros y protección de patrimonio» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "3",
+   "q": "Al trabajar «Herramientas fiduciarias», ¿qué práctica es más prudente?",
+   "options": [
+    "Confundir privacidad con ocultar información exigible",
+    "Tratar valores estimados como efectivo disponible",
+    "Evalúa propósito, facultades, beneficiarios, jurisdicción y alternativa más sencilla"
+   ],
+   "answer": "Evalúa propósito, facultades, beneficiarios, jurisdicción y alternativa más sencilla",
+   "explanation": "Evalúa propósito, facultades, beneficiarios, jurisdicción y alternativa más sencilla Esta práctica apoya el objetivo «Seguros y protección de patrimonio» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "4",
+   "q": "Al trabajar «Beneficiario final», ¿qué práctica es más prudente?",
+   "options": [
+    "No uses capas de sociedades para ocultar a quien controla realmente",
+    "Confundir privacidad con ocultar información exigible",
+    "Tratar valores estimados como efectivo disponible"
+   ],
+   "answer": "No uses capas de sociedades para ocultar a quien controla realmente",
+   "explanation": "No uses capas de sociedades para ocultar a quien controla realmente Esta práctica apoya el objetivo «Seguros y protección de patrimonio» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "5",
+   "q": "Al trabajar «Protección ante riesgos», ¿qué práctica es más prudente?",
+   "options": [
+    "Confundir privacidad con ocultar información exigible",
+    "Relaciona cada riesgo con límite, exclusión y medida preventiva",
+    "Tratar valores estimados como efectivo disponible"
+   ],
+   "answer": "Relaciona cada riesgo con límite, exclusión y medida preventiva",
+   "explanation": "Relaciona cada riesgo con límite, exclusión y medida preventiva Esta práctica apoya el objetivo «Seguros y protección de patrimonio» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "6",
+   "q": "Al trabajar «Voluntad y sucesión», ¿qué práctica es más prudente?",
+   "options": [
+    "Confundir privacidad con ocultar información exigible",
+    "Tratar valores estimados como efectivo disponible",
+    "Confirma que documentos estén firmados, localizables y actualizados"
+   ],
+   "answer": "Confirma que documentos estén firmados, localizables y actualizados",
+   "explanation": "Confirma que documentos estén firmados, localizables y actualizados Esta práctica apoya el objetivo «Seguros y protección de patrimonio» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "7",
+   "q": "Al trabajar «Herederos y continuidad», ¿qué práctica es más prudente?",
+   "options": [
+    "Define quién aprende cada función y cómo puede pedir ayuda",
+    "Confundir privacidad con ocultar información exigible",
+    "Tratar valores estimados como efectivo disponible"
+   ],
+   "answer": "Define quién aprende cada función y cómo puede pedir ayuda",
+   "explanation": "Define quién aprende cada función y cómo puede pedir ayuda Esta práctica apoya el objetivo «Seguros y protección de patrimonio» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "8",
+   "q": "Al trabajar «Reglas familiares», ¿qué práctica es más prudente?",
+   "options": [
+    "Confundir privacidad con ocultar información exigible",
+    "Indica qué documento expresa cada decisión y quién lo revisa",
+    "Tratar valores estimados como efectivo disponible"
+   ],
+   "answer": "Indica qué documento expresa cada decisión y quién lo revisa",
+   "explanation": "Indica qué documento expresa cada decisión y quién lo revisa Esta práctica apoya el objetivo «Seguros y protección de patrimonio» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "9",
+   "q": "Al trabajar «Impuestos y reportes», ¿qué práctica es más prudente?",
+   "options": [
+    "Confundir privacidad con ocultar información exigible",
+    "Tratar valores estimados como efectivo disponible",
+    "No concluyas que un activo está exento por estar en otra jurisdicción"
+   ],
+   "answer": "No concluyas que un activo está exento por estar en otra jurisdicción",
+   "explanation": "No concluyas que un activo está exento por estar en otra jurisdicción Esta práctica apoya el objetivo «Seguros y protección de patrimonio» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "10",
+   "q": "Al trabajar «Privacidad y transparencia», ¿qué práctica es más prudente?",
+   "options": [
+    "Limita acceso interno y entrega datos oficiales por canales verificados",
+    "Confundir privacidad con ocultar información exigible",
+    "Tratar valores estimados como efectivo disponible"
+   ],
+   "answer": "Limita acceso interno y entrega datos oficiales por canales verificados",
+   "explanation": "Limita acceso interno y entrega datos oficiales por canales verificados Esta práctica apoya el objetivo «Seguros y protección de patrimonio» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "11",
+   "q": "Al trabajar «Revisión periódica», ¿qué práctica es más prudente?",
+   "options": [
+    "Confundir privacidad con ocultar información exigible",
+    "Programa revisión y responsable en vez de depender de un evento imprevisto",
+    "Tratar valores estimados como efectivo disponible"
+   ],
+   "answer": "Programa revisión y responsable en vez de depender de un evento imprevisto",
+   "explanation": "Programa revisión y responsable en vez de depender de un evento imprevisto Esta práctica apoya el objetivo «Seguros y protección de patrimonio» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "12",
+   "q": "Al trabajar «Plan coordinado», ¿qué práctica es más prudente?",
+   "options": [
+    "Confundir privacidad con ocultar información exigible",
+    "Tratar valores estimados como efectivo disponible",
+    "Resume decisiones, asuntos abiertos y próxima acción verificable"
+   ],
+   "answer": "Resume decisiones, asuntos abiertos y próxima acción verificable",
+   "explanation": "Resume decisiones, asuntos abiertos y próxima acción verificable Esta práctica apoya el objetivo «Seguros y protección de patrimonio» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "13",
+   "q": "¿Qué debe incluir un plan patrimonial útil?",
+   "options": [
+    "Inventario actualizado, titularidad, riesgos, documentos, responsables y revisión profesional",
+    "Solo una estimación de valor sin documentos",
+    "Una estructura secreta que evita reportes"
+   ],
+   "answer": "Inventario actualizado, titularidad, riesgos, documentos, responsables y revisión profesional",
+   "explanation": "El plan coordina activos y obligaciones y se actualiza cuando cambian los hechos."
+  },
+  {
+   "id": "14",
+   "q": "¿Cuál es una distinción importante sobre privacidad patrimonial?",
+   "options": [
+    "Proteger datos de forma segura y cumplir los reportes legalmente exigidos",
+    "Ocultar siempre al beneficiario final",
+    "Compartir claves para facilitar la sucesión"
+   ],
+   "answer": "Proteger datos de forma segura y cumplir los reportes legalmente exigidos",
+   "explanation": "La seguridad de la información debe coexistir con transparencia y cumplimiento obligatorios."
+  }
+ ]
+}

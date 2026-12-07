@@ -1,0 +1,223 @@
+{
+ "title": "Crear tu producto mínimo viable",
+ "objective": "Reducir el alcance a la función principal, definir una experiencia segura y probar con usuarios antes de añadir características.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "Hipótesis principal",
+   "say": "En esta parte vamos a trabajar hipótesis principal. El MVP debe probar una hipótesis de valor, no imitar un producto grande con menos funciones. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Llévalo a una decisión concreta: Una hipótesis prioritaria. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe una hipótesis prioritaria y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Al final, formula una acción que puedas completar esta semana y una condición para detenerte. Una acción pequeña y revisable genera evidencia; una promesa grande sin presupuesto ni responsable solo aumenta la presión. Registra horas de creación además de pagos directos y costos de plataforma.",
+   "board": "<div class='big' data-at='0'>Hipótesis principal</div><div class='coins'><span data-at='4'>Una hipótesis prioritaria</span><span data-at='6'>Para aplicarlo, escribe una hipótesis prioritaria y revísalo frente al objetivo de la clase.</span><span data-at='10'>Registra horas de creación además de pagos directos y costos de plataforma.</span></div>"
+  },
+  {
+   "title": "Tarea central",
+   "say": "En esta parte vamos a trabajar tarea central. Define qué acción debe completar la persona para obtener valor. Retira pasos que no apoyan esa tarea. Describe un caso reciente con contexto, frecuencia y consecuencia. Pregunta qué intentó la persona y qué le costó. Evita preguntar si compraría una idea hipotética sin mostrar condiciones reales. Llévalo a una decisión concreta: Una tarea que el usuario logra. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe una tarea que el usuario logra y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Compara la opción con lo que haces actualmente, incluido no hacer nada. Cambiar tiene costos de tiempo, aprendizaje y riesgo. La alternativa nueva debe resolver un problema real, no solo parecer novedosa o sofisticada. Anota quién experimenta el problema y cuándo volvió a ocurrir.",
+   "board": "<div class='big' data-at='0'>Tarea central</div><div class='coins'><span data-at='6'>Una tarea que el usuario logra</span><span data-at='8'>Para aplicarlo, escribe una tarea que el usuario logra y revísalo frente al objetivo de la clase.</span><span data-at='13'>Anota quién experimenta el problema y cuándo volvió a ocurrir.</span></div>"
+  },
+  {
+   "title": "Alcance mínimo",
+   "say": "En esta parte vamos a trabajar alcance mínimo. Separa imprescindible, útil y postergable. Protege seguridad, accesibilidad y cumplimiento; no recortes lo que evita daño. Registra lo que escuchas sin adornar. Distingue cita, patrón e interpretación; una anécdota ayuda a formular una hipótesis, pero no permite concluir que todo el mercado actúa igual. Llévalo a una decisión concreta: Mínimo no significa inseguro. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe mínimo no significa inseguro y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Una métrica necesita denominador y periodo. Especifica cuántas personas, cuántas operaciones o cuánto tiempo representa. Sin ese contexto, un porcentaje puede parecer impresionante y ocultar que la muestra es demasiado pequeña. Guarda las respuestas sin datos personales y separa observación de interpretación.",
+   "board": "<div class='big' data-at='0'>Alcance mínimo</div><div class='coins'><span data-at='5'>Mínimo no significa inseguro</span><span data-at='7'>Para aplicarlo, escribe mínimo no significa inseguro y revísalo frente al objetivo de la clase.</span><span data-at='12'>Guarda las respuestas sin datos personales y separa observación de interpretación.</span></div>"
+  },
+  {
+   "title": "Prototipo",
+   "say": "En esta parte vamos a trabajar prototipo. Prueba la secuencia con usuarios antes de programar. Explica límites y recoge consentimiento para observar. Prueba la hipótesis más riesgosa primero. Si la demanda es incierta, un prototipo o una oferta transparente puede enseñar más que varias semanas construyendo funciones invisibles para usuarios. Llévalo a una decisión concreta: Prototipo para aprender. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe prototipo para aprender y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Pide permiso antes de registrar conversaciones, usar testimonios o compartir un caso. Quita datos que identifiquen a una persona y ofrece una forma simple de retirar consentimiento cuando corresponda. Define qué acción cuenta como evidencia y qué resultado sería insuficiente.",
+   "board": "<div class='big' data-at='0'>Prototipo</div><div class='coins'><span data-at='5'>Prototipo para aprender</span><span data-at='7'>Para aplicarlo, escribe prototipo para aprender y revísalo frente al objetivo de la clase.</span><span data-at='11'>Define qué acción cuenta como evidencia y qué resultado sería insuficiente.</span></div>"
+  },
+  {
+   "title": "Caso de reducción",
+   "say": "En esta parte vamos a trabajar caso de reducción. En vez de 20 funciones, prueba una tarea principal en tres pasos con un grupo pequeño y mide finalización. Protege la confianza: explica qué funciona, qué está en prueba y qué soporte existe. Si recibes un pago, cumple lo anunciado y ofrece una salida clara cuando no puedas entregar. Llévalo a una decisión concreta: 20 funciones → 1 tarea central. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe 20 funciones → 1 tarea central y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Revisa el plan cuando cambie una condición importante, no solo cuando el resultado sea favorable. Actualizar una decisión con nueva evidencia es una señal de criterio, no una falta de constancia. Prueba que una persona completa la tarea antes de añadir funciones.",
+   "board": "<div class='big' data-at='0'>Caso de reducción</div><div class='coins'><span data-at='4'>20 funciones → 1 tarea central</span><span data-at='6'>Para aplicarlo, escribe 20 funciones → 1 tarea central y revísalo frente al objetivo de la clase.</span><span data-at='10'>Prueba que una persona completa la tarea antes de añadir funciones.</span></div>"
+  },
+  {
+   "title": "Pruebas",
+   "say": "En esta parte vamos a trabajar pruebas. Incluye errores, móviles, accesibilidad, privacidad, pagos y recuperación antes de invitar clientes a usar el producto. El costo de adquirir clientes y atenderlos debe caber en el precio y en tu capacidad. No uses un supuesto de ventas altas para justificar un gasto que no podrías sostener. Llévalo a una decisión concreta: Prueba los casos de error. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe prueba los casos de error y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Haz una pausa y revisa una pregunta concreta: qué dato respalda la afirmación, qué información falta y quién se beneficia si aceptas la propuesta. Una respuesta verificable es más útil que una cifra redondeada o una promesa convincente. Incluye soporte, reembolsos e impuestos al estimar el margen por venta.",
+   "board": "<div class='big' data-at='0'>Pruebas</div><div class='coins'><span data-at='4'>Prueba los casos de error</span><span data-at='6'>Para aplicarlo, escribe prueba los casos de error y revísalo frente al objetivo de la clase.</span><span data-at='10'>Incluye soporte, reembolsos e impuestos al estimar el margen por venta.</span></div>"
+  },
+  {
+   "title": "Calidad mínima",
+   "say": "En esta parte vamos a trabajar calidad mínima. Un MVP debe comunicar con claridad, funcionar según lo prometido y ofrecer una vía de soporte. Mide acciones relacionadas con valor: tarea completada, acceso, uso, pago autorizado y resolución de problemas. Visitas y seguidores pueden ayudar a diagnosticar, pero no prueban por sí solos una empresa sostenible. Llévalo a una decisión concreta: Entrega honesta y usable. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe entrega honesta y usable y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Mantén un registro sencillo con fecha, fuente, costo y decisión. Si más adelante corriges una hipótesis, conserva el motivo del cambio. La trazabilidad te ayudará a aprender sin culparte por un resultado que no podías conocer de antemano. Confirma el flujo de error y la salida manual antes de automatizar.",
+   "board": "<div class='big' data-at='0'>Calidad mínima</div><div class='coins'><span data-at='4'>Entrega honesta y usable</span><span data-at='6'>Para aplicarlo, escribe entrega honesta y usable y revísalo frente al objetivo de la clase.</span><span data-at='11'>Confirma el flujo de error y la salida manual antes de automatizar.</span></div>"
+  },
+  {
+   "title": "Aprendizaje",
+   "say": "En esta parte vamos a trabajar aprendizaje. Registra dónde las personas abandonan y qué les impide completar la tarea. No añadas funciones antes de entender la fricción. Una herramienta automática es útil cuando sus excepciones están previstas. Diseña estados de error, avisos y una vía humana de recuperación; un flujo rápido que abandona clientes no es una buena entrega. Llévalo a una decisión concreta: Observa el flujo completo. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe observa el flujo completo y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Prueba el escenario contrario: imagina que el precio cae, que nadie compra o que el proveedor se retrasa. Decide qué harías antes de comprometer recursos. Si una alternativa no tiene salida razonable, reduce alcance o pospón la acción. Mide acciones de personas pertinentes, no solo el volumen de visitas.",
+   "board": "<div class='big' data-at='0'>Aprendizaje</div><div class='coins'><span data-at='5'>Observa el flujo completo</span><span data-at='7'>Para aplicarlo, escribe observa el flujo completo y revísalo frente al objetivo de la clase.</span><span data-at='12'>Mide acciones de personas pertinentes, no solo el volumen de visitas.</span></div>"
+  },
+  {
+   "title": "Iterar",
+   "say": "En esta parte vamos a trabajar iterar. Cambia una parte a la vez y vuelve a probar. Conserva versiones y explica cambios relevantes a quienes participan. Recoge solo información necesaria y comunica el uso. Protege cuentas, propiedad intelectual y datos de clientes; consulta normas de privacidad y venta digital vigentes en tu jurisdicción. Llévalo a una decisión concreta: Una mejora verificable por ciclo. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe una mejora verificable por ciclo y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Habla de resultados con precisión. Distingue lo que observaste, lo que calculaste y lo que esperas. Esa separación protege a quien toma decisiones y evita presentar una proyección como garantía o un experimento pequeño como prueba definitiva. Agrupa dudas repetidas y protege la identidad de quienes las plantearon.",
+   "board": "<div class='big' data-at='0'>Iterar</div><div class='coins'><span data-at='5'>Una mejora verificable por ciclo</span><span data-at='7'>Para aplicarlo, escribe una mejora verificable por ciclo y revísalo frente al objetivo de la clase.</span><span data-at='12'>Agrupa dudas repetidas y protege la identidad de quienes las plantearon.</span></div>"
+  },
+  {
+   "title": "Privacidad",
+   "say": "En esta parte vamos a trabajar privacidad. Recolecta solo datos necesarios, limita acceso y establece retención. No uses información de prueba real sin autorización. Los comentarios ayudan si vuelven a una decisión concreta. Agrupa patrones, prioriza por impacto y prueba una mejora. No persigas cada solicitud aislada ni escondas reseñas negativas legítimas. En vez de desarrollar 20 funciones, una primera versión permite completar una tarea principal en tres pasos y recoger comentarios consentidos. Llévalo a una decisión concreta: Minimiza datos desde el inicio. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe minimiza datos desde el inicio y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. El ejercicio puede hacerse con números ficticios. No publiques saldos, claves, contactos ni información de clientes. Si una decisión involucra dinero importante, impuestos o contratos, confirma los requisitos con una fuente oficial o una persona profesional local. Asigna presupuesto, responsable y condición de pausa antes de publicar.",
+   "board": "<div class='big' data-at='0'>Privacidad</div><div class='coins'><span data-at='6'>En vez de desarrollar 20 funciones, una primera versión permite completar una tarea principal en tres pasos y recoger comentarios consentidos.</span><span data-at='7'>Minimiza datos desde el inicio</span><span data-at='9'>Para aplicarlo, escribe minimiza datos desde el inicio y revísalo frente al objetivo de la clase.</span><span data-at='14'>Asigna presupuesto, responsable y condición de pausa antes de publicar.</span></div>"
+  },
+  {
+   "title": "Cuándo ampliar",
+   "say": "En esta parte vamos a trabajar cuándo ampliar. Amplía cuando la tarea se completa con consistencia y la evidencia justifica inversión adicional; define una métrica umbral. Al revisar, incluye reembolsos, soporte, impuestos y tiempo propio. Ingreso bruto no es utilidad. Si la propuesta no cubre obligaciones y no resuelve una necesidad, cambiar o detenerse es válido. Llévalo a una decisión concreta: Criterio de ampliación previo. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe criterio de ampliación previo y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Al final, formula una acción que puedas completar esta semana y una condición para detenerte. Una acción pequeña y revisable genera evidencia; una promesa grande sin presupuesto ni responsable solo aumenta la presión. Compara el resultado con la hipótesis y conserva el periodo de medición.",
+   "board": "<div class='big' data-at='0'>Cuándo ampliar</div><div class='coins'><span data-at='5'>Criterio de ampliación previo</span><span data-at='7'>Para aplicarlo, escribe criterio de ampliación previo y revísalo frente al objetivo de la clase.</span><span data-at='11'>Compara el resultado con la hipótesis y conserva el periodo de medición.</span></div>"
+  },
+  {
+   "title": "Cierre",
+   "say": "En esta parte vamos a trabajar cierre. Un MVP reduce incertidumbre con un producto pequeño, seguro y medible. No es excusa para incumplir una promesa o abandonar soporte. El propósito de un primer lanzamiento es entregar una solución pequeña y aprender con honestidad. No garantiza crecimiento; valida que puedes atender a alguien de forma útil y sostenible. Llévalo a una decisión concreta: Pequeño, útil, seguro y medible. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe pequeño, útil, seguro y medible y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Compara la opción con lo que haces actualmente, incluido no hacer nada. Cambiar tiene costos de tiempo, aprendizaje y riesgo. La alternativa nueva debe resolver un problema real, no solo parecer novedosa o sofisticada. Programa una fecha de revisión para decidir si mejorar o detener el producto.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='coins'><span data-at='5'>Pequeño, útil, seguro y medible</span><span data-at='7'>Para aplicarlo, escribe pequeño, útil, seguro y medible y revísalo frente al objetivo de la clase.</span><span data-at='12'>Programa una fecha de revisión para decidir si mejorar o detener el producto.</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "Al trabajar «Hipótesis principal», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Una hipótesis prioritaria",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Una hipótesis prioritaria",
+   "explanation": "Una hipótesis prioritaria. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "2",
+   "q": "Al trabajar «Tarea central», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Una tarea que el usuario logra",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Una tarea que el usuario logra",
+   "explanation": "Una tarea que el usuario logra. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "3",
+   "q": "Al trabajar «Alcance mínimo», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Mínimo no significa inseguro"
+   ],
+   "answer": "Mínimo no significa inseguro",
+   "explanation": "Mínimo no significa inseguro. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "4",
+   "q": "Al trabajar «Prototipo», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Prototipo para aprender",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Prototipo para aprender",
+   "explanation": "Prototipo para aprender. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "5",
+   "q": "Al trabajar «Caso de reducción», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "20 funciones → 1 tarea central",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "20 funciones → 1 tarea central",
+   "explanation": "20 funciones → 1 tarea central. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "6",
+   "q": "Al trabajar «Pruebas», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Prueba los casos de error"
+   ],
+   "answer": "Prueba los casos de error",
+   "explanation": "Prueba los casos de error. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "7",
+   "q": "Al trabajar «Calidad mínima», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Entrega honesta y usable",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Entrega honesta y usable",
+   "explanation": "Entrega honesta y usable. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "8",
+   "q": "Al trabajar «Aprendizaje», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Observa el flujo completo",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Observa el flujo completo",
+   "explanation": "Observa el flujo completo. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "9",
+   "q": "Al trabajar «Iterar», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Una mejora verificable por ciclo"
+   ],
+   "answer": "Una mejora verificable por ciclo",
+   "explanation": "Una mejora verificable por ciclo. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "10",
+   "q": "Al trabajar «Privacidad», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Minimiza datos desde el inicio",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Minimiza datos desde el inicio",
+   "explanation": "Minimiza datos desde el inicio. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "11",
+   "q": "Al trabajar «Cuándo ampliar», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Criterio de ampliación previo",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Criterio de ampliación previo",
+   "explanation": "Criterio de ampliación previo. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "12",
+   "q": "Al trabajar «Cierre», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Pequeño, útil, seguro y medible"
+   ],
+   "answer": "Pequeño, útil, seguro y medible",
+   "explanation": "Pequeño, útil, seguro y medible. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "13",
+   "q": "¿Qué señal justifica ampliar el producto más allá del MVP?",
+   "options": [
+    "Evidencia de que el segmento completa la tarea y existe capacidad para sostener soporte",
+    "Una lista extensa de funciones imaginadas",
+    "Muchos clics sin observar uso ni pagos"
+   ],
+   "answer": "Evidencia de que el segmento completa la tarea y existe capacidad para sostener soporte",
+   "explanation": "La ampliación debe responder a evidencia de valor y capacidad operativa."
+  },
+  {
+   "id": "14",
+   "q": "¿Qué decisión es válida si la prueba muestra poca demanda o costos insostenibles?",
+   "options": [
+    "Ajustar la hipótesis o detener el proyecto",
+    "Ocultar el resultado y aumentar publicidad sin límite",
+    "Asegurar ventas futuras sin datos"
+   ],
+   "answer": "Ajustar la hipótesis o detener el proyecto",
+   "explanation": "Cambiar o detener es parte de validar con evidencia y proteger recursos."
+  }
+ ]
+}
