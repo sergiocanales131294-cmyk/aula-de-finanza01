@@ -72,6 +72,12 @@ with tempfile.TemporaryDirectory() as td:
     from fastapi.testclient import TestClient
     from app import main as main_module
     app = main_module.app
+    for module_no in (1, 2):
+        for lesson_no in range(1, 11):
+            published = main_module.lesson_data(module_no, lesson_no)
+            assert published is not None, f"Falta M{module_no} clase {lesson_no}"
+            assert len(published["steps"]) == 12 and len(published["questions"]) == 14
+    assert main_module.lesson_data(2, 1)["title"] == "Qué es el interés compuesto"
     with TestClient(app) as client:
         assert client.get("/healthz").status_code == 200
         assert client.get("/terminos").status_code == 200
@@ -89,13 +95,15 @@ with tempfile.TemporaryDirectory() as td:
         assert 'id="instructorImage"' in sample.text and 'id="instructorLabel"' in sample.text
         assert sample.status_code == 200 and "Clase de muestra gratuita" in sample.text
         assert "Bienvenida y objetivos" in sample.text and "Gastos fijos, variables y discrecionales" not in sample.text
-        assert 'id="voiceSel"' in sample.text and 'id="voiceSel" aria-label="Voz de respaldo del navegador" hidden' in sample.text
-        assert 'class="voice-primary"' in sample.text and "DIO" in sample.text and "Respaldo automático del dispositivo" in sample.text
-        assert 'id="voiceTest" type="button">Probar DIO</button>' in sample.text
+        assert 'id="voiceSel"' in sample.text and 'id="voiceSel" aria-label="Voz en español" hidden' in sample.text
+        assert 'class="voice-primary"' in sample.text and "Audio de clase" in sample.text
+        assert "Respaldo automático del dispositivo" not in sample.text
+        assert "DIO es la voz principal" not in sample.text and "Voz de respaldo del navegador" not in sample.text
+        assert 'id="voiceTest" type="button">Probar audio</button>' in sample.text
         assert "Ver el texto de este paso" not in sample.text
         assert "Piper" not in sample.text and "s3-pro" not in sample.text
         lesson_js = client.get("/static/lesson.js").text
-        # El reproductor usa DIO y NO debe caer a la voz del navegador (ver lesson.js fallback).
+        # La interfaz mantiene las voces internas del avatar sin exponer notas técnicas de respaldo.
         assert "voiceKind" in lesson_js and "localService!==false" in lesson_js
         assert "SpeechSynthesisUtterance" not in lesson_js and "speechSynthesis.speak" not in lesson_js
         assert "function updateInstructor" in lesson_js and 'voiceKind(voice)==="female"' in lesson_js
@@ -104,7 +112,8 @@ with tempfile.TemporaryDirectory() as td:
         assert '"/api/audio/preview/"+(si+1)+"/"+(sk+1)' in lesson_js
         assert '"/api/audio/"+M+"/"+L+"/"+(si+1)+"/"+(sk+1)' in lesson_js
         assert "audioUnavailableKey=audioKey" in lesson_js
-        assert "No se usará la voz del navegador" in lesson_js
+        assert "No se usará la voz del navegador" not in lesson_js
+        assert "El audio de esta frase no está disponible" in lesson_js
         assert "piper_entry.js" not in lesson_js and 'id="voiceConfirm"' not in sample.text
         assert "El navegador móvil no informa" not in lesson_js and "suena masculina" not in lesson_js
         assert client.get("/leccion/1/1", follow_redirects=False).status_code == 303

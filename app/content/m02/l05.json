@@ -1,0 +1,223 @@
+{
+ "title": "Inflación: el enemigo silencioso",
+ "objective": "Explicar cómo la inflación modifica el poder adquisitivo, calcular una tasa real aproximada y ajustar metas sin asumir pronósticos ciertos.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "Los precios y tu dinero",
+   "say": "La inflación es un aumento general de precios durante un periodo; no significa que cada producto suba igual ni que todos los hogares vivan el mismo cambio. Si hoy diez dólares compran una canasta y el nivel de precios aumenta, en el futuro esos mismos diez podrían comprar menos. El saldo nominal sigue diciendo diez, pero su poder de compra cambia. Entender esta diferencia ayuda a planificar sin confundir una cantidad escrita en la cuenta con los bienes que podrá cubrir. No necesitas cambiar todas tus decisiones a la vez. Elige una acción pequeña, observa el resultado y revisa si se ajusta a tu vida. Si la acción aumenta estrés o compromete gastos esenciales, deténla y busca otra opción. La consistencia sostenible vale más que una meta ambiciosa que no puedes mantener. Para cerrar, anota una fecha concreta para volver al plan y una señal observable que te indique si la estrategia sigue funcionando.",
+   "board": "<div class='big' data-at='0'>Los precios y tu dinero</div><div class='coins'><span data-at='1'>Si hoy diez dólares compran una canasta y el…</span><span data-at='2'>El saldo nominal sigue diciendo diez, pero su poder…</span></div>"
+  },
+  {
+   "title": "Porcentaje de cambio",
+   "say": "Para calcular el aumento de un precio, resta el precio anterior al nuevo, divide la diferencia por el precio anterior y multiplica por cien. Si un producto costaba cien y ahora cuesta ciento cinco, subió cinco dólares, equivalente a cinco por ciento. El resultado describe ese producto y periodo, no la inflación completa del país. Revisa unidades, fechas y calidad comparable. Una oferta de tamaño distinto puede parecer más barata aunque el costo por unidad haya aumentado. Antes de avanzar, comprueba que la palabra clave se refiere a una cifra observada y no a una promesa futura. En una decisión cotidiana, anota el dato, la fecha y la fuente. Esa pequeña disciplina permite volver a revisar el supuesto y cambiarlo sin confundir una estimación con un hecho. Pregúntate qué evidencia te haría modificar la conclusión y dónde guardarías esa evidencia para consultarla después.",
+   "board": "<div class='big' data-at='0'>Porcentaje de cambio</div><div class='coins'><span data-at='0'>Para calcular el aumento de un precio, resta el…</span><span data-at='1'>Si un producto costaba cien y ahora cuesta ciento…</span></div>"
+  },
+  {
+   "title": "Canasta personal",
+   "say": "El índice oficial suele usar una canasta representativa, pero tu gasto puede tener otra composición. Una familia que destina gran parte del ingreso a alimentos y transporte puede sentir aumentos distintos de un hogar con otros gastos. Registra tus categorías principales y compara precios de forma consistente, sin concluir que un cambio personal reemplaza la medición oficial. Las fuentes estadísticas nacionales explican periodo, metodología y cobertura. Usa esos datos para contexto, y tu propio presupuesto para decisiones concretas. Haz la operación en dos pasos y conserva las unidades. Si mezclas dólares con porcentajes o años con meses, una calculadora puede mostrar un resultado preciso pero incorrecto. Escribe primero qué sabes, qué buscas y qué supuesto estás utilizando; después verifica que la respuesta tenga sentido para tu presupuesto. Una segunda comprobación manual suele detectar un cero de más o una tasa interpretada con la unidad equivocada.",
+   "board": "<div class='big' data-at='0'>Canasta personal</div><div class='coins'><span data-at='1'>Una familia que destina gran parte del ingreso…</span><span data-at='4'>Usa esos datos para contexto, y tu propio…</span><span data-at='7'>Escribe primero qué sabes, qué buscas y qué…</span></div>"
+  },
+  {
+   "title": "Tasa real aproximada",
+   "say": "Una forma sencilla de estimar el rendimiento real es restar inflación a la tasa nominal. Si el ahorro genera tres por ciento y los precios suben cuatro, la aproximación es menos uno por ciento antes de impuestos y comisiones. Eso indica pérdida aproximada de poder adquisitivo, no que hayan desaparecido dólares de la cuenta. Para mayor precisión se compara uno más la tasa nominal con uno más la inflación. Esta cuenta orienta; no predice la inflación futura ni justifica perseguir activos riesgosos. Piensa en qué ocurriría si el ingreso llegara tarde o el costo fuera mayor. Un plan prudente no necesita acertar exactamente: debe señalar qué margen tienes y qué decisión tomarías ante un cambio. Si no hay margen, reduce el compromiso o aumenta el plazo antes de exponer dinero que necesitas. Identifica de antemano qué gasto protegerías primero y qué compromiso podrías pausar temporalmente sin penalidad.",
+   "board": "<div class='big' data-at='0'>Tasa real aproximada</div><div class='coins'><span data-at='1'>Si el ahorro genera tres por ciento y los…</span></div>"
+  },
+  {
+   "title": "El ejemplo de la meta",
+   "say": "Supón que un curso cuesta quinientos dólares hoy y su precio aumenta tres por ciento anual. En un año, una aproximación del costo sería quinientos quince dólares. Si la meta vence en dos años, no basta con apartar quinientos y olvidar el calendario; revisa el precio real cuando se acerque la fecha. La cifra de tres por ciento es solo un supuesto de ejemplo. El costo del curso podría subir más, menos o no cambiar. Actualiza la meta con información del proveedor. Contrasta la explicación con documentos oficiales y condiciones escritas del proveedor. La publicidad resume beneficios, pero los límites suelen estar en tarifas, requisitos, excepciones y fechas. Si la información no está disponible o no puedes comprobarla, deja la decisión pendiente y pide orientación independiente en tu jurisdicción. Revisa la fecha del documento: una condición antigua puede haber sido reemplazada aunque siga circulando en una página o captura.",
+   "board": "<div class='big' data-at='0'>El ejemplo de la meta</div><div class='coins'><span data-at='0'>un curso cuesta quinientos dólares hoy y su precio…</span><span data-at='1'>En un año, una aproximación del costo sería quinientos…</span><span data-at='2'>Si la meta vence en dos años, no basta…</span><span data-at='3'>La cifra de tres por ciento es solo un…</span></div>"
+  },
+  {
+   "title": "Salarios e inflación",
+   "say": "Si tu ingreso aumenta menos que tus gastos, el presupuesto puede estrecharse aun cuando el salario nominal sea mayor. Compara cambios en ingreso neto y categorías esenciales durante periodos equivalentes. No asumas que todos los aumentos se deben a inflación: puede haber cambio de consumo, cantidad, contrato o temporada. Identifica qué rubros explican la diferencia y qué se puede renegociar sin sacrificar salud o seguridad. Si los ingresos se ajustan con retraso, prepara escenarios conservadores y evita comprometer antes de conocer el nuevo monto. Al explicar el resultado a otra persona, separa el cálculo de la recomendación. El cálculo dice qué pasa bajo ciertos supuestos; la decisión requiere considerar necesidades, plazo y tolerancia al riesgo. Esta distinción evita convertir un ejemplo didáctico en una promesa o consejo personalizado. La misma cifra puede ser aceptable para una meta flexible y demasiado arriesgada cuando se necesita una fecha de pago inamovible.",
+   "board": "<div class='big' data-at='0'>Salarios e inflación</div><div class='coins'><span data-at='1'>Compara cambios en ingreso neto y categorías esenciales…</span><span data-at='4'>Si los ingresos se ajustan con retraso, prepara…</span><span data-at='7'>Esta distinción evita convertir un ejemplo didáctico en…</span></div>"
+  },
+  {
+   "title": "Ahorro de corto plazo",
+   "say": "Para una meta cercana o un fondo de emergencia, la inflación importa, pero también importa poder retirar el dinero cuando lo necesitas. Un producto volátil podría caer justo antes de la reparación o el pago. Evalúa seguridad, liquidez, costos y moneda junto con la tasa. No conviertas cada dólar de reserva en una inversión de largo plazo para intentar superar precios. La elección equilibrada acepta que proteger acceso puede tener un costo de oportunidad, y lo compara con el daño de no poder pagar a tiempo. Registra también lo que no sabes. Puedes marcar una cifra como provisional y establecer cuándo la confirmarás. Es mejor reconocer la incertidumbre que completar una hoja con números inventados. Una revisión breve, hecha con datos más recientes, suele ser más útil que una proyección extensa que nadie actualiza. Si una decisión depende de ese dato, espera a confirmarlo o prepara una alternativa que no requiera adivinar.",
+   "board": "<div class='big' data-at='0'>Ahorro de corto plazo</div><div class='coins'><span data-at='2'>Evalúa seguridad, liquidez, costos y moneda junto con…</span><span data-at='4'>La elección equilibrada acepta que proteger acceso puede…</span><span data-at='7'>Es mejor reconocer la incertidumbre que completar una…</span></div>"
+  },
+  {
+   "title": "No todo sube a la vez",
+   "say": "La inflación promedio no sirve para pronosticar con precisión el precio de un alimento, alquiler o medicamento particular. Algunos bienes pueden bajar mientras otros suben; también puede cambiar la calidad o disponibilidad. Para una meta concreta, consulta el precio actual del proveedor y deja un margen razonable según tu capacidad. No uses un único porcentaje como certeza durante muchos años. Una proyección es un mapa de supuestos que se actualiza, no un contrato con el futuro. Considera los efectos secundarios: cargos, impuestos, pérdida de acceso, tiempo de gestión y seguridad de la información. El costo no siempre aparece como una comisión visible. Antes de comparar alternativas, usa el mismo monto, plazo, moneda y condiciones para que la diferencia observada tenga sentido. Incluye también el costo de corregir un error, recuperar el acceso o presentar una reclamación si el proceso falla.",
+   "board": "<div class='big' data-at='0'>No todo sube a la vez</div><div class='coins'><span data-at='1'>Algunos bienes pueden bajar mientras otros suben; también…</span><span data-at='4'>Una proyección es un mapa de supuestos que…</span><span data-at='7'>Antes de comparar alternativas, usa el mismo monto…</span></div>"
+  },
+  {
+   "title": "Cómo responder",
+   "say": "Ante precios más altos, revisa cantidades, alternativas, fechas y cargos antes de hacer recortes. Comparar precio por unidad, renegociar una tarifa o planificar una compra puede ayudar. Evita decisiones apresuradas como endeudarte en otra moneda o comprar una inversión que no entiendes. Si el presupuesto deja de cubrir necesidades, busca orientación local confiable y revisa beneficios o apoyos disponibles. La inflación es un contexto económico; la respuesta personal depende de tus ingresos, obligaciones, salud, ubicación y opciones reales. No necesitas cambiar todas tus decisiones a la vez. Elige una acción pequeña, observa el resultado y revisa si se ajusta a tu vida. Si la acción aumenta estrés o compromete gastos esenciales, deténla y busca otra opción. La consistencia sostenible vale más que una meta ambiciosa que no puedes mantener. Para cerrar, anota una fecha concreta para volver al plan y una señal observable que te indique si la estrategia sigue funcionando.",
+   "board": "<div class='big' data-at='0'>Cómo responder</div><div class='coins'><span data-at='2'>Evita decisiones apresuradas como endeudarte en otra moneda…</span><span data-at='4'>La inflación es un contexto económico; la respuesta…</span><span data-at='7'>Si la acción aumenta estrés o compromete gastos…</span></div>"
+  },
+  {
+   "title": "Caso comparativo",
+   "say": "Ana guarda quinientos dólares sin rendimiento para una meta de un año. Si el costo de esa meta sube cuatro por ciento, su precio ilustrativo pasa a quinientos veinte y el ahorro no cubre los veinte adicionales. Si una cuenta ofrece tres por ciento neto bajo el mismo supuesto, el saldo aproximado sería quinientos quince, todavía por debajo. El ejemplo no predice tasas ni precios; muestra que comparar rendimiento con el costo de la meta puede revelar una brecha y motivar una revisión. Antes de avanzar, comprueba que la palabra clave se refiere a una cifra observada y no a una promesa futura. En una decisión cotidiana, anota el dato, la fecha y la fuente. Esa pequeña disciplina permite volver a revisar el supuesto y cambiarlo sin confundir una estimación con un hecho. Pregúntate qué evidencia te haría modificar la conclusión y dónde guardarías esa evidencia para consultarla después.",
+   "board": "<div class='big' data-at='0'>Caso comparativo</div><div class='coins'><span data-at='0'>Ana guarda quinientos dólares sin rendimiento para una meta…</span><span data-at='1'>Si el costo de esa meta sube cuatro por…</span><span data-at='2'>Si una cuenta ofrece tres por ciento neto bajo…</span></div>"
+  },
+  {
+   "title": "Fuentes y revisión",
+   "say": "Consulta la oficina estadística o banco central de tu país para series, fechas y definiciones. Fíjate si la cifra es mensual, interanual o acumulada; mezclar periodos produce comparaciones erróneas. Conserva el enlace oficial y la fecha de consulta, porque los datos pueden revisarse. Para tu meta, registra el precio del proveedor y vuelve a verificarlo antes de pagar. Distingue dato observado, supuesto y opinión. Así reduces la posibilidad de que un titular o una cifra aislada dirija una decisión importante. Haz la operación en dos pasos y conserva las unidades. Si mezclas dólares con porcentajes o años con meses, una calculadora puede mostrar un resultado preciso pero incorrecto. Escribe primero qué sabes, qué buscas y qué supuesto estás utilizando; después verifica que la respuesta tenga sentido para tu presupuesto. Una segunda comprobación manual suele detectar un cero de más o una tasa interpretada con la unidad equivocada.",
+   "board": "<div class='big' data-at='0'>Fuentes y revisión</div><div class='coins'><span data-at='2'>Conserva el enlace oficial y la fecha de…</span><span data-at='4'>Distingue dato observado, supuesto y opinión.</span><span data-at='7'>Si mezclas dólares con porcentajes o años con…</span></div>"
+  },
+  {
+   "title": "Resumen y acción",
+   "say": "Recuerda: inflación describe el cambio general de precios; el poder adquisitivo no es lo mismo que el saldo nominal; y la tasa real se estima comparando rendimiento con inflación. Elige una meta próxima, anota su costo actual y la fecha prevista. Calcula cuánto necesitarías aportar y define cuándo revisarás el precio. No conviertas el resultado en promesa. Si la proyección revela una diferencia, considera ajustar monto, plazo o ahorro, siempre sin abandonar necesidades esenciales ni asumir riesgos que no comprendes. Piensa en qué ocurriría si el ingreso llegara tarde o el costo fuera mayor. Un plan prudente no necesita acertar exactamente: debe señalar qué margen tienes y qué decisión tomarías ante un cambio. Si no hay margen, reduce el compromiso o aumenta el plazo antes de exponer dinero que necesitas. Identifica de antemano qué gasto protegerías primero y qué compromiso podrías pausar temporalmente sin penalidad.",
+   "board": "<div class='big' data-at='0'>Resumen y acción</div><div class='coins'><span data-at='1'>Elige una meta próxima, anota su costo actual…</span><span data-at='4'>Si la proyección revela una diferencia, considera ajustar…</span><span data-at='7'>Si no hay margen, reduce el compromiso o…</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "¿Qué describe la inflación?",
+   "options": [
+    "Un aumento general de precios durante un periodo",
+    "Que todos los precios suben igual",
+    "Una reducción automática del salario"
+   ],
+   "answer": "Un aumento general de precios durante un periodo",
+   "explanation": "Los precios individuales pueden variar de forma distinta."
+  },
+  {
+   "id": "2",
+   "q": "Un producto sube de 100 a 105 dólares. ¿Cuál es el aumento porcentual?",
+   "options": [
+    "5%",
+    "10%",
+    "105%"
+   ],
+   "answer": "5%",
+   "explanation": "El aumento de 5 se divide entre el precio anterior de 100."
+  },
+  {
+   "id": "3",
+   "q": "¿Qué es el poder adquisitivo?",
+   "options": [
+    "La cantidad de bienes y servicios que permite comprar el dinero",
+    "El número impreso en el saldo",
+    "La tasa de interés anunciada"
+   ],
+   "answer": "La cantidad de bienes y servicios que permite comprar el dinero",
+   "explanation": "El mismo saldo nominal puede comprar menos si los precios suben."
+  },
+  {
+   "id": "4",
+   "q": "¿Por qué tu inflación personal puede diferir de un índice promedio?",
+   "options": [
+    "Tu hogar puede gastar en una canasta distinta",
+    "El índice mide solo tus compras",
+    "Todos los hogares compran exactamente lo mismo"
+   ],
+   "answer": "Tu hogar puede gastar en una canasta distinta",
+   "explanation": "La composición del gasto cambia cuánto afecta cada variación de precio."
+  },
+  {
+   "id": "5",
+   "q": "Si el rendimiento nominal es 3% y la inflación 4%, ¿cuál es la pérdida real aproximada?",
+   "options": [
+    "1%",
+    "7%",
+    "4%"
+   ],
+   "answer": "1%",
+   "explanation": "La aproximación es 3% menos 4%, es decir, menos 1%."
+  },
+  {
+   "id": "6",
+   "q": "¿Qué dato es necesario para comparar el precio de un producto?",
+   "options": [
+    "Unidades, calidad y periodo comparables",
+    "Solo el color del empaque",
+    "El precio de un producto diferente"
+   ],
+   "answer": "Unidades, calidad y periodo comparables",
+   "explanation": "Cambios de tamaño o calidad pueden distorsionar la comparación."
+  },
+  {
+   "id": "7",
+   "q": "Una meta cuesta 500 dólares y supones un aumento de 3% en un año. ¿Cuál sería el costo ilustrativo?",
+   "options": [
+    "515 dólares",
+    "503 dólares",
+    "530 dólares"
+   ],
+   "answer": "515 dólares",
+   "explanation": "500 multiplicado por 1.03 da 515; es un supuesto, no un pronóstico."
+  },
+  {
+   "id": "8",
+   "q": "¿Una tasa de inflación histórica garantiza el precio futuro?",
+   "options": [
+    "No; es un dato pasado, no una garantía",
+    "Sí, exactamente",
+    "Solo si el producto es importado"
+   ],
+   "answer": "No; es un dato pasado, no una garantía",
+   "explanation": "Los precios futuros pueden subir más, menos o no cambiar."
+  },
+  {
+   "id": "9",
+   "q": "¿Qué fuente conviene consultar para la inflación nacional?",
+   "options": [
+    "La oficina estadística o el banco central",
+    "Un mensaje anónimo reenviado",
+    "Una publicación sin fecha"
+   ],
+   "answer": "La oficina estadística o el banco central",
+   "explanation": "Las fuentes oficiales describen periodo y metodología."
+  },
+  {
+   "id": "10",
+   "q": "¿Qué significa una tasa real aproximada negativa?",
+   "options": [
+    "El rendimiento nominal puede quedar por debajo del aumento de precios",
+    "Que desapareció el saldo en efectivo",
+    "Que todos los productos bajaron"
+   ],
+   "answer": "El rendimiento nominal puede quedar por debajo del aumento de precios",
+   "explanation": "La cifra orienta sobre poder de compra y no implica una pérdida nominal de dólares."
+  },
+  {
+   "id": "11",
+   "q": "¿Por qué un fondo de emergencia puede priorizar liquidez sobre rendimiento?",
+   "options": [
+    "Porque podrías necesitarlo pronto",
+    "Porque la inflación no importa nunca",
+    "Porque toda cuenta líquida tiene tasa alta"
+   ],
+   "answer": "Porque podrías necesitarlo pronto",
+   "explanation": "El acceso oportuno puede ser más importante para una emergencia que una tasa mayor."
+  },
+  {
+   "id": "12",
+   "q": "¿Qué hacer si el costo de una meta cambia?",
+   "options": [
+    "Actualizar el monto y revisar aportes o fecha",
+    "Mantener la cifra antigua como certeza",
+    "Invertir en cualquier activo"
+   ],
+   "answer": "Actualizar el monto y revisar aportes o fecha",
+   "explanation": "La meta debe reflejar el precio actual y la capacidad de ahorro."
+  },
+  {
+   "id": "13",
+   "q": "¿Qué conclusión es prudente al observar un índice promedio?",
+   "options": [
+    "Sirve de contexto, pero no describe exactamente cada hogar",
+    "Predice cada compra individual",
+    "Sustituye tu presupuesto"
+   ],
+   "answer": "Sirve de contexto, pero no describe exactamente cada hogar",
+   "explanation": "El gasto personal y la canasta estadística no son idénticos."
+  },
+  {
+   "id": "14",
+   "q": "¿Qué debe distinguir una proyección?",
+   "options": [
+    "Datos observados, supuestos y estimaciones",
+    "Opiniones y garantías",
+    "Saldo y contraseña"
+   ],
+   "answer": "Datos observados, supuestos y estimaciones",
+   "explanation": "Etiquetar la incertidumbre ayuda a actualizar el plan sin confundirlo con un hecho."
+  }
+ ]
+}

@@ -56,7 +56,7 @@
   {
    "title": "Caso: decidir si financiar",
    "say": "Carlos quiere financiar una computadora de 900 dólares. La tienda ofrece seis cuotas “sin interés”, pero cobra una tarifa de apertura y aplica una tasa elevada si queda saldo al terminar la promoción. Carlos compara el costo total, la fecha de cada cuota, el pago final y el efecto de un retraso. Revisa si puede pagar sin usar el dinero reservado para renta y emergencias. También pregunta si la financiación reporta información y qué entidad opera el producto. Decide que la compra puede esperar un mes, así evita una obligación y compara alternativas de ahorro. Si decide financiar, conserva el contrato, configura alertas y no asume que la promoción se extenderá. El caso muestra que una oferta no es barata solo por su eslogan. Compara costo completo, riesgo de incumplimiento y valor de esperar. Pregunta qué ocurriría si una cuota se paga tarde o queda pendiente.",
-   "board": "<div class='big' data-at='0'>Caso: decidir si financiar</div><div class='coins'><span data-at='2'>Carlos compara el costo total, la fecha…</span><span data-at='5'>Decide que la compra puede esperar un…</span><span data-at='8'>Compara costo completo, riesgo de incumplimiento y…</span></div>"
+   "board": "<div class='big' data-at='0'>Caso: decidir si financiar</div><div class='coins'><span data-at='1'>La tienda ofrece seis cuotas “sin interés”, pero cobra una tarifa de apertura y aplica una tasa elevada si queda saldo al terminar la…</span></div>"
   },
   {
    "title": "Tu plan de protección",

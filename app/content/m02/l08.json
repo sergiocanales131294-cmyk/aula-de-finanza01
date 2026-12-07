@@ -1,0 +1,223 @@
+{
+ "title": "Riesgos del comercio P2P y cómo protegerte",
+ "objective": "Reconocer fraude, errores de pago, bloqueo de fondos y exposición de datos, y aplicar controles y un protocolo de respuesta.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "El riesgo no desaparece",
+   "say": "Una plataforma puede reducir algunos riesgos al organizar ofertas o custodiar un activo durante el intercambio, pero no puede borrar errores humanos, fraude, fallos bancarios ni cambios regulatorios. Evalúa cada etapa: quién paga, cómo confirmas, quién puede liberar fondos y cómo disputas. No asumas que una insignia o puntuación elimina el riesgo. La primera protección es no operar con dinero esencial y no aceptar una instrucción que te obligue a abandonar los pasos oficiales. Antes de avanzar, comprueba que la palabra clave se refiere a una cifra observada y no a una promesa futura. En una decisión cotidiana, anota el dato, la fecha y la fuente. Esa pequeña disciplina permite volver a revisar el supuesto y cambiarlo sin confundir una estimación con un hecho. Pregúntate qué evidencia te haría modificar la conclusión y dónde guardarías esa evidencia para consultarla después.",
+   "board": "<div class='big' data-at='0'>El riesgo no desaparece</div><div class='coins'><span data-at='1'>Evalúa cada etapa: quién paga, cómo confirmas, quién…</span><span data-at='4'>Antes de avanzar, comprueba que la palabra clave…</span><span data-at='6'>Esa pequeña disciplina permite volver a revisar el…</span></div>"
+  },
+  {
+   "title": "Pago desde un tercero",
+   "say": "Un tercero puede enviar dinero desde una cuenta distinta a la persona que aparece en la operación. Esto crea riesgos de fraude, reclamación o incumplimiento de reglas. Comprueba el titular con el método permitido y rechaza pagos que no coincidan si los términos lo exigen. No devuelvas fondos a otra cuenta por solicitud del comprador: consulta a tu banco y al soporte oficial. Conserva evidencia y no liberes el activo hasta que la discrepancia se resuelva por un procedimiento documentado. Haz la operación en dos pasos y conserva las unidades. Si mezclas dólares con porcentajes o años con meses, una calculadora puede mostrar un resultado preciso pero incorrecto. Escribe primero qué sabes, qué buscas y qué supuesto estás utilizando; después verifica que la respuesta tenga sentido para tu presupuesto. Una segunda comprobación manual suele detectar un cero de más o una tasa interpretada con la unidad equivocada.",
+   "board": "<div class='big' data-at='0'>Pago desde un tercero</div><div class='coins'><span data-at='1'>Esto crea riesgos de fraude, reclamación o incumplimiento…</span><span data-at='4'>Conserva evidencia y no liberes el activo hasta…</span><span data-at='7'>Escribe primero qué sabes, qué buscas y qué…</span></div>"
+  },
+  {
+   "title": "Comprobante falso",
+   "say": "Una captura, correo o mensaje de texto puede imitar una notificación de pago. Abre tu aplicación bancaria por el método habitual y comprueba saldo y movimiento acreditado. Verifica monto, fecha, referencia y titular; un estado pendiente no siempre equivale a fondos disponibles. No uses enlaces enviados por la contraparte. Si el pago no aparece, no marques la orden como pagada ni liberes el activo. El tiempo que toma verificar es preferible a perder control de fondos. Piensa en qué ocurriría si el ingreso llegara tarde o el costo fuera mayor. Un plan prudente no necesita acertar exactamente: debe señalar qué margen tienes y qué decisión tomarías ante un cambio. Si no hay margen, reduce el compromiso o aumenta el plazo antes de exponer dinero que necesitas. Identifica de antemano qué gasto protegerías primero y qué compromiso podrías pausar temporalmente sin penalidad.",
+   "board": "<div class='big' data-at='0'>Comprobante falso</div><div class='coins'><span data-at='2'>Verifica monto, fecha, referencia y titular; un estado…</span><span data-at='4'>Si el pago no aparece, no marques la…</span><span data-at='7'>Un plan prudente no necesita acertar exactamente: debe…</span></div>"
+  },
+  {
+   "title": "Reversos y contracargos",
+   "say": "Algunos medios permiten disputar o revertir un movimiento bajo ciertas condiciones. La disponibilidad puede depender del banco, país y tipo de transferencia. Comprende ese riesgo antes de aceptar un método. Conserva comunicaciones, comprobantes y número de orden, pero no compartas información adicional fuera del canal seguro. Si recibes un aviso de reverso, contacta al banco usando el número oficial y sigue el proceso de reclamación. No pagues a un desconocido para retirar una disputa o recuperar supuestos fondos. Contrasta la explicación con documentos oficiales y condiciones escritas del proveedor. La publicidad resume beneficios, pero los límites suelen estar en tarifas, requisitos, excepciones y fechas. Si la información no está disponible o no puedes comprobarla, deja la decisión pendiente y pide orientación independiente en tu jurisdicción. Revisa la fecha del documento: una condición antigua puede haber sido reemplazada aunque siga circulando en una página o captura.",
+   "board": "<div class='big' data-at='0'>Reversos y contracargos</div><div class='coins'><span data-at='2'>Comprende ese riesgo antes de aceptar un método.</span><span data-at='4'>Si recibes un aviso de reverso, contacta al…</span><span data-at='7'>La publicidad resume beneficios, pero los límites suelen…</span></div>"
+  },
+  {
+   "title": "Phishing y suplantación",
+   "say": "Un sitio falso puede copiar el aspecto de una plataforma y pedir credenciales o frase de recuperación. Escribe la dirección conocida o usa un marcador guardado, revisa el dominio y activa autenticación de dos factores. No compartas códigos de un solo uso ni instales programas de acceso remoto. El soporte legítimo no necesita tu contraseña. Si ingresaste datos en un sitio dudoso, cambia credenciales desde un dispositivo seguro, revoca sesiones y contacta a la plataforma y entidad financiera por canales oficiales. Al explicar el resultado a otra persona, separa el cálculo de la recomendación. El cálculo dice qué pasa bajo ciertos supuestos; la decisión requiere considerar necesidades, plazo y tolerancia al riesgo. Esta distinción evita convertir un ejemplo didáctico en una promesa o consejo personalizado. La misma cifra puede ser aceptable para una meta flexible y demasiado arriesgada cuando se necesita una fecha de pago inamovible.",
+   "board": "<div class='big' data-at='0'>Phishing y suplantación</div><div class='coins'><span data-at='1'>Escribe la dirección conocida o usa un marcador…</span><span data-at='4'>Si ingresaste datos en un sitio dudoso, cambia…</span><span data-at='7'>Esta distinción evita convertir un ejemplo didáctico en…</span></div>"
+  },
+  {
+   "title": "Lavado y actividad sospechosa",
+   "say": "Una solicitud para recibir dinero de muchas personas, dividir montos, ocultar el concepto o transferir a una cuenta distinta puede exponer a riesgos legales y financieros. No aceptes ser intermediario ni prestes tu cuenta. Las normas de reporte varían por país, pero ocultar el origen de fondos nunca es una forma segura de resolver una operación. Suspende el intercambio y consulta a tu entidad y a profesionales locales. Guarda datos relevantes sin difundir información personal de otras personas. Registra también lo que no sabes. Puedes marcar una cifra como provisional y establecer cuándo la confirmarás. Es mejor reconocer la incertidumbre que completar una hoja con números inventados. Una revisión breve, hecha con datos más recientes, suele ser más útil que una proyección extensa que nadie actualiza. Si una decisión depende de ese dato, espera a confirmarlo o prepara una alternativa que no requiera adivinar.",
+   "board": "<div class='big' data-at='0'>Lavado y actividad sospechosa</div><div class='coins'><span data-at='2'>Las normas de reporte varían por país, pero…</span><span data-at='4'>Guarda datos relevantes sin difundir información personal de…</span><span data-at='7'>Es mejor reconocer la incertidumbre que completar una…</span></div>"
+  },
+  {
+   "title": "Bloqueo de cuenta",
+   "say": "Una plataforma o banco puede revisar una operación y limitar temporalmente el acceso. Mantén un registro de saldos, órdenes, identidad y comunicaciones para poder explicar la actividad. No intentes crear cuentas alternas con información falsa ni pagar a quien prometa desbloqueo inmediato. Usa el canal formal, solicita número de caso y guarda fechas. Si el bloqueo afecta dinero esencial, busca orientación local y evita nuevas transferencias hasta comprender la causa. La recuperación puede tomar tiempo y no siempre está garantizada. Considera los efectos secundarios: cargos, impuestos, pérdida de acceso, tiempo de gestión y seguridad de la información. El costo no siempre aparece como una comisión visible. Antes de comparar alternativas, usa el mismo monto, plazo, moneda y condiciones para que la diferencia observada tenga sentido. Incluye también el costo de corregir un error, recuperar el acceso o presentar una reclamación si el proceso falla.",
+   "board": "<div class='big' data-at='0'>Bloqueo de cuenta</div><div class='coins'><span data-at='2'>No intentes crear cuentas alternas con información falsa…</span><span data-at='4'>Si el bloqueo afecta dinero esencial, busca orientación…</span><span data-at='7'>El costo no siempre aparece como una comisión…</span></div>"
+  },
+  {
+   "title": "Seguridad del dispositivo",
+   "say": "Actualiza sistema y aplicaciones desde tiendas oficiales, protege el teléfono con bloqueo y evita redes públicas para operaciones sensibles. No guardes claves en notas sin protección ni compartas pantalla con desconocidos. Usa una contraseña única y un administrador confiable si sabes configurarlo. Conserva opciones de recuperación protegidas. Estas medidas reducen exposición, pero no eliminan fallos de servicio ni errores de usuario. Si pierdes el dispositivo, bloquea sesiones y contacta a proveedores por datos oficiales. No necesitas cambiar todas tus decisiones a la vez. Elige una acción pequeña, observa el resultado y revisa si se ajusta a tu vida. Si la acción aumenta estrés o compromete gastos esenciales, deténla y busca otra opción. La consistencia sostenible vale más que una meta ambiciosa que no puedes mantener. Para cerrar, anota una fecha concreta para volver al plan y una señal observable que te indique si la estrategia sigue funcionando.",
+   "board": "<div class='big' data-at='0'>Seguridad del dispositivo</div><div class='coins'><span data-at='2'>Usa una contraseña única y un administrador confiable…</span><span data-at='5'>Si pierdes el dispositivo, bloquea sesiones y contacta…</span><span data-at='8'>Si la acción aumenta estrés o compromete gastos…</span></div>"
+  },
+  {
+   "title": "Límites operativos",
+   "say": "Define de antemano el monto máximo que mantendrás en una operación y el número de órdenes abiertas. No existe una cifra universal: el límite debe reflejar tu capacidad de pérdida y las reglas locales. Si una contraparte presiona por aumentar el monto, detén la conversación y revisa. No eleves el límite para recuperar una pérdida. Establece condiciones objetivas de pausa, como discrepancia de identidad, pago no acreditado, mensaje fuera de plataforma o reclamo pendiente. Antes de avanzar, comprueba que la palabra clave se refiere a una cifra observada y no a una promesa futura. En una decisión cotidiana, anota el dato, la fecha y la fuente. Esa pequeña disciplina permite volver a revisar el supuesto y cambiarlo sin confundir una estimación con un hecho. Pregúntate qué evidencia te haría modificar la conclusión y dónde guardarías esa evidencia para consultarla después.",
+   "board": "<div class='big' data-at='0'>Límites operativos</div><div class='coins'><span data-at='1'>No existe una cifra universal: el límite debe…</span><span data-at='4'>Establece condiciones objetivas de pausa, como discrepancia de…</span><span data-at='7'>Esa pequeña disciplina permite volver a revisar el…</span></div>"
+  },
+  {
+   "title": "Protocolo ante una anomalía",
+   "say": "Si algo no coincide, pausa antes de liberar fondos. Guarda el número de operación y evidencia necesaria, sin publicar datos sensibles. Contacta soporte desde la aplicación o dirección verificada, y consulta al banco si hubo transferencia. No borres mensajes ni aceptes una devolución fuera del proceso. Registra hora, persona de contacto y número de caso. Si sospechas fraude o pérdida, informa a las autoridades competentes de tu jurisdicción. La rapidez ayuda, pero la documentación precisa evita agravar el problema. Haz la operación en dos pasos y conserva las unidades. Si mezclas dólares con porcentajes o años con meses, una calculadora puede mostrar un resultado preciso pero incorrecto. Escribe primero qué sabes, qué buscas y qué supuesto estás utilizando; después verifica que la respuesta tenga sentido para tu presupuesto. Una segunda comprobación manual suele detectar un cero de más o una tasa interpretada con la unidad equivocada.",
+   "board": "<div class='big' data-at='0'>Protocolo ante una anomalía</div><div class='coins'><span data-at='2'>Contacta soporte desde la aplicación o dirección verificada…</span><span data-at='5'>Si sospechas fraude o pérdida, informa a las…</span><span data-at='8'>Si mezclas dólares con porcentajes o años con…</span></div>"
+  },
+  {
+   "title": "Caso de seguridad",
+   "say": "Una compradora envía una captura de un pago de ochocientos dólares y dice que el banco tarda unos minutos. En tu cuenta no aparece el abono y la compradora pide liberar el activo para no perder la oferta. La respuesta segura es mantener la orden abierta según el procedimiento, verificar con el banco y abrir una disputa si vence el plazo. Una captura no confirma liquidación. No liberes por presión, y no compartas credenciales para que la otra persona te ayude. Piensa en qué ocurriría si el ingreso llegara tarde o el costo fuera mayor. Un plan prudente no necesita acertar exactamente: debe señalar qué margen tienes y qué decisión tomarías ante un cambio. Si no hay margen, reduce el compromiso o aumenta el plazo antes de exponer dinero que necesitas. Identifica de antemano qué gasto protegerías primero y qué compromiso podrías pausar temporalmente sin penalidad.",
+   "board": "<div class='big' data-at='0'>Caso de seguridad</div><div class='coins'><span data-at='0'>Una compradora envía una captura de un pago de…</span></div>"
+  },
+  {
+   "title": "Plan personal de protección",
+   "say": "Antes de operar, escribe cinco reglas: usar solo canales oficiales; confirmar el pago en la cuenta; no aceptar terceros; proteger códigos y claves; y pausar ante cualquier discrepancia. Añade contactos de soporte y banco obtenidos independientemente. Revisa términos y límites actuales. Si no puedes seguir estas reglas o no sabes cómo disputar, no participes hasta recibir información confiable. Protegerse también incluye decidir no operar. Una ganancia hipotética no compensa una pérdida que afectaría tu vivienda, comida o seguridad. Contrasta la explicación con documentos oficiales y condiciones escritas del proveedor. La publicidad resume beneficios, pero los límites suelen estar en tarifas, requisitos, excepciones y fechas. Si la información no está disponible o no puedes comprobarla, deja la decisión pendiente y pide orientación independiente en tu jurisdicción. Revisa la fecha del documento: una condición antigua puede haber sido reemplazada aunque siga circulando en una página o captura.",
+   "board": "<div class='big' data-at='0'>Plan personal de protección</div><div class='coins'><span data-at='2'>Revisa términos y límites actuales.</span><span data-at='4'>Protegerse también incluye decidir no operar.</span><span data-at='7'>La publicidad resume beneficios, pero los límites suelen…</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "¿Qué facilita normalmente una plataforma P2P?",
+   "options": [
+    "El encuentro entre partes y herramientas definidas por el servicio",
+    "Una ganancia garantizada",
+    "La eliminación de todos los riesgos bancarios"
+   ],
+   "answer": "El encuentro entre partes y herramientas definidas por el servicio",
+   "explanation": "El servicio no necesariamente es contraparte ni garantiza el resultado."
+  },
+  {
+   "id": "2",
+   "q": "¿Qué debes confirmar antes de aceptar una oferta?",
+   "options": [
+    "Precio total, límites, método de pago y reglas",
+    "Solo el margen anunciado",
+    "La opinión de un usuario desconocido"
+   ],
+   "answer": "Precio total, límites, método de pago y reglas",
+   "explanation": "Los términos completos determinan costos y pasos permitidos."
+  },
+  {
+   "id": "3",
+   "q": "¿Cuándo liberas un activo al vender?",
+   "options": [
+    "Después de confirmar el abono en tu propia cuenta y seguir el proceso oficial",
+    "Al recibir una captura",
+    "Cuando la contraparte lo solicita por chat"
+   ],
+   "answer": "Después de confirmar el abono en tu propia cuenta y seguir el proceso oficial",
+   "explanation": "Una captura no confirma que el pago esté acreditado."
+  },
+  {
+   "id": "4",
+   "q": "¿Qué hacer si paga una persona distinta a la contraparte?",
+   "options": [
+    "Pausar y seguir el proceso oficial; no liberar ni devolver por fuera",
+    "Liberar de inmediato",
+    "Enviar fondos a otra cuenta indicada por chat"
+   ],
+   "answer": "Pausar y seguir el proceso oficial; no liberar ni devolver por fuera",
+   "explanation": "Un tercero pagador puede implicar fraude, reclamo o incumplimiento de reglas."
+  },
+  {
+   "id": "5",
+   "q": "Una compra cuesta 500 dólares y la venta 510; los costos suman 12. ¿Cuál es el margen antes de otros efectos?",
+   "options": [
+    "Una pérdida de 2 dólares",
+    "Una ganancia de 10 dólares",
+    "Una ganancia de 12 dólares"
+   ],
+   "answer": "Una pérdida de 2 dólares",
+   "explanation": "La diferencia bruta de 10 menos 12 de costos da menos 2."
+  },
+  {
+   "id": "6",
+   "q": "¿Qué significa rotar capital?",
+   "options": [
+    "Reutilizar fondos después de completar una operación",
+    "Crear dinero al repetir órdenes",
+    "Eliminar la necesidad de liquidez"
+   ],
+   "answer": "Reutilizar fondos después de completar una operación",
+   "explanation": "La repetición no crea margen y puede aumentar exposición y retrasos."
+  },
+  {
+   "id": "7",
+   "q": "¿Qué describe el capital de trabajo?",
+   "options": [
+    "Fondos necesarios mientras cobros y pagos ocurren en momentos distintos",
+    "La ganancia ya disponible para gastar",
+    "El límite de una tarjeta personal"
+   ],
+   "answer": "Fondos necesarios mientras cobros y pagos ocurren en momentos distintos",
+   "explanation": "El capital puede quedar inmovilizado durante el ciclo de la operación."
+  },
+  {
+   "id": "8",
+   "q": "¿Qué debes hacer si el pago no se refleja?",
+   "options": [
+    "Verificar con tu entidad y no liberar el activo",
+    "Confiar en un mensaje SMS",
+    "Marcar la operación pagada para ganar tiempo"
+   ],
+   "answer": "Verificar con tu entidad y no liberar el activo",
+   "explanation": "El abono debe confirmarse en la cuenta propia."
+  },
+  {
+   "id": "9",
+   "q": "¿Qué señal puede indicar fraude o riesgo de lavado?",
+   "options": [
+    "Solicitud de recibir dinero de terceros o esconder el concepto",
+    "Uso de canales oficiales",
+    "Registro claro de costos"
+   ],
+   "answer": "Solicitud de recibir dinero de terceros o esconder el concepto",
+   "explanation": "No prestes cuentas ni ocultes origen o destino de fondos."
+  },
+  {
+   "id": "10",
+   "q": "¿Qué hacer si te envían un enlace externo para resolver una disputa?",
+   "options": [
+    "No abrirlo; usar el soporte oficial verificado",
+    "Ingresar las credenciales",
+    "Compartir códigos para confirmar identidad"
+   ],
+   "answer": "No abrirlo; usar el soporte oficial verificado",
+   "explanation": "Un enlace puede suplantar a la plataforma y robar acceso."
+  },
+  {
+   "id": "11",
+   "q": "¿Qué debes medir además del volumen de operaciones?",
+   "options": [
+    "Margen neto, tiempo, costos e incidencias",
+    "Solo el número de clics",
+    "La cantidad de mensajes recibidos"
+   ],
+   "answer": "Margen neto, tiempo, costos e incidencias",
+   "explanation": "El volumen no muestra ganancia ni riesgo total."
+  },
+  {
+   "id": "12",
+   "q": "¿Por qué el tiempo de una operación importa?",
+   "options": [
+    "El capital puede quedar bloqueado y no estar disponible",
+    "Porque siempre aumenta el margen",
+    "Porque evita verificar pagos"
+   ],
+   "answer": "El capital puede quedar bloqueado y no estar disponible",
+   "explanation": "Un retraso cambia liquidez y rendimiento por tiempo."
+  },
+  {
+   "id": "13",
+   "q": "¿Qué hacer si una cuenta queda bajo revisión?",
+   "options": [
+    "Usar el canal formal, guardar evidencias y no intentar eludir controles",
+    "Crear cuentas con datos falsos",
+    "Pagar a quien prometa desbloqueo"
+   ],
+   "answer": "Usar el canal formal, guardar evidencias y no intentar eludir controles",
+   "explanation": "La documentación y el cumplimiento son más seguros que evadir límites."
+  },
+  {
+   "id": "14",
+   "q": "¿Cuál es una condición responsable para detener una operación?",
+   "options": [
+    "Discrepancia de identidad, pago o términos",
+    "Un margen pequeño pero verificable",
+    "Una confirmación por el banco"
+   ],
+   "answer": "Discrepancia de identidad, pago o términos",
+   "explanation": "Si los datos no coinciden, pausa y resuelve antes de liberar fondos."
+  }
+ ]
+}

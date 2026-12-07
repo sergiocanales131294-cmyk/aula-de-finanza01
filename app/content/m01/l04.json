@@ -26,7 +26,7 @@
   {
    "title": "La bola de nieve",
    "say": "En la bola de nieve pagas mínimos de todas las deudas y diriges el dinero extra al saldo más pequeño. Cuando ese saldo se liquida, sumas el pago liberado al siguiente más pequeño. La ventaja potencial es psicológica: algunas personas ven un resultado temprano y mantienen la constancia. Considera a Mateo, con saldos de 150, 600 y 1,200 dólares. Si los costos y condiciones fueran similares, concentrar extra en los 150 puede cerrar una cuenta antes. La desventaja es que no necesariamente minimiza intereses: si el saldo pequeño tiene baja tasa y el grande una tasa muy alta, el costo total podría ser mayor. La estrategia funciona mejor cuando la motivación y el hábito son el obstáculo principal, pero debes mantener pagos mínimos y verificar cualquier cargo de cierre o condición de prepago. Confirma el saldo de cierre y posibles cargos antes de dar una cuenta por pagada.",
-   "board": "<div class='big' data-at='0'>La bola de nieve</div><div class='coins'><span data-at='1'>Cuando ese saldo se liquida, sumas el…</span><span data-at='4'>Si los costos y condiciones fueran similares…</span><span data-at='6'>La estrategia funciona mejor cuando la motivación…</span></div>"
+   "board": "<div class='big' data-at='0'>La bola de nieve</div><div class='coins'><span data-at='3'>Considera a Mateo, con saldos de 150, 600 y 1,200 dólares.</span></div>"
   },
   {
    "title": "La avalancha",
@@ -36,7 +36,7 @@
   {
    "title": "Compararlas con números",
    "say": "Imagina dos deudas: una de 200 dólares con tasa de 8 por ciento y otra de 1,000 con tasa de 24 por ciento. La bola de nieve escogería primero el saldo de 200; la avalancha, el de 1,000 porque cuesta más. Si puedes sostener la motivación y las demás condiciones son comparables, la avalancha normalmente evita más costo financiero. Si cerrar una deuda pequeña te ayuda a no abandonar el plan, la bola de nieve puede ser una elección conductual deliberada; cuantifica el posible costo adicional y decide con ojos abiertos. No prometas fechas exactas con cálculos simples: pagos mínimos, impuestos, seguros, cambios de tasa y cargos alteran el resultado. Usa los estados de cuenta y, si es posible, una calculadora confiable que permita introducir los términos correctos. Conserva un margen para imprevistos y evita volver a usar crédito liberado sin un plan. Una estimación útil requiere los mismos supuestos para ambas estrategias comparadas.",
-   "board": "<div class='big' data-at='0'>Compararlas con números</div><div class='coins'><span data-at='1'>La bola de nieve escogería primero el…</span><span data-at='4'>No prometas fechas exactas con cálculos simples…</span><span data-at='6'>Conserva un margen para imprevistos y evita…</span></div>"
+   "board": "<div class='big' data-at='0'>Compararlas con números</div><div class='coins'><span data-at='0'>Imagina dos deudas: una de 200 dólares con tasa de 8 por ciento y otra de 1,000 con tasa de 24 por ciento.</span><span data-at='1'>La bola de nieve escogería primero el saldo de 200; la avalancha, el de 1,000 porque cuesta más.</span></div>"
   },
   {
    "title": "Orden de prioridad personal",
