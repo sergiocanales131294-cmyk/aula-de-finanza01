@@ -1,0 +1,223 @@
+{
+ "title": "Crédito y puntaje crediticio",
+ "objective": "Entender cómo funciona el crédito, qué factores pueden influir en un puntaje y cómo utilizar y proteger el crédito con prudencia.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "Qué es y qué no es el crédito",
+   "say": "El crédito es la posibilidad de recibir bienes, servicios o dinero ahora y asumir una obligación de pago posterior. No es ingreso adicional: cuando usas una tarjeta o un préstamo, comprometes ingresos futuros y normalmente pagas costos. Un puntaje crediticio, donde existe, es un indicador calculado con datos disponibles para estimar ciertos riesgos según un modelo. No es una medida de tu valor personal, inteligencia o éxito. Los modelos, agencias, derechos de acceso y usos permitidos varían entre países; no existe una única cifra universal. En esta clase distinguiremos producto de historial, entenderemos factores que pueden influir, veremos cómo revisar informes y cómo evitar fraudes. Una persona puede construir hábitos financieros sólidos sin tomar deuda innecesaria. El objetivo es que, si eliges usar crédito, comprendas el contrato y sepas protegerte. La disponibilidad de reportes y puntajes debe confirmarse en fuentes locales confiables.",
+   "board": "<div class='big' data-at='0'>Qué es y qué no es el crédito</div><div class='coins'><span data-at='2'>Un puntaje crediticio, donde existe, es un…</span><span data-at='4'>Los modelos, agencias, derechos de acceso y…</span><span data-at='7'>El objetivo es que, si eliges usar…</span></div>"
+  },
+  {
+   "title": "Productos y obligación",
+   "say": "Entre los productos de crédito están tarjetas, líneas, préstamos personales, financiamiento de vehículos, hipotecas y compras en cuotas. Cada producto define límite o monto, tasa, cargos, fecha de corte y vencimiento, pagos mínimos y consecuencias de atraso. Una tarjeta de débito usa fondos depositados; una de crédito crea una obligación con el emisor. Pagar el estado completo cuando corresponde puede evitar intereses de compra en algunos contratos, pero no asumas que todos los cargos, adelantos o saldos promocionales siguen las mismas reglas. Lee la información de tasas y comisiones. Antes de solicitar crédito, pregunta cuánto pagarás en total bajo escenarios realistas y qué sucede si te atrasas. La aprobación no significa que una compra sea asequible. Evalúa la cuota junto con vivienda, ahorro, otras deudas y estabilidad de ingreso. Guarda el contrato y anota cómo preguntar por saldos y fechas de corte.",
+   "board": "<div class='big' data-at='0'>Productos y obligación</div><div class='coins'><span data-at='2'>Una tarjeta de débito usa fondos depositados…</span><span data-at='4'>Lee la información de tasas y comisiones.</span><span data-at='7'>Evalúa la cuota junto con vivienda, ahorro…</span></div>"
+  },
+  {
+   "title": "El historial crediticio",
+   "say": "El historial puede incluir cuentas, límites, fechas, saldos reportados y puntualidad, según las reglas locales y la agencia que recopila datos. El informe es el registro; el puntaje es una puntuación calculada a partir de datos y de un modelo particular. Puede haber varios puntajes para la misma persona porque distintos proveedores usan distintos modelos o reportes en momentos diferentes. Por eso, una cifra vista en una aplicación quizá no sea la misma que usa un prestamista. Revisa quién produce el informe y con qué frecuencia se actualiza. Si no tienes historial, eso no equivale a tener mal historial. Evita abrir productos solo para perseguir una puntuación. Un crédito puede ser útil, pero no es requisito moral ni garantía de aprobación. En algunos lugares existen mecanismos alternativos para demostrar capacidad de pago; verifica servicios legítimos localmente. Consulta el modelo y la fecha del reporte antes de comparar puntuaciones.",
+   "board": "<div class='big' data-at='0'>El historial crediticio</div><div class='coins'><span data-at='2'>Puede haber varios puntajes para la misma…</span><span data-at='5'>Si no tienes historial, eso no equivale…</span><span data-at='8'>En algunos lugares existen mecanismos alternativos para…</span></div>"
+  },
+  {
+   "title": "Factores que suelen importar",
+   "say": "Los modelos pueden considerar puntualidad de pagos, saldos relativos a límites, antigüedad de cuentas, tipos de crédito y solicitudes recientes, pero la ponderación exacta depende del país y del modelo. El historial de pagos suele ser relevante, por eso los recordatorios ayudan a evitar omisiones. Mantener saldos altos frente al límite disponible puede ser una señal de dependencia, pero no existe una proporción mágica universal que garantice un puntaje. La antigüedad puede cambiar cuando se cierran cuentas; no mantengas un producto costoso solo para preservar un número sin calcular cargos y riesgos. Varias solicitudes en poco tiempo pueden tener efectos diferentes según el modelo y el tipo de consulta. La forma segura de actuar es pagar a tiempo, revisar el reporte, limitar solicitudes a necesidades reales y mantener deuda manejable. Ninguna conducta asegura un resultado específico. No existe una acción aislada que garantice una puntuación determinada.",
+   "board": "<div class='big' data-at='0'>Factores que suelen importar</div><div class='coins'><span data-at='1'>El historial de pagos suele ser relevante…</span><span data-at='4'>Varias solicitudes en poco tiempo pueden tener…</span><span data-at='6'>Ninguna conducta asegura un resultado específico.</span></div>"
+  },
+  {
+   "title": "Pagar a tiempo",
+   "say": "Anota las fechas de vencimiento en un calendario y activa recordatorios con suficiente anticipación. Un débito automático puede ayudar, pero debe haber fondos disponibles y debes revisar que el monto y la fecha sean correctos. Si el emisor permite cambiar la fecha de pago, pregunta si se ajusta mejor a tus ingresos. Revisa el estado de cuenta antes de pagar para detectar errores, compras no reconocidas o cargos que discutes. Si crees que no podrás pagar, contacta al emisor por canales oficiales antes de la fecha y solicita opciones, tasas y consecuencias por escrito. No ignores una factura porque presentaste una disputa; confirma el procedimiento aplicable. Los plazos para reportar errores o detener cargos varían por jurisdicción. Guarda comprobantes y números de caso, y nunca entregues un código de acceso a quien te llame inesperadamente. Guarda capturas seguras o números de confirmación, nunca códigos de autenticación.",
+   "board": "<div class='big' data-at='0'>Pagar a tiempo</div><div class='coins'><span data-at='2'>Si el emisor permite cambiar la fecha…</span><span data-at='4'>Si crees que no podrás pagar, contacta…</span><span data-at='7'>Guarda comprobantes y números de caso, y…</span></div>"
+  },
+  {
+   "title": "Saldos, límites y pagos",
+   "say": "El límite es la cantidad máxima que el emisor autoriza, no una meta de gasto. Un saldo alto puede generar intereses y hacer más difícil cubrir el pago; retirar efectivo con tarjeta puede tener condiciones distintas y ser más costoso. Si haces una compra y pagas solo el mínimo, el saldo puede tardar mucho en reducirse y acumular intereses, dependiendo de tasa y contrato. Consulta el estado de cuenta para ver saldo, fecha de corte, pago mínimo, pago para evitar interés si aplica y cargos. Pagar más que el mínimo reduce saldo más rápido, pero no dejes sin cubrir necesidades básicas ni otros vencimientos importantes. Evita sobrepasar el límite: pueden aplicarse cargos, rechazo de operaciones u otras consecuencias contractuales. Controla gastos en tiempo real y establece un límite personal inferior al autorizado si eso te ayuda. Compara el costo de financiar con la alternativa de esperar y ahorrar.",
+   "board": "<div class='big' data-at='0'>Saldos, límites y pagos</div><div class='coins'><span data-at='1'>Un saldo alto puede generar intereses y…</span><span data-at='4'>Pagar más que el mínimo reduce saldo…</span><span data-at='6'>Controla gastos en tiempo real y establece…</span></div>"
+  },
+  {
+   "title": "Solicitudes y comparación",
+   "say": "Solicita crédito solo después de definir el propósito y comprobar que el pago cabe en tu presupuesto. Compara más que la tasa publicitada: costo total, cargos, seguros, plazo, tasa variable, penalidades, garantías, promociones y tipo de consulta al reporte. Pide una oferta por escrito y tiempo para leerla. Las consultas pueden clasificarse de maneras distintas en cada sistema; pregunta si la revisión afectará tu historial y verifica con fuentes oficiales. No permitas que un vendedor complete una solicitud con información falsa o no autorizada. No firmes espacios en blanco. Una aprobación rápida puede ser legítima o puede ocultar costos; verifica identidad del proveedor y licencia cuando corresponda. Si no comprendes una cláusula, pide explicación o asesoría independiente antes de comprometerte. Rechazar una oferta que no entiendes es una decisión financiera válida. Pregunta si la consulta será preliminar o una solicitud formal antes de autorizarla.",
+   "board": "<div class='big' data-at='0'>Solicitudes y comparación</div><div class='coins'><span data-at='2'>Pide una oferta por escrito y tiempo…</span><span data-at='5'>No firmes espacios en blanco.</span><span data-at='8'>Rechazar una oferta que no entiendes es…</span></div>"
+  },
+  {
+   "title": "Revisar el reporte y disputar errores",
+   "say": "Si existe un reporte crediticio accesible en tu país, obténlo mediante canales oficiales y revisa nombres, cuentas, saldos, fechas y consultas. Busca cuentas que no reconoces, pagos marcados tarde pese a un comprobante, montos duplicados o datos personales incorrectos. Conserva copia del informe y documentos que respalden una reclamación. Presenta la disputa con la agencia o proveedor responsable siguiendo su procedimiento oficial; registra fecha, número de caso y respuesta. No pagues a un intermediario que garantiza quitar información correcta. Un dato legítimo no se convierte en error solo porque perjudica tu solicitud. Si sospechas robo de identidad, avisa a las entidades relacionadas y consulta las medidas de bloqueo o alerta disponibles localmente. Los plazos de investigación y derechos del consumidor dependen de la legislación de cada lugar. Presenta documentos mínimos necesarios y evita enviar información por canales no verificados.",
+   "board": "<div class='big' data-at='0'>Revisar el reporte y disputar errores</div><div class='coins'><span data-at='2'>Conserva copia del informe y documentos que…</span><span data-at='4'>No pagues a un intermediario que garantiza…</span><span data-at='7'>Los plazos de investigación y derechos del…</span></div>"
+  },
+  {
+   "title": "Protección frente al fraude",
+   "say": "Nunca compartas contraseñas, PIN, códigos de un solo uso ni datos completos de tarjeta por llamada, mensaje o enlace inesperado. Accede a la entidad escribiendo su dirección conocida o usando la aplicación oficial; no uses el enlace recibido. Activa autenticación de dos pasos cuando esté disponible, utiliza contraseñas únicas y revisa notificaciones de operaciones. Si pierdes una tarjeta o detectas una compra, contacta al emisor con rapidez por un canal verificado y bloquea el producto según el procedimiento. Conserva los documentos de la disputa junto con el número de caso y la respuesta recibida. Desconfía de mensajes que crean urgencia y piden pagar una deuda en criptomonedas, tarjetas de regalo o transferencias a una cuenta personal. Una agencia legítima debe poder identificarse y documentar la obligación. Antes de confirmar un pago o revelar información, verifica al acreedor por separado. Actúa pronto, pero conserva la calma y verifica cada contacto de manera independiente.",
+   "board": "<div class='big' data-at='0'>Protección frente al fraude</div><div class='coins'><span data-at='2'>Activa autenticación de dos pasos cuando esté…</span><span data-at='4'>Conserva los documentos de la disputa junto…</span><span data-at='7'>Antes de confirmar un pago o revelar…</span></div>"
+  },
+  {
+   "title": "Errores y mitos",
+   "say": "Un mito es que necesitas endeudarte y pagar intereses para construir un buen historial. Las prácticas y reportes dependen del país, y pagar intereses no garantiza mejorar un puntaje. Otro mito es que cancelar toda tarjeta siempre ayuda: cerrar una cuenta puede afectar disponibilidad, antigüedad o utilización en algunos modelos, aunque también puede evitar una cuota o reducir tentación. Evalúa costo, seguridad y efecto posible, sin asumir una regla universal. Tampoco es cierto que revisar tu propio informe necesariamente lo perjudique; comprueba cómo se clasifican las consultas en tu sistema. No hay atajo legítimo que garantice borrar datos exactos. Evita empresas que prometan un número concreto o soliciten pagos para “desbloquear” un puntaje. El mejor enfoque es conducta sostenible, verificación de datos y crédito usado solo cuando el producto tiene sentido. Elige decisiones que protejan tu flujo, no únicamente una puntuación externa.",
+   "board": "<div class='big' data-at='0'>Errores y mitos</div><div class='coins'><span data-at='2'>Otro mito es que cancelar toda tarjeta…</span><span data-at='4'>Tampoco es cierto que revisar tu propio…</span><span data-at='7'>El mejor enfoque es conducta sostenible, verificación…</span></div>"
+  },
+  {
+   "title": "Caso: decidir si financiar",
+   "say": "Carlos quiere financiar una computadora de 900 dólares. La tienda ofrece seis cuotas “sin interés”, pero cobra una tarifa de apertura y aplica una tasa elevada si queda saldo al terminar la promoción. Carlos compara el costo total, la fecha de cada cuota, el pago final y el efecto de un retraso. Revisa si puede pagar sin usar el dinero reservado para renta y emergencias. También pregunta si la financiación reporta información y qué entidad opera el producto. Decide que la compra puede esperar un mes, así evita una obligación y compara alternativas de ahorro. Si decide financiar, conserva el contrato, configura alertas y no asume que la promoción se extenderá. El caso muestra que una oferta no es barata solo por su eslogan. Compara costo completo, riesgo de incumplimiento y valor de esperar. Pregunta qué ocurriría si una cuota se paga tarde o queda pendiente.",
+   "board": "<div class='big' data-at='0'>Caso: decidir si financiar</div><div class='coins'><span data-at='2'>Carlos compara el costo total, la fecha…</span><span data-at='5'>Decide que la compra puede esperar un…</span><span data-at='8'>Compara costo completo, riesgo de incumplimiento y…</span></div>"
+  },
+  {
+   "title": "Tu plan de protección",
+   "say": "Esta semana identifica los productos de crédito que tienes o estás considerando, sin anotar claves en una hoja expuesta. Revisa una fecha de vencimiento, activa un recordatorio y comprueba el último estado de cuenta. Si existe informe crediticio oficial en tu país, localiza el canal para obtenerlo y leer el procedimiento de disputa. Si no tienes crédito, no solicites uno solo por esta clase; compara primero alternativas y necesidad real. Si encuentras un error, documenta y contacta al proveedor mediante información verificada. En la siguiente clase estudiaremos el fondo de emergencia: qué propósito cumple, cómo elegir una meta gradual y dónde mantener liquidez con seguridad razonable. Recuerda que las puntuaciones son herramientas del sistema, no medidas de tu dignidad. Tu prioridad es una decisión informada y un uso que no comprometa tu estabilidad. Un buen sistema financiero prioriza estabilidad y privacidad por encima de obtener crédito.",
+   "board": "<div class='big' data-at='0'>Tu plan de protección</div><div class='coins'><span data-at='2'>Si existe informe crediticio oficial en tu…</span><span data-at='4'>Si encuentras un error, documenta y contacta…</span><span data-at='7'>Tu prioridad es una decisión informada y…</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "El crédito debe entenderse como:",
+   "options": [
+    "Ingreso adicional sin obligación",
+    "Una obligación futura que puede incluir costos",
+    "Un puntaje personal"
+   ],
+   "answer": "Una obligación futura que puede incluir costos",
+   "explanation": "El crédito adelanta acceso a dinero o bienes, pero crea compromisos futuros."
+  },
+  {
+   "id": "2",
+   "q": "¿Qué diferencia principal hay entre informe y puntaje crediticio?",
+   "options": [
+    "El informe es un registro y el puntaje es un cálculo basado en datos y un modelo",
+    "Son siempre el mismo documento",
+    "El informe es una tarjeta de pago"
+   ],
+   "answer": "El informe es un registro y el puntaje es un cálculo basado en datos y un modelo",
+   "explanation": "El puntaje resume información mediante un modelo específico."
+  },
+  {
+   "id": "3",
+   "q": "¿Qué representa el límite de una tarjeta?",
+   "options": [
+    "Una meta de gasto recomendada",
+    "El máximo autorizado por el emisor, sujeto a condiciones",
+    "Dinero propio disponible"
+   ],
+   "answer": "El máximo autorizado por el emisor, sujeto a condiciones",
+   "explanation": "El límite no es dinero propio ni una indicación de gasto asequible."
+  },
+  {
+   "id": "4",
+   "q": "¿Qué práctica ayuda a evitar pagos tardíos?",
+   "options": [
+    "Recordatorios y revisión del calendario de vencimientos",
+    "Esperar a recibir llamadas de cobro",
+    "Ignorar el estado de cuenta"
+   ],
+   "answer": "Recordatorios y revisión del calendario de vencimientos",
+   "explanation": "Un sistema de avisos ayuda a recordar fechas sin sustituir la revisión."
+  },
+  {
+   "id": "5",
+   "q": "¿Es universal el peso de cada factor en un puntaje?",
+   "options": [
+    "Sí, todos los países usan el mismo modelo",
+    "No, depende del país, proveedor y modelo",
+    "Solo depende del ingreso"
+   ],
+   "answer": "No, depende del país, proveedor y modelo",
+   "explanation": "Los modelos y agencias varían, por lo que no hay una fórmula universal."
+  },
+  {
+   "id": "6",
+   "q": "¿Cuál es una señal prudente al comparar una oferta?",
+   "options": [
+    "Revisar costo total, cargos, plazo y condiciones de promoción",
+    "Elegir solo por la cuota inicial",
+    "Firmar antes de leer"
+   ],
+   "answer": "Revisar costo total, cargos, plazo y condiciones de promoción",
+   "explanation": "El costo total y las condiciones pueden cambiar la conveniencia de la oferta."
+  },
+  {
+   "id": "7",
+   "q": "Si no reconoces una cuenta en un reporte, ¿qué haces?",
+   "options": [
+    "Documentar el error y presentar disputa por canales oficiales",
+    "Pagar a quien prometa borrarlo",
+    "Publicar tus datos personales"
+   ],
+   "answer": "Documentar el error y presentar disputa por canales oficiales",
+   "explanation": "El canal oficial permite investigar el dato y conservar evidencia."
+  },
+  {
+   "id": "8",
+   "q": "¿Qué afirmación sobre pagar intereses para mejorar crédito es correcta?",
+   "options": [
+    "Siempre hay que pagar intereses",
+    "Pagar intereses no garantiza mejorar un puntaje",
+    "El interés elimina la deuda"
+   ],
+   "answer": "Pagar intereses no garantiza mejorar un puntaje",
+   "explanation": "Los modelos varían y asumir costos innecesarios no garantiza un resultado."
+  },
+  {
+   "id": "9",
+   "q": "Te llaman y solicitan el código de un solo uso para “proteger” tu cuenta. ¿Qué haces?",
+   "options": [
+    "No compartirlo y contactar a la entidad por un canal verificado",
+    "Darlo si conocen tu nombre",
+    "Enviar una foto de la tarjeta"
+   ],
+   "answer": "No compartirlo y contactar a la entidad por un canal verificado",
+   "explanation": "Los códigos de seguridad no deben compartirse con interlocutores inesperados."
+  },
+  {
+   "id": "10",
+   "q": "¿Por qué el pago mínimo puede ser problemático?",
+   "options": [
+    "Puede prolongar la reducción del saldo y acumular costos",
+    "Siempre liquida inmediatamente la deuda",
+    "No tiene relación con el saldo"
+   ],
+   "answer": "Puede prolongar la reducción del saldo y acumular costos",
+   "explanation": "El efecto depende del contrato, pero pagar solo el mínimo puede ser costoso."
+  },
+  {
+   "id": "11",
+   "q": "Una promoción vence pronto y luego sube la tasa. ¿Qué dato es crítico?",
+   "options": [
+    "La fecha y condiciones posteriores a la promoción",
+    "El color del anuncio",
+    "El límite de crédito de otra persona"
+   ],
+   "answer": "La fecha y condiciones posteriores a la promoción",
+   "explanation": "La tasa posterior y fecha de vencimiento determinan el riesgo del saldo restante."
+  },
+  {
+   "id": "12",
+   "q": "¿Qué hacer antes de tomar crédito para una compra?",
+   "options": [
+    "Definir propósito, revisar presupuesto y comparar términos",
+    "Asumir que la aprobación significa que puedes pagarlo",
+    "Ocultar otras obligaciones"
+   ],
+   "answer": "Definir propósito, revisar presupuesto y comparar términos",
+   "explanation": "La aprobación del prestamista no sustituye la evaluación de asequibilidad."
+  },
+  {
+   "id": "13",
+   "q": "Si no tienes historial crediticio, eso significa necesariamente que tienes mal historial?",
+   "options": [
+    "Sí, siempre",
+    "No necesariamente; puede significar que hay pocos datos",
+    "Significa que debes abrir varias tarjetas"
+   ],
+   "answer": "No necesariamente; puede significar que hay pocos datos",
+   "explanation": "La ausencia de historial no equivale automáticamente a historial negativo."
+  },
+  {
+   "id": "14",
+   "q": "¿Qué debes hacer ante una compra no reconocida?",
+   "options": [
+    "Contactar pronto al emisor usando un canal verificado y seguir su proceso",
+    "Responder al enlace del mensaje recibido",
+    "Compartir PIN con quien llamó"
+   ],
+   "answer": "Contactar pronto al emisor usando un canal verificado y seguir su proceso",
+   "explanation": "El canal oficial permite bloquear o disputar cargos con menor riesgo de fraude."
+  }
+ ]
+}

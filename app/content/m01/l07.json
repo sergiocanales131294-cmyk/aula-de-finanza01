@@ -1,0 +1,223 @@
+{
+ "title": "Seguros y riesgos básicos",
+ "objective": "Identificar riesgos financieros relevantes, entender los componentes de una póliza y comparar cobertura, deducibles y exclusiones.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "Qué riesgo puede afectar tus finanzas",
+   "say": "Un riesgo es la posibilidad de que ocurra un evento y produzca consecuencias. Una enfermedad, accidente, incendio o pérdida de ingresos pueden costar más de lo que una familia puede absorber con su ahorro. Gestionar riesgo no significa comprar todas las pólizas; significa decidir qué prevenir, qué asumir con reservas y qué transferir mediante un seguro. El seguro agrupa riesgos de muchos clientes y, bajo condiciones contractuales, paga ciertos reclamos cubiertos a cambio de primas. No cubre todos los eventos ni reemplaza el cuidado preventivo. En esta clase identificarás exposiciones, comprenderás términos básicos y compararás propuestas. Las categorías, exigencias legales, instituciones y protecciones cambian entre países. Para una decisión importante, revisa regulación local y consulta a un corredor o asesor autorizado que revele cómo recibe compensación. La póliza reduce ciertos impactos económicos, pero no evita que ocurra el evento asegurado. La póliza paga solo según la cláusula aplicable y evidencia presentada. La póliza no reemplaza prevención, ahorro ni decisiones seguras frente a peligros conocidos.",
+   "board": "<div class='big' data-at='0'>Qué riesgo puede afectar tus finanzas</div><div class='coins'><span data-at='2'>Gestionar riesgo no significa comprar todas las…</span><span data-at='6'>Las categorías, exigencias legales, instituciones y protecciones…</span><span data-at='8'>La póliza reduce ciertos impactos económicos, pero…</span></div>"
+  },
+  {
+   "title": "Identifica exposición e impacto",
+   "say": "Haz una lista de riesgos por persona, hogar, trabajo y patrimonio. Pregúntate qué podría pasar, qué probabilidad aproximada tiene y cuánto costaría. No hace falta inventar probabilidades exactas: clasifica como baja, media o alta y describe el impacto. Un teléfono perdido puede ser molesto y reemplazable; una incapacidad prolongada puede comprometer ingresos, vivienda y cuidado familiar. Observa quién depende de tu ingreso y qué activos respaldan deudas. Luego distingue prevención, transferencia y aceptación. Instalar detectores reduce ciertos riesgos; una póliza puede transferir parte del impacto; un deducible significa que reservas dinero para la primera parte del reclamo. No confundas posibilidad con certeza ni compres por miedo. Una matriz simple de impacto y probabilidad ayuda a priorizar lo que podría generar una pérdida difícil de absorber. Incluye riesgos de responsabilidad civil y pérdida de ingreso, no solo bienes físicos. Considera también cambios de residencia, clima y condiciones de trabajo. Anota el peor costo plausible y compáralo con recursos líquidos que realmente tienes disponibles.",
+   "board": "<div class='big' data-at='0'>Identifica exposición e impacto</div><div class='coins'><span data-at='2'>No hace falta inventar probabilidades exactas: clasifica…</span><span data-at='6'>Instalar detectores reduce ciertos riesgos; una póliza…</span><span data-at='9'>Incluye riesgos de responsabilidad civil y pérdida…</span></div>"
+  },
+  {
+   "title": "Prima, deducible y límite",
+   "say": "La prima es el costo de mantener la póliza según su calendario de pago. El deducible es la cantidad o tramo que pagas antes de que la aseguradora cubra parte de una reclamación, conforme al contrato. El límite es el máximo que la póliza pagaría para ciertas coberturas, y puede haber sublímites por categoría. Si un daño cubierto cuesta dos mil dólares, el deducible es trescientos y el límite suficiente, podrías asumir trescientos y la entidad cubrir el resto elegible, sujeto a evaluación y condiciones. No interpretes el ejemplo como promesa de pago: importan exclusiones, depreciación, documentación y procedimiento. Una prima barata puede acompañar deducible elevado o límites bajos. Compara costo anual, monto que podrías pagar de tu bolsillo y protección real, no solo el precio mensual. En el ejemplo, el pago efectivo también depende de la valoración y aprobación del reclamo. Consulta al emisor cómo se aplica el deducible en reclamos parciales. Solicita un ejemplo de indemnización neta después de deducible, sublímites y depreciación.",
+   "board": "<div class='big' data-at='0'>Prima, deducible y límite</div><div class='coins'><span data-at='2'>El límite es el máximo que la…</span><span data-at='5'>Una prima barata puede acompañar deducible elevado…</span><span data-at='8'>Consulta al emisor cómo se aplica el…</span></div>"
+  },
+  {
+   "title": "Cobertura y exclusiones",
+   "say": "La cobertura define qué eventos, personas, bienes y gastos pueden estar protegidos. Las exclusiones describen situaciones que no están cubiertas, y las condiciones indican qué debes hacer para conservar la cobertura y presentar un reclamo. Lee definiciones, límites agregados, periodos de espera, territorio, documentación, renovaciones y cancelación. Una póliza de salud puede tener red de prestadores y tratamientos excluidos; una de propiedad puede tratar inundación o terremoto de forma distinta; un seguro de vida puede tener condiciones sobre declaración y vigencia. No supongas que dos productos con el mismo nombre ofrecen lo mismo. Pide el resumen y contrato completo. Si una explicación verbal contradice el documento, solicita aclaración escrita antes de pagar. En caso de duda, consulta al regulador o profesional autorizado de tu país. Pide definiciones de términos ambiguos y conserva la respuesta junto al contrato. Una exclusión específica puede ser más importante que el nombre comercial. Confirma qué obligaciones tienes de avisar, mitigar daños y cooperar durante la investigación. Pide que indiquen si existe un sublímite para artículos específicos y cómo se actualiza su valor. Estos detalles afectan la indemnización potencial incluso cuando el riesgo general parece cubierto.",
+   "board": "<div class='big' data-at='0'>Cobertura y exclusiones</div><div class='coins'><span data-at='2'>Lee definiciones, límites agregados, periodos de espera…</span><span data-at='7'>En caso de duda, consulta al regulador…</span><span data-at='10'>Confirma qué obligaciones tienes de avisar, mitigar…</span></div>"
+  },
+  {
+   "title": "Prioriza protección",
+   "say": "El presupuesto es limitado; prioriza exposiciones cuyo costo potencial sería devastador frente a tu capacidad de absorberlo. Considera salud, responsabilidad frente a terceros, protección de dependientes y activos necesarios para generar ingresos. No es posible dar una lista universal porque leyes, servicios públicos, obligaciones familiares y riesgos geográficos difieren. Revisa primero coberturas incluidas por empleador, gobierno, préstamo o tarjeta, pero confirma límites y vigencia. Evita duplicar pólizas sin entender si coordinan pagos o si ofrecen protección adicional. El seguro de vida puede importar cuando alguien depende de tus ingresos, mientras una persona sin dependientes puede tener otras prioridades; evalúa necesidad y objetivo en vez de comprar por presión. Una póliza debe corresponder a un riesgo concreto y a una pérdida que no puedas asumir cómodamente. La protección requerida depende también de los servicios públicos disponibles en tu región. La cobertura del empleador podría terminar al cambiar de puesto o empresa. El riesgo climático y la disponibilidad de servicios pueden variar incluso dentro del mismo país.",
+   "board": "<div class='big' data-at='0'>Prioriza protección</div><div class='coins'><span data-at='2'>No es posible dar una lista universal…</span><span data-at='5'>El seguro de vida puede importar cuando…</span><span data-at='8'>La cobertura del empleador podría terminar al…</span></div>"
+  },
+  {
+   "title": "Compara propuestas",
+   "say": "Solicita propuestas con los mismos datos y coberturas para que la comparación sea justa. Anota prima anual, deducible, límites por evento y por año, exclusiones, copagos, periodos de espera, renovación y servicio de reclamos. Verifica que la entidad esté autorizada donde resides y que el agente explique comisiones u otras relaciones relevantes. Pregunta qué documentos necesitas para reclamar, cuánto tiempo hay para notificar y cómo se apela una decisión. Una marca conocida o anuncio atractivo no bastan. Desconfía de quien exige transferir a una cuenta personal, presiona para firmar hoy o garantiza cubrir todo. Pide tiempo de lectura y guarda versión, recibos y comunicaciones. La comparación también puede incluir reputación de servicio, pero usa fuentes confiables y entiende que una reseña no sustituye las condiciones contractuales. Usa una tabla comparativa con los mismos límites para no comparar propuestas incompatibles. Pide que cualquier franquicia o copago quede señalado en la propuesta. La oferta equivalente debe indicar moneda, franquicias y fecha de inicio para compararla correctamente.",
+   "board": "<div class='big' data-at='0'>Compara propuestas</div><div class='coins'><span data-at='2'>Verifica que la entidad esté autorizada donde…</span><span data-at='6'>Pide tiempo de lectura y guarda versión…</span><span data-at='8'>Usa una tabla comparativa con los mismos…</span></div>"
+  },
+  {
+   "title": "Deducible y efectivo disponible",
+   "say": "Un deducible alto suele reducir la prima en algunas pólizas, pero exige que puedas pagar una mayor parte al ocurrir el siniestro. Elige un deducible que tu hogar pueda financiar sin sacrificar gastos esenciales ni recurrir a crédito abusivo. No aumentes el deducible solo para conseguir una cuota menor si no tienes esa liquidez. Estima escenarios: reclamo pequeño, mediano y grande. Considera si el deducible aplica por evento o por periodo, y si existen montos distintos por cobertura. Verifica cómo se calcula el pago: costo de reemplazo, valor depreciado u otra base contractual. Conserva una reserva compatible con el deducible de los riesgos prioritarios. La decisión equilibra prima recurrente y exposición potencial; no existe un deducible óptimo para todos. El ahorro mensual de prima puede resultar menor que el deducible adicional asumido. Calcula la prima anual, no únicamente una cuota promocional mensual. No aceptes el deducible sin comprobar cuánto dinero podrías reunir en un plazo breve.",
+   "board": "<div class='big' data-at='0'>Deducible y efectivo disponible</div><div class='coins'><span data-at='2'>No aumentes el deducible solo para conseguir…</span><span data-at='6'>Conserva una reserva compatible con el deducible…</span><span data-at='8'>El ahorro mensual de prima puede resultar…</span></div>"
+  },
+  {
+   "title": "Ingresos y dependientes",
+   "say": "Además de daños a bienes, considera el riesgo de que una enfermedad o accidente reduzca la capacidad de trabajar. Revisa beneficios del empleador, licencias, programas públicos y pólizas de incapacidad o salud disponibles en tu jurisdicción. Comprueba periodos de espera, porcentaje y duración de reemplazo de ingreso, límites, definición de incapacidad y exclusiones. Si familiares dependen de ti, calcula qué gastos continuarían y por cuánto tiempo. Un seguro de vida puede cubrir una necesidad financiera de dependientes, pero el monto y duración deben alinearse con obligaciones reales; no es una inversión garantizada. Un asesor autorizado puede ayudarte a comparar escenarios y compensación. No sustituyas asesoría médica, fiscal o legal con la explicación de un vendedor. Conserva documentos y actualiza beneficiarios cuando cambien relaciones o responsabilidades. Comprueba si el beneficio sustituye salario o solo cubre una parte y por cuánto tiempo. Considera ahorros existentes antes de elegir un deducible más alto. Consulta si el beneficio se coordina con prestaciones públicas u otra póliza existente.",
+   "board": "<div class='big' data-at='0'>Ingresos y dependientes</div><div class='coins'><span data-at='2'>Comprueba periodos de espera, porcentaje y duración…</span><span data-at='6'>No sustituyas asesoría médica, fiscal o legal…</span><span data-at='8'>Comprueba si el beneficio sustituye salario o…</span></div>"
+  },
+  {
+   "title": "Prevención y mitigación",
+   "say": "Reducir la probabilidad o severidad puede ser más eficaz que transferir todo al seguro. Mantenimiento de instalaciones, respaldos digitales, contraseñas seguras, hábitos de conducción, protocolos de seguridad en negocio y diversificación de dependientes de un solo ingreso son ejemplos de mitigación. Comprueba qué medidas exige la póliza; no cumplir una condición puede afectar un reclamo según el contrato. Documenta bienes con inventario y comprobantes guardados de forma segura, fuera del lugar expuesto a daño. Las fotos pueden facilitar una reclamación, pero no garantizan aceptación. Revisa detectores, cerraduras y copias de respaldo con periodicidad. La prevención cuesta tiempo y recursos, así que prioriza medidas proporcionales a la exposición. Un plan robusto combina prevención, reserva, cobertura adecuada y una ruta de acción. Un inventario actualizado puede facilitar documentar bienes, sin sustituir requisitos de prueba. Guarda inventarios en más de una ubicación segura y actualízalos periódicamente. Guarda recibos y números de serie cuando existan; organiza archivos con nombres y fechas.",
+   "board": "<div class='big' data-at='0'>Prevención y mitigación</div><div class='coins'><span data-at='2'>Comprueba qué medidas exige la póliza; no…</span><span data-at='6'>La prevención cuesta tiempo y recursos, así…</span><span data-at='8'>Un inventario actualizado puede facilitar documentar bienes…</span></div>"
+  },
+  {
+   "title": "Actuar ante un reclamo",
+   "say": "Si ocurre un incidente, prioriza seguridad y atención urgente; luego sigue el proceso de la póliza. Notifica a la aseguradora dentro del plazo indicado, conserva número de caso, fotografías y recibos, y presenta datos veraces. No alteres pruebas ni exageres daños. Mantén copias de comunicaciones y pide por escrito qué información falta. Si la cobertura se niega, solicita la cláusula y explicación que fundamentan la decisión; revisa procedimiento de apelación y plazos. Puedes acudir al organismo regulador, defensor del consumidor o asesor legal local según la situación. No firmes una liberación total sin comprender consecuencias. Los procesos y derechos varían, así que no apliques una guía de otro país como universal. Una buena documentación previa y lectura del contrato hacen más manejable una situación estresante. No retrases atención urgente por completar trámites; busca seguridad primero y documenta después. No admitas responsabilidad ni firmes documentos que no comprendes tras un accidente. Pide instrucciones por escrito sobre contratistas, reparaciones temporales y autorización previa del gasto.",
+   "board": "<div class='big' data-at='0'>Actuar ante un reclamo</div><div class='coins'><span data-at='2'>No alteres pruebas ni exageres daños.</span><span data-at='6'>No firmes una liberación total sin comprender…</span><span data-at='9'>No retrases atención urgente por completar trámites…</span></div>"
+  },
+  {
+   "title": "Errores y falsas seguridades",
+   "say": "Entre los errores frecuentes están comprar la póliza más barata sin comparar límites, no declarar información solicitada con precisión, asumir que un evento está cubierto por el nombre comercial y olvidar renovar o actualizar beneficiarios. También es peligroso cancelar una cobertura vigente antes de confirmar por escrito que la nueva ya comenzó. Evita asegurar valores que no puedes justificar o pagar primas que desplazan necesidades básicas. No confundas seguro con ahorro: la mayoría de pólizas de riesgo transfieren eventos especificados, y ciertos productos combinados pueden tener costos y restricciones complejos. Revisa las condiciones anualmente y tras cambios de hogar, empleo o dependientes. Si alguien promete que la aseguradora pagará sin revisar documentos, pide sustento contractual. La calidad de protección depende de adecuación, solvencia y ejecución, no solo de tener un certificado. Conserva fecha de inicio y renovación para evitar una interrupción involuntaria de cobertura. Confirma por escrito fechas de vigencia, renovación y terminación de cobertura. Confirma cómo cancelar y si existe devolución de prima por el periodo no usado.",
+   "board": "<div class='big' data-at='0'>Errores y falsas seguridades</div><div class='coins'><span data-at='2'>Evita asegurar valores que no puedes justificar…</span><span data-at='5'>Si alguien promete que la aseguradora pagará…</span><span data-at='8'>Confirma por escrito fechas de vigencia, renovación…</span></div>"
+  },
+  {
+   "title": "Tu mapa de protección",
+   "say": "Esta semana crea una matriz con cinco columnas: riesgo, impacto posible, prevención, cobertura existente y brecha. Elige dos riesgos prioritarios y reúne contratos, resúmenes y fechas de renovación. Para cada uno, escribe qué deducible podrías pagar de inmediato y cuál es el límite relevante. Verifica la entidad y al agente mediante fuentes oficiales locales. No compres una póliza nueva por presión; primero compara términos equivalentes y consulta a un profesional autorizado si la decisión es significativa. En la próxima clase convertiremos objetivos personales en metas financieras medibles, con monto, plazo y aportes. La gestión de riesgos protege la continuidad del plan, mientras las metas dan dirección al ahorro. El resultado esperado no es eliminar incertidumbre, sino saber qué puedes prevenir, asumir y transferir conscientemente. Una revisión anual permite adaptar protección a cambios en bienes, ingreso y dependientes. Compara protección con el riesgo que realmente quieres reducir. La revisión evita pagar por coberturas irrelevantes y detecta brechas tras cambios familiares.",
+   "board": "<div class='big' data-at='0'>Tu mapa de protección</div><div class='coins'><span data-at='2'>Para cada uno, escribe qué deducible podrías…</span><span data-at='6'>La gestión de riesgos protege la continuidad…</span><span data-at='8'>Una revisión anual permite adaptar protección a…</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "¿Qué describe mejor la función de un seguro?",
+   "options": [
+    "Transferir parte de ciertos riesgos especificados a cambio de primas",
+    "Garantizar el pago de cualquier pérdida",
+    "Eliminar todos los riesgos"
+   ],
+   "answer": "Transferir parte de ciertos riesgos especificados a cambio de primas",
+   "explanation": "La póliza cubre eventos definidos bajo condiciones, no cualquier pérdida."
+  },
+  {
+   "id": "2",
+   "q": "¿Qué es normalmente una prima?",
+   "options": [
+    "El costo de mantener la póliza según su calendario",
+    "El monto máximo que paga la aseguradora",
+    "Una penalidad por reclamar"
+   ],
+   "answer": "El costo de mantener la póliza según su calendario",
+   "explanation": "La prima es el precio de la cobertura durante un periodo."
+  },
+  {
+   "id": "3",
+   "q": "¿Qué representa el deducible?",
+   "options": [
+    "Una parte del costo que puede asumir el asegurado antes de cobertura elegible",
+    "Una ganancia asegurada",
+    "El valor de todos los bienes"
+   ],
+   "answer": "Una parte del costo que puede asumir el asegurado antes de cobertura elegible",
+   "explanation": "El deducible define participación del asegurado según las condiciones."
+  },
+  {
+   "id": "4",
+   "q": "Dos pólizas tienen nombres parecidos. ¿Qué debes comparar?",
+   "options": [
+    "Límites, exclusiones, deducibles y condiciones",
+    "Solo la marca",
+    "Solo el color del documento"
+   ],
+   "answer": "Límites, exclusiones, deducibles y condiciones",
+   "explanation": "Los nombres no garantizan coberturas idénticas."
+  },
+  {
+   "id": "5",
+   "q": "Una prima baja acompaña un deducible que no podrías pagar. ¿Qué conclusión es razonable?",
+   "options": [
+    "La póliza puede dejar una exposición difícil de financiar",
+    "Es siempre la mejor opción",
+    "El deducible no importa"
+   ],
+   "answer": "La póliza puede dejar una exposición difícil de financiar",
+   "explanation": "La prima debe equilibrarse con el monto que podrías asumir al reclamar."
+  },
+  {
+   "id": "6",
+   "q": "¿Qué ayuda a priorizar seguros con presupuesto limitado?",
+   "options": [
+    "Proteger pérdidas potencialmente devastadoras frente a capacidad de absorción",
+    "Comprar todos los productos ofrecidos",
+    "Elegir por anuncios"
+   ],
+   "answer": "Proteger pérdidas potencialmente devastadoras frente a capacidad de absorción",
+   "explanation": "El análisis compara impacto potencial con recursos disponibles."
+  },
+  {
+   "id": "7",
+   "q": "¿Qué debes verificar sobre un agente o entidad?",
+   "options": [
+    "Que esté autorizado y explique términos y compensación",
+    "Que prometa pagar cualquier reclamo",
+    "Que solicite claves bancarias"
+   ],
+   "answer": "Que esté autorizado y explique términos y compensación",
+   "explanation": "La autorización y transparencia son datos relevantes para evaluar al proveedor."
+  },
+  {
+   "id": "8",
+   "q": "¿Por qué revisar exclusiones antes de firmar?",
+   "options": [
+    "Indican situaciones que podrían no estar cubiertas",
+    "Amplían automáticamente los límites",
+    "Sustituyen la prima"
+   ],
+   "answer": "Indican situaciones que podrían no estar cubiertas",
+   "explanation": "Las exclusiones delimitan eventos que la póliza no cubre."
+  },
+  {
+   "id": "9",
+   "q": "Un riesgo puede reducirse con mantenimiento y además asegurarse. ¿Qué enfoque es válido?",
+   "options": [
+    "Combinar prevención, reserva y cobertura apropiada",
+    "Confiar solo en el seguro",
+    "Evitar toda prevención"
+   ],
+   "answer": "Combinar prevención, reserva y cobertura apropiada",
+   "explanation": "La gestión robusta combina reducción de riesgo y transferencia."
+  },
+  {
+   "id": "10",
+   "q": "¿Qué es prudente hacer tras un siniestro?",
+   "options": [
+    "Priorizar seguridad, notificar según contrato y conservar evidencia veraz",
+    "Alterar pruebas para mejorar el reclamo",
+    "Publicar información personal"
+   ],
+   "answer": "Priorizar seguridad, notificar según contrato y conservar evidencia veraz",
+   "explanation": "La seguridad y el cumplimiento del proceso ayudan a documentar el reclamo."
+  },
+  {
+   "id": "11",
+   "q": "¿Qué debe incluir una comparación de propuestas?",
+   "options": [
+    "Prima, deducible, límites, exclusiones y proceso de reclamo",
+    "Solo pago mensual",
+    "Solo reputación en redes"
+   ],
+   "answer": "Prima, deducible, límites, exclusiones y proceso de reclamo",
+   "explanation": "Estos términos muestran precio, exposición y cobertura real."
+  },
+  {
+   "id": "12",
+   "q": "¿Qué hacer antes de cancelar una póliza para cambiar a otra?",
+   "options": [
+    "Confirmar por escrito que la nueva cobertura ya está vigente",
+    "Cancelar primero y esperar",
+    "Asumir que no habrá interrupción"
+   ],
+   "answer": "Confirmar por escrito que la nueva cobertura ya está vigente",
+   "explanation": "Evita una brecha de cobertura durante la transición."
+  },
+  {
+   "id": "13",
+   "q": "¿Qué cuidado aplica a una póliza con dependientes?",
+   "options": [
+    "Alinear cobertura y beneficiarios con obligaciones reales y actualizarlos",
+    "Nombrar a cualquiera sin revisar",
+    "Suponer que el beneficio nunca cambia"
+   ],
+   "answer": "Alinear cobertura y beneficiarios con obligaciones reales y actualizarlos",
+   "explanation": "La protección debe corresponder a necesidades y circunstancias actuales."
+  },
+  {
+   "id": "14",
+   "q": "¿Por qué no debe asumirse que toda plataforma protege depósitos igual?",
+   "options": [
+    "La cobertura depende de entidad, producto y regulación local",
+    "Todas usan las mismas reglas globales",
+    "La protección depende solo del saldo"
+   ],
+   "answer": "La cobertura depende de entidad, producto y regulación local",
+   "explanation": "Es necesario verificar qué entidad y régimen aplican a la cuenta."
+  }
+ ]
+}
