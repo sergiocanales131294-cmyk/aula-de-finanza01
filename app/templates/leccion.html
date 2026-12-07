@@ -2,7 +2,7 @@
 {% if preview %}<p class="note"><a href="/">← Volver al inicio</a> · Clase de muestra gratuita</p>{% else %}<p class="note"><a href="/curso">← Mi curso</a> · Módulo {{ m }}: {{ mod.title }} · Clase {{ l }}</p>{% endif %}
 <div class="lhead"><div><h1>{{ lesson.title }}</h1><p class="note" style="margin:0">Objetivo: {{ lesson.objective }}</p></div>
 <div class="chips">{% if preview %}<span>Avance gratuito</span><span>4 pasos</span>{% else %}<span>⏱ {{ ((lesson.steps|map(attribute='say')|join(' ')).split()|length / 145)|round|int }} min</span><span>{{ lesson.steps|length }} pasos</span>{% endif %}</div></div>
-<div id="lesson" data-m="{{ m }}" data-l="{{ l }}" data-preview="{{ 1 if preview else 0 }}" data-instructor-male="/static/instructor.png?v={{ asset_v }}" data-instructor-female="/static/instructor-femenina.png?v={{ asset_v }}">
+<div id="lesson" data-m="{{ m }}" data-l="{{ l }}" data-title="{{ lesson.title }}" data-objective="{{ lesson.objective }}" data-preview="{{ 1 if preview else 0 }}" data-instructor-male="/static/instructor.png?v={{ asset_v }}" data-instructor-female="/static/instructor-femenina.png?v={{ asset_v }}">
 {% if lesson.video_url %}
 <video id="vid" controls preload="metadata" style="width:100%;border-radius:10px;background:#000;margin-top:1rem" src="{{ lesson.video_url }}"></video>
 <p class="note" id="status"></p>

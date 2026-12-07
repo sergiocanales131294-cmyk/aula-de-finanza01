@@ -23,14 +23,14 @@ function loadQuiz(){fetch("/api/examen/"+M+"/"+L).then(function(r){if(!r.ok)thro
 if($("vid")){$("vid").onended=function(){$("status").textContent="Clase terminada. Responde el examen.";loadQuiz()};return}
 
 var run=0,si=0,sk=0,reach=0,paused=false,started=false,finished=false,timer=null,lastSave=0,parts=[],items=[],itemCues=[];
-var currentAudio=null,audioAttemptedKey="",audioUnavailableKey="",audioResumeTime=0;
+var currentAudio=null,audioAttemptedKey="",audioUnavailableKey="",audioResumeTime=0,opening=false;
 var nativeVoices=[];
 var vsel=$("voiceSel"),rsel=$("rateSel"),mainBtn=$("mainBtn"),prevBtn=$("prevBtn"),nextBtn=$("nextBtn"),repBtn=$("repBtn"),ol=$("idx");
 var titles=steps.map(function(s,i){if(s.title)return s.title;var d=document.createElement("div");d.innerHTML=s.board;var b=d.querySelector(".big");return b?b.textContent:"Paso "+(i+1)});
 
 /* avatar */
 function talk(on){var a=$("avatar");a.classList.toggle("talk",on)}
-function halt(){clearTimeout(timer);run++;if(currentAudio){try{audioResumeTime=currentAudio.currentTime||audioResumeTime;currentAudio.pause()}catch(e){}currentAudio=null}audioAttemptedKey="";if(window.speechSynthesis)window.speechSynthesis.cancel();talk(false)}
+function halt(){clearTimeout(timer);run++;opening=false;if(currentAudio){try{audioResumeTime=currentAudio.currentTime||audioResumeTime;currentAudio.pause()}catch(e){}currentAudio=null}audioAttemptedKey="";if(window.speechSynthesis)window.speechSynthesis.cancel();talk(false)}
 
 /* Clasifica las voces españolas disponibles para sincronizar el avatar con la voz elegida. */
 function voiceKind(v){var name=((v.name||"")+" "+(v.voiceURI||"")).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase(),gender=String(v.gender||"").toLowerCase();
@@ -122,6 +122,25 @@ function speak(my){if(my!==run)return;
 }
 function next(my){if(my!==run)return;si++;if(si>=steps.length){si=steps.length-1;finish();return}
  reach=Math.max(reach,si);sk=0;showStep();save(false);speak(my)}
+function startWithOpening(){
+ if(opening)return;
+ halt();var my=run,title=root.dataset.title||"esta clase",objective=(root.dataset.objective||"").trim();
+ if(objective)objective=objective.charAt(0).toLowerCase()+objective.slice(1).replace(/[.!?]+$/g,"");
+ var greeting="Hola, qué gusto tenerte en esta clase. Hoy veremos "+title+"."+(objective?" Al terminar, podrás "+objective+".":"")+" Ten en mente una situación real; la analizaremos paso a paso.";
+ var board=$("board");board.innerHTML="";
+ function boardLine(cls,text){var node=document.createElement("div");node.className=cls;node.textContent=text;board.appendChild(node)}
+ boardLine("big","Bienvenida");boardLine("opening-topic",title);
+ if(objective)boardLine("opening-objective","Objetivo de hoy: "+objective+".");
+ boardLine("opening-prompt","Piensa en un caso real; lo resolveremos paso a paso.");
+ $("cap").textContent=greeting;$("status").textContent="Presentación de la clase";mainBtn.textContent="🔊 Presentación…";opening=true;talk(true);
+ if(!window.speechSynthesis||typeof SpeechSynthesisUtterance==="undefined"){opening=false;talk(false);jump(0,0);return}
+ var utterance=new SpeechSynthesisUtterance(greeting),voice=chosenVoice();
+ if(voice){utterance.voice=voice;utterance.lang=voice.lang||"es-ES"}else utterance.lang="es-ES";
+ utterance.rate=.95;
+ function continueToLesson(){if(run!==my||!opening)return;opening=false;talk(false);jump(0,0)}
+ utterance.onend=continueToLesson;utterance.onerror=continueToLesson;
+ try{window.speechSynthesis.speak(utterance)}catch(e){continueToLesson()}
+}
 function finish(){finished=true;paused=false;reach=steps.length-1;talk(false);save(true);$("pbar").style.width="100%";
  $("cap").textContent=PREVIEW?"Fin del avance gratuito.":"Clase terminada. Responde el examen que aparece abajo.";$("status").textContent="Clase terminada.";setMain();if(PREVIEW)previewEnd();else loadQuiz()}
 
@@ -134,7 +153,7 @@ function previewEnd(){var q=$("quiz");q.innerHTML="";q.classList.remove("hide");
 /* navegación */
 function jump(i,k){if(i<0||i>=steps.length||i>reach)return;unlockAudio();var was=started&&paused;halt();si=i;sk=k||0;started=true;finished=false;paused=was;
  $("quiz").classList.add("hide");$("resume").classList.add("hide");showStep();if(paused)mark();else speak(run)}
-function toggle(){if(!started||finished){jump(0,0);return}
+function toggle(){if(!started||finished){startWithOpening();return}
  if(!paused){paused=true;halt();setMain();$("status").textContent="En pausa (paso "+(si+1)+" de "+steps.length+")";save(false)}
  else{halt();paused=false;setMain();$("status").textContent="Paso "+(si+1)+" de "+steps.length;speak(run)}}
 mainBtn.onclick=function(){unlockAudio();toggle()};
@@ -146,10 +165,10 @@ repBtn.onclick=function(){if(started&&!finished)jump(si,sk)};
 function mk(t,cls,fn){var b=document.createElement("button");b.className="btn "+cls;b.textContent=t;b.onclick=fn;return b}
 (function(){var r=$("resume"),m=document.createElement("span");m.className="t";
  if(POS&&POS.done){reach=steps.length-1;m.textContent="Ya viste esta clase completa.";r.appendChild(m);
-  r.appendChild(mk("Ir al examen","",function(){r.classList.add("hide");loadQuiz()}));r.appendChild(mk("Ver la clase otra vez","ghost",function(){jump(0,0)}))}
+  r.appendChild(mk("Ir al examen","",function(){r.classList.add("hide");loadQuiz()}));r.appendChild(mk("Ver la clase otra vez","ghost",function(){r.classList.add("hide");startWithOpening()}))}
  else if(POS&&(POS.step>0||POS.sent>0)){reach=Math.min(steps.length-1,Math.max(POS.reach||0,POS.step));
   m.textContent="Quedaste en el paso "+(POS.step+1)+" de "+steps.length+".";r.appendChild(m);
-  r.appendChild(mk("Continuar donde quedé","",function(){jump(Math.min(POS.step,steps.length-1),POS.sent)}));r.appendChild(mk("Empezar desde el inicio","ghost",function(){jump(0,0)}))}
+  r.appendChild(mk("Continuar donde quedé","",function(){jump(Math.min(POS.step,steps.length-1),POS.sent)}));r.appendChild(mk("Empezar desde el inicio","ghost",function(){r.classList.add("hide");startWithOpening()}))}
  else{setMain();return}
  r.classList.remove("hide");setMain()})();
 })();

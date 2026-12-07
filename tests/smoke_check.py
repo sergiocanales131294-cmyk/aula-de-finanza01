@@ -119,9 +119,10 @@ with tempfile.TemporaryDirectory() as td:
         assert "Ver el texto de este paso" not in sample.text
         assert "Piper" not in sample.text and "s3-pro" not in sample.text
         lesson_js = client.get("/static/lesson.js").text
-        # La interfaz mantiene las voces internas del avatar sin exponer notas técnicas de respaldo.
+        # La voz del navegador se usa solo para una bienvenida breve; la narración principal sigue en los clips de clase.
         assert "voiceKind" in lesson_js and "localService!==false" in lesson_js
-        assert "SpeechSynthesisUtterance" not in lesson_js and "speechSynthesis.speak" not in lesson_js
+        assert "function startWithOpening" in lesson_js and "SpeechSynthesisUtterance" in lesson_js
+        assert "window.speechSynthesis.speak(utterance)" in lesson_js
         assert "function updateInstructor" in lesson_js and 'voiceKind(voice)==="female"' in lesson_js
         assert "/static/instructor-femenina.png" in sample.text
         assert "voiceTest" in lesson_js and "vozNavegador" in lesson_js
@@ -281,6 +282,9 @@ with tempfile.TemporaryDirectory() as td:
             assert enabled.status_code == 303
             test_course = student.get("/curso")
             assert test_course.status_code == 200 and "Cuenta de prueba" in test_course.text
-            assert student.get("/leccion/10/10").status_code == 200
+            lesson_page = student.get("/leccion/10/10")
+            assert lesson_page.status_code == 200
+            assert 'data-title="Tu plan patrimonial (integrador)"' in lesson_page.text
+            assert 'data-objective="Crear un inventario seguro' in lesson_page.text
             assert student.get("/admin/panel", follow_redirects=False).headers["location"] == "/curso"
 print("OK: esquema, health check, landing, muestra pública limitada, aula privada, CSRF de origen, registro, CMS, subida de imagen, pagos bloqueados sin datos/configuración legal, webhook HMAC e idempotencia")

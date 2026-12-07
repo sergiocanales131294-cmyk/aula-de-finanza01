@@ -31,3 +31,12 @@
 @media(max-width:620px){.stage2{grid-template-columns:102px minmax(0,1fr);gap:.65rem}.avatar{min-height:210px;border-radius:12px}.avatar .note{font-size:.65rem}.board{min-height:250px;padding:1rem;border-width:8px;font-size:.96rem}.board .coins{gap:.45rem}.board .coins span{flex-basis:calc(50% - .3rem);min-height:46px;padding:.45rem;font-size:.84rem}.board .bars{height:54px}}
 @media(max-width:420px){.stage2{grid-template-columns:1fr}.avatar{width:145px;height:210px;min-height:210px;justify-self:center}.board .coins span{flex-basis:100%}}
 @media(prefers-reduced-motion:reduce){.avatar.talk{animation:none}.avatar.talk .voice-bars i{animation:none;height:8px}}
+
+/* Apertura didáctica: tema y objetivo claros antes de iniciar el recorrido. */
+.board .opening-topic{font-size:clamp(1.15rem,2vw,1.7rem);font-weight:800;color:#fffdf3;text-align:center;overflow-wrap:anywhere}
+.board .opening-objective{width:min(100%,620px);padding:.9rem 1rem;border:1px solid #f2d68799;border-radius:10px;background:#ffffff0c;color:#fffdf3;font-size:clamp(.92rem,1.2vw,1.04rem);font-weight:650;line-height:1.5;text-align:left;overflow-wrap:anywhere}
+.board .opening-prompt{color:#f2d687;font-size:.92rem;font-weight:700;text-align:center}
+.board .formula{width:min(100%,640px);padding:.9rem 1rem;border:1px solid #f2d687aa;border-radius:10px;background:linear-gradient(135deg,#102f27,#183f33);color:#fff0a6;font:800 clamp(.95rem,1.7vw,1.28rem)/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;text-align:center;overflow-wrap:anywhere;box-shadow:inset 0 1px #ffffff12,0 4px 14px #0003}
+.board .formula.current{border-color:#ffe7a0;background:#f2c14e24;box-shadow:0 0 0 2px #f2d68755,0 6px 18px #0003}
+.board .flow span{border-style:solid}
+.board .flow span:not(:last-child)::after{content:"→";position:absolute;right:-.58rem;top:50%;transform:translateY(-50%);color:#f2d687;font-weight:900;text-shadow:0 1px 5px #000}
