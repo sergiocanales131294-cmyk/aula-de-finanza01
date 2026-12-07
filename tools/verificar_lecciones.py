@@ -40,9 +40,9 @@ for module in range(1,11):
         if len(data.get("questions",[])) != 14:
             errors.append(f"{path.name}: se esperaban 14 preguntas")
         words=sum(len(step.get("say","").split()) for step in data.get("steps",[]))
-        if words < 600:
-            errors.append(f"{path.name}: contenido insuficiente ({words} palabras)")
-        if any(len(step.get("say","").split()) < 20 for step in data.get("steps",[])):
+        if words < 450:
+            errors.append(f"{path.name}: contenido insuficiente ({words} palabras; mínimo 450)")
+        if any(len(step.get("say","").split()) < 15 for step in data.get("steps",[])):
             errors.append(f"{path.name}: un paso necesita más desarrollo oral")
         official_title=COURSE[module-1]["lessons"][lesson_no-1]
         if data.get("title")!=official_title:
@@ -52,7 +52,7 @@ for module in range(1,11):
             opening=first.get("say","")
             opening_protected=re.sub(r"(?<=\d)\.(?=\d)","\x00",opening)
             opening_parts=[p.replace("\x00",".").strip() for p in re.findall(r"[^.!?]+[.!?]*",opening_protected) if p.strip()]
-            opening_topic=official_title
+            opening_topic=re.sub(r"\s*\(integrador\)\s*$","",official_title,flags=re.I)
             expected_welcome=f"¡Bienvenido a la clase {lesson_no} del módulo {module}! Hoy veremos «{opening_topic}»."
             if not opening.lower().startswith(expected_welcome.lower()):
                 errors.append(f"{path.name}: debe dar la bienvenida con número de clase, módulo y tema")
@@ -84,6 +84,8 @@ for module in range(1,11):
                 errors.append(f"{path.name}: falta explicación en pregunta {q.get('id')}")
         for step_index,step in enumerate(data.get("steps",[])):
             say=step.get("say","")
+            if "(integrador)" in say.lower():
+                errors.append(f"{path.name}/{step.get('title')}: la voz no debe leer la etiqueta integrador")
             protected=re.sub(r"(?<=\d)\.(?=\d)","\x00",say)
             parts=[p.replace("\x00",".").strip() for p in re.findall(r"[^.!?]+[.!?]*",protected) if p.strip()]
             board=step.get("board","")

@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Qué representa una clase de activo",
-   "say": "¡Bienvenido a la clase 3 del módulo 3! Hoy veremos «Clases de activos». Partiremos de lo esencial y lo llevaremos a un caso sencillo. Un activo concede derechos económicos distintos. Lee qué posees, qué flujo podría producirlo y qué obligaciones tiene quien lo emite. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Propiedad y derechos determinan qué activo tienes. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
-   "board": "<div class='big'>Clases de activos</div><div class=\"coins\"><span data-at='7'>Propiedad y derechos determinan qué activo tienes</span><span data-at='7'>Ejemplo: Propiedad y derechos determinan qué activo</span><span data-at='8'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
+   "say": "¡Bienvenido a la clase 3 del módulo 3! Hoy veremos «Clases de activos». Partimos de una situación concreta: Con 1,000 dólares, una participación accionaria, un bono y efectivo no conceden los mismos derechos ni reaccionan igual ante inflación o tasas. Al terminar, podrás reconocer efectivo, bonos, acciones, bienes raíces y otros activos; comprender derechos, fuentes de retorno, liquidez y riesgos distintos. Un activo concede derechos económicos distintos. Lee qué posees, qué flujo podría producirlo y qué obligaciones tiene quien lo emite. Los nombres de los activos no describen por sí solos su riesgo. Mira qué derechos recibes, quién custodia, cómo se valora y qué mercado permite vender. La liquidez mostrada en una pantalla puede desaparecer, especialmente durante tensión o baja negociación.",
+   "board": "<div class='big'>Clases de activos</div><div class='insight'>Propiedad y derechos determinan qué activo tienes</div>"
   },
   {
    "title": "Efectivo y depósitos",
-   "say": "El efectivo facilita pagos y un depósito puede pagar intereses bajo contrato; considera inflación, entidad, protección aplicable y costos de retiro. Separa el hecho verificable de tu interpretación y de lo que todavía supones. Anota fuente, moneda, plazo y fecha. Esa disciplina evita que una cifra de publicidad se convierta en una conclusión personal. Ejemplo: Liquidez alta no implica poder adquisitivo constante. Guarda la fuente de la tasa y la fecha en que consultaste sus condiciones.",
-   "board": "<div class='big'>Efectivo y depósitos</div><div class=\"coins\"><span data-at='4'>Liquidez alta no implica poder adquisitivo constante</span><span data-at='4'>Ejemplo: Liquidez alta no implica poder adquisitivo</span><span data-at='5'>Guarda la fuente de la tasa y la fecha en</span></div>"
+   "say": "Empecemos por el concepto. El efectivo facilita pagos y un depósito puede pagar intereses bajo contrato; considera inflación, entidad, protección aplicable y costos de retiro.",
+   "board": "<div class='big'>Efectivo y depósitos</div><div class='insight'>Liquidez alta no implica poder adquisitivo constante</div>"
   },
   {
    "title": "Bonos",
-   "say": "Un bono representa una obligación de deuda con condiciones de pago. Precio, tasa, plazo, solvencia del emisor y moneda afectan su riesgo. Compara opciones en condiciones equivalentes. Usa el mismo monto, periodo, moneda y costos, e incluye un escenario desfavorable. Un cálculo exacto bajo supuestos débiles sigue siendo una estimación frágil. Ejemplo: Revisa emisor, vencimiento y tasa. Escribe qué pérdida puedes tolerar sin afectar obligaciones cercanas ni reserva.",
-   "board": "<div class='big'>Bonos</div><div class=\"coins\"><span data-at='5'>Revisa emisor, vencimiento y tasa</span><span data-at='5'>Ejemplo: Revisa emisor, vencimiento y tasa.</span><span data-at='6'>Escribe qué pérdida puedes tolerar sin afectar</span></div>"
+   "say": "Con esa base, observemos una distinción importante. Un bono representa una obligación de deuda con condiciones de pago. Precio, tasa, plazo, solvencia del emisor y moneda afectan su riesgo. La diversificación reduce el peso de un evento específico, pero no impide que varios activos caigan al mismo tiempo. No cuentes posiciones parecidas como diversificación suficiente. Revisa fuentes de riesgo, sectores, países y monedas con una medida coherente.",
+   "board": "<div class='big'>Bonos</div><div class='concepts'><span>Revisa emisor</span><span>vencimiento y tasa</span></div>"
   },
   {
    "title": "Acciones",
-   "say": "Una acción representa participación en una empresa, no un pago fijo. El precio puede caer y los dividendos no están garantizados. Al revisar el ejemplo, pregunta quién paga, por qué y bajo qué condiciones. Si la respuesta depende de encontrar a otra persona que compre más caro, identifica la contraparte y la posibilidad de no poder salir. Ejemplo: Participación empresarial con valor variable. Compara el costo total con una alternativa sencilla de liquidez conocida.",
-   "board": "<div class='big'>Acciones</div><div class=\"coins\"><span data-at='4'>Participación empresarial con valor variable</span><span data-at='4'>Ejemplo: Participación empresarial con valor</span><span data-at='5'>Compara el costo total con una alternativa sencilla</span></div>"
+   "say": "Ahora veamos cómo se calcula. Una acción representa participación en una empresa, no un pago fijo. El precio puede caer y los dividendos no están garantizados.",
+   "board": "<div class='big'>Acciones</div><div class='insight'>Participación empresarial con valor variable</div>"
   },
   {
    "title": "Bienes raíces",
-   "say": "Una propiedad puede producir renta, pero requiere mantenimiento, seguros, impuestos, gestión y tiempo para vender. Valora costos y concentración. La información histórica puede ilustrar variaciones, pero no establece qué ocurrirá. Revisa periodo, muestra y método; no extrapoles una racha favorable como si fuera una regla del activo. Ejemplo: Renta bruta − costos = flujo más realista. Revisa posiciones superpuestas antes de afirmar que la cartera está diversificada.",
-   "board": "<div class='big'>Bienes raíces</div><div class=\"coins\"><span data-at='4'>Renta bruta − costos = flujo más realista</span><span data-at='4'>Ejemplo: Renta bruta − costos = flujo más realista.</span><span data-at='5'>Revisa posiciones superpuestas antes de afirmar</span></div>"
+   "say": "Sigamos el proceso con los datos del caso. Una propiedad puede producir renta, pero requiere mantenimiento, seguros, impuestos, gestión y tiempo para vender. Valora costos y concentración. Una caída temporal puede sentirse como una pérdida definitiva y una subida reciente puede parecer permanente. Antes de actuar, vuelve a tu objetivo y a las razones registradas. No tomes decisiones por presión, publicaciones virales o temor a quedarte fuera.",
+   "board": "<div class='big'>Bienes raíces</div><div class='formula'>Renta bruta − costos = flujo más realista</div>"
   },
   {
    "title": "Activos alternativos",
-   "say": "Materias primas, criptoactivos y otros instrumentos tienen reglas, custodia y riesgos propios. No los agrupes como una categoría uniforme. Piensa en la liquidez como una condición, no como un beneficio abstracto. Si aparece una necesidad urgente, vender puede implicar demora, descuento o penalidad; mantén una alternativa para obligaciones cercanas. Ejemplo: Entiende custodia, mercado y contraparte. Marca la fecha de uso del dinero y calcula cuánto acceso necesitas.",
-   "board": "<div class='big'>Activos alternativos</div><div class=\"coins\"><span data-at='4'>Entiende custodia, mercado y contraparte</span><span data-at='4'>Ejemplo: Entiende custodia, mercado y contraparte.</span><span data-at='5'>Marca la fecha de uso del dinero y calcula cuánto</span></div>"
+   "say": "El resultado por sí solo no cuenta toda la historia. Materias primas, criptoactivos y otros instrumentos tienen reglas, custodia y riesgos propios. No los agrupes como una categoría uniforme.",
+   "board": "<div class='big'>Activos alternativos</div><div class='concepts'><span>Entiende custodia</span><span>mercado y contraparte</span></div>"
   },
   {
    "title": "Caso de comparación",
-   "say": "Con 1,000 dólares en efectivo, un bono y una acción compras derechos y riesgos distintos. No son equivalentes por estar expresados en la misma moneda. Evalúa también costos de conducta: una estrategia que requiere reaccionar cada hora puede inducir errores o no ser sostenible. Elige un proceso que puedas entender, registrar y revisar con calma. Ejemplo: $1,000 no significa el mismo riesgo. Espera el intervalo definido antes de responder a una subida o caída.",
-   "board": "<div class='big'>Caso de comparación</div><div class=\"coins\"><span data-at='4'>$1,000 no significa el mismo riesgo</span><span data-at='4'>Ejemplo: $1,000 no significa el mismo riesgo.</span><span data-at='5'>Espera el intervalo definido antes de responder</span></div>"
+   "say": "Comparemos las opciones con el mismo criterio. Con 1,000 dólares en efectivo, un bono y una acción compras derechos y riesgos distintos. No son equivalentes por estar expresados en la misma moneda. La promesa de retorno alto, fijo y sin riesgo no es evidencia. Verifica la licencia en el registro oficial, la identidad legal, la custodia y las reglas de retiro. No envíes fondos a una billetera indicada por un desconocido ni pagues para desbloquear una supuesta ganancia.",
+   "board": "<div class='big'>Caso de comparación</div><div class='concepts'><span>Efectivo · disponibilidad</span><span>Bono · deuda del emisor</span><span>Acción · participación</span></div>"
   },
   {
    "title": "Moneda",
-   "say": "Un activo en otra moneda incorpora variación cambiaria. Alinea la moneda con tus gastos y reconoce que el tipo futuro es incierto. Antes de actuar, comprueba quién custodia los fondos y qué recurso tienes si surge una disputa. Un intermediario puede fallar, cambiar términos o limitar retiros; verifica documentos y jurisdicción. Ejemplo: Rendimiento local incluye tipo de cambio. Incluye cargos e impuestos aplicables en el registro de cada operación.",
-   "board": "<div class='big'>Moneda</div><div class=\"coins\"><span data-at='4'>Rendimiento local incluye tipo de cambio</span><span data-at='4'>Ejemplo: Rendimiento local incluye tipo de cambio.</span><span data-at='5'>Incluye cargos e impuestos aplicables en el registro</span></div>"
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Un activo en otra moneda incorpora variación cambiaria. Alinea la moneda con tus gastos y reconoce que el tipo futuro es incierto.",
+   "board": "<div class='big'>Moneda</div><div class='insight'>Rendimiento local incluye tipo de cambio</div>"
   },
   {
    "title": "Liquidez y precio",
-   "say": "Consulta volumen, diferenciales y restricciones. Poder vender durante el horario habitual no garantiza una salida razonable en una crisis. No busques una respuesta universal. Dos personas con ingresos, dependientes, deudas y fechas distintas pueden necesitar decisiones diferentes. Este material enseña criterios generales, no reemplaza una recomendación regulada personalizada. Ejemplo: Posibilidad de venta no fija el precio. Verifica licencias y custodia sin usar enlaces enviados por el promotor.",
-   "board": "<div class='big'>Liquidez y precio</div><div class=\"coins\"><span data-at='5'>Posibilidad de venta no fija el precio</span><span data-at='5'>Ejemplo: Posibilidad de venta no fija el precio.</span><span data-at='6'>Verifica licencias y custodia sin usar enlaces</span></div>"
+   "say": "Pongamos este razonamiento a prueba con un caso. Consulta volumen, diferenciales y restricciones. Poder vender durante el horario habitual no garantiza una salida razonable en una crisis. Cuando compares una alternativa, conserva el cálculo, la fuente y la fecha. Separa dato observado de hipótesis y vuelve a comprobar los cargos antes de ejecutar. Si no puedes responder una pregunta importante, deja la decisión pendiente en vez de improvisar.",
+   "board": "<div class='big'>Liquidez y precio</div><div class='insight'>Posibilidad de venta no fija el precio</div>"
   },
   {
    "title": "Comparar fuentes de retorno",
-   "say": "Separa intereses contractuales, dividendos posibles, rentas y apreciación. Cada uno depende de eventos distintos y requiere análisis diferente. Una vez definida la regla, registra por qué la elegiste y qué evento la cambiaría. No conviertas cada variación pequeña en una orden; revisa cuando haya nueva información relevante o cambie tu situación. Con 1,000 dólares, una participación accionaria, un bono y efectivo no conceden los mismos derechos ni reaccionan igual ante inflación o tasas. Ejemplo: Identifica el origen y la condición del retorno. Registra los límites de tu política y quién está autorizado a modificarlos.",
-   "board": "<div class='big'>Comparar fuentes de retorno</div><div class=\"coins\"><span data-at='4'>Con 1,000 dólares, una participación accionaria</span><span data-at='5'>Identifica el origen y la condición del retorno</span><span data-at='5'>Ejemplo: Identifica el origen y la condición</span><span data-at='6'>Registra los límites de tu política y quién está</span></div>"
+   "say": "Hay una confusión frecuente que conviene despejar. Separa intereses contractuales, dividendos posibles, rentas y apreciación. Cada uno depende de eventos distintos y requiere análisis diferente.",
+   "board": "<div class='big'>Comparar fuentes de retorno</div><div class='insight'>Identifica el origen y la condición del retorno</div>"
   },
   {
    "title": "Diversificación por clase",
-   "say": "Combinar activos puede repartir exposición, pero solo después de entender correlación, costos y horizonte. La etiqueta no sustituye el análisis. Al cerrar, explica la decisión en una frase y señala el riesgo principal. Si necesitas usar palabras que no entiendes o no puedes describir la posible pérdida, todavía falta investigar. Ejemplo: Combina fuentes de riesgo diferentes. Revisa la decisión con datos nuevos, no con una promesa de rendimiento.",
-   "board": "<div class='big'>Diversificación por clase</div><div class=\"coins\"><span data-at='4'>Combina fuentes de riesgo diferentes</span><span data-at='4'>Ejemplo: Combina fuentes de riesgo diferentes.</span><span data-at='5'>Revisa la decisión con datos nuevos</span></div>"
+   "say": "Con estas piezas, ya podemos decidir con criterio. Combinar activos puede repartir exposición, pero solo después de entender correlación, costos y horizonte. La etiqueta no sustituye el análisis. No llames inversión a cualquier compra que esperas revender. Pregunta qué activo o flujo puede producir valor, quién lo respalda y qué condiciones podrían impedir recuperar el capital. Si no puedes explicarlo con palabras sencillas, pausa y estudia antes de comprometer dinero.",
+   "board": "<div class='big'>Diversificación por clase</div><div class='insight'>Combina fuentes de riesgo diferentes</div>"
   },
   {
    "title": "Cierre",
-   "say": "Clasifica lo que compras por derecho, flujo, riesgo, liquidez y custodia. Si no puedes describirlo, estudia el instrumento antes de invertir. La práctica de hoy es educativa. Puedes usar cifras ficticias y no hace falta invertir ni compartir datos personales para completar el ejercicio. La prioridad es entender el proceso y reconocer límites. Ejemplo: Describe el activo antes de elegirlo. Conserva una alternativa si el resultado o el acceso no cumplen lo esperado.",
-   "board": "<div class='big'>Cierre</div><div class=\"coins\"><span data-at='5'>Describe el activo antes de elegirlo</span><span data-at='5'>Ejemplo: Describe el activo antes de elegirlo.</span><span data-at='6'>Conserva una alternativa si el resultado o el acceso</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Clasifica lo que compras por derecho, flujo, riesgo, liquidez y custodia. Si no puedes describirlo, estudia el instrumento antes de invertir.",
+   "board": "<div class='big'>Cierre</div><div class='insight'>Describe el activo antes de elegirlo</div>"
   }
  ],
  "questions": [

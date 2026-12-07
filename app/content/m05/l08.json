@@ -4,64 +4,64 @@
  "video_url": "",
  "steps": [
   {
-   "title": "La decisión que vamos a resolver",
-   "say": "¡Bienvenido a la clase 8 del módulo 5! Hoy veremos «Métricas clave». Iremos del concepto a un cálculo o ejemplo que puedas revisar. Una métrica útil tiene fórmula, periodo, fuente y una decisión que ayuda a tomar. Al terminar, podrás seleccionar métricas con fórmula, periodo y fuente claros; relacionar adquisición, conversión, margen, caja, retención y calidad de servicio. En «Métricas clave», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>Métricas clave</div><div class=\"coins\"><span data-at='3'>Una métrica útil tiene fórmula, periodo, fuente</span></div>"
+   "title": "Definir la métrica",
+   "say": "¡Bienvenido a la clase 8 del módulo 5! Hoy veremos «Métricas clave». Partimos de una situación concreta: En un mes se gastan 300 dólares para adquirir 15 clientes nuevos; el costo observado es 20 dólares por cliente antes de otros costos. Al terminar, podrás seleccionar métricas con fórmula, periodo y fuente claros; relacionar adquisición, conversión, margen, caja, retención y calidad de servicio. Elige una medida conectada con una decisión: costo por cliente, conversión, margen o retención.",
+   "board": "<div class='big'>Métricas clave</div><div class='formula'>Métrica = pregunta que ayuda a decidir</div>"
   },
   {
-   "title": "La idea central",
-   "say": "La meta de esta clase es seleccionar métricas con fórmula, periodo y fuente claros; relacionar adquisición, conversión, margen, caja, retención y calidad de servicio. Una métrica útil tiene fórmula, periodo, fuente y una decisión que ayuda a tomar. Al estudiar «Métricas clave», no basta con que la idea suene atractiva: identifica qué hechos sostienen la decisión en tu caso. Explica «Métricas clave» con tus palabras; una definición clara te ayuda a detectar cuándo falta un dato.",
-   "board": "<div class='big'>La idea central</div><div class=\"coins\"><span data-at='0'>La meta de esta clase es seleccionar métricas</span><span data-at='1'>Una métrica útil tiene fórmula, periodo, fuente</span></div>"
+   "title": "Costo de adquisición",
+   "say": "Empecemos por el concepto. Con 300 dólares de campaña y 15 clientes nuevos, el costo observado es 20 por cliente. Al sustituir los datos, el cálculo queda así: CAC = 300 ÷ 15 = 20 USD.",
+   "board": "<div class='big'>Costo de adquisición</div><div class='formula' data-at='2'>CAC = 300 ÷ 15 = 20 USD</div>"
   },
   {
-   "title": "Los datos del caso",
-   "say": "Trabajemos con esta situación: En un mes se gastan 300 dólares para adquirir 15 clientes nuevos; el costo observado es 20 dólares por cliente antes de otros costos. En «Métricas clave», distingue qué sabemos, qué falta y quién puede confirmar cada dato. Para «Métricas clave», marca la fuente y fecha de cada estimación; no la presentes como comprobante.",
-   "board": "<div class='big'>Los datos del caso</div><div class=\"coins\"><span data-at='0'>Trabajemos con esta situación: En un mes se</span><span data-at='1'>En «Métricas clave», distingue qué sabemos, qué</span></div>"
+   "title": "Tasa de conversión",
+   "say": "Con esa base, observemos una distinción importante. Divide compras completadas por visitas pertinentes del mismo periodo y fuente. El costo de adquisición no responde si un cliente es rentable. Calcula margen después de costos variables, reembolsos y tarifas, y compara cuánto tarda en recuperarse el gasto de captación. No mezcles clientes existentes con nuevos al dividir la campaña.",
+   "board": "<div class='big'>Tasa de conversión</div><div class='formula'>Conversión = compras ÷ visitas</div>"
   },
   {
-   "title": "Una ruta clara para analizarlo",
-   "say": "Primero identifica el objetivo; después ordena cifras, fechas y responsables. Al analizar «Métricas clave», compara una alternativa y anota qué condición cambiaría la respuesta. Para «Métricas clave», usa el mismo monto, periodo y criterio al comparar. Antes de comparar opciones para «Métricas clave», define el criterio; no lo cambies después de ver cuál parece conveniente.",
-   "board": "<div class='big'>Una ruta clara para analizarlo</div><div class=\"coins\"><span data-at='0'>Primero identifica el objetivo; después ordena</span><span data-at='1'>Al analizar «Métricas clave», compara una</span></div>"
+   "title": "Margen por cliente",
+   "say": "Ahora veamos cómo se calcula. Resta costos variables y tarifas del ingreso cobrado antes de calcular cuánto aporta a costos fijos.",
+   "board": "<div class='big'>Margen por cliente</div><div class='formula'>Margen = ingreso − costo variable</div>"
   },
   {
-   "title": "El ejemplo sobre la pizarra",
-   "say": "Miremos el caso otra vez: En un mes se gastan 300 dólares para adquirir 15 clientes nuevos; el costo observado es 20 dólares por cliente antes de otros costos. En el ejemplo de «Métricas clave», separa lo calculable de lo que exige verificar una regla o documento. Explica el ejemplo de «Métricas clave» con tus palabras y nombra el supuesto que sostiene el resultado. En «Métricas clave», conserva los datos que contradicen el supuesto; ocultarlos exageraría la seguridad del ejemplo.",
-   "board": "<div class='big'>El ejemplo sobre la pizarra</div><div class=\"coins\"><span data-at='0'>Miremos el caso otra vez: En un mes se gastan</span><span data-at='1'>En el ejemplo de «Métricas clave», separa lo</span></div>"
+   "title": "Recuperar adquisición",
+   "say": "Sigamos el proceso con los datos del caso. Compara el margen generado por el cliente con el costo de adquirirlo y el tiempo de recuperación. Si una campaña cuesta trescientos dólares y atrae quince clientes nuevos, el costo observado es veinte dólares por cliente. Para saber si funciona, compáralo con el margen neto y el tiempo de recuperación, no únicamente con el precio de venta.",
+   "board": "<div class='big'>Recuperar adquisición</div><div class='formula'>Recuperación = CAC ÷ margen periódico</div>"
   },
   {
-   "title": "Qué significa el resultado",
-   "say": "En la pizarra queda: $300 ÷ 15 clientes nuevos = $20 de costo observado por cliente. El cálculo de «Métricas clave» describe este caso bajo ciertos supuestos; no es una promesa ni una respuesta universal. Antes de aplicar el cálculo de «Métricas clave», comprueba unidades, signos, fechas y base. Al recalcular «Métricas clave», conserva moneda y periodo; si cambia una unidad, vuelve a hacer la cuenta.",
-   "board": "<div class='big'>Qué significa el resultado</div><div class='formula' data-at='0'>$300 ÷ 15 clientes nuevos = $20 de costo observado por cliente</div><div class=\"coins\"><span data-at='1'>El cálculo de «Métricas clave» describe este</span><span data-at='2'>Antes de aplicar el cálculo de «Métricas clave»</span></div>"
+   "title": "Retención y cancelación",
+   "say": "El resultado por sí solo no cuenta toda la historia. Mide cuántos clientes siguen usando o renovando en un periodo comparable, con una definición estable.",
+   "board": "<div class='big'>Retención y cancelación</div><div class='formula'>Retención = activos al cierre ÷ base inicial</div>"
   },
   {
-   "title": "El límite que evita una mala conclusión",
-   "say": "El caso de «Métricas clave» ilustra una decisión, pero no demuestra que el resultado se repetirá en otro contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Métricas clave», si una consecuencia es difícil de revertir, solicita revisión antes de actuar.",
-   "board": "<div class='big'>El límite que evita una mala conclusión</div><div class=\"coins\"><span data-at='0'>El caso de «Métricas clave» ilustra una</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Reembolsos y calidad",
+   "say": "Comparemos las opciones con el mismo criterio. Una venta que luego se devuelve no debe contarse como ingreso neto sin explicar el ajuste.",
+   "board": "<div class='big'>Reembolsos y calidad</div><div class='formula'>Ventas netas = cobros − devoluciones</div>"
   },
   {
-   "title": "Qué evidencia guardar",
-   "say": "Guarda contratos, facturas, estados de pago, conciliaciones y fecha de cada decisión. Para «Métricas clave», vincula cada documento con una cifra, decisión, periodo o requisito; así otra persona puede reconstruir el análisis. Al archivar «Métricas clave», evita guardar claves junto al expediente o compartirlo por un canal no verificado.",
-   "board": "<div class='big'>Qué evidencia guardar</div><div class=\"coins\"><span data-at='0'>Guarda contratos, facturas, estados de pago</span><span data-at='1'>Para «Métricas clave», vincula cada documento</span></div>"
+   "title": "Periodo y denominador",
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Toda tasa necesita una base, una fuente y un intervalo; anótalos junto a la cifra.",
+   "board": "<div class='big'>Periodo y denominador</div><div class='flow'><span>Número</span><span>denominador</span><span>fechas</span></div>"
   },
   {
-   "title": "Pausa: ahora te toca decidir",
-   "say": "En el caso de «Métricas clave», haz una pausa: ¿qué comprobarías primero y qué dato te haría cambiar de decisión? Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Métricas clave», ¿cuál sería tu primer paso y a quién pedirías confirmación si falta información?",
-   "board": "<div class='big'>Pausa: ahora te toca decidir</div><div class=\"coins\"><span data-at='0'>En el caso de «Métricas clave», haz una pausa</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Lectura de tendencias",
+   "say": "Pongamos este razonamiento a prueba con un caso. Compara varios periodos y revisa cambios de canal, precio o volumen antes de atribuir una causa. Anota fuente, periodo y definición de cliente nuevo. Incluye devoluciones y costos variables, y compara periodos equivalentes. El promedio puede ocultar canales distintos o clientes que compran una vez y no vuelven; añade una métrica de calidad al tablero.",
+   "board": "<div class='big'>Lectura de tendencias</div><div class='insight'>Tendencia ≠ causa demostrada</div>"
   },
   {
-   "title": "El error frecuente",
-   "say": "Un error sería resolver «Métricas clave» con una etiqueta, una cifra aislada o una recomendación sin contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Métricas clave», una promesa urgente o una garantía absoluta exige detenerse y verificar la fuente.",
-   "board": "<div class='big'>El error frecuente</div><div class=\"coins\"><span data-at='0'>Un error sería resolver «Métricas clave» con una</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Tablero mínimo",
+   "say": "Hay una confusión frecuente que conviene despejar. Limita el panel a métricas que provocan una acción y asigna una persona responsable de cada dato.",
+   "board": "<div class='big'>Tablero mínimo</div><div class='flow'><span>Métrica</span><span>responsable</span><span>acción</span></div>"
   },
   {
-   "title": "Lista antes de actuar",
-   "say": "Antes de ejecutar «Métricas clave», comprueba dato y fecha, regla aplicable y responsable del siguiente paso. Para «Métricas clave», si falta autorización, requisito local o protección de gastos esenciales, pausa antes de comprometerte. Si «Métricas clave» no está claro, la decisión aún no está lista para ejecutarse.",
-   "board": "<div class='big'>Lista antes de actuar</div><div class=\"coins\"><span data-at='0'>Antes de ejecutar «Métricas clave», comprueba</span><span data-at='1'>Para «Métricas clave», si falta autorización</span></div>"
+   "title": "Límites de uso",
+   "say": "Con estas piezas, ya podemos decidir con criterio. No optimices una cifra si deteriora soporte, margen, privacidad o experiencia del comprador. Un tablero útil une adquisición, conversión, margen y calidad bajo periodos definidos. Si el CAC baja porque se dejó de atender a compradores adecuados, la cifra aislada engaña. Registra fuente y decisión para saber qué cambio produjo el resultado.",
+   "board": "<div class='big'>Límites de uso</div><div class='flow'><span>Resultado</span><span>calidad</span><span>costo</span></div>"
   },
   {
-   "title": "Cierre: una acción concreta",
-   "say": "Quédate con esto: Una métrica útil tiene fórmula, periodo, fuente y una decisión que ayuda a tomar. Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Métricas clave», programa una revisión con fecha y pregunta concreta, no solo con la intención de volver a verlo.",
-   "board": "<div class='big'>Cierre: una acción concreta</div><div class=\"coins\"><span data-at='0'>Quédate con esto: Una métrica útil tiene</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Ritual semanal",
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Revisa el tablero cada semana, anota una decisión y el dato que comprobará si funcionó.",
+   "board": "<div class='big'>Ritual semanal</div><div class='flow'><span>Medir</span><span>decidir</span><span>comprobar</span></div>"
   }
  ],
  "questions": [

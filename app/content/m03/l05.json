@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Qué significa diversificar",
-   "say": "¡Bienvenido a la clase 5 del módulo 3! Hoy veremos «Diversificación y correlación». Al final tendrás una pauta para evaluar una decisión real. Repartir capital entre fuentes de riesgo distintas reduce dependencia de un solo resultado, pero no elimina el riesgo de mercado. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Diversificar reduce concentración, no todo riesgo. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
-   "board": "<div class='big'>Diversificación y correlación</div><div class='coins'><span data-at='3'>Reduce dependencia de un solo resultado</span><span data-at='3'>No elimina el riesgo de mercado</span><span data-at='4'>Define cuándo usarás el dinero</span><span data-at='4'>Decide qué pérdida sería inaceptable</span></div>"
+   "say": "¡Bienvenido a la clase 5 del módulo 3! Hoy veremos «Diversificación y correlación». Partimos de una situación concreta: Una cartera de 1,000 dólares en una sola acción concentra el riesgo; cuatro posiciones de 250 reducen concentración, pero no eliminan caídas compartidas. Al terminar, podrás distribuir exposición entre fuentes de riesgo y explicar por qué activos que se mueven juntos no diversifican mucho. Repartir capital entre fuentes de riesgo distintas reduce dependencia de un solo resultado, pero no elimina el riesgo de mercado. La diversificación reduce el peso de un evento específico, pero no impide que varios activos caigan al mismo tiempo. No cuentes posiciones parecidas como diversificación suficiente. Revisa fuentes de riesgo, sectores, países y monedas con una medida coherente.",
+   "board": "<div class='big'>Diversificación y correlación</div><div class='concepts'><span>Diversificar reduce concentración</span><span>no todo riesgo</span></div>"
   },
   {
    "title": "Concentración",
-   "say": "Una cartera muy dependiente de una empresa o sector puede caer por un evento específico, incluso si el mercado general se mantiene. Separa el hecho verificable de tu interpretación y de lo que todavía supones. Anota fuente, moneda, plazo y fecha. Esa disciplina evita que una cifra de publicidad se convierta en una conclusión personal. Ejemplo: Mide qué parte depende de una fuente. Guarda la fuente de la tasa y la fecha en que consultaste sus condiciones.",
-   "board": "<div class='big'>Concentración</div><div class='coins'><span data-at='0'>Dependencia de una empresa o sector</span><span data-at='0'>Un evento específico puede causar una caída</span><span data-at='2'>Anota fuente, moneda, plazo y fecha</span><span data-at='4'>Mide qué parte depende de una fuente</span></div>"
+   "say": "Empecemos por el concepto. Una cartera muy dependiente de una empresa o sector puede caer por un evento específico, incluso si el mercado general se mantiene.",
+   "board": "<div class='big'>Concentración</div><div class='insight'>Mide qué parte depende de una fuente</div>"
   },
   {
    "title": "Correlación",
-   "say": "La correlación describe cómo se mueven dos activos en un periodo; cambia y no garantiza protección futura. Compara opciones en condiciones equivalentes. Usa el mismo monto, periodo, moneda y costos, e incluye un escenario desfavorable. Un cálculo exacto bajo supuestos débiles sigue siendo una estimación frágil. Ejemplo: Correlación histórica no es garantía. Escribe qué pérdida puedes tolerar sin afectar obligaciones cercanas ni reserva.",
-   "board": "<div class='big'>Correlación</div><div class='formula'>Correlación = movimiento conjunto</div><div class='coins'><span data-at='0'>Describe cómo se mueven dos activos</span><span data-at='0'>Cambia según el periodo</span><span data-at='2'>Compara monto, periodo, moneda y costos</span><span data-at='4'>Correlación histórica no es garantía</span></div>"
+   "say": "Con esa base, observemos una distinción importante. La correlación describe cómo se mueven dos activos en un periodo; cambia y no garantiza protección futura. Una caída temporal puede sentirse como una pérdida definitiva y una subida reciente puede parecer permanente. Antes de actuar, vuelve a tu objetivo y a las razones registradas. No tomes decisiones por presión, publicaciones virales o temor a quedarte fuera.",
+   "board": "<div class='big'>Correlación</div><div class='insight'>Correlación histórica no es garantía</div>"
   },
   {
    "title": "Caso: cuatro posiciones",
-   "say": "Repartir 1,000 dólares en cuatro posiciones de 250 reduce la exposición a una sola, pero si todas dependen del mismo sector, siguen concentradas. Al revisar el ejemplo, pregunta quién paga, por qué y bajo qué condiciones. Si la respuesta depende de encontrar a otra persona que compre más caro, identifica la contraparte y la posibilidad de no poder salir. Ejemplo: 4 × $250 = $1,000; mira riesgos compartidos. Compara el costo total con una alternativa sencilla de liquidez conocida.",
-   "board": "<div class='big'>Caso: cuatro posiciones</div><div class='formula'>4 × $250 = $1,000</div><div class='coins'><span data-at='0'>Reduce exposición a una sola posición</span><span data-at='0'>El mismo sector mantiene riesgos compartidos</span><span data-at='1'>Identifica quién paga y bajo qué condiciones</span></div>"
+   "say": "Ahora veamos cómo se calcula. Repartir 1,000 dólares en cuatro posiciones de 250 reduce la exposición a una sola, pero si todas dependen del mismo sector, siguen concentradas. Al sustituir los datos, el cálculo queda así: 4 × $250 = $1,000; mira riesgos compartidos.",
+   "board": "<div class='big'>Caso: cuatro posiciones</div><div class='formula' data-at='2'>4 × $250 = $1,000; mira riesgos compartidos</div>"
   },
   {
    "title": "Diversificar por región",
-   "say": "Países distintos pueden tener ciclos y monedas distintos, aunque crisis globales pueden afectar varios a la vez. La información histórica puede ilustrar variaciones, pero no establece qué ocurrirá. Revisa periodo, muestra y método; no extrapoles una racha favorable como si fuera una regla del activo. Ejemplo: Región y moneda añaden exposiciones. Revisa posiciones superpuestas antes de afirmar que la cartera está diversificada.",
-   "board": "<div class='big'>Diversificar por región</div><div class='coins'><span data-at='0'>Países: ciclos y monedas distintos</span><span data-at='0'>Una crisis global puede afectar a varios</span><span data-at='3'>Región y moneda añaden exposiciones</span><span data-at='4'>Revisa posiciones superpuestas</span></div>"
+   "say": "Sigamos el proceso con los datos del caso. Países distintos pueden tener ciclos y monedas distintos, aunque crisis globales pueden afectar varios a la vez. La promesa de retorno alto, fijo y sin riesgo no es evidencia. Verifica la licencia en el registro oficial, la identidad legal, la custodia y las reglas de retiro. No envíes fondos a una billetera indicada por un desconocido ni pagues para desbloquear una supuesta ganancia.",
+   "board": "<div class='big'>Diversificar por región</div><div class='insight'>Región y moneda añaden exposiciones</div>"
   },
   {
    "title": "Diversificar por clase",
-   "say": "Acciones, bonos y efectivo reaccionan a factores distintos; su combinación depende de objetivo, plazo y capacidad de pérdida. Piensa en la liquidez como una condición, no como un beneficio abstracto. Si aparece una necesidad urgente, vender puede implicar demora, descuento o penalidad; mantén una alternativa para obligaciones cercanas. Ejemplo: Combina solo lo que comprendes. Marca la fecha de uso del dinero y calcula cuánto acceso necesitas.",
-   "board": "<div class='big'>Diversificar por clase de activo</div><div class='coins'><span data-at='0'>Acciones · bonos · efectivo</span><span data-at='0'>Depende del objetivo y del plazo</span><span data-at='0'>Considera tu capacidad de pérdida</span><span data-at='2'>Una venta puede implicar demora o penalidad</span></div>"
+   "say": "El resultado por sí solo no cuenta toda la historia. Acciones, bonos y efectivo reaccionan a factores distintos; su combinación depende de objetivo, plazo y capacidad de pérdida.",
+   "board": "<div class='big'>Diversificar por clase</div><div class='insight'>Combina solo lo que comprendes</div>"
   },
   {
    "title": "Falsas diversificaciones",
-   "say": "Muchos fondos pueden poseer las mismas empresas. Revisa posiciones superpuestas y exposición total antes de contar cada producto como una fuente nueva. Evalúa también costos de conducta: una estrategia que requiere reaccionar cada hora puede inducir errores o no ser sostenible. Elige un proceso que puedas entender, registrar y revisar con calma. Ejemplo: Más productos no siempre son más diversificación. Espera el intervalo definido antes de responder a una subida o caída.",
-   "board": "<div class='big'>Falsas diversificaciones</div><div class='coins'><span data-at='0'>Varios fondos pueden tener las mismas empresas</span><span data-at='1'>Revisa posiciones superpuestas</span><span data-at='4'>Más productos no siempre diversifican más</span><span data-at='5'>Espera el intervalo definido</span></div>"
+   "say": "Comparemos las opciones con el mismo criterio. Muchos fondos pueden poseer las mismas empresas. Revisa posiciones superpuestas y exposición total antes de contar cada producto como una fuente nueva. Cuando compares una alternativa, conserva el cálculo, la fuente y la fecha. Separa dato observado de hipótesis y vuelve a comprobar los cargos antes de ejecutar. Si no puedes responder una pregunta importante, deja la decisión pendiente en vez de improvisar.",
+   "board": "<div class='big'>Falsas diversificaciones</div><div class='insight'>Más productos no siempre son más diversificación</div>"
   },
   {
    "title": "Rebalanceo",
-   "say": "Rebalancear vuelve a una asignación objetivo, pero puede generar cargos, impuestos o ventas. Define frecuencia o umbrales antes de hacerlo. Antes de actuar, comprueba quién custodia los fondos y qué recurso tienes si surge una disputa. Un intermediario puede fallar, cambiar términos o limitar retiros; verifica documentos y jurisdicción. Ejemplo: Regla de rebalanceo escrita y revisable. Incluye cargos e impuestos aplicables en el registro de cada operación.",
-   "board": "<div class='big'>Rebalanceo</div><div class='coins'><span data-at='0'>Vuelve a la asignación objetivo</span><span data-at='0'>Puede generar cargos, impuestos o ventas</span><span data-at='1'>Define frecuencia o umbrales</span><span data-at='5'>Incluye costos en el registro</span></div>"
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Rebalancear vuelve a una asignación objetivo, pero puede generar cargos, impuestos o ventas. Define frecuencia o umbrales antes de hacerlo.",
+   "board": "<div class='big'>Rebalanceo</div><div class='insight'>Regla de rebalanceo escrita y revisable</div>"
   },
   {
    "title": "Costo de complejidad",
-   "say": "Más activos aumentan seguimiento y posibilidad de errores. Busca la diversificación necesaria, no una colección difícil de explicar. No busques una respuesta universal. Dos personas con ingresos, dependientes, deudas y fechas distintas pueden necesitar decisiones diferentes. Este material enseña criterios generales, no reemplaza una recomendación regulada personalizada. Ejemplo: Simplicidad también reduce errores. Verifica licencias y custodia sin usar enlaces enviados por el promotor.",
-   "board": "<div class='big'>Costo de complejidad</div><div class='coins'><span data-at='0'>Más activos aumentan el seguimiento</span><span data-at='1'>Busca la diversificación necesaria</span><span data-at='1'>Evita una colección difícil de explicar</span><span data-at='5'>La simplicidad también reduce errores</span></div>"
+   "say": "Pongamos este razonamiento a prueba con un caso. Más activos aumentan seguimiento y posibilidad de errores. Busca la diversificación necesaria, no una colección difícil de explicar. No llames inversión a cualquier compra que esperas revender. Pregunta qué activo o flujo puede producir valor, quién lo respalda y qué condiciones podrían impedir recuperar el capital. Si no puedes explicarlo con palabras sencillas, pausa y estudia antes de comprometer dinero.",
+   "board": "<div class='big'>Costo de complejidad</div><div class='insight'>Simplicidad también reduce errores</div>"
   },
   {
    "title": "Escenario adverso",
-   "say": "Comprueba qué ocurriría si varias posiciones caen al mismo tiempo. Si el plan falla, reduce concentración o reconsidera el riesgo. Una vez definida la regla, registra por qué la elegiste y qué evento la cambiaría. No conviertas cada variación pequeña en una orden; revisa cuando haya nueva información relevante o cambie tu situación. Una cartera de 1,000 dólares en una sola acción concentra el riesgo; cuatro posiciones de 250 reducen concentración, pero no eliminan caídas compartidas. Ejemplo: Prueba una caída conjunta. Registra los límites de tu política y quién está autorizado a modificarlos.",
-   "board": "<div class='big'>Prueba un escenario adverso</div><div class='coins'><span data-at='0'>¿Y si varias posiciones caen a la vez?</span><span data-at='1'>Reduce concentración o reconsidera riesgo</span><span data-at='5'>Prueba una caída conjunta</span><span data-at='6'>Registra límites y responsables</span></div>"
+   "say": "Hay una confusión frecuente que conviene despejar. Comprueba qué ocurriría si varias posiciones caen al mismo tiempo. Si el plan falla, reduce concentración o reconsidera el riesgo.",
+   "board": "<div class='big'>Escenario adverso</div><div class='insight'>Prueba una caída conjunta</div>"
   },
   {
    "title": "Revisión de exposición",
-   "say": "Usa una vista consolidada de cuentas, fondos y activos. Revisa concentración por emisor, sector, geografía y moneda. Al cerrar, explica la decisión en una frase y señala el riesgo principal. Si necesitas usar palabras que no entiendes o no puedes describir la posible pérdida, todavía falta investigar. Ejemplo: Observa la cartera total. Revisa la decisión con datos nuevos, no con una promesa de rendimiento.",
-   "board": "<div class='big'>Revisa la exposición total</div><div class='coins'><span data-at='0'>Usa una vista consolidada</span><span data-at='1'>Por emisor, sector, geografía y moneda</span><span data-at='2'>Explica la decisión y el riesgo principal</span><span data-at='3'>Si no puedes describir la posible pérdida, investiga</span></div>"
+   "say": "Con estas piezas, ya podemos decidir con criterio. Usa una vista consolidada de cuentas, fondos y activos. Revisa concentración por emisor, sector, geografía y moneda. Los nombres de los activos no describen por sí solos su riesgo. Mira qué derechos recibes, quién custodia, cómo se valora y qué mercado permite vender. La liquidez mostrada en una pantalla puede desaparecer, especialmente durante tensión o baja negociación.",
+   "board": "<div class='big'>Revisión de exposición</div><div class='insight'>Observa la cartera total</div>"
   },
   {
    "title": "Cierre",
-   "say": "Diversifica por factores de riesgo y verifica superposiciones. La medida más útil se ajusta al objetivo y no promete evitar pérdidas. La práctica de hoy es educativa. Puedes usar cifras ficticias y no hace falta invertir ni compartir datos personales para completar el ejercicio. La prioridad es entender el proceso y reconocer límites. Ejemplo: Reparte riesgos de forma intencional. Conserva una alternativa si el resultado o el acceso no cumplen lo esperado.",
-   "board": "<div class='big'>Diversifica con intención</div><div class='coins'><span data-at='0'>Diversifica por factores de riesgo</span><span data-at='1'>No promete evitar pérdidas</span><span data-at='1'>Ajusta la medida a tu objetivo</span><span data-at='6'>Conserva una alternativa de acceso</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Diversifica por factores de riesgo y verifica superposiciones. La medida más útil se ajusta al objetivo y no promete evitar pérdidas.",
+   "board": "<div class='big'>Cierre</div><div class='insight'>Reparte riesgos de forma intencional</div>"
   }
  ],
  "questions": [

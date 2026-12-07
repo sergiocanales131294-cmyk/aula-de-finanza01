@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Propósito y plazo",
-   "say": "¡Bienvenido a la clase 10 del módulo 3! Hoy veremos «Tu política de inversión (integrador)». Verás qué preguntas hacer antes de tomar una decisión. Una política comienza por qué objetivo financia la cartera, cuándo se usará el dinero y qué necesidades quedan fuera. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Escribe objetivo y fecha de uso. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
-   "board": "<div class='big'>Tu política de inversión (integrador)</div><div class=\"coins\"><span data-at='6'>Escribe objetivo y fecha de uso</span><span data-at='6'>Ejemplo: Escribe objetivo y fecha de uso.</span><span data-at='7'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
+   "say": "¡Bienvenido a la clase 10 del módulo 3! Hoy veremos «Tu política de inversión». Partimos de una situación concreta: Una persona con 5,000 dólares, una meta a ocho años y reserva separada define aportes, límites de riesgo y una revisión trimestral. Al terminar, podrás redactar una política personal con objetivos, horizonte, liquidez, límites de pérdida, diversificación, costos y reglas de revisión. Una política comienza por qué objetivo financia la cartera, cuándo se usará el dinero y qué necesidades quedan fuera. Una política escrita ayuda a seguir un proceso durante subidas y caídas. Define propósito, horizonte, liquidez, límites de riesgo, diversificación y frecuencia de revisión. No hace falta predecir cada noticia: establece con anticipación qué cambios justificarían una decisión.",
+   "board": "<div class='big'>Tu política de inversión (integrador)</div><div class='insight'>Escribe objetivo y fecha de uso</div>"
   },
   {
    "title": "Situación y capacidad",
-   "say": "Describe ingresos, deudas, reserva, dependientes y capacidad de pérdida sin incluir contraseñas ni datos que no sean necesarios. Separa el hecho verificable de tu interpretación y de lo que todavía supones. Anota fuente, moneda, plazo y fecha. Esa disciplina evita que una cifra de publicidad se convierta en una conclusión personal. Ejemplo: Evalúa capacidad real de pérdida. Guarda la fuente de la tasa y la fecha en que consultaste sus condiciones.",
-   "board": "<div class='big'>Situación y capacidad</div><div class=\"coins\"><span data-at='4'>Evalúa capacidad real de pérdida</span><span data-at='4'>Ejemplo: Evalúa capacidad real de pérdida.</span><span data-at='5'>Guarda la fuente de la tasa y la fecha en</span></div>"
+   "say": "Empecemos por el concepto. Describe ingresos, deudas, reserva, dependientes y capacidad de pérdida sin incluir contraseñas ni datos que no sean necesarios.",
+   "board": "<div class='big'>Situación y capacidad</div><div class='insight'>Evalúa capacidad real de pérdida</div>"
   },
   {
    "title": "Asignación",
-   "say": "Define una mezcla objetivo que entiendas y por qué sirve a la meta. No existe una asignación universal. Compara opciones en condiciones equivalentes. Usa el mismo monto, periodo, moneda y costos, e incluye un escenario desfavorable. Un cálculo exacto bajo supuestos débiles sigue siendo una estimación frágil. Ejemplo: Porcentaje elegido con motivo y riesgo. Escribe qué pérdida puedes tolerar sin afectar obligaciones cercanas ni reserva.",
-   "board": "<div class='big'>Asignación</div><div class=\"coins\"><span data-at='5'>Porcentaje elegido con motivo y riesgo</span><span data-at='5'>Ejemplo: Porcentaje elegido con motivo y riesgo.</span><span data-at='6'>Escribe qué pérdida puedes tolerar sin afectar</span></div>"
+   "say": "Con esa base, observemos una distinción importante. Define una mezcla objetivo que entiendas y por qué sirve a la meta. No existe una asignación universal. La inversión es una decisión dentro de un plan financiero, no un sustituto de presupuesto o reserva. Protege necesidades y obligaciones cercanas primero. Tu resultado real depende de aportes, costos, impuestos, mercados, conducta y tiempo; ninguna clase elimina esa incertidumbre.",
+   "board": "<div class='big'>Asignación</div><div class='insight'>Porcentaje elegido con motivo y riesgo</div>"
   },
   {
    "title": "Límite de riesgo",
-   "say": "Describe una pérdida o condición que te haría revisar. El límite debe basarse en capacidad, no en adivinar el mercado. Al revisar el ejemplo, pregunta quién paga, por qué y bajo qué condiciones. Si la respuesta depende de encontrar a otra persona que compre más caro, identifica la contraparte y la posibilidad de no poder salir. Ejemplo: Define una condición para revisar. Compara el costo total con una alternativa sencilla de liquidez conocida.",
-   "board": "<div class='big'>Límite de riesgo</div><div class=\"coins\"><span data-at='4'>Define una condición para revisar</span><span data-at='4'>Ejemplo: Define una condición para revisar.</span><span data-at='5'>Compara el costo total con una alternativa sencilla</span></div>"
+   "say": "Ahora veamos cómo se calcula. Describe una pérdida o condición que te haría revisar. El límite debe basarse en capacidad, no en adivinar el mercado.",
+   "board": "<div class='big'>Límite de riesgo</div><div class='insight'>Define una condición para revisar</div>"
   },
   {
    "title": "Liquidez",
-   "say": "Separa dinero para obligaciones cercanas y especifica cuánto debe estar disponible sin vender activos volátiles. La información histórica puede ilustrar variaciones, pero no establece qué ocurrirá. Revisa periodo, muestra y método; no extrapoles una racha favorable como si fuera una regla del activo. Ejemplo: Reserva y cartera tienen funciones distintas. Revisa posiciones superpuestas antes de afirmar que la cartera está diversificada.",
-   "board": "<div class='big'>Liquidez</div><div class=\"coins\"><span data-at='3'>Reserva y cartera tienen funciones distintas</span><span data-at='3'>Ejemplo: Reserva y cartera tienen funciones</span><span data-at='4'>Revisa posiciones superpuestas antes de afirmar</span></div>"
+   "say": "Sigamos el proceso con los datos del caso. Separa dinero para obligaciones cercanas y especifica cuánto debe estar disponible sin vender activos volátiles. Todo rendimiento esperado debe leerse junto al riesgo de pérdida, el plazo y la posibilidad de retirar. Compara alternativas con la misma moneda y horizonte; una tasa mayor no significa automáticamente una decisión mejor ni apropiada para cada persona.",
+   "board": "<div class='big'>Liquidez</div><div class='insight'>Reserva y cartera tienen funciones distintas</div>"
   },
   {
    "title": "Diversificación",
-   "say": "Establece límites de concentración por activo, sector, región o moneda y revisa las posiciones que se superponen. Piensa en la liquidez como una condición, no como un beneficio abstracto. Si aparece una necesidad urgente, vender puede implicar demora, descuento o penalidad; mantén una alternativa para obligaciones cercanas. Ejemplo: Límite claro por fuente de riesgo. Marca la fecha de uso del dinero y calcula cuánto acceso necesitas.",
-   "board": "<div class='big'>Diversificación</div><div class=\"coins\"><span data-at='3'>Límite claro por fuente de riesgo</span><span data-at='3'>Ejemplo: Límite claro por fuente de riesgo.</span><span data-at='4'>Marca la fecha de uso del dinero y calcula cuánto</span></div>"
+   "say": "El resultado por sí solo no cuenta toda la historia. Establece límites de concentración por activo, sector, región o moneda y revisa las posiciones que se superponen.",
+   "board": "<div class='big'>Diversificación</div><div class='insight'>Límite claro por fuente de riesgo</div>"
   },
   {
    "title": "Costos",
-   "say": "Anota costos máximos aceptables y cómo comprobarás comisiones, impuestos y conflictos antes de cada operación. Evalúa también costos de conducta: una estrategia que requiere reaccionar cada hora puede inducir errores o no ser sostenible. Elige un proceso que puedas entender, registrar y revisar con calma. Ejemplo: Revisa costo neto antes de operar. Espera el intervalo definido antes de responder a una subida o caída.",
-   "board": "<div class='big'>Costos</div><div class=\"coins\"><span data-at='3'>Revisa costo neto antes de operar</span><span data-at='3'>Ejemplo: Revisa costo neto antes de operar.</span><span data-at='4'>Espera el intervalo definido antes de responder</span></div>"
+   "say": "Comparemos las opciones con el mismo criterio. Anota costos máximos aceptables y cómo comprobarás comisiones, impuestos y conflictos antes de cada operación. Una cartera indexada intenta seguir una regla o índice; no elimina caídas ni garantiza que el índice sea adecuado. Lee metodología, concentración, moneda, domicilio, custodio y costo total. El nombre ETF describe un formato de negociación, no una garantía de seguridad.",
+   "board": "<div class='big'>Costos</div><div class='insight'>Revisa costo neto antes de operar</div>"
   },
   {
    "title": "Aportes",
-   "say": "Define frecuencia y monto que caben en el flujo real; permite pausarlos si cambian ingresos u obligaciones. Antes de actuar, comprueba quién custodia los fondos y qué recurso tienes si surge una disputa. Un intermediario puede fallar, cambiar términos o limitar retiros; verifica documentos y jurisdicción. Ejemplo: Aporte sostenible y revisable. Incluye cargos e impuestos aplicables en el registro de cada operación.",
-   "board": "<div class='big'>Aportes</div><div class=\"coins\"><span data-at='3'>Aporte sostenible y revisable</span><span data-at='3'>Ejemplo: Aporte sostenible y revisable.</span><span data-at='4'>Incluye cargos e impuestos aplicables en el registro</span></div>"
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Define frecuencia y monto que caben en el flujo real; permite pausarlos si cambian ingresos u obligaciones.",
+   "board": "<div class='big'>Aportes</div><div class='insight'>Aporte sostenible y revisable</div>"
   },
   {
    "title": "Rebalanceo",
-   "say": "Elige frecuencia o umbral para revisar y documenta efectos fiscales y costos antes de vender. No busques una respuesta universal. Dos personas con ingresos, dependientes, deudas y fechas distintas pueden necesitar decisiones diferentes. Este material enseña criterios generales, no reemplaza una recomendación regulada personalizada. Ejemplo: Regla de rebalanceo antes de actuar. Verifica licencias y custodia sin usar enlaces enviados por el promotor.",
-   "board": "<div class='big'>Rebalanceo</div><div class=\"coins\"><span data-at='4'>Regla de rebalanceo antes de actuar</span><span data-at='4'>Ejemplo: Regla de rebalanceo antes de actuar.</span><span data-at='5'>Verifica licencias y custodia sin usar enlaces</span></div>"
+   "say": "Pongamos este razonamiento a prueba con un caso. Elige frecuencia o umbral para revisar y documenta efectos fiscales y costos antes de vender. El horizonte debe corresponder al momento real en que usarás el dinero, no solo a una edad o etiqueta. Si la fecha es rígida, deja margen para retrasos y caídas. Evita depender de vender un activo volátil justo cuando vence la meta.",
+   "board": "<div class='big'>Rebalanceo</div><div class='insight'>Regla de rebalanceo antes de actuar</div>"
   },
   {
    "title": "Caso: cartera de $5,000",
-   "say": "Con 5,000 dólares y una meta a ocho años, la persona define una reserva separada y un rango de riesgo que pueda sostener. Una vez definida la regla, registra por qué la elegiste y qué evento la cambiaría. No conviertas cada variación pequeña en una orden; revisa cuando haya nueva información relevante o cambie tu situación. Una persona con 5,000 dólares, una meta a ocho años y reserva separada define aportes, límites de riesgo y una revisión trimestral. Ejemplo: $5,000: asignación según meta y reserva. Registra los límites de tu política y quién está autorizado a modificarlos.",
-   "board": "<div class='big'>Caso: cartera de $5,000</div><div class=\"coins\"><span data-at='3'>Una persona con 5,000 dólares</span><span data-at='4'>$5,000: asignación según meta y reserva</span><span data-at='4'>Ejemplo: $5,000: asignación según meta y reserva.</span><span data-at='5'>Registra los límites de tu política y quién está</span></div>"
+   "say": "Hay una confusión frecuente que conviene despejar. Con 5,000 dólares y una meta a ocho años, la persona define una reserva separada y un rango de riesgo que pueda sostener.",
+   "board": "<div class='big'>Caso: cartera de $5,000</div><div class='flow'><span>Meta</span><span>Reserva</span><span>Capital invertible</span></div>"
   },
   {
    "title": "Frecuencia y disciplina",
-   "say": "Programa revisiones trimestrales o ante cambios relevantes, no reacciones a cada movimiento diario. Al cerrar, explica la decisión en una frase y señala el riesgo principal. Si necesitas usar palabras que no entiendes o no puedes describir la posible pérdida, todavía falta investigar. Ejemplo: Calendario de revisión. Revisa la decisión con datos nuevos, no con una promesa de rendimiento.",
-   "board": "<div class='big'>Frecuencia y disciplina</div><div class=\"coins\"><span data-at='3'>Calendario de revisión</span><span data-at='3'>Ejemplo: Calendario de revisión.</span><span data-at='4'>Revisa la decisión con datos nuevos</span></div>"
+   "say": "Con estas piezas, ya podemos decidir con criterio. Programa revisiones trimestrales o ante cambios relevantes, no reacciones a cada movimiento diario. El costo total incluye administración, transacción, custodia, cambio de moneda, impuestos y tiempo. Compara cifras netas y consulta obligaciones locales. Un cargo pequeño que se repite durante muchos años puede reducir el capital, aunque no aparezca destacado en la publicidad.",
+   "board": "<div class='big'>Frecuencia y disciplina</div><div class='insight'>Calendario de revisión</div>"
   },
   {
    "title": "Cierre",
-   "say": "Firma una política simple, guarda fecha y versión y consulta a un profesional regulado si necesitas orientación personalizada. La práctica de hoy es educativa. Puedes usar cifras ficticias y no hace falta invertir ni compartir datos personales para completar el ejercicio. La prioridad es entender el proceso y reconocer límites. Ejemplo: Política clara, escrita y revisable. Conserva una alternativa si el resultado o el acceso no cumplen lo esperado.",
-   "board": "<div class='big'>Cierre</div><div class=\"coins\"><span data-at='4'>Política clara, escrita y revisable</span><span data-at='4'>Ejemplo: Política clara, escrita y revisable.</span><span data-at='5'>Conserva una alternativa si el resultado o el acceso</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Firma una política simple, guarda fecha y versión y consulta a un profesional regulado si necesitas orientación personalizada. En la semana siguiente, revisa el criterio con datos nuevos y registra qué cambió en tu decisión.",
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Política clara</span><span>escrita y revisable</span></div>"
   }
  ],
  "questions": [

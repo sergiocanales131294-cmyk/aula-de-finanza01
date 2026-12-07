@@ -4,64 +4,64 @@
  "video_url": "",
  "steps": [
   {
-   "title": "La decisión que vamos a resolver",
-   "say": "¡Bienvenido a la clase 3 del módulo 5! Hoy veremos «Cobros internacionales y pasarelas de pago». Conectaremos la idea con pasos que sí puedes aplicar. Una pasarela procesa cobros, pero no elimina tarifas, demoras, contracargos ni requisitos del país. Al terminar, podrás comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. En «Cobros internacionales y pasarelas de pago», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>Cobros internacionales y pasarelas de pago</div><div class=\"coins\"><span data-at='3'>Una pasarela procesa cobros, pero no elimina</span></div>"
+   "title": "Moneda de la venta",
+   "say": "¡Bienvenido a la clase 3 del módulo 5! Hoy veremos «Cobros internacionales y pasarelas de pago». Partimos de una situación concreta: Una venta de 100 dólares tiene 3 dólares de tarifa y un tipo de cambio que debe confirmarse antes de registrar cuánto recibe el negocio. Al terminar, podrás comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. Registra el precio mostrado, la moneda cobrada y la moneda que finalmente llega a la cuenta.",
+   "board": "<div class='big'>Cobros internacionales y pasarelas de pago</div><div class='insight'>Precio cobrado ≠ monto liquidado</div>"
   },
   {
-   "title": "La idea central",
-   "say": "La meta de esta clase es comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. Una pasarela procesa cobros, pero no elimina tarifas, demoras, contracargos ni requisitos del país. Al estudiar «Cobros internacionales y pasarelas de pago», no basta con que la idea suene atractiva: identifica qué hechos sostienen la decisión en tu caso. Explica «Cobros internacionales y pasarelas de pago» con tus palabras; una definición clara te ayuda a detectar cuándo falta un dato.",
-   "board": "<div class='big'>La idea central</div><div class=\"coins\"><span data-at='0'>La meta de esta clase es comparar</span><span data-at='1'>Una pasarela procesa cobros, pero no elimina</span></div>"
+   "title": "Tarifa del proveedor",
+   "say": "Empecemos por el concepto. Una venta de 100 dólares con una tarifa de 3 deja 97 antes de conversión, retenciones o cargos adicionales. Al sustituir los datos, el cálculo queda así: 100 − 3 = 97 USD.",
+   "board": "<div class='big'>Tarifa del proveedor</div><div class='formula' data-at='2'>100 − 3 = 97 USD</div>"
   },
   {
-   "title": "Los datos del caso",
-   "say": "Trabajemos con esta situación: Una venta de 100 dólares tiene 3 dólares de tarifa y un tipo de cambio que debe confirmarse antes de registrar cuánto recibe el negocio. En «Cobros internacionales y pasarelas de pago», distingue qué sabemos, qué falta y quién puede confirmar cada dato. Para «Cobros internacionales y pasarelas de pago», marca la fuente y fecha de cada estimación; no la presentes como comprobante.",
-   "board": "<div class='big'>Los datos del caso</div><div class=\"coins\"><span data-at='0'>Trabajemos con esta situación: Una venta de 100</span><span data-at='1'>En «Cobros internacionales y pasarelas de pago»</span></div>"
+   "title": "Tipo de cambio",
+   "say": "Con esa base, observemos una distinción importante. Si el proveedor convierte moneda, identifica tasa, fecha, margen cambiario y momento en que fija el valor. El procesador puede mostrar una operación autorizada antes de que el banco reciba el dinero. Registra por separado cobro, comisión, conversión, retención y depósito; conciliar esos momentos evita inflar ventas disponibles y permite explicar cada diferencia.",
+   "board": "<div class='big'>Tipo de cambio</div><div class='formula'>Monto local = neto × tipo de cambio</div>"
   },
   {
-   "title": "Una ruta clara para analizarlo",
-   "say": "Primero identifica el objetivo; después ordena cifras, fechas y responsables. Al analizar «Cobros internacionales y pasarelas de pago», compara una alternativa y anota qué condición cambiaría la respuesta. Para «Cobros internacionales y pasarelas de pago», usa el mismo monto, periodo y criterio al comparar. Antes de comparar opciones para «Cobros internacionales y pasarelas de pago», define el criterio; no lo cambies después de ver cuál parece conveniente.",
-   "board": "<div class='big'>Una ruta clara para analizarlo</div><div class=\"coins\"><span data-at='0'>Primero identifica el objetivo; después ordena</span><span data-at='1'>Al analizar «Cobros internacionales y pasarelas</span></div>"
+   "title": "Tiempo de liquidación",
+   "say": "Ahora veamos cómo se calcula. La autorización confirma una operación, pero la liquidación puede ocurrir días después y afectar el efectivo disponible.",
+   "board": "<div class='big'>Tiempo de liquidación</div><div class='flow'><span>Autorizado</span><span>pendiente</span><span>liquidado</span></div>"
   },
   {
-   "title": "El ejemplo sobre la pizarra",
-   "say": "Miremos el caso otra vez: Una venta de 100 dólares tiene 3 dólares de tarifa y un tipo de cambio que debe confirmarse antes de registrar cuánto recibe el negocio. En el ejemplo de «Cobros internacionales y pasarelas de pago», separa lo calculable de lo que exige verificar una regla o documento. Explica el ejemplo de «Cobros internacionales y pasarelas de pago» con tus palabras y nombra el supuesto que sostiene el resultado. En «Cobros internacionales y pasarelas de pago», conserva los datos que contradicen el supuesto; ocultarlos exageraría la seguridad del ejemplo.",
-   "board": "<div class='big'>El ejemplo sobre la pizarra</div><div class=\"coins\"><span data-at='0'>Miremos el caso otra vez: Una venta de 100</span><span data-at='1'>En el ejemplo de «Cobros internacionales y</span></div>"
+   "title": "Reembolsos y contracargos",
+   "say": "Sigamos el proceso con los datos del caso. Reserva el costo de devoluciones y revisa quién retiene fondos cuando existe una disputa. En una venta de cien dólares, una tarifa de tres deja noventa y siete antes del cambio de moneda, retenciones o retiro. El importe autorizado todavía puede estar pendiente; la fecha de liquidación determina cuándo el negocio puede utilizar los fondos.",
+   "board": "<div class='big'>Reembolsos y contracargos</div><div class='formula'>Venta neta = cobro − devolución − cargos</div>"
   },
   {
-   "title": "Qué significa el resultado",
-   "say": "En la pizarra queda: $100 − $3 de tarifa = $97 antes de conversión y otros cargos. El cálculo de «Cobros internacionales y pasarelas de pago» describe este caso bajo ciertos supuestos; no es una promesa ni una respuesta universal. Antes de aplicar el cálculo de «Cobros internacionales y pasarelas de pago», comprueba unidades, signos, fechas y base. Al recalcular «Cobros internacionales y pasarelas de pago», conserva moneda y periodo; si cambia una unidad, vuelve a hacer la cuenta.",
-   "board": "<div class='big'>Qué significa el resultado</div><div class='formula' data-at='0'>$100 − $3 de tarifa = $97 antes de conversión y otros cargos</div><div class=\"coins\"><span data-at='1'>El cálculo de «Cobros internacionales y</span><span data-at='2'>Antes de aplicar el cálculo de «Cobros</span></div>"
+   "title": "Disponibilidad por país",
+   "say": "El resultado por sí solo no cuenta toda la historia. Confirma que el proveedor permita abrir cuenta, recibir pagos y retirar fondos desde el país del negocio.",
+   "board": "<div class='big'>Disponibilidad por país</div><div class='flow'><span>País</span><span>moneda</span><span>método de retiro</span></div>"
   },
   {
-   "title": "El límite que evita una mala conclusión",
-   "say": "El caso de «Cobros internacionales y pasarelas de pago» ilustra una decisión, pero no demuestra que el resultado se repetirá en otro contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Cobros internacionales y pasarelas de pago», si una consecuencia es difícil de revertir, solicita revisión antes de actuar.",
-   "board": "<div class='big'>El límite que evita una mala conclusión</div><div class=\"coins\"><span data-at='0'>El caso de «Cobros internacionales y pasarelas</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Verificación y documentos",
+   "say": "Comparemos las opciones con el mismo criterio. Prepara identidad, domicilio, beneficiarios y evidencia comercial coherente con la actividad declarada.",
+   "board": "<div class='big'>Verificación y documentos</div><div class='flow'><span>Identidad</span><span>actividad</span><span>origen</span></div>"
   },
   {
-   "title": "Qué evidencia guardar",
-   "say": "Guarda contratos, facturas, estados de pago, conciliaciones y fecha de cada decisión. Para «Cobros internacionales y pasarelas de pago», vincula cada documento con una cifra, decisión, periodo o requisito; así otra persona puede reconstruir el análisis. Al archivar «Cobros internacionales y pasarelas de pago», evita guardar claves junto al expediente o compartirlo por un canal no verificado.",
-   "board": "<div class='big'>Qué evidencia guardar</div><div class=\"coins\"><span data-at='0'>Guarda contratos, facturas, estados de pago</span><span data-at='1'>Para «Cobros internacionales y pasarelas de</span></div>"
+   "title": "Conciliar cada cobro",
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Vincula pedido, tarifa, liquidación y depósito; registra fecha y moneda para no contar dos veces una venta.",
+   "board": "<div class='big'>Conciliar cada cobro</div><div class='insight'>Pedido ↔ pasarela ↔ banco</div>"
   },
   {
-   "title": "Pausa: ahora te toca decidir",
-   "say": "En el caso de «Cobros internacionales y pasarelas de pago», haz una pausa: ¿qué comprobarías primero y qué dato te haría cambiar de decisión? Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Cobros internacionales y pasarelas de pago», ¿cuál sería tu primer paso y a quién pedirías confirmación si falta información?",
-   "board": "<div class='big'>Pausa: ahora te toca decidir</div><div class=\"coins\"><span data-at='0'>En el caso de «Cobros internacionales y</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Comparar costo total",
+   "say": "Pongamos este razonamiento a prueba con un caso. Compara porcentaje, cargo fijo, conversión, tiempo de liquidación, reservas y soporte bajo el mismo monto de venta. Compara proveedores con la misma venta hipotética y registra tarifa porcentual, cargo fijo, tipo de cambio, plazo de liquidación, reserva y política de contracargos. Una tasa anunciada baja puede terminar costando más si añade conversión o dificulta recuperar el dinero.",
+   "board": "<div class='big'>Comparar costo total</div><div class='insight'>Costo total por venta</div>"
   },
   {
-   "title": "El error frecuente",
-   "say": "Un error sería resolver «Cobros internacionales y pasarelas de pago» con una etiqueta, una cifra aislada o una recomendación sin contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Cobros internacionales y pasarelas de pago», una promesa urgente o una garantía absoluta exige detenerse y verificar la fuente.",
-   "board": "<div class='big'>El error frecuente</div><div class=\"coins\"><span data-at='0'>Un error sería resolver «Cobros internacionales</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Prueba antes de lanzar",
+   "say": "Hay una confusión frecuente que conviene despejar. Haz una transacción de prueba de bajo monto y sigue el recorrido hasta el banco, incluido un reembolso controlado.",
+   "board": "<div class='big'>Prueba antes de lanzar</div><div class='flow'><span>Prueba</span><span>liquidación</span><span>conciliación</span></div>"
   },
   {
-   "title": "Lista antes de actuar",
-   "say": "Antes de ejecutar «Cobros internacionales y pasarelas de pago», comprueba dato y fecha, regla aplicable y responsable del siguiente paso. Para «Cobros internacionales y pasarelas de pago», si falta autorización, requisito local o protección de gastos esenciales, pausa antes de comprometerte. Si «Cobros internacionales y pasarelas de pago» no está claro, la decisión aún no está lista para ejecutarse.",
-   "board": "<div class='big'>Lista antes de actuar</div><div class=\"coins\"><span data-at='0'>Antes de ejecutar «Cobros internacionales y</span><span data-at='1'>Para «Cobros internacionales y pasarelas de</span></div>"
+   "title": "Explicar la opción",
+   "say": "Con estas piezas, ya podemos decidir con criterio. Elige el proveedor que cubra el mercado y flujo de cobros con costos y tiempos comprendidos, no solo el anuncio de tarifa. Antes de habilitar un método, prueba el recorrido de compra y reembolso con un monto pequeño y confirma cómo se registra en la cuenta. Revisa límites por país y documentos exigidos; un proveedor disponible hoy puede cambiar condiciones después.",
+   "board": "<div class='big'>Explicar la opción</div><div class='flow'><span>Cobertura</span><span>costo</span><span>acceso</span></div>"
   },
   {
-   "title": "Cierre: una acción concreta",
-   "say": "Quédate con esto: Una pasarela procesa cobros, pero no elimina tarifas, demoras, contracargos ni requisitos del país. Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Cobros internacionales y pasarelas de pago», programa una revisión con fecha y pregunta concreta, no solo con la intención de volver a verlo.",
-   "board": "<div class='big'>Cierre: una acción concreta</div><div class=\"coins\"><span data-at='0'>Quédate con esto: Una pasarela procesa cobros</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Lista operativa",
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Guarda condiciones, contactos de soporte y pasos para reconciliar, reembolsar y cambiar de proveedor.",
+   "board": "<div class='big'>Lista operativa</div><div class='insight'>Procedimiento documentado</div>"
   }
  ],
  "questions": [

@@ -4,64 +4,64 @@
  "video_url": "",
  "steps": [
   {
-   "title": "La decisión que vamos a resolver",
-   "say": "¡Bienvenido a la clase 7 del módulo 5! Hoy veremos «Contratar y delegar». Al final tendrás una pauta para evaluar una decisión real. La entrega contratada debe definir alcance, fecha, aceptación, pago y derechos sobre el trabajo. Al terminar, podrás definir resultados, autoridad, presupuesto, comunicación y controles al asignar trabajo; distinguir empleo y contratación conforme a la ley aplicable. En «Contratar y delegar», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>Contratar y delegar</div><div class=\"coins\"><span data-at='3'>La entrega contratada debe definir alcance</span></div>"
+   "title": "Resultado esperado",
+   "say": "¡Bienvenido a la clase 7 del módulo 5! Hoy veremos «Contratar y delegar». Partimos de una situación concreta: Una persona externa entrega cinco diseños por 250 dólares, con alcance, fechas, licencia de uso y aceptación acordados por escrito. Al terminar, podrás definir resultados, autoridad, presupuesto, comunicación y controles al asignar trabajo; distinguir empleo y contratación conforme a la ley aplicable. Describe el entregable verificable, no solo una lista de horas o actividades.",
+   "board": "<div class='big'>Contratar y delegar</div><div class='flow'><span>Resultado</span><span>criterio de aceptación</span></div>"
   },
   {
-   "title": "La idea central",
-   "say": "La meta de esta clase es definir resultados, autoridad, presupuesto, comunicación y controles al asignar trabajo; distinguir empleo y contratación conforme a la ley aplicable. La entrega contratada debe definir alcance, fecha, aceptación, pago y derechos sobre el trabajo. Al estudiar «Contratar y delegar», no basta con que la idea suene atractiva: identifica qué hechos sostienen la decisión en tu caso. Explica «Contratar y delegar» con tus palabras; una definición clara te ayuda a detectar cuándo falta un dato.",
-   "board": "<div class='big'>La idea central</div><div class=\"coins\"><span data-at='0'>La meta de esta clase es definir resultados</span><span data-at='1'>La entrega contratada debe definir alcance</span></div>"
+   "title": "Alcance y límites",
+   "say": "Empecemos por el concepto. Especifica qué incluye, qué no incluye, cuántas revisiones hay y qué cambios requieren nuevo acuerdo.",
+   "board": "<div class='big'>Alcance y límites</div><div class='insight'>Incluye / excluye / revisiones</div>"
   },
   {
-   "title": "Los datos del caso",
-   "say": "Trabajemos con esta situación: Una persona externa entrega cinco diseños por 250 dólares, con alcance, fechas, licencia de uso y aceptación acordados por escrito. En «Contratar y delegar», distingue qué sabemos, qué falta y quién puede confirmar cada dato. Para «Contratar y delegar», marca la fuente y fecha de cada estimación; no la presentes como comprobante.",
-   "board": "<div class='big'>Los datos del caso</div><div class=\"coins\"><span data-at='0'>Trabajemos con esta situación: Una persona</span><span data-at='1'>En «Contratar y delegar», distingue qué sabemos</span></div>"
+   "title": "Precio y calendario",
+   "say": "Con esa base, observemos una distinción importante. El acuerdo por cinco diseños a 250 dólares equivale a 50 por diseño si todos tienen el mismo alcance. Al sustituir los datos, el cálculo queda así: $250 ÷ 5 = $50 por diseño. El precio por pieza sirve solo si las piezas tienen esfuerzo y alcance comparables. Un cambio de alcance, más revisiones o uso comercial distinto puede requerir otro acuerdo; deja esos supuestos visibles antes de aceptar el calendario.",
+   "board": "<div class='big'>Precio y calendario</div><div class='formula' data-at='2'>$250 ÷ 5 = $50 por diseño</div>"
   },
   {
-   "title": "Una ruta clara para analizarlo",
-   "say": "Primero identifica el objetivo; después ordena cifras, fechas y responsables. Al analizar «Contratar y delegar», compara una alternativa y anota qué condición cambiaría la respuesta. Para «Contratar y delegar», usa el mismo monto, periodo y criterio al comparar. Antes de comparar opciones para «Contratar y delegar», define el criterio; no lo cambies después de ver cuál parece conveniente.",
-   "board": "<div class='big'>Una ruta clara para analizarlo</div><div class=\"coins\"><span data-at='0'>Primero identifica el objetivo; después ordena</span><span data-at='1'>Al analizar «Contratar y delegar», compara una</span></div>"
+   "title": "Hitos de entrega",
+   "say": "Ahora veamos cómo se calcula. Divide el trabajo en fechas y entregas parciales para detectar retrasos antes del vencimiento final.",
+   "board": "<div class='big'>Hitos de entrega</div><div class='flow'><span>Borrador</span><span>revisión</span><span>entrega</span></div>"
   },
   {
-   "title": "El ejemplo sobre la pizarra",
-   "say": "Miremos el caso otra vez: Una persona externa entrega cinco diseños por 250 dólares, con alcance, fechas, licencia de uso y aceptación acordados por escrito. En el ejemplo de «Contratar y delegar», separa lo calculable de lo que exige verificar una regla o documento. Explica el ejemplo de «Contratar y delegar» con tus palabras y nombra el supuesto que sostiene el resultado. En «Contratar y delegar», conserva los datos que contradicen el supuesto; ocultarlos exageraría la seguridad del ejemplo.",
-   "board": "<div class='big'>El ejemplo sobre la pizarra</div><div class=\"coins\"><span data-at='0'>Miremos el caso otra vez: Una persona externa</span><span data-at='1'>En el ejemplo de «Contratar y delegar», separa</span></div>"
+   "title": "Responsabilidades",
+   "say": "Sigamos el proceso con los datos del caso. Define qué información proporciona cada parte, quién responde y quién aprueba el resultado. Doscientos cincuenta dólares por cinco diseños equivalen a cincuenta por pieza solo si alcance, dificultad y derechos son comparables. Define entregables, fechas, revisiones, aprobación y licencia por escrito; el precio total no explica qué recibe cada parte.",
+   "board": "<div class='big'>Responsabilidades</div><div class='flow'><span>Responsable</span><span>fecha</span><span>aprobación</span></div>"
   },
   {
-   "title": "Qué significa el resultado",
-   "say": "En la pizarra queda: $250 ÷ 5 diseños = $50 por diseño, si el alcance es equivalente. El cálculo de «Contratar y delegar» describe este caso bajo ciertos supuestos; no es una promesa ni una respuesta universal. Antes de aplicar el cálculo de «Contratar y delegar», comprueba unidades, signos, fechas y base. Al recalcular «Contratar y delegar», conserva moneda y periodo; si cambia una unidad, vuelve a hacer la cuenta.",
-   "board": "<div class='big'>Qué significa el resultado</div><div class='formula' data-at='0'>$250 ÷ 5 diseños = $50 por diseño, si el alcance es equivalente</div><div class=\"coins\"><span data-at='1'>El cálculo de «Contratar y delegar» describe</span><span data-at='2'>Antes de aplicar el cálculo de «Contratar y</span></div>"
+   "title": "Derechos y licencias",
+   "say": "El resultado por sí solo no cuenta toda la historia. Acuerda quién conserva derechos, qué licencia se concede y cuándo ocurre la transferencia, según ley aplicable.",
+   "board": "<div class='big'>Derechos y licencias</div><div class='flow'><span>Autoría</span><span>licencia</span><span>uso</span></div>"
   },
   {
-   "title": "El límite que evita una mala conclusión",
-   "say": "El caso de «Contratar y delegar» ilustra una decisión, pero no demuestra que el resultado se repetirá en otro contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Contratar y delegar», si una consecuencia es difícil de revertir, solicita revisión antes de actuar.",
-   "board": "<div class='big'>El límite que evita una mala conclusión</div><div class=\"coins\"><span data-at='0'>El caso de «Contratar y delegar» ilustra una</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Clasificación laboral",
+   "say": "Comparemos las opciones con el mismo criterio. La relación depende de hechos, control y normas locales; el nombre del contrato no decide por sí solo.",
+   "board": "<div class='big'>Clasificación laboral</div><div class='insight'>Hechos de trabajo antes de etiqueta</div>"
   },
   {
-   "title": "Qué evidencia guardar",
-   "say": "Guarda contratos, facturas, estados de pago, conciliaciones y fecha de cada decisión. Para «Contratar y delegar», vincula cada documento con una cifra, decisión, periodo o requisito; así otra persona puede reconstruir el análisis. Al archivar «Contratar y delegar», evita guardar claves junto al expediente o compartirlo por un canal no verificado.",
-   "board": "<div class='big'>Qué evidencia guardar</div><div class=\"coins\"><span data-at='0'>Guarda contratos, facturas, estados de pago</span><span data-at='1'>Para «Contratar y delegar», vincula cada</span></div>"
+   "title": "Calidad y aceptación",
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Prueba el entregable con criterios acordados y registra correcciones concretas en vez de comentarios vagos.",
+   "board": "<div class='big'>Calidad y aceptación</div><div class='flow'><span>Criterio</span><span>prueba</span><span>aceptación</span></div>"
   },
   {
-   "title": "Pausa: ahora te toca decidir",
-   "say": "En el caso de «Contratar y delegar», haz una pausa: ¿qué comprobarías primero y qué dato te haría cambiar de decisión? Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Contratar y delegar», ¿cuál sería tu primer paso y a quién pedirías confirmación si falta información?",
-   "board": "<div class='big'>Pausa: ahora te toca decidir</div><div class=\"coins\"><span data-at='0'>En el caso de «Contratar y delegar», haz una</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Pago y evidencia",
+   "say": "Pongamos este razonamiento a prueba con un caso. Relaciona cada pago con hito completado, factura o recibo y aprobación documentada. Acordar resultados no elimina obligaciones laborales o fiscales. La clasificación depende de hechos y legislación local, no solo del nombre del contrato. Si hay duda, confirma la norma con una fuente oficial o asesoría competente antes de iniciar la relación.",
+   "board": "<div class='big'>Pago y evidencia</div><div class='insight'>Pago ↔ hito ↔ comprobante</div>"
   },
   {
-   "title": "El error frecuente",
-   "say": "Un error sería resolver «Contratar y delegar» con una etiqueta, una cifra aislada o una recomendación sin contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Contratar y delegar», una promesa urgente o una garantía absoluta exige detenerse y verificar la fuente.",
-   "board": "<div class='big'>El error frecuente</div><div class=\"coins\"><span data-at='0'>Un error sería resolver «Contratar y delegar»</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Delegar sin perder control",
+   "say": "Hay una confusión frecuente que conviene despejar. Entrega autoridad suficiente para el trabajo y conserva acceso a documentos, resultados y decisiones críticas.",
+   "board": "<div class='big'>Delegar sin perder control</div><div class='flow'><span>Autonomía</span><span>límites claros</span></div>"
   },
   {
-   "title": "Lista antes de actuar",
-   "say": "Antes de ejecutar «Contratar y delegar», comprueba dato y fecha, regla aplicable y responsable del siguiente paso. Para «Contratar y delegar», si falta autorización, requisito local o protección de gastos esenciales, pausa antes de comprometerte. Si «Contratar y delegar» no está claro, la decisión aún no está lista para ejecutarse.",
-   "board": "<div class='big'>Lista antes de actuar</div><div class=\"coins\"><span data-at='0'>Antes de ejecutar «Contratar y delegar»</span><span data-at='1'>Para «Contratar y delegar», si falta</span></div>"
+   "title": "Retroalimentación",
+   "say": "Con estas piezas, ya podemos decidir con criterio. Compara plazo, calidad, costo y comunicación con lo acordado; define mejoras para la próxima colaboración. Al aprobar, vincula cada pago con una entrega verificable y conserva evidencia de aceptación. Confirma quién posee archivos y derechos de uso, y revisa confidencialidad y clasificación laboral según la ley aplicable antes de renovar.",
+   "board": "<div class='big'>Retroalimentación</div><div class='concepts'><span>Acuerdo</span><span>resultado</span></div>"
   },
   {
-   "title": "Cierre: una acción concreta",
-   "say": "Quédate con esto: La entrega contratada debe definir alcance, fecha, aceptación, pago y derechos sobre el trabajo. Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Contratar y delegar», programa una revisión con fecha y pregunta concreta, no solo con la intención de volver a verlo.",
-   "board": "<div class='big'>Cierre: una acción concreta</div><div class=\"coins\"><span data-at='0'>Quédate con esto: La entrega contratada debe</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Decisión de continuidad",
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Renueva, ajusta o finaliza según resultados, necesidades y obligaciones laborales aplicables. Si falta aprobar el alcance del siguiente hito, confirma condiciones y calendario antes de autorizar un nuevo pago.",
+   "board": "<div class='big'>Decisión de continuidad</div><div class='insight'>Evaluar antes de renovar</div>"
   }
  ],
  "questions": [

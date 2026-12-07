@@ -4,64 +4,64 @@
  "video_url": "",
  "steps": [
   {
-   "title": "La decisión que vamos a resolver",
-   "say": "¡Bienvenido a la clase 1 del módulo 5! Hoy veremos «Modelo de negocio y flujo de caja». La meta es comprenderlo, no memorizar términos. La viabilidad depende de problema, cliente, margen y calendario de caja, no solo de ventas. Al terminar, podrás describir cliente, propuesta, ingresos, costos, margen y calendario de efectivo antes de concluir que una actividad es viable. En «Modelo de negocio y flujo de caja», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>Modelo de negocio y flujo de caja</div><div class=\"coins\"><span data-at='3'>La viabilidad depende de problema, cliente</span></div>"
+   "title": "Cliente y necesidad",
+   "say": "¡Bienvenido a la clase 1 del módulo 5! Hoy veremos «Modelo de negocio y flujo de caja». Partimos de una situación concreta: Un negocio cobra 1,000 dólares en marzo, pero paga 700 en costos durante marzo y 500 de una factura previa. El saldo y la ganancia del mes no son la misma medida. Al terminar, podrás describir cliente, propuesta, ingresos, costos, margen y calendario de efectivo antes de concluir que una actividad es viable. Antes de proyectar ventas, precisa quién compra, qué tarea necesita resolver y cómo la resuelve hoy.",
+   "board": "<div class='big'>Modelo de negocio y flujo de caja</div><div class='flow'><span>Persona</span><span>tarea</span><span>problema observado</span></div>"
   },
   {
-   "title": "La idea central",
-   "say": "La meta de esta clase es describir cliente, propuesta, ingresos, costos, margen y calendario de efectivo antes de concluir que una actividad es viable. La viabilidad depende de problema, cliente, margen y calendario de caja, no solo de ventas. Al estudiar «Modelo de negocio y flujo de caja», no basta con que la idea suene atractiva: identifica qué hechos sostienen la decisión en tu caso. Explica «Modelo de negocio y flujo de caja» con tus palabras; una definición clara te ayuda a detectar cuándo falta un dato.",
-   "board": "<div class='big'>La idea central</div><div class=\"coins\"><span data-at='0'>La meta de esta clase es describir cliente</span><span data-at='1'>La viabilidad depende de problema, cliente</span></div>"
+   "title": "Propuesta entregable",
+   "say": "Empecemos por el concepto. Describe el resultado que sí puedes entregar y separa ese resultado de lo que depende de factores externos.",
+   "board": "<div class='big'>Propuesta entregable</div><div class='formula'>Promesa = resultado que puedes cumplir</div>"
   },
   {
-   "title": "Los datos del caso",
-   "say": "Trabajemos con esta situación: Un negocio cobra 1,000 dólares en marzo, pero paga 700 en costos durante marzo y 500 de una factura previa. En «Modelo de negocio y flujo de caja», distingue qué sabemos, qué falta y quién puede confirmar cada dato. Para «Modelo de negocio y flujo de caja», marca la fuente y fecha de cada estimación; no la presentes como comprobante.",
-   "board": "<div class='big'>Los datos del caso</div><div class=\"coins\"><span data-at='0'>Trabajemos con esta situación: Un negocio cobra</span><span data-at='1'>En «Modelo de negocio y flujo de caja»</span></div>"
+   "title": "Ingresos cobrados",
+   "say": "Con esa base, observemos una distinción importante. Distingue una venta acordada de dinero efectivamente recibido; una factura pendiente no paga los costos de hoy. Una propuesta clara nombra cliente, problema y resultado, pero también límites: cuándo se entrega, qué soporte incluye y qué depende de terceros. Si la promesa no puede comprobarse en una compra real, el modelo de ingresos todavía descansa en una hipótesis.",
+   "board": "<div class='big'>Ingresos cobrados</div><div class='insight'>Venta ≠ efectivo en caja</div>"
   },
   {
-   "title": "Una ruta clara para analizarlo",
-   "say": "Primero identifica el objetivo; después ordena cifras, fechas y responsables. Al analizar «Modelo de negocio y flujo de caja», compara una alternativa y anota qué condición cambiaría la respuesta. Para «Modelo de negocio y flujo de caja», usa el mismo monto, periodo y criterio al comparar. Antes de comparar opciones para «Modelo de negocio y flujo de caja», define el criterio; no lo cambies después de ver cuál parece conveniente.",
-   "board": "<div class='big'>Una ruta clara para analizarlo</div><div class=\"coins\"><span data-at='0'>Primero identifica el objetivo; después ordena</span><span data-at='1'>Al analizar «Modelo de negocio y flujo de caja»</span></div>"
+   "title": "Costos por venta",
+   "say": "Ahora veamos cómo se calcula. Agrupa comisiones, devoluciones, materiales y soporte por unidad para saber cuánto cuesta servir una venta.",
+   "board": "<div class='big'>Costos por venta</div><div class='formula'>Margen = precio − costo variable</div>"
   },
   {
-   "title": "El ejemplo sobre la pizarra",
-   "say": "Miremos el caso otra vez: Un negocio cobra 1,000 dólares en marzo, pero paga 700 en costos durante marzo y 500 de una factura previa. En el ejemplo de «Modelo de negocio y flujo de caja», separa lo calculable de lo que exige verificar una regla o documento. Explica el ejemplo de «Modelo de negocio y flujo de caja» con tus palabras y nombra el supuesto que sostiene el resultado. En «Modelo de negocio y flujo de caja», conserva los datos que contradicen el supuesto; ocultarlos exageraría la seguridad del ejemplo.",
-   "board": "<div class='big'>El ejemplo sobre la pizarra</div><div class=\"coins\"><span data-at='0'>Miremos el caso otra vez: Un negocio cobra 1,000</span><span data-at='1'>En el ejemplo de «Modelo de negocio y flujo de</span></div>"
+   "title": "Flujo del mes",
+   "say": "Sigamos el proceso con los datos del caso. En el caso, entran 1,000 dólares y salen 700 de costos más 500 de una factura anterior; el flujo del mes baja 200. Al sustituir los datos, el cálculo queda así: 1,000 − 700 − 500 = −200 USD. En marzo, los mil dólares cobrados no equivalen automáticamente a ganancia. Los setecientos de costos y la factura anterior de quinientos consumen mil doscientos de caja: por eso el saldo del periodo cae doscientos, aunque parte de esa factura pertenezca a otra venta.",
+   "board": "<div class='big'>Flujo del mes</div><div class='formula' data-at='2'>1,000 − 700 − 500 = −200 USD</div>"
   },
   {
-   "title": "Qué significa el resultado",
-   "say": "En la pizarra queda: Cobros 1,000 − costos 700 − factura previa 500 = caja −200 dólares. El cálculo de «Modelo de negocio y flujo de caja» describe este caso bajo ciertos supuestos; no es una promesa ni una respuesta universal. Antes de aplicar el cálculo de «Modelo de negocio y flujo de caja», comprueba unidades, signos, fechas y base. Al recalcular «Modelo de negocio y flujo de caja», conserva moneda y periodo; si cambia una unidad, vuelve a hacer la cuenta.",
-   "board": "<div class='big'>Qué significa el resultado</div><div class='formula' data-at='0'>Cobros 1,000 − costos 700 − factura previa 500 = caja −200 dólares</div><div class=\"coins\"><span data-at='1'>El cálculo de «Modelo de negocio y flujo de</span><span data-at='2'>Antes de aplicar el cálculo de «Modelo de</span></div>"
+   "title": "Ganancia y caja",
+   "say": "El resultado por sí solo no cuenta toda la historia. La factura de 500 corresponde a una obligación previa; el movimiento de caja ocurre ahora, aunque la venta se haya reconocido en otro periodo.",
+   "board": "<div class='big'>Ganancia y caja</div><div class='insight'>Ganancia ≠ saldo de caja</div>"
   },
   {
-   "title": "El límite que evita una mala conclusión",
-   "say": "El caso de «Modelo de negocio y flujo de caja» ilustra una decisión, pero no demuestra que el resultado se repetirá en otro contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Modelo de negocio y flujo de caja», si una consecuencia es difícil de revertir, solicita revisión antes de actuar.",
-   "board": "<div class='big'>El límite que evita una mala conclusión</div><div class=\"coins\"><span data-at='0'>El caso de «Modelo de negocio y flujo de caja»</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Calendario de pagos",
+   "say": "Comparemos las opciones con el mismo criterio. Anota cuándo cobras, cuándo se liquida el procesador y cuándo vencen proveedores; el desfase determina el capital de trabajo.",
+   "board": "<div class='big'>Calendario de pagos</div><div class='flow'><span>Cobro</span><span>liquidación</span><span>pago</span></div>"
   },
   {
-   "title": "Qué evidencia guardar",
-   "say": "Guarda contratos, facturas, estados de pago, conciliaciones y fecha de cada decisión. Para «Modelo de negocio y flujo de caja», vincula cada documento con una cifra, decisión, periodo o requisito; así otra persona puede reconstruir el análisis. Al archivar «Modelo de negocio y flujo de caja», evita guardar claves junto al expediente o compartirlo por un canal no verificado.",
-   "board": "<div class='big'>Qué evidencia guardar</div><div class=\"coins\"><span data-at='0'>Guarda contratos, facturas, estados de pago</span><span data-at='1'>Para «Modelo de negocio y flujo de caja»</span></div>"
+   "title": "Punto de equilibrio",
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Divide gastos fijos entre margen por unidad para estimar cuántas ventas cubren esos gastos, sin asumir que el mercado comprará ese volumen.",
+   "board": "<div class='big'>Punto de equilibrio</div><div class='formula'>Unidades de equilibrio = costos fijos ÷ margen</div>"
   },
   {
-   "title": "Pausa: ahora te toca decidir",
-   "say": "En el caso de «Modelo de negocio y flujo de caja», haz una pausa: ¿qué comprobarías primero y qué dato te haría cambiar de decisión? Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Modelo de negocio y flujo de caja», ¿cuál sería tu primer paso y a quién pedirías confirmación si falta información?",
-   "board": "<div class='big'>Pausa: ahora te toca decidir</div><div class=\"coins\"><span data-at='0'>En el caso de «Modelo de negocio y flujo de</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Prueba de sensibilidad",
+   "say": "Pongamos este razonamiento a prueba con un caso. Recalcula el caso si una factura se adelanta o una venta se retrasa; observa cuánta caja necesitas para mantener la operación. Para decidir si el negocio puede pagar a tiempo, dibuja cada cobro y vencimiento en un calendario semanal. La ganancia describe un resultado del periodo; la caja disponible indica si hoy puedes cubrir nómina, proveedores y obligaciones próximas.",
+   "board": "<div class='big'>Prueba de sensibilidad</div><div class='insight'>Prueba: retraso de cobro</div>"
   },
   {
-   "title": "El error frecuente",
-   "say": "Un error sería resolver «Modelo de negocio y flujo de caja» con una etiqueta, una cifra aislada o una recomendación sin contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Modelo de negocio y flujo de caja», una promesa urgente o una garantía absoluta exige detenerse y verificar la fuente.",
-   "board": "<div class='big'>El error frecuente</div><div class=\"coins\"><span data-at='0'>Un error sería resolver «Modelo de negocio y</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Registro de operaciones",
+   "say": "Hay una confusión frecuente que conviene despejar. Concilia ventas, liquidaciones, tarifas y reembolsos con el estado de cuenta para explicar cada diferencia.",
+   "board": "<div class='big'>Registro de operaciones</div><div class='insight'>Venta ↔ procesador ↔ banco</div>"
   },
   {
-   "title": "Lista antes de actuar",
-   "say": "Antes de ejecutar «Modelo de negocio y flujo de caja», comprueba dato y fecha, regla aplicable y responsable del siguiente paso. Para «Modelo de negocio y flujo de caja», si falta autorización, requisito local o protección de gastos esenciales, pausa antes de comprometerte. Si «Modelo de negocio y flujo de caja» no está claro, la decisión aún no está lista para ejecutarse.",
-   "board": "<div class='big'>Lista antes de actuar</div><div class=\"coins\"><span data-at='0'>Antes de ejecutar «Modelo de negocio y flujo de</span><span data-at='1'>Para «Modelo de negocio y flujo de caja», si</span></div>"
+   "title": "Lectura para decidir",
+   "say": "Con estas piezas, ya podemos decidir con criterio. Un negocio puede mostrar margen positivo y aun así quedarse sin efectivo por fechas mal coordinadas o pagos acumulados. El flujo de caja no se juzga por un solo mes. Compara fechas de cobro y pago, separa partidas excepcionales y calcula el saldo mínimo. Si la operación exige financiar déficits repetidos, revisa precio, costos y calendario antes de crecer.",
+   "board": "<div class='big'>Lectura para decidir</div><div class='flow'><span>Margen</span><span>calendario</span><span>reserva</span></div>"
   },
   {
-   "title": "Cierre: una acción concreta",
-   "say": "Quédate con esto: La viabilidad depende de problema, cliente, margen y calendario de caja, no solo de ventas. Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Modelo de negocio y flujo de caja», programa una revisión con fecha y pregunta concreta, no solo con la intención de volver a verlo.",
-   "board": "<div class='big'>Cierre: una acción concreta</div><div class=\"coins\"><span data-at='0'>Quédate con esto: La viabilidad depende de</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Rutina de revisión",
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Cada semana actualiza cuentas por cobrar, pagos próximos y saldo disponible; decide primero qué gasto y compromiso protege el negocio.",
+   "board": "<div class='big'>Rutina de revisión</div><div class='insight'>Revisar caja antes de comprometer</div>"
   }
  ],
  "questions": [

@@ -6,62 +6,62 @@
   {
    "title": "El riesgo no desaparece",
    "say": "¡Bienvenido a la clase 8 del módulo 2! Hoy veremos «Riesgos del comercio P2P y cómo protegerte». La meta es comprenderlo, no memorizar términos. Una plataforma puede reducir algunos riesgos al organizar ofertas o custodiar un activo durante el intercambio, pero no puede borrar errores humanos, fraude, fallos bancarios ni cambios regulatorios. Evalúa cada etapa: quién paga, cómo confirmas, quién puede liberar fondos y cómo disputas. No asumas que una insignia o puntuación elimina el riesgo. La primera protección es no operar con dinero esencial y no aceptar una instrucción que te obligue a abandonar los pasos oficiales.",
-   "board": "<div class='big'>Riesgos del comercio P2P y cómo protegerte</div><div class=\"coins\"><span data-at='4'>Evalúa cada etapa: quién paga, cómo confirmas, quién</span><span data-at='6'>La primera protección es no operar con dinero</span></div>"
+   "board": "<div class='big'>Riesgos del comercio P2P y cómo protegerte</div><div class='flow'><span>Riesgo</span><span>Impacto</span><span>Cobertura</span></div>"
   },
   {
    "title": "Pago desde un tercero",
    "say": "Un tercero puede enviar dinero desde una cuenta distinta a la persona que aparece en la operación. Esto crea riesgos de fraude, reclamación o incumplimiento de reglas. Comprueba el titular con el método permitido y rechaza pagos que no coincidan si los términos lo exigen. No devuelvas fondos a otra cuenta por solicitud del comprador: consulta a tu banco y al soporte oficial. Conserva evidencia y no liberes el activo hasta que la discrepancia se resuelva por un procedimiento documentado.",
-   "board": "<div class='big'>Pago desde un tercero</div><div class=\"coins\"><span data-at='1'>Esto crea riesgos de fraude</span><span data-at='4'>Conserva evidencia y no liberes el activo hasta</span></div>"
+   "board": "<div class='big'>Pago desde un tercero</div><div class='concepts'><span>Pago</span><span>tercero</span></div>"
   },
   {
    "title": "Comprobante falso",
    "say": "Una captura, correo o mensaje de texto puede imitar una notificación de pago. Abre tu aplicación bancaria por el método habitual y comprueba saldo y movimiento acreditado. Verifica monto, fecha, referencia y titular; un estado pendiente no siempre equivale a fondos disponibles. No uses enlaces enviados por la contraparte. Si el pago no aparece, no marques la orden como pagada ni liberes el activo. El tiempo que toma verificar es preferible a perder control de fondos.",
-   "board": "<div class='big'>Comprobante falso</div><div class=\"coins\"><span data-at='2'>Verifica monto, fecha, referencia y titular</span><span data-at='4'>Si el pago no aparece, no marques</span><span data-at='5'>El tiempo que toma verificar es preferible a perder</span></div>"
+   "board": "<div class='big'>Comprobante falso</div><div class='concepts'><span>Comprobante</span><span>falso</span></div>"
   },
   {
    "title": "Reversos y contracargos",
    "say": "Algunos medios permiten disputar o revertir un movimiento bajo ciertas condiciones. La disponibilidad puede depender del banco, país y tipo de transferencia. Comprende ese riesgo antes de aceptar un método. Conserva comunicaciones, comprobantes y número de orden, pero no compartas información adicional fuera del canal seguro. Si recibes un aviso de reverso, contacta al banco usando el número oficial y sigue el proceso de reclamación. No pagues a un desconocido para retirar una disputa o recuperar supuestos fondos.",
-   "board": "<div class='big'>Reversos y contracargos</div><div class=\"coins\"><span data-at='2'>Comprende ese riesgo antes de aceptar un método.</span><span data-at='4'>Si recibes un aviso de reverso, contacta al</span><span data-at='5'>No pagues a un desconocido para retirar una disputa</span></div>"
+   "board": "<div class='big'>Reversos y contracargos</div><div class='concepts'><span>Reversos</span><span>contracargos</span></div>"
   },
   {
    "title": "Phishing y suplantación",
    "say": "Un sitio falso puede copiar el aspecto de una plataforma y pedir credenciales o frase de recuperación. Escribe la dirección conocida o usa un marcador guardado, revisa el dominio y activa autenticación de dos factores. No compartas códigos de un solo uso ni instales programas de acceso remoto. El soporte legítimo no necesita tu contraseña. Si ingresaste datos en un sitio dudoso, cambia credenciales desde un dispositivo seguro, revoca sesiones y contacta a la plataforma y entidad financiera por canales oficiales.",
-   "board": "<div class='big'>Phishing y suplantación</div><div class=\"coins\"><span data-at='1'>Escribe la dirección conocida o usa un marcador</span><span data-at='4'>Si ingresaste datos en un sitio dudoso, cambia</span><span data-at='4'>Si ingresaste datos en un sitio dudoso</span></div>"
+   "board": "<div class='big'>Phishing y suplantación</div><div class='concepts'><span>Phishing</span><span>suplantación</span></div>"
   },
   {
    "title": "Lavado y actividad sospechosa",
    "say": "Una solicitud para recibir dinero de muchas personas, dividir montos, ocultar el concepto o transferir a una cuenta distinta puede exponer a riesgos legales y financieros. No aceptes ser intermediario ni prestes tu cuenta. Las normas de reporte varían por país, pero ocultar el origen de fondos nunca es una forma segura de resolver una operación. Suspende el intercambio y consulta a tu entidad y a profesionales locales. Guarda datos relevantes sin difundir información personal de otras personas.",
-   "board": "<div class='big'>Lavado y actividad sospechosa</div><div class=\"coins\"><span data-at='2'>Las normas de reporte varían por país</span><span data-at='4'>Guarda datos relevantes sin difundir información</span></div>"
+   "board": "<div class='big'>Lavado y actividad sospechosa</div><div class='concepts'><span>Lavado</span><span>actividad</span><span>sospechosa</span></div>"
   },
   {
    "title": "Bloqueo de cuenta",
    "say": "Una plataforma o banco puede revisar una operación y limitar temporalmente el acceso. Mantén un registro de saldos, órdenes, identidad y comunicaciones para poder explicar la actividad. No intentes crear cuentas alternas con información falsa ni pagar a quien prometa desbloqueo inmediato. Usa el canal formal, solicita número de caso y guarda fechas. Si el bloqueo afecta dinero esencial, busca orientación local y evita nuevas transferencias hasta comprender la causa. La recuperación puede tomar tiempo y no siempre está garantizada.",
-   "board": "<div class='big'>Bloqueo de cuenta</div><div class=\"coins\"><span data-at='2'>No intentes crear cuentas alternas con información</span><span data-at='4'>Si el bloqueo afecta dinero esencial</span><span data-at='5'>La recuperación puede tomar tiempo y no siempre está</span></div>"
+   "board": "<div class='big'>Bloqueo de cuenta</div><div class='concepts'><span>Bloqueo</span></div>"
   },
   {
    "title": "Seguridad del dispositivo",
    "say": "Actualiza sistema y aplicaciones desde tiendas oficiales, protege el teléfono con bloqueo y evita redes públicas para operaciones sensibles. No guardes claves en notas sin protección ni compartas pantalla con desconocidos. Usa una contraseña única y un administrador confiable si sabes configurarlo. Conserva opciones de recuperación protegidas. Estas medidas reducen exposición, pero no eliminan fallos de servicio ni errores de usuario. Si pierdes el dispositivo, bloquea sesiones y contacta a proveedores por datos oficiales.",
-   "board": "<div class='big'>Seguridad del dispositivo</div><div class=\"coins\"><span data-at='2'>Usa una contraseña única y un administrador</span><span data-at='5'>Si pierdes el dispositivo</span></div>"
+   "board": "<div class='big'>Seguridad del dispositivo</div><div class='concepts'><span>Seguridad</span><span>dispositivo</span></div>"
   },
   {
    "title": "Límites operativos",
    "say": "Define de antemano el monto máximo que mantendrás en una operación y el número de órdenes abiertas. No existe una cifra universal: el límite debe reflejar tu capacidad de pérdida y las reglas locales. Si una contraparte presiona por aumentar el monto, detén la conversación y revisa. No eleves el límite para recuperar una pérdida. Establece condiciones objetivas de pausa, como discrepancia de identidad, pago no acreditado, mensaje fuera de plataforma o reclamo pendiente.",
-   "board": "<div class='big'>Límites operativos</div><div class=\"coins\"><span data-at='1'>No existe una cifra universal: el límite debe</span><span data-at='4'>Establece condiciones objetivas de pausa</span></div>"
+   "board": "<div class='big'>Límites operativos</div><div class='concepts'><span>Límites</span><span>operativos</span></div>"
   },
   {
    "title": "Protocolo ante una anomalía",
    "say": "Si algo no coincide, pausa antes de liberar fondos. Guarda el número de operación y evidencia necesaria, sin publicar datos sensibles. Contacta soporte desde la aplicación o dirección verificada, y consulta al banco si hubo transferencia. No borres mensajes ni aceptes una devolución fuera del proceso. Registra hora, persona de contacto y número de caso. Si sospechas fraude o pérdida, informa a las autoridades competentes de tu jurisdicción. La rapidez ayuda, pero la documentación precisa evita agravar el problema.",
-   "board": "<div class='big'>Protocolo ante una anomalía</div><div class=\"coins\"><span data-at='2'>Contacta soporte desde la aplicación o dirección</span><span data-at='4'>Registra hora, persona de contacto y número de caso.</span><span data-at='5'>Si sospechas fraude o pérdida, informa a</span></div>"
+   "board": "<div class='big'>Protocolo ante una anomalía</div><div class='flow'><span>Patrón</span><span>Desvío</span><span>Revisión</span></div>"
   },
   {
    "title": "Caso de seguridad",
    "say": "Una compradora envía una captura de un pago de ochocientos dólares y dice que el banco tarda unos minutos. En tu cuenta no aparece el abono y la compradora pide liberar el activo para no perder la oferta. La respuesta segura es mantener la orden abierta según el procedimiento, verificar con el banco y abrir una disputa si vence el plazo. Una captura no confirma liquidación. No liberes por presión, y no compartas credenciales para que la otra persona te ayude.",
-   "board": "<div class='big'>Caso de seguridad</div><div class=\"coins\"><span data-at='1'>En tu cuenta no aparece el abono</span><span data-at='4'>No liberes por presión, y no compartas credenciales</span><span data-at='4'>No liberes por presión</span></div>"
+   "board": "<div class='big'>Caso de seguridad</div><div class='case-value'>Comprobante · $800</div><div class='concepts'><span>Captura ≠ fondos recibidos</span><span>Verificar saldo bancario</span><span>No liberar bajo presión</span><span>Escalar por canal oficial</span></div>"
   },
   {
    "title": "Plan personal de protección",
    "say": "Antes de operar, escribe cinco reglas: usar solo canales oficiales; confirmar el pago en la cuenta; no aceptar terceros; proteger códigos y claves; y pausar ante cualquier discrepancia. Añade contactos de soporte y banco obtenidos independientemente. Revisa términos y límites actuales. Si no puedes seguir estas reglas o no sabes cómo disputar, no participes hasta recibir información confiable. Protegerse también incluye decidir no operar. Una ganancia hipotética no compensa una pérdida que afectaría tu vivienda, comida o seguridad.",
-   "board": "<div class='big'>Plan personal de protección</div><div class=\"coins\"><span data-at='2'>Revisa términos y límites actuales.</span><span data-at='4'>Protegerse también incluye decidir no operar.</span><span data-at='5'>Una ganancia hipotética no compensa una pérdida</span></div>"
+   "board": "<div class='big'>Plan personal de protección</div><div class='flow'><span>Riesgo</span><span>Impacto</span><span>Cobertura</span></div>"
   }
  ],
  "questions": [

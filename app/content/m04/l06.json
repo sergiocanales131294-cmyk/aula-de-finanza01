@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Propuesta de valor",
-   "say": "¡Bienvenido a la clase 6 del módulo 4! Hoy veremos «Precio y propuesta de valor». Al final tendrás una pauta para evaluar una decisión real. Explica usuario, problema, resultado y alcance en lenguaje claro. Evita prometer un resultado que depende de factores externos. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: Quién, problema y resultado. Registra horas de creación además de pagos directos y costos de plataforma.",
-   "board": "<div class='big'>Precio y propuesta de valor</div><div class=\"coins\"><span data-at='7'>Quién, problema y resultado</span><span data-at='7'>Ejemplo: Quién, problema y resultado.</span><span data-at='8'>Registra horas de creación además de pagos directos</span></div>"
+   "say": "¡Bienvenido a la clase 6 del módulo 4! Hoy veremos «Precio y propuesta de valor». Partimos de una situación concreta: Si el precio es 30 dólares y el costo de cobro y soporte suma 6, quedan 24 antes de marketing, impuestos y creación. Al terminar, podrás explicar quién recibe valor, qué resultado se ofrece, qué queda fuera y cómo probar un precio sostenible y transparente. Explica usuario, problema, resultado y alcance en lenguaje claro. Evita prometer un resultado que depende de factores externos. El precio debe reflejar el valor percibido, los costos, el soporte, el mercado y la capacidad de pago del público. Una cifra baja no corrige una propuesta débil. Prueba una hipótesis transparente y explica qué incluye, qué no incluye y cómo se cancela.",
+   "board": "<div class='big'>Precio y propuesta de valor</div><div class='concepts'><span>Quién</span><span>problema y resultado</span></div>"
   },
   {
    "title": "Costos completos",
-   "say": "Suma creación, plataforma, cobro, adquisición, soporte, reembolsos, impuestos y mantenimiento para calcular margen. Describe un caso reciente con contexto, frecuencia y consecuencia. Pregunta qué intentó la persona y qué le costó. Evita preguntar si compraría una idea hipotética sin mostrar condiciones reales. Ejemplo: Costos variables y fijos. Anota quién experimenta el problema y cuándo volvió a ocurrir.",
-   "board": "<div class='big'>Costos completos</div><div class=\"coins\"><span data-at='4'>Costos variables y fijos</span><span data-at='4'>Ejemplo: Costos variables y fijos.</span><span data-at='5'>Anota quién experimenta el problema y cuándo volvió</span></div>"
+   "say": "Empecemos por el concepto. Suma creación, plataforma, cobro, adquisición, soporte, reembolsos, impuestos y mantenimiento para calcular margen. Incluye producción, cobro, soporte y tiempo propio.",
+   "board": "<div class='big'>Costos completos</div><div class='insight'>Costos variables y fijos</div>"
   },
   {
    "title": "Precio y margen",
-   "say": "Precio menos costo variable deja contribución antes de costos fijos. Un precio bajo puede producir más ventas y menos sostenibilidad. Registra lo que escuchas sin adornar. Distingue cita, patrón e interpretación; una anécdota ayuda a formular una hipótesis, pero no permite concluir que todo el mercado actúa igual. Ejemplo: Margen por venta = precio − costo variable. Guarda las respuestas sin datos personales y separa observación de interpretación.",
-   "board": "<div class='big'>Precio y margen</div><div class=\"coins\"><span data-at='4'>Margen por venta = precio − costo variable</span><span data-at='4'>Ejemplo: Margen por venta = precio − costo variable.</span><span data-at='5'>Guarda las respuestas sin datos personales y separa</span></div>"
+   "say": "Con esa base, observemos una distinción importante. Precio menos costo variable deja contribución antes de costos fijos. Un precio bajo puede producir más ventas y menos sostenibilidad. El tráfico es la llegada de personas; no es por sí mismo demanda ni ingreso. Mide fuentes, visitas relevantes, acciones y compras autorizadas. Respeta consentimiento, privacidad y reglas de cada canal. No compres listas ni prometas resultados que el producto no controla.",
+   "board": "<div class='big'>Precio y margen</div><div class='formula'>Margen por venta = precio − costo variable</div>"
   },
   {
    "title": "Caso de precio",
-   "say": "A 30 dólares, si cobro y soporte suman 6, quedan 24 antes de marketing, impuestos y creación. Prueba la hipótesis más riesgosa primero. Si la demanda es incierta, un prototipo o una oferta transparente puede enseñar más que varias semanas construyendo funciones invisibles para usuarios. Ejemplo: $30 − $6 = $24 antes de otros costos. Define qué acción cuenta como evidencia y qué resultado sería insuficiente.",
-   "board": "<div class='big'>Caso de precio</div><div class=\"coins\"><span data-at='3'>$30 − $6 = $24 antes de otros costos</span><span data-at='3'>Ejemplo: $30 − $6 = $24 antes de otros costos.</span><span data-at='4'>Define qué acción cuenta como evidencia y qué</span></div>"
+   "say": "Ahora veamos cómo se calcula. A 30 dólares, si cobro y soporte suman 6, quedan 24 antes de marketing, impuestos y creación. Al sustituir los datos, el cálculo queda así: $30 − $6 = $24 antes de otros costos.",
+   "board": "<div class='big'>Caso de precio</div><div class='formula' data-at='2'>$30 − $6 = $24 antes de otros costos</div>"
   },
   {
    "title": "Valor percibido",
-   "say": "Investiga alternativas y consecuencias del problema. No fijes precio solo copiando competidores o el ingreso que deseas obtener. Protege la confianza: explica qué funciona, qué está en prueba y qué soporte existe. Si recibes un pago, cumple lo anunciado y ofrece una salida clara cuando no puedas entregar. Ejemplo: Precio conecta valor, costos y mercado. Prueba que una persona completa la tarea antes de añadir funciones.",
-   "board": "<div class='big'>Valor percibido</div><div class=\"coins\"><span data-at='4'>Precio conecta valor, costos y mercado</span><span data-at='4'>Ejemplo: Precio conecta valor, costos y mercado.</span><span data-at='5'>Prueba que una persona completa la tarea antes</span></div>"
+   "say": "Sigamos el proceso con los datos del caso. Investiga alternativas y consecuencias del problema. No fijes precio solo copiando competidores o el ingreso que deseas obtener. Un lanzamiento responsable tiene alcance, fecha, presupuesto, responsable y criterio de pausa. Explica a quién sirve, qué problema resuelve y qué evidencia respalda la propuesta. No uses testimonios inventados, escasez falsa ni contadores que presionen a comprar.",
+   "board": "<div class='big'>Valor percibido</div><div class='concepts'><span>Precio conecta valor</span><span>costos y mercado</span></div>"
   },
   {
    "title": "Pruebas transparentes",
-   "say": "Prueba una hipótesis de precio informando condiciones iguales. No uses precios falsos, descuentos inventados ni urgencia artificial. El costo de adquirir clientes y atenderlos debe caber en el precio y en tu capacidad. No uses un supuesto de ventas altas para justificar un gasto que no podrías sostener. Ejemplo: Experimento honesto de precio. Incluye soporte, reembolsos e impuestos al estimar el margen por venta.",
-   "board": "<div class='big'>Pruebas transparentes</div><div class=\"coins\"><span data-at='4'>Experimento honesto de precio</span><span data-at='4'>Ejemplo: Experimento honesto de precio.</span><span data-at='5'>Incluye soporte, reembolsos e impuestos al estimar</span></div>"
+   "say": "El resultado por sí solo no cuenta toda la historia. Prueba una hipótesis de precio informando condiciones iguales. No uses precios falsos, descuentos inventados ni urgencia artificial.",
+   "board": "<div class='big'>Pruebas transparentes</div><div class='insight'>Experimento honesto de precio</div>"
   },
   {
    "title": "Paquetes",
-   "say": "Define qué incluye cada nivel, límites y soporte. Más opciones pueden confundir si las diferencias no son claras. Mide acciones relacionadas con valor: tarea completada, acceso, uso, pago autorizado y resolución de problemas. Visitas y seguidores pueden ayudar a diagnosticar, pero no prueban por sí solos una empresa sostenible. Ejemplo: Cada paquete debe tener alcance claro. Confirma el flujo de error y la salida manual antes de automatizar.",
-   "board": "<div class='big'>Paquetes</div><div class=\"coins\"><span data-at='4'>Cada paquete debe tener alcance claro</span><span data-at='4'>Ejemplo: Cada paquete debe tener alcance claro.</span><span data-at='5'>Confirma el flujo de error y la salida manual antes</span></div>"
+   "say": "Comparemos las opciones con el mismo criterio. Define qué incluye cada nivel, límites y soporte. Más opciones pueden confundir si las diferencias no son claras. Un negocio digital debe poder sostener costos, soporte, seguridad y obligaciones fiscales y legales. El lanzamiento no termina al publicar una página. Revisa resultados reales, escucha a clientes y decide si mejorar, cambiar el enfoque o detener una propuesta que no resuelve el problema.",
+   "board": "<div class='big'>Paquetes</div><div class='insight'>Cada paquete debe tener alcance claro</div>"
   },
   {
    "title": "Pago y renovación",
-   "say": "Muestra moneda, impuestos, cargos recurrentes y cancelación antes de pagar. Confirma autorización para cobros futuros. Una herramienta automática es útil cuando sus excepciones están previstas. Diseña estados de error, avisos y una vía humana de recuperación; un flujo rápido que abandona clientes no es una buena entrega. Ejemplo: Transparencia antes del checkout. Mide acciones de personas pertinentes, no solo el volumen de visitas.",
-   "board": "<div class='big'>Pago y renovación</div><div class=\"coins\"><span data-at='4'>Transparencia antes del checkout</span><span data-at='4'>Ejemplo: Transparencia antes del checkout.</span><span data-at='5'>Mide acciones de personas pertinentes</span></div>"
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Muestra moneda, impuestos, cargos recurrentes y cancelación antes de pagar. Confirma autorización para cobros futuros.",
+   "board": "<div class='big'>Pago y renovación</div><div class='insight'>Transparencia antes del checkout</div>"
   },
   {
    "title": "Reembolsos",
-   "say": "Publica política compatible con ley local y procesa solicitudes con respeto. No uses condiciones ilegibles para impedir derechos. Recoge solo información necesaria y comunica el uso. Protege cuentas, propiedad intelectual y datos de clientes; consulta normas de privacidad y venta digital vigentes en tu jurisdicción. Ejemplo: Reembolso claro y legal. Agrupa dudas repetidas y protege la identidad de quienes las plantearon.",
-   "board": "<div class='big'>Reembolsos</div><div class=\"coins\"><span data-at='4'>Reembolso claro y legal</span><span data-at='4'>Ejemplo: Reembolso claro y legal.</span><span data-at='5'>Agrupa dudas repetidas y protege la identidad</span></div>"
+   "say": "Pongamos este razonamiento a prueba con un caso. Publica política compatible con ley local y procesa solicitudes con respeto. No uses condiciones ilegibles para impedir derechos. Empieza con personas y tareas, no con una idea que parece atractiva al creador. Observa quién tiene el problema, cuándo aparece, qué consecuencia produce y cómo lo resuelve hoy. No confundas una audiencia grande con compradores que necesitan tu propuesta.",
+   "board": "<div class='big'>Reembolsos</div><div class='insight'>Reembolso claro y legal</div>"
   },
   {
    "title": "Métrica",
-   "say": "Mide margen neto, conversión, reembolso y retención; no solo ingreso bruto o número de visitas. Los comentarios ayudan si vuelven a una decisión concreta. Agrupa patrones, prioriza por impacto y prueba una mejora. No persigas cada solicitud aislada ni escondas reseñas negativas legítimas. Si el precio es 30 dólares y el costo de cobro y soporte suma 6, quedan 24 antes de marketing, impuestos y creación. Ejemplo: Mide ingreso neto y satisfacción. Asigna presupuesto, responsable y condición de pausa antes de publicar.",
-   "board": "<div class='big'>Métrica</div><div class=\"coins\"><span data-at='4'>Si el precio es 30 dólares y el costo de cobro</span><span data-at='5'>Mide ingreso neto y satisfacción</span><span data-at='5'>Ejemplo: Mide ingreso neto y satisfacción.</span><span data-at='6'>Asigna presupuesto</span></div>"
+   "say": "Hay una confusión frecuente que conviene despejar. Mide margen neto, conversión, reembolso y retención; no solo ingreso bruto o número de visitas.",
+   "board": "<div class='big'>Métrica</div><div class='insight'>Mide ingreso neto y satisfacción</div>"
   },
   {
    "title": "Ajuste de precio",
-   "say": "Si cambias precio, explica fecha y efecto en clientes existentes. Evita cambios retroactivos no autorizados. Al revisar, incluye reembolsos, soporte, impuestos y tiempo propio. Ingreso bruto no es utilidad. Si la propuesta no cubre obligaciones y no resuelve una necesidad, cambiar o detenerse es válido. Ejemplo: Cambio anunciado y documentado. Compara el resultado con la hipótesis y conserva el periodo de medición.",
-   "board": "<div class='big'>Ajuste de precio</div><div class=\"coins\"><span data-at='5'>Cambio anunciado y documentado</span><span data-at='5'>Ejemplo: Cambio anunciado y documentado.</span><span data-at='6'>Compara el resultado con la hipótesis y conserva</span></div>"
+   "say": "Con estas piezas, ya podemos decidir con criterio. Si cambias precio, explica fecha y efecto en clientes existentes. Evita cambios retroactivos no autorizados. Validar reduce incertidumbre, pero una encuesta o una lista de espera no garantiza ventas. Define qué señal observarás antes de empezar: una reserva legítima, una prueba completada o un pago autorizado. Explica condiciones, precio y reembolso con claridad.",
+   "board": "<div class='big'>Ajuste de precio</div><div class='insight'>Cambio anunciado y documentado</div>"
   },
   {
    "title": "Cierre",
-   "say": "Una propuesta fuerte comunica valor real y precio sostenible. Ajusta con evidencia, costos completos y obligaciones locales. El propósito de un primer lanzamiento es entregar una solución pequeña y aprender con honestidad. No garantiza crecimiento; valida que puedes atender a alguien de forma útil y sostenible. Ejemplo: Precio claro, valor verificable. Programa una fecha de revisión para decidir si mejorar o detener el producto.",
-   "board": "<div class='big'>Cierre</div><div class=\"coins\"><span data-at='4'>Precio claro, valor verificable</span><span data-at='4'>Ejemplo: Precio claro, valor verificable.</span><span data-at='5'>Programa una fecha de revisión para decidir si</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Una propuesta fuerte comunica valor real y precio sostenible. Ajusta con evidencia, costos completos y obligaciones locales.",
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Precio claro</span><span>valor verificable</span></div>"
   }
  ],
  "questions": [

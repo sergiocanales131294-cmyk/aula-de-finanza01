@@ -42,3 +42,15 @@
 .board .big{margin-bottom:.1rem}
 .cap{height:9rem;min-height:9rem;max-height:9rem;display:block;overflow:auto;overscroll-behavior:contain;font-size:1.04rem;line-height:1.5;padding:.9rem 1rem}
 @media(max-width:620px){.board{min-height:280px}.cap{height:9.5rem;min-height:9.5rem;max-height:9.5rem;font-size:.98rem}}
+
+/* Diagramas de clase: conceptos conectados, alternativas comparables y casos visibles. */
+.board .flow{display:flex;align-items:stretch;justify-content:center;gap:.55rem;width:min(100%,680px);margin:.3rem auto}
+.board .flow span,.board .concepts span,.board .case-branches span,.board .allocation span{position:relative;display:flex;flex:1 1 0;min-width:0;min-height:58px;align-items:center;justify-content:center;padding:.65rem .7rem;border:1px solid #f4d77b99;border-radius:10px;background:linear-gradient(145deg,#ffffff12,#ffffff05);color:#fff8dc;font-size:clamp(.82rem,1.4vw,1.02rem);font-weight:800;line-height:1.25;text-align:center;overflow-wrap:anywhere;box-shadow:inset 0 1px #ffffff14,0 4px 12px #061d1844}
+.board .flow span:not(:last-child)::after{content:"→";position:absolute;z-index:2;right:-.62rem;top:50%;transform:translate(50%,-50%);color:#f4d77b;font-size:1.1rem;font-weight:900;text-shadow:0 1px #143c31}
+.board .concepts,.board .case-branches,.board .allocation{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:.65rem;width:min(100%,680px);margin:.3rem auto}
+.board .case-value{width:max-content;max-width:100%;margin:.2rem auto .75rem;padding:.4rem 1rem;border:1px solid #f4d77b;border-radius:999px;background:#f4d77b;color:#14251d;font-size:clamp(1.15rem,2.3vw,1.6rem);font-weight:900;text-align:center}
+.board .case-rule{width:min(100%,600px);margin:.65rem auto 0;color:#f4d77b;font-size:.92rem;font-weight:800;text-align:center}
+.board .insight{width:min(100%,600px);margin:.3rem auto;padding:.9rem 1rem;border-left:4px solid #f4d77b;border-radius:8px;background:#ffffff0d;color:#fff8dc;font-size:clamp(.95rem,1.5vw,1.12rem);line-height:1.45;text-align:center;overflow-wrap:anywhere}
+.board .flow span.current,.board .concepts span.current,.board .case-branches span.current,.board .allocation span.current{background:#f4d77b!important;color:#18251d!important;border-color:#fff0a6!important}
+.board .case-value.current,.board .case-rule.current,.board .insight.current{box-shadow:0 0 0 3px #f4d77b66,0 5px 18px #0004}
+@media(max-width:520px){.board .flow{display:grid;grid-template-columns:1fr;gap:.7rem;max-width:360px}.board .flow span:not(:last-child)::after{content:"↓";right:50%;top:auto;bottom:-.7rem;transform:translate(50%,50%);font-size:1rem}.board .flow span,.board .concepts span,.board .case-branches span,.board .allocation span{min-height:46px;padding:.5rem;font-size:.9rem}.board .concepts,.board .case-branches,.board .allocation{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}}

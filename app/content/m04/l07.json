@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Mapa de entrega",
-   "say": "¡Bienvenido a la clase 7 del módulo 4! Hoy veremos «Entrega y automatización». Iremos del concepto a un cálculo o ejemplo que puedas revisar. Dibuja pago, confirmación, acceso, bienvenida, uso, soporte y cancelación. Cada etapa debe tener responsable y respuesta ante fallo. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: De pago a resultado y soporte. Registra horas de creación además de pagos directos y costos de plataforma.",
-   "board": "<div class='big'>Entrega y automatización</div><div class=\"coins\"><span data-at='7'>De pago a resultado y soporte</span><span data-at='7'>Ejemplo: De pago a resultado y soporte.</span><span data-at='8'>Registra horas de creación además de pagos directos</span></div>"
+   "say": "¡Bienvenido a la clase 7 del módulo 4! Hoy veremos «Entrega y automatización». Partimos de una situación concreta: Un flujo automatizado confirma pago, envía acceso y ofrece un contacto de soporte; si falla una integración, registra el incidente y permite resolverlo. Al terminar, podrás diseñar pagos, acceso, bienvenida, actualización, soporte, privacidad y recuperación para una entrega confiable y con intervención humana cuando se necesite. Dibuja pago, confirmación, acceso, bienvenida, uso, soporte y cancelación. Cada etapa debe tener responsable y respuesta ante fallo. Automatiza tareas repetidas después de entender el proceso manual. Un flujo de pago, acceso, bienvenida y soporte debe tener confirmaciones y una salida para excepciones. Si una integración falla, la persona necesita una manera clara de pedir ayuda y recuperar acceso.",
+   "board": "<div class='big'>Entrega y automatización</div><div class='insight'>De pago a resultado y soporte</div>"
   },
   {
    "title": "Automatiza lo estable",
-   "say": "Automatiza tareas repetidas solo después de comprobarlas manualmente. Un error automatizado puede afectar a muchos clientes a la vez. Describe un caso reciente con contexto, frecuencia y consecuencia. Pregunta qué intentó la persona y qué le costó. Evita preguntar si compraría una idea hipotética sin mostrar condiciones reales. Ejemplo: Automatiza lo probado. Anota quién experimenta el problema y cuándo volvió a ocurrir.",
-   "board": "<div class='big'>Automatiza lo estable</div><div class=\"coins\"><span data-at='5'>Automatiza lo probado</span><span data-at='5'>Ejemplo: Automatiza lo probado.</span><span data-at='6'>Anota quién experimenta el problema y cuándo volvió</span></div>"
+   "say": "Empecemos por el concepto. Automatiza tareas repetidas solo después de comprobarlas manualmente. Un error automatizado puede afectar a muchos clientes a la vez.",
+   "board": "<div class='big'>Automatiza lo estable</div><div class='insight'>Automatiza lo probado</div>"
   },
   {
    "title": "Acceso",
-   "say": "Envía acceso a la cuenta correcta y permite recuperar contraseña sin exponer credenciales. Evita compartir enlaces privados públicamente. Registra lo que escuchas sin adornar. Distingue cita, patrón e interpretación; una anécdota ayuda a formular una hipótesis, pero no permite concluir que todo el mercado actúa igual. Ejemplo: Acceso seguro y recuperable. Guarda las respuestas sin datos personales y separa observación de interpretación.",
-   "board": "<div class='big'>Acceso</div><div class=\"coins\"><span data-at='4'>Acceso seguro y recuperable</span><span data-at='4'>Ejemplo: Acceso seguro y recuperable.</span><span data-at='5'>Guarda las respuestas sin datos personales y separa</span></div>"
+   "say": "Con esa base, observemos una distinción importante. Envía acceso a la cuenta correcta y permite recuperar contraseña sin exponer credenciales. Evita compartir enlaces privados públicamente. El soporte y las devoluciones son parte del producto. Define plazos de respuesta realistas, una forma de reportar problemas y un proceso de reembolso acorde con la ley local. Usa las dudas repetidas para mejorar instrucciones, pero no publiques datos de clientes.",
+   "board": "<div class='big'>Acceso</div><div class='insight'>Acceso seguro y recuperable</div>"
   },
   {
    "title": "Caso de fallo",
-   "say": "Si falla el correo de acceso, registra el pago, confirma identidad de forma prudente y ofrece una solución humana. Prueba la hipótesis más riesgosa primero. Si la demanda es incierta, un prototipo o una oferta transparente puede enseñar más que varias semanas construyendo funciones invisibles para usuarios. Ejemplo: Error → aviso → recuperación. Define qué acción cuenta como evidencia y qué resultado sería insuficiente.",
-   "board": "<div class='big'>Caso de fallo</div><div class=\"coins\"><span data-at='3'>Error → aviso → recuperación</span><span data-at='3'>Ejemplo: Error → aviso → recuperación.</span><span data-at='4'>Define qué acción cuenta como evidencia y qué</span></div>"
+   "say": "Ahora veamos cómo se calcula. Si falla el correo de acceso, registra el pago, confirma identidad de forma prudente y ofrece una solución humana.",
+   "board": "<div class='big'>Caso de fallo</div><div class='flow'><span>Error</span><span>aviso</span><span>recuperación</span></div>"
   },
   {
    "title": "Pagos",
-   "say": "Usa proveedor confiable y confirma estados por integración oficial. No guardes datos de tarjetas si no es necesario ni permitido. Protege la confianza: explica qué funciona, qué está en prueba y qué soporte existe. Si recibes un pago, cumple lo anunciado y ofrece una salida clara cuando no puedas entregar. Ejemplo: No almacenes datos de pago innecesarios. Prueba que una persona completa la tarea antes de añadir funciones.",
-   "board": "<div class='big'>Pagos</div><div class=\"coins\"><span data-at='4'>No almacenes datos de pago innecesarios</span><span data-at='4'>Ejemplo: No almacenes datos de pago innecesarios.</span><span data-at='5'>Prueba que una persona completa la tarea antes</span></div>"
+   "say": "Sigamos el proceso con los datos del caso. Usa proveedor confiable y confirma estados por integración oficial. No guardes datos de tarjetas si no es necesario ni permitido. Mide pocos indicadores conectados con la hipótesis: activación, uso, pago, reembolso y recomendación voluntaria. Define su fórmula y periodo. Si una métrica sube pero también suben quejas o devoluciones, investiga antes de llamarlo éxito.",
+   "board": "<div class='big'>Pagos</div><div class='insight'>No almacenes datos de pago innecesarios</div>"
   },
   {
    "title": "Privacidad",
-   "say": "Informa qué datos recoges, para qué y por cuánto tiempo. Limita acceso de equipo y proveedores. El costo de adquirir clientes y atenderlos debe caber en el precio y en tu capacidad. No uses un supuesto de ventas altas para justificar un gasto que no podrías sostener. Ejemplo: Finalidad, acceso y retención. Incluye soporte, reembolsos e impuestos al estimar el margen por venta.",
-   "board": "<div class='big'>Privacidad</div><div class=\"coins\"><span data-at='4'>Finalidad, acceso y retención</span><span data-at='4'>Ejemplo: Finalidad, acceso y retención.</span><span data-at='5'>Incluye soporte, reembolsos e impuestos al estimar</span></div>"
+   "say": "El resultado por sí solo no cuenta toda la historia. Informa qué datos recoges, para qué y por cuánto tiempo. Limita acceso de equipo y proveedores.",
+   "board": "<div class='big'>Privacidad</div><div class='concepts'><span>Finalidad</span><span>acceso y retención</span></div>"
   },
   {
    "title": "Soporte humano",
-   "say": "Define horario, tiempos de respuesta y casos que requieren revisión. No prometas disponibilidad permanente si no puedes cumplir. Mide acciones relacionadas con valor: tarea completada, acceso, uso, pago autorizado y resolución de problemas. Visitas y seguidores pueden ayudar a diagnosticar, pero no prueban por sí solos una empresa sostenible. Ejemplo: Expectativas de soporte realistas. Confirma el flujo de error y la salida manual antes de automatizar.",
-   "board": "<div class='big'>Soporte humano</div><div class=\"coins\"><span data-at='4'>Expectativas de soporte realistas</span><span data-at='4'>Ejemplo: Expectativas de soporte realistas.</span><span data-at='5'>Confirma el flujo de error y la salida manual antes</span></div>"
+   "say": "Comparemos las opciones con el mismo criterio. Define horario, tiempos de respuesta y casos que requieren revisión. No prometas disponibilidad permanente si no puedes cumplir. Un producto digital entrega información, herramientas o acceso mediante tecnología; no significa que sea fácil de vender ni que no tenga costos. El valor surge cuando resuelve un problema concreto para personas identificables y puede entregarse de forma confiable.",
+   "board": "<div class='big'>Soporte humano</div><div class='insight'>Expectativas de soporte realistas</div>"
   },
   {
    "title": "Pruebas del flujo",
-   "say": "Simula pago exitoso, rechazo, reembolso, duplicado y cancelación antes de lanzar. Una herramienta automática es útil cuando sus excepciones están previstas. Diseña estados de error, avisos y una vía humana de recuperación; un flujo rápido que abandona clientes no es una buena entrega. Ejemplo: Prueba éxito y excepciones. Mide acciones de personas pertinentes, no solo el volumen de visitas.",
-   "board": "<div class='big'>Pruebas del flujo</div><div class=\"coins\"><span data-at='3'>Prueba éxito y excepciones</span><span data-at='3'>Ejemplo: Prueba éxito y excepciones.</span><span data-at='4'>Mide acciones de personas pertinentes</span></div>"
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Simula pago exitoso, rechazo, reembolso, duplicado y cancelación antes de lanzar.",
+   "board": "<div class='big'>Pruebas del flujo</div><div class='insight'>Prueba éxito y excepciones</div>"
   },
   {
    "title": "Actualizaciones",
-   "say": "Avisa cambios de acceso, archivos o funciones; conserva instrucciones actuales y una versión alternativa si el servicio falla. Recoge solo información necesaria y comunica el uso. Protege cuentas, propiedad intelectual y datos de clientes; consulta normas de privacidad y venta digital vigentes en tu jurisdicción. Ejemplo: Documentación mantenida. Agrupa dudas repetidas y protege la identidad de quienes las plantearon.",
-   "board": "<div class='big'>Actualizaciones</div><div class=\"coins\"><span data-at='3'>Documentación mantenida</span><span data-at='3'>Ejemplo: Documentación mantenida.</span><span data-at='4'>Agrupa dudas repetidas y protege la identidad</span></div>"
+   "say": "Pongamos este razonamiento a prueba con un caso. Avisa cambios de acceso, archivos o funciones; conserva instrucciones actuales y una versión alternativa si el servicio falla. Una entrevista sirve para aprender de experiencias reales, no para presionar a alguien a elogiar tu idea. Pregunta por la última vez que ocurrió el problema, el costo de la solución actual y qué intentó la persona. Registra frases y patrones, protegiendo sus datos.",
+   "board": "<div class='big'>Actualizaciones</div><div class='insight'>Documentación mantenida</div>"
   },
   {
    "title": "Métricas operativas",
-   "say": "Mide entregas completadas, errores, tiempo de respuesta y reembolsos. Define periodos y no ocultes incidencias. Los comentarios ayudan si vuelven a una decisión concreta. Agrupa patrones, prioriza por impacto y prueba una mejora. No persigas cada solicitud aislada ni escondas reseñas negativas legítimas. Un flujo automatizado confirma pago, envía acceso y ofrece un contacto de soporte; si falla una integración, registra el incidente y permite resolverlo. Ejemplo: Calidad además de velocidad. Asigna presupuesto, responsable y condición de pausa antes de publicar.",
-   "board": "<div class='big'>Métricas operativas</div><div class=\"coins\"><span data-at='5'>Un flujo automatizado confirma pago</span><span data-at='6'>Calidad además de velocidad</span><span data-at='6'>Ejemplo: Calidad además de velocidad.</span><span data-at='7'>Asigna presupuesto</span></div>"
+   "say": "Hay una confusión frecuente que conviene despejar. Mide entregas completadas, errores, tiempo de respuesta y reembolsos. Define periodos y no ocultes incidencias.",
+   "board": "<div class='big'>Métricas operativas</div><div class='insight'>Calidad además de velocidad</div>"
   },
   {
    "title": "Dependencias",
-   "say": "Identifica proveedores, costos y plan de contingencia si plataforma o correo dejan de funcionar. Al revisar, incluye reembolsos, soporte, impuestos y tiempo propio. Ingreso bruto no es utilidad. Si la propuesta no cubre obligaciones y no resuelve una necesidad, cambiar o detenerse es válido. Ejemplo: Plan alternativo para proveedor. Compara el resultado con la hipótesis y conserva el periodo de medición.",
-   "board": "<div class='big'>Dependencias</div><div class=\"coins\"><span data-at='4'>Plan alternativo para proveedor</span><span data-at='4'>Ejemplo: Plan alternativo para proveedor.</span><span data-at='5'>Compara el resultado con la hipótesis y conserva</span></div>"
+   "say": "Con estas piezas, ya podemos decidir con criterio. Identifica proveedores, costos y plan de contingencia si plataforma o correo dejan de funcionar. El producto mínimo viable es la versión más pequeña que permite comprobar una hipótesis importante. No significa entregar algo inseguro o incompleto sin advertirlo. Retira funciones que no ayudan a resolver el problema y conserva las necesarias para una experiencia útil.",
+   "board": "<div class='big'>Dependencias</div><div class='insight'>Plan alternativo para proveedor</div>"
   },
   {
    "title": "Cierre",
-   "say": "Una buena automatización ahorra pasos sin dejar sola a la persona. Revisa fallos y conserva un canal de ayuda. El propósito de un primer lanzamiento es entregar una solución pequeña y aprender con honestidad. No garantiza crecimiento; valida que puedes atender a alguien de forma útil y sostenible. Ejemplo: Automatiza tareas, conserva atención. Programa una fecha de revisión para decidir si mejorar o detener el producto.",
-   "board": "<div class='big'>Cierre</div><div class=\"coins\"><span data-at='4'>Automatiza tareas, conserva atención</span><span data-at='4'>Ejemplo: Automatiza tareas, conserva atención.</span><span data-at='5'>Programa una fecha de revisión para decidir si</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Una buena automatización ahorra pasos sin dejar sola a la persona. Revisa fallos y conserva un canal de ayuda.",
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Automatiza tareas</span><span>conserva atención</span></div>"
   }
  ],
  "questions": [

@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "De idea a producto",
-   "say": "¡Bienvenido a la clase 1 del módulo 4! Hoy veremos «Economía de los productos digitales». Verás qué preguntas hacer antes de tomar una decisión. Un producto digital transforma conocimiento, contenido o software en una entrega remota; su economía incluye adquisición, soporte y mantenimiento. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: Entrega digital no significa costo cero. Registra horas de creación además de pagos directos y costos de plataforma.",
-   "board": "<div class='big'>Economía de los productos digitales</div><div class=\"coins\"><span data-at='6'>Entrega digital no significa costo cero</span><span data-at='6'>Ejemplo: Entrega digital no significa costo cero.</span><span data-at='7'>Registra horas de creación además de pagos directos</span></div>"
+   "say": "¡Bienvenido a la clase 1 del módulo 4! Hoy veremos «Economía de los productos digitales». Partimos de una situación concreta: Un curso cuesta 600 dólares producirlo y 2 dólares atender cada venta. Con 100 ventas hipotéticas, el costo antes de marketing sería 800 dólares. Al terminar, podrás comprender costos fijos y variables, costo marginal de entrega, distribución, soporte, margen y límites de la idea de escala. Un producto digital transforma conocimiento, contenido o software en una entrega remota; su economía incluye adquisición, soporte y mantenimiento. Un producto digital entrega información, herramientas o acceso mediante tecnología; no significa que sea fácil de vender ni que no tenga costos. El valor surge cuando resuelve un problema concreto para personas identificables y puede entregarse de forma confiable.",
+   "board": "<div class='big'>Economía de los productos digitales</div><div class='insight'>Entrega digital no significa costo cero</div>"
   },
   {
    "title": "Costo de creación",
-   "say": "Cuenta tiempo, herramientas, diseño, pruebas, cumplimiento y mantenimiento inicial, aunque aún no sean pagos en efectivo. Describe un caso reciente con contexto, frecuencia y consecuencia. Pregunta qué intentó la persona y qué le costó. Evita preguntar si compraría una idea hipotética sin mostrar condiciones reales. Ejemplo: Registra costo de creación y horas. Anota quién experimenta el problema y cuándo volvió a ocurrir.",
-   "board": "<div class='big'>Costo de creación</div><div class=\"coins\"><span data-at='4'>Registra costo de creación y horas</span><span data-at='4'>Ejemplo: Registra costo de creación y horas.</span><span data-at='5'>Anota quién experimenta el problema y cuándo volvió</span></div>"
+   "say": "Empecemos por el concepto. Cuenta tiempo, herramientas, diseño, pruebas, cumplimiento y mantenimiento inicial, aunque aún no sean pagos en efectivo.",
+   "board": "<div class='big'>Costo de creación</div><div class='insight'>Registra costo de creación y horas</div>"
   },
   {
    "title": "Costo por cliente",
-   "say": "Cada venta puede sumar cobro, almacenamiento, soporte, reembolso y licencias. Calcula costos variables por unidad. Registra lo que escuchas sin adornar. Distingue cita, patrón e interpretación; una anécdota ayuda a formular una hipótesis, pero no permite concluir que todo el mercado actúa igual. Ejemplo: Costo por venta además de creación. Guarda las respuestas sin datos personales y separa observación de interpretación.",
-   "board": "<div class='big'>Costo por cliente</div><div class=\"coins\"><span data-at='4'>Costo por venta además de creación</span><span data-at='4'>Ejemplo: Costo por venta además de creación.</span><span data-at='5'>Guarda las respuestas sin datos personales y separa</span></div>"
+   "say": "Con esa base, observemos una distinción importante. Cada venta puede sumar cobro, almacenamiento, soporte, reembolso y licencias. Calcula costos variables por unidad. Una entrevista sirve para aprender de experiencias reales, no para presionar a alguien a elogiar tu idea. Pregunta por la última vez que ocurrió el problema, el costo de la solución actual y qué intentó la persona. Registra frases y patrones, protegiendo sus datos.",
+   "board": "<div class='big'>Costo por cliente</div><div class='insight'>Costo por venta además de creación</div>"
   },
   {
    "title": "Margen ilustrativo",
-   "say": "Un curso cuesta 600 dólares producirlo y 2 por venta; con 100 ventas hipotéticas suma 800 de costo antes de marketing. Prueba la hipótesis más riesgosa primero. Si la demanda es incierta, un prototipo o una oferta transparente puede enseñar más que varias semanas construyendo funciones invisibles para usuarios. Ejemplo: $600 + 100 × $2 = $800. Define qué acción cuenta como evidencia y qué resultado sería insuficiente.",
-   "board": "<div class='big'>Margen ilustrativo</div><div class=\"coins\"><span data-at='3'>$600 + 100 × $2 = $800</span><span data-at='3'>Ejemplo: $600 + 100 × $2 = $800.</span><span data-at='4'>Define qué acción cuenta como evidencia y qué</span></div>"
+   "say": "Ahora veamos cómo se calcula. Un curso cuesta 600 dólares producirlo y 2 por venta; con 100 ventas hipotéticas suma 800 de costo antes de marketing. Al sustituir los datos, el cálculo queda así: $600 + 100 × $2 = $800.",
+   "board": "<div class='big'>Margen ilustrativo</div><div class='formula' data-at='2'>$600 + 100 × $2 = $800</div>"
   },
   {
    "title": "Escala con límites",
-   "say": "La misma descarga puede atender más personas, pero soporte, infraestructura y adquisición pueden crecer con el volumen. Protege la confianza: explica qué funciona, qué está en prueba y qué soporte existe. Si recibes un pago, cumple lo anunciado y ofrece una salida clara cuando no puedas entregar. Ejemplo: Más ventas también pueden exigir más soporte. Prueba que una persona completa la tarea antes de añadir funciones.",
-   "board": "<div class='big'>Escala con límites</div><div class=\"coins\"><span data-at='3'>Más ventas también pueden exigir más soporte</span><span data-at='3'>Ejemplo: Más ventas también pueden exigir más</span><span data-at='4'>Prueba que una persona completa la tarea antes</span></div>"
+   "say": "Sigamos el proceso con los datos del caso. La misma descarga puede atender más personas, pero soporte, infraestructura y adquisición pueden crecer con el volumen. El producto mínimo viable es la versión más pequeña que permite comprobar una hipótesis importante. No significa entregar algo inseguro o incompleto sin advertirlo. Retira funciones que no ayudan a resolver el problema y conserva las necesarias para una experiencia útil.",
+   "board": "<div class='big'>Escala con límites</div><div class='insight'>Más ventas también pueden exigir más soporte</div>"
   },
   {
    "title": "Distribución y cobro",
-   "say": "Plataformas y pasarelas cobran tarifas y pueden retener pagos. Incluye tiempos de liquidación y reglas de reembolso. El costo de adquirir clientes y atenderlos debe caber en el precio y en tu capacidad. No uses un supuesto de ventas altas para justificar un gasto que no podrías sostener. Ejemplo: Incluye cobro y tiempo de liquidación. Incluye soporte, reembolsos e impuestos al estimar el margen por venta.",
-   "board": "<div class='big'>Distribución y cobro</div><div class=\"coins\"><span data-at='4'>Incluye cobro y tiempo de liquidación</span><span data-at='4'>Ejemplo: Incluye cobro y tiempo de liquidación.</span><span data-at='5'>Incluye soporte, reembolsos e impuestos al estimar</span></div>"
+   "say": "El resultado por sí solo no cuenta toda la historia. Plataformas y pasarelas cobran tarifas y pueden retener pagos. Incluye tiempos de liquidación y reglas de reembolso.",
+   "board": "<div class='big'>Distribución y cobro</div><div class='insight'>Incluye cobro y tiempo de liquidación</div>"
   },
   {
    "title": "Valor y alternativa",
-   "say": "El cliente compara tu producto con tiempo, dinero y soluciones existentes; explica qué mejora y qué no resuelve. Mide acciones relacionadas con valor: tarea completada, acceso, uso, pago autorizado y resolución de problemas. Visitas y seguidores pueden ayudar a diagnosticar, pero no prueban por sí solos una empresa sostenible. Ejemplo: Propuesta clara frente a alternativas. Confirma el flujo de error y la salida manual antes de automatizar.",
-   "board": "<div class='big'>Valor y alternativa</div><div class=\"coins\"><span data-at='3'>Propuesta clara frente a alternativas</span><span data-at='3'>Ejemplo: Propuesta clara frente a alternativas.</span><span data-at='4'>Confirma el flujo de error y la salida manual antes</span></div>"
+   "say": "Comparemos las opciones con el mismo criterio. El cliente compara tu producto con tiempo, dinero y soluciones existentes; explica qué mejora y qué no resuelve. Automatiza tareas repetidas después de entender el proceso manual. Un flujo de pago, acceso, bienvenida y soporte debe tener confirmaciones y una salida para excepciones. Si una integración falla, la persona necesita una manera clara de pedir ayuda y recuperar acceso.",
+   "board": "<div class='big'>Valor y alternativa</div><div class='concepts'><span>Propuesta clara</span><span>alternativas</span></div>"
   },
   {
    "title": "Mantenimiento",
-   "say": "Actualiza contenido y seguridad; asigna recursos para reparar errores y atender cambios de plataforma. Una herramienta automática es útil cuando sus excepciones están previstas. Diseña estados de error, avisos y una vía humana de recuperación; un flujo rápido que abandona clientes no es una buena entrega. Ejemplo: Presupuesta mantenimiento. Mide acciones de personas pertinentes, no solo el volumen de visitas.",
-   "board": "<div class='big'>Mantenimiento</div><div class=\"coins\"><span data-at='3'>Presupuesta mantenimiento</span><span data-at='3'>Ejemplo: Presupuesta mantenimiento.</span><span data-at='4'>Mide acciones de personas pertinentes</span></div>"
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Actualiza contenido y seguridad; asigna recursos para reparar errores y atender cambios de plataforma.",
+   "board": "<div class='big'>Mantenimiento</div><div class='insight'>Presupuesta mantenimiento</div>"
   },
   {
    "title": "Propiedad intelectual",
-   "say": "Confirma licencias de imágenes, música, software y materiales de terceros. No reutilices contenido sin permiso. Recoge solo información necesaria y comunica el uso. Protege cuentas, propiedad intelectual y datos de clientes; consulta normas de privacidad y venta digital vigentes en tu jurisdicción. Ejemplo: Usa contenido propio o autorizado. Agrupa dudas repetidas y protege la identidad de quienes las plantearon.",
-   "board": "<div class='big'>Propiedad intelectual</div><div class=\"coins\"><span data-at='4'>Usa contenido propio o autorizado</span><span data-at='4'>Ejemplo: Usa contenido propio o autorizado.</span><span data-at='5'>Agrupa dudas repetidas y protege la identidad</span></div>"
+   "say": "Pongamos este razonamiento a prueba con un caso. Confirma licencias de imágenes, música, software y materiales de terceros. No reutilices contenido sin permiso. El soporte y las devoluciones son parte del producto. Define plazos de respuesta realistas, una forma de reportar problemas y un proceso de reembolso acorde con la ley local. Usa las dudas repetidas para mejorar instrucciones, pero no publiques datos de clientes.",
+   "board": "<div class='big'>Propiedad intelectual</div><div class='concepts'><span>Usa contenido propio</span><span>autorizado</span></div>"
   },
   {
    "title": "Caso de economía",
-   "say": "100 ventas de un producto de 20 dólares generan 2,000 brutos; resta cobro, devoluciones, adquisición, impuestos y soporte. Los comentarios ayudan si vuelven a una decisión concreta. Agrupa patrones, prioriza por impacto y prueba una mejora. No persigas cada solicitud aislada ni escondas reseñas negativas legítimas. Un curso cuesta 600 dólares producirlo y 2 dólares atender cada venta. Con 100 ventas hipotéticas, el costo antes de marketing sería 800 dólares. Ejemplo: 100 × $20 = $2,000 brutos, no utilidad. Asigna presupuesto, responsable y condición de pausa antes de publicar.",
-   "board": "<div class='big'>Caso de economía</div><div class=\"coins\"><span data-at='4'>Un curso cuesta 600 dólares producirlo y 2 dólares</span><span data-at='6'>100 × $20 = $2,000 brutos, no utilidad</span><span data-at='6'>Ejemplo: 100 × $20 = $2,000 brutos, no utilidad.</span><span data-at='7'>Asigna presupuesto</span></div>"
+   "say": "Hay una confusión frecuente que conviene despejar. 100 ventas de un producto de 20 dólares generan 2,000 brutos; resta cobro, devoluciones, adquisición, impuestos y soporte. Al sustituir los datos, el cálculo queda así: 100 × $20 = $2,000 brutos, no utilidad.",
+   "board": "<div class='big'>Caso de economía</div><div class='formula' data-at='2'>100 × $20 = $2,000 brutos, no utilidad</div>"
   },
   {
    "title": "Punto de equilibrio",
-   "say": "Divide costos fijos por margen por venta, bajo supuestos explícitos. No confundas el cálculo con una predicción de ventas. Al revisar, incluye reembolsos, soporte, impuestos y tiempo propio. Ingreso bruto no es utilidad. Si la propuesta no cubre obligaciones y no resuelve una necesidad, cambiar o detenerse es válido. Ejemplo: Equilibrio depende del margen neto. Compara el resultado con la hipótesis y conserva el periodo de medición.",
-   "board": "<div class='big'>Punto de equilibrio</div><div class=\"coins\"><span data-at='5'>Equilibrio depende del margen neto</span><span data-at='5'>Ejemplo: Equilibrio depende del margen neto.</span><span data-at='6'>Compara el resultado con la hipótesis y conserva</span></div>"
+   "say": "Con estas piezas, ya podemos decidir con criterio. Divide costos fijos por margen por venta, bajo supuestos explícitos. No confundas el cálculo con una predicción de ventas. Mide pocos indicadores conectados con la hipótesis: activación, uso, pago, reembolso y recomendación voluntaria. Define su fórmula y periodo. Si una métrica sube pero también suben quejas o devoluciones, investiga antes de llamarlo éxito.",
+   "board": "<div class='big'>Punto de equilibrio</div><div class='insight'>Equilibrio depende del margen neto</div>"
   },
   {
    "title": "Cierre",
-   "say": "Evalúa si el ingreso neto puede sostener desarrollo, adquisición y soporte antes de llamar rentable a una idea. El propósito de un primer lanzamiento es entregar una solución pequeña y aprender con honestidad. No garantiza crecimiento; valida que puedes atender a alguien de forma útil y sostenible. Ejemplo: Margen, volumen y servicio en conjunto. Programa una fecha de revisión para decidir si mejorar o detener el producto.",
-   "board": "<div class='big'>Cierre</div><div class=\"coins\"><span data-at='3'>Margen, volumen y servicio en conjunto</span><span data-at='3'>Ejemplo: Margen, volumen y servicio en conjunto.</span><span data-at='4'>Programa una fecha de revisión para decidir si</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Evalúa si el ingreso neto puede sostener desarrollo, adquisición y soporte antes de llamar rentable a una idea.",
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Margen</span><span>volumen y servicio en conjunto</span></div>"
   }
  ],
  "questions": [

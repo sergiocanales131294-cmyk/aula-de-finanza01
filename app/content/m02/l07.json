@@ -6,62 +6,62 @@
   {
    "title": "Qué es rotar capital",
    "say": "¡Bienvenido a la clase 7 del módulo 2! Hoy veremos «Plataformas P2P y rotación de capital». Toma en mente una situación cotidiana y la usaremos como guía. Rotar capital es reutilizar fondos después de completar una operación, con la intención de realizar otra. Repetir el ciclo no crea margen por sí solo y puede aumentar la exposición a fraude, retrasos, cambios de precio y controles de la plataforma. Antes de pensar en volumen, documenta una operación de principio a fin y mide tiempo, costos, errores y saldo realmente disponible. No uses dinero destinado a alquiler, comida, deuda o emergencia. La actividad puede estar restringida por términos del servicio o por regulación local.",
-   "board": "<div class='big'>Plataformas P2P y rotación de capital</div><div class=\"coins\"><span data-at='3'>Rotar capital es reutilizar fondos después</span><span data-at='5'>Antes de pensar en volumen, documenta una operación</span><span data-at='7'>La actividad puede estar restringida por términos</span></div>"
+   "board": "<div class='big'>Plataformas P2P y rotación de capital</div><div class='concepts'><span>Plataformas</span><span>P2P</span><span>rotación</span><span>capital</span></div>"
   },
   {
    "title": "Capital de trabajo",
    "say": "El capital de trabajo es el dinero que necesitas para sostener la actividad mientras cobros y pagos ocurren en momentos distintos. Si compras un activo por quinientos dólares, ese monto puede quedar inmovilizado mientras esperas el pago de la contraparte o la confirmación de la plataforma. Un negocio con margen esperado positivo puede quedarse sin liquidez si los fondos se retrasan. Calcula cuánto debe permanecer disponible para completar órdenes abiertas y cubrir gastos, sin tratar ese monto como ganancia o ahorro personal.",
-   "board": "<div class='big'>Capital de trabajo</div><div class=\"coins\"><span data-at='1'>Si compras un activo por quinientos dólares, ese</span><span data-at='2'>Un negocio con margen esperado positivo puede</span><span data-at='3'>Calcula cuánto debe permanecer disponible</span></div>"
+   "board": "<div class='big'>Capital de trabajo</div><div class='concepts'><span>Capital</span></div>"
   },
   {
    "title": "Margen antes y después de costos",
    "say": "Supón que una operación de quinientos dólares ofrece una diferencia bruta de cinco dólares. Si la transferencia cuesta dos, la conversión uno y el retiro otro dólar, el margen restante es uno antes de impuestos, tiempo y riesgo de disputa. Registra cada cargo y usa el importe efectivamente recibido. No compares precio publicado con precio de referencia sin incluir el costo de mover fondos. Una operación puede tener margen negativo aunque el precio de venta sea superior al de compra.",
-   "board": "<div class='big'>Margen antes y después de costos</div><div class=\"coins\"><span data-at='0'>una operación de quinientos dólares ofrece</span></div>"
+   "board": "<div class='big'>Margen antes y después de costos</div><div class='concepts'><span>Margen</span><span>costos</span></div>"
   },
   {
    "title": "Tiempo del ciclo",
    "say": "Mide el tiempo desde que reservas fondos hasta que puedes volver a usarlos de forma segura. Una operación que parece rentable en un día puede tardar varios días por revisión, banco o disputa. Si el capital queda bloqueado, no está disponible para otra orden. No apresures liberaciones para aumentar rotación. Calcula escenarios de retraso y establece un máximo de órdenes abiertas que puedas verificar personalmente. La rapidez no compensa una transferencia no confirmada ni una vulneración de las reglas.",
-   "board": "<div class='big'>Tiempo del ciclo</div><div class=\"coins\"><span data-at='2'>Si el capital queda bloqueado, no está disponible</span><span data-at='4'>Calcula escenarios de retraso y establece un máximo</span><span data-at='5'>La rapidez no compensa una transferencia no</span></div>"
+   "board": "<div class='big'>Tiempo del ciclo</div><div class='concepts'><span>Tiempo</span><span>ciclo</span></div>"
   },
   {
    "title": "Riesgo de precio",
    "say": "El valor de un activo puede moverse mientras esperas completar la siguiente operación. Si compras a un precio y el mercado cambia antes de vender, el margen esperado puede desaparecer. Decide de antemano qué variación puedes tolerar y cómo pausar nuevas órdenes. No confundas una diferencia momentánea con arbitraje sin riesgo: hay demoras, límites, comisiones y riesgo de contraparte. Evita mantener inventario que no puedas asumir si pierde valor o si la plataforma restringe retiros.",
-   "board": "<div class='big'>Riesgo de precio</div><div class=\"coins\"><span data-at='1'>Si compras a un precio y el mercado</span><span data-at='2'>Decide de antemano qué variación puedes tolerar</span><span data-at='4'>Evita mantener inventario que no puedas asumir si</span></div>"
+   "board": "<div class='big'>Riesgo de precio</div><div class='flow'><span>Riesgo</span><span>Impacto</span><span>Cobertura</span></div>"
   },
   {
    "title": "Límites y reglas",
    "say": "Las plataformas y entidades de pago pueden imponer límites diarios, revisión de identidad, reservas o suspensión de cuenta. No intentes eludir controles mediante cuentas ajenas, datos falsos o fragmentación deliberada de movimientos. Lee términos y requisitos antes de publicar una oferta. Si un límite afecta la actividad, pausa y solicita explicación por soporte oficial. La cuenta puede congelarse aunque el usuario crea haber seguido una práctica común. Cumplir los procesos protege mejor que perseguir volumen sin autorización.",
-   "board": "<div class='big'>Límites y reglas</div><div class=\"coins\"><span data-at='2'>Lee términos y requisitos antes de publicar</span><span data-at='4'>La cuenta puede congelarse aunque el usuario crea</span><span data-at='5'>Cumplir los procesos protege mejor que perseguir</span></div>"
+   "board": "<div class='big'>Límites y reglas</div><div class='concepts'><span>Límites</span><span>reglas</span></div>"
   },
   {
    "title": "Capital no es ganancia",
    "say": "Separa saldo propio, activos en tránsito, órdenes pendientes, pagos recibidos sin conciliar, comisiones y ganancia neta. Si empezaste con mil dólares y el saldo actual muestra mil veinte, no concluyas que ganaste veinte hasta restar obligaciones, retiros, costos y diferencias de valoración. Un registro por operación permite reconciliar el resultado. Mantén cuentas personales y de actividad separadas cuando corresponda y consulta obligaciones locales. No uses fondos de terceros ni mezcles depósitos cuya procedencia no puedes verificar.",
-   "board": "<div class='big'>Capital no es ganancia</div><div class=\"coins\"><span data-at='1'>Si empezaste con mil dólares y el saldo actual</span></div>"
+   "board": "<div class='big'>Capital no es ganancia</div><div class='concepts'><span>Capital</span><span>ganancia</span></div>"
   },
   {
    "title": "Prueba pequeña y controles",
    "say": "Si decides explorar una actividad permitida, define límites conservadores y prueba con un monto cuya pérdida puedas soportar. Comprueba primero identidad de la contraparte según los mecanismos disponibles, instrucciones de pago y procedimiento de disputa. Usa autenticación robusta y un dispositivo seguro. No eleves el monto por una sola operación exitosa. Una prueba pequeña no garantiza seguridad futura; solo puede revelar fricciones básicas. Detén la actividad si se presentan solicitudes inusuales, pagos de terceros o bloqueos que no comprendes.",
-   "board": "<div class='big'>Prueba pequeña y controles</div><div class=\"coins\"><span data-at='2'>Usa autenticación robusta y un dispositivo seguro.</span><span data-at='4'>Una prueba pequeña no garantiza seguridad futura</span><span data-at='5'>Detén la actividad si se presentan solicitudes</span></div>"
+   "board": "<div class='big'>Prueba pequeña y controles</div><div class='concepts'><span>pequeña</span><span>controles</span></div>"
   },
   {
    "title": "Reserva para incidencias",
    "say": "Mantén recursos separados para reembolsos legítimos, cargos y retrasos, y no comprometas todo tu capital en ofertas abiertas. El monto de reserva depende de la actividad y no hay una proporción universal. Planifica qué harías ante fraude, revisión, caída del servicio o problema bancario. Guarda contactos oficiales y evidencia. Si un pago se reclama después de una liberación, coopera con la investigación a través de canales formales; no envíes dinero adicional a alguien que prometa desbloquear tu cuenta.",
-   "board": "<div class='big'>Reserva para incidencias</div><div class=\"coins\"><span data-at='2'>Planifica qué harías ante fraude</span><span data-at='4'>Si un pago se reclama después de</span><span data-at='4'>Si un pago se reclama después de una liberación</span></div>"
+   "board": "<div class='big'>Reserva para incidencias</div><div class='concepts'><span>Reserva</span><span>incidencias</span></div>"
   },
   {
    "title": "Caso de ciclo completo",
    "say": "Un comerciante usa quinientos dólares, espera dos horas y recibe un margen bruto de cinco. Paga dos dólares de transferencia y uno de retiro; su margen queda en dos, sin valorar aún tiempo ni impuestos. Si el siguiente ciclo demora un día, no puede contar esos quinientos como disponibles durante la espera. Anota capital, hora, costo, evidencia y saldo conciliado. Si una sola disputa supera los dos dólares, la operación repetida puede terminar en pérdida. El cálculo ilustra por qué importan los datos, no solo el volumen.",
-   "board": "<div class='big'>Caso de ciclo completo</div><div class=\"coins\"><span data-at='0'>Un comerciante usa quinientos dólares</span><span data-at='1'>Paga dos dólares de transferencia y uno de retiro</span></div>"
+   "board": "<div class='big'>Caso de ciclo completo</div><div class='case-value'>Ciclo · capital $500</div><div class='concepts'><span>Margen bruto +$5</span><span>Transferencia −$2</span><span>Retiro −$1</span><span>Neto $2 · ciclo de 2 horas</span></div>"
   },
   {
    "title": "Indicadores útiles",
    "say": "Revisa margen neto por operación, porcentaje de operaciones completadas, tiempo de inmovilización, costos, incidencias y fondos pendientes. No uses volumen total como medida de éxito. Un indicador puede mejorar mientras aumenta el riesgo, por ejemplo más operaciones con mayor número de reclamaciones. Compara periodos equivalentes y conserva explicaciones de cambios. Si no puedes determinar de dónde surge una diferencia, pausa el crecimiento y reconcilia. Los números sirven para detener una actividad además de ampliarla.",
-   "board": "<div class='big'>Indicadores útiles</div><div class=\"coins\"><span data-at='2'>Un indicador puede mejorar mientras aumenta</span><span data-at='5'>Los números sirven para detener una actividad además</span></div>"
+   "board": "<div class='big'>Indicadores útiles</div><div class='concepts'><span>Indicadores</span><span>útiles</span></div>"
   },
   {
    "title": "Decidir si continuar",
    "say": "Antes de rotar capital, comprueba legalidad, términos, capacidad de cubrir una pérdida, procedimientos y contabilidad. Escribe una condición de pausa, como una disputa sin resolver, un pago de tercero o un cargo inesperado. Define también un límite de tiempo y capital. Si la actividad compite con trabajo, salud o pagos importantes, considera detenerla. La rotación no es ingreso pasivo ni una rentabilidad fija. El resultado depende de precio, contraparte, costos, cumplimiento y acceso efectivo al dinero.",
-   "board": "<div class='big'>Decidir si continuar</div><div class=\"coins\"><span data-at='2'>Define también un límite de tiempo y capital.</span><span data-at='4'>La rotación no es ingreso pasivo ni</span><span data-at='4'>La rotación no es ingreso pasivo ni una rentabilidad</span></div>"
+   "board": "<div class='big'>Decidir si continuar</div><div class='concepts'><span>Decidir</span><span>continuar</span></div>"
   }
  ],
  "questions": [

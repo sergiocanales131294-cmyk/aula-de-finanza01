@@ -307,7 +307,7 @@ def done_keys(uid):
 class _BoardSanitizer(HTMLParser):
     """Whitelist mínima para HTML de pizarra dentro de los JSON de lecciones."""
     ALLOWED = {"div", "span"}
-    CLASSES = {"big", "coins", "bars"}
+    CLASSES = {"big", "coins", "bars", "formula", "flow", "concepts", "case-branches", "case-value", "case-rule", "allocation", "insight"}
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.parts = []
@@ -345,15 +345,21 @@ def _prepare_lesson(data, official_title=None):
     if official_title and data["steps"] and isinstance(data["steps"][0], dict):
         first = data["steps"][0]
         board = str(first.get("board", ""))
-        heading = r"""(<div\b[^>]*class=['"][^'"]*\bbig\b[^'"]*['"][^>]*>).*?(</div>)"""
-        board, count = re.subn(heading, lambda match: match.group(1) + escape(official_title) + match.group(2),
+        heading = r"""<div[^>]*class=['"][^'"]*big[^'"]*['"][^>]*>.*?</div>"""
+        board, count = re.subn(heading, f'<div class="big">{escape(official_title)}</div>',
                                board, count=1, flags=re.IGNORECASE | re.DOTALL)
         if not count:
             board = f"<div class='big'>{escape(official_title)}</div>" + board
         first["board"] = board
         data["title"] = official_title
+    spoken_title = re.sub(r"\s*\(integrador\)\s*$", "", official_title or "", flags=re.IGNORECASE)
     for step in data["steps"]:
         if isinstance(step, dict):
+            say = str(step.get("say", ""))
+            if spoken_title and spoken_title != official_title:
+                say = re.sub(re.escape(official_title), lambda match: spoken_title[0].lower() + spoken_title[1:]
+                             if match.group(0)[:1].islower() else spoken_title, say, flags=re.IGNORECASE)
+            step["say"] = say
             step["board"] = sanitize_board(step.get("board", ""))
     video = str(data.get("video_url", ""))
     data["video_url"] = video if video.startswith("https://") else ""

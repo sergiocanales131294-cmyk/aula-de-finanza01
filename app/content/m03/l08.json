@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Comisión porcentual",
-   "say": "¡Bienvenido a la clase 8 del módulo 3! Hoy veremos «Costos, comisiones e impuestos al invertir». Toma en mente una situación cotidiana y la usaremos como guía. Una comisión anual porcentual se calcula sobre el saldo sujeto al cargo. Confirma si se cobra además de costos de transacción. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Tasa aplicada al saldo y periodo. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
-   "board": "<div class='big'>Costos, comisiones e impuestos al invertir</div><div class=\"coins\"><span data-at='7'>Tasa aplicada al saldo y periodo</span><span data-at='7'>Ejemplo: Tasa aplicada al saldo y periodo.</span><span data-at='8'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
+   "say": "¡Bienvenido a la clase 8 del módulo 3! Hoy veremos «Costos, comisiones e impuestos al invertir». Partimos de una situación concreta: En 10,000 dólares, una comisión anual de 1 por ciento equivale a 100 dólares por año antes de otros cargos y rendimientos. Al terminar, podrás comparar costos explícitos e implícitos, impuestos locales, cambio de moneda, rotación y resultado neto a distintos plazos. Una comisión anual porcentual se calcula sobre el saldo sujeto al cargo. Confirma si se cobra además de costos de transacción. El costo total incluye administración, transacción, custodia, cambio de moneda, impuestos y tiempo. Compara cifras netas y consulta obligaciones locales. Un cargo pequeño que se repite durante muchos años puede reducir el capital, aunque no aparezca destacado en la publicidad.",
+   "board": "<div class='big'>Costos, comisiones e impuestos al invertir</div><div class='insight'>Tasa aplicada al saldo y periodo</div>"
   },
   {
    "title": "Costos de compra y venta",
-   "say": "Diferenciales, corretaje y conversión reducen el capital invertido. Revisa monto mínimo y forma de cobro. Separa el hecho verificable de tu interpretación y de lo que todavía supones. Anota fuente, moneda, plazo y fecha. Esa disciplina evita que una cifra de publicidad se convierta en una conclusión personal. Ejemplo: Costo de entrada y salida. Guarda la fuente de la tasa y la fecha en que consultaste sus condiciones.",
-   "board": "<div class='big'>Costos de compra y venta</div><div class=\"coins\"><span data-at='5'>Costo de entrada y salida</span><span data-at='5'>Ejemplo: Costo de entrada y salida.</span><span data-at='6'>Guarda la fuente de la tasa y la fecha en</span></div>"
+   "say": "Empecemos por el concepto. Diferenciales, corretaje y conversión reducen el capital invertido. Revisa monto mínimo y forma de cobro.",
+   "board": "<div class='big'>Costos de compra y venta</div><div class='insight'>Costo de entrada y salida</div>"
   },
   {
    "title": "Caso de comisión",
-   "say": "Una comisión de 1 por ciento sobre 10,000 dólares equivale a 100 al año antes de otras tarifas. Compara opciones en condiciones equivalentes. Usa el mismo monto, periodo, moneda y costos, e incluye un escenario desfavorable. Un cálculo exacto bajo supuestos débiles sigue siendo una estimación frágil. Ejemplo: $10,000 × 1% = $100/año. Escribe qué pérdida puedes tolerar sin afectar obligaciones cercanas ni reserva.",
-   "board": "<div class='big'>Caso de comisión</div><div class=\"coins\"><span data-at='4'>$10,000 × 1% = $100/año</span><span data-at='4'>Ejemplo: $10,000 × 1% = $100/año.</span><span data-at='5'>Escribe qué pérdida puedes tolerar sin afectar</span></div>"
+   "say": "Con esa base, observemos una distinción importante. Una comisión de 1 por ciento sobre 10,000 dólares equivale a 100 al año antes de otras tarifas. Al sustituir los datos, el cálculo queda así: $10,000 × 1% = $100/año. Una política escrita ayuda a seguir un proceso durante subidas y caídas. Define propósito, horizonte, liquidez, límites de riesgo, diversificación y frecuencia de revisión. No hace falta predecir cada noticia: establece con anticipación qué cambios justificarían una decisión.",
+   "board": "<div class='big'>Caso de comisión</div><div class='formula' data-at='2'>$10,000 × 1% = $100/año</div>"
   },
   {
    "title": "Efecto acumulado",
-   "say": "Un costo repetido reduce el capital que permanece invertido. Compara escenarios netos en el mismo horizonte. Al revisar el ejemplo, pregunta quién paga, por qué y bajo qué condiciones. Si la respuesta depende de encontrar a otra persona que compre más caro, identifica la contraparte y la posibilidad de no poder salir. Ejemplo: Repite el cálculo durante el plazo. Compara el costo total con una alternativa sencilla de liquidez conocida.",
-   "board": "<div class='big'>Efecto acumulado</div><div class=\"coins\"><span data-at='4'>Repite el cálculo durante el plazo</span><span data-at='4'>Ejemplo: Repite el cálculo durante el plazo.</span><span data-at='5'>Compara el costo total con una alternativa sencilla</span></div>"
+   "say": "Ahora veamos cómo se calcula. Un costo repetido reduce el capital que permanece invertido. Compara escenarios netos en el mismo horizonte.",
+   "board": "<div class='big'>Efecto acumulado</div><div class='insight'>Repite el cálculo durante el plazo</div>"
   },
   {
    "title": "Impuestos",
-   "say": "Ganancias, dividendos e intereses pueden tener tratamientos diferentes. Consulta fuentes oficiales y asesoría local; no existe una regla fiscal universal. La información histórica puede ilustrar variaciones, pero no establece qué ocurrirá. Revisa periodo, muestra y método; no extrapoles una racha favorable como si fuera una regla del activo. Ejemplo: Impuesto depende del ingreso y jurisdicción. Revisa posiciones superpuestas antes de afirmar que la cartera está diversificada.",
-   "board": "<div class='big'>Impuestos</div><div class=\"coins\"><span data-at='4'>Impuesto depende del ingreso y jurisdicción</span><span data-at='4'>Ejemplo: Impuesto depende del ingreso</span><span data-at='5'>Revisa posiciones superpuestas antes de afirmar</span></div>"
+   "say": "Sigamos el proceso con los datos del caso. Ganancias, dividendos e intereses pueden tener tratamientos diferentes. Consulta fuentes oficiales y asesoría local; no existe una regla fiscal universal. La inversión es una decisión dentro de un plan financiero, no un sustituto de presupuesto o reserva. Protege necesidades y obligaciones cercanas primero. Tu resultado real depende de aportes, costos, impuestos, mercados, conducta y tiempo; ninguna clase elimina esa incertidumbre.",
+   "board": "<div class='big'>Impuestos</div><div class='insight'>Impuesto depende del ingreso y jurisdicción</div>"
   },
   {
    "title": "Rotación",
-   "say": "Comprar y vender con frecuencia agrega cargos, impuestos potenciales y decisiones. Evalúa si cada operación responde a una regla documentada. Piensa en la liquidez como una condición, no como un beneficio abstracto. Si aparece una necesidad urgente, vender puede implicar demora, descuento o penalidad; mantén una alternativa para obligaciones cercanas. Ejemplo: Más transacciones pueden elevar costos. Marca la fecha de uso del dinero y calcula cuánto acceso necesitas.",
-   "board": "<div class='big'>Rotación</div><div class=\"coins\"><span data-at='4'>Más transacciones pueden elevar costos</span><span data-at='4'>Ejemplo: Más transacciones pueden elevar costos.</span><span data-at='5'>Marca la fecha de uso del dinero y calcula cuánto</span></div>"
+   "say": "El resultado por sí solo no cuenta toda la historia. Comprar y vender con frecuencia agrega cargos, impuestos potenciales y decisiones. Evalúa si cada operación responde a una regla documentada.",
+   "board": "<div class='big'>Rotación</div><div class='insight'>Más transacciones pueden elevar costos</div>"
   },
   {
    "title": "Cambio de moneda",
-   "say": "La conversión puede añadir tarifas y exposición cambiaria. Incluye ambas al calcular el resultado en la moneda de tu meta. Evalúa también costos de conducta: una estrategia que requiere reaccionar cada hora puede inducir errores o no ser sostenible. Elige un proceso que puedas entender, registrar y revisar con calma. Ejemplo: Comisión más variación de tipo de cambio. Espera el intervalo definido antes de responder a una subida o caída.",
-   "board": "<div class='big'>Cambio de moneda</div><div class=\"coins\"><span data-at='4'>Comisión más variación de tipo de cambio</span><span data-at='4'>Ejemplo: Comisión más variación de tipo de cambio.</span><span data-at='5'>Espera el intervalo definido antes de responder</span></div>"
+   "say": "Comparemos las opciones con el mismo criterio. La conversión puede añadir tarifas y exposición cambiaria. Incluye ambas al calcular el resultado en la moneda de tu meta. Todo rendimiento esperado debe leerse junto al riesgo de pérdida, el plazo y la posibilidad de retirar. Compara alternativas con la misma moneda y horizonte; una tasa mayor no significa automáticamente una decisión mejor ni apropiada para cada persona.",
+   "board": "<div class='big'>Cambio de moneda</div><div class='insight'>Comisión más variación de tipo de cambio</div>"
   },
   {
    "title": "Conflictos de interés",
-   "say": "Pregunta si quien recomienda recibe comisiones, incentivos o pagos por dirigir tu inversión a un producto. Antes de actuar, comprueba quién custodia los fondos y qué recurso tienes si surge una disputa. Un intermediario puede fallar, cambiar términos o limitar retiros; verifica documentos y jurisdicción. Ejemplo: Pregunta quién cobra y por qué. Incluye cargos e impuestos aplicables en el registro de cada operación.",
-   "board": "<div class='big'>Conflictos de interés</div><div class=\"coins\"><span data-at='3'>Pregunta quién cobra y por qué</span><span data-at='3'>Ejemplo: Pregunta quién cobra y por qué.</span><span data-at='4'>Incluye cargos e impuestos aplicables en el registro</span></div>"
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Pregunta si quien recomienda recibe comisiones, incentivos o pagos por dirigir tu inversión a un producto.",
+   "board": "<div class='big'>Conflictos de interés</div><div class='insight'>Pregunta quién cobra y por qué</div>"
   },
   {
    "title": "Comparar costo neto",
-   "say": "Compara los documentos de costos, no solo una cifra publicitaria. Revisa gastos del fondo, custodia, negociación e impuestos. No busques una respuesta universal. Dos personas con ingresos, dependientes, deudas y fechas distintas pueden necesitar decisiones diferentes. Este material enseña criterios generales, no reemplaza una recomendación regulada personalizada. Ejemplo: Compara mismo monto y periodo. Verifica licencias y custodia sin usar enlaces enviados por el promotor.",
-   "board": "<div class='big'>Comparar costo neto</div><div class=\"coins\"><span data-at='5'>Compara mismo monto y periodo</span><span data-at='5'>Ejemplo: Compara mismo monto y periodo.</span><span data-at='6'>Verifica licencias y custodia sin usar enlaces</span></div>"
+   "say": "Pongamos este razonamiento a prueba con un caso. Compara los documentos de costos, no solo una cifra publicitaria. Revisa gastos del fondo, custodia, negociación e impuestos. Una cartera indexada intenta seguir una regla o índice; no elimina caídas ni garantiza que el índice sea adecuado. Lee metodología, concentración, moneda, domicilio, custodio y costo total. El nombre ETF describe un formato de negociación, no una garantía de seguridad.",
+   "board": "<div class='big'>Comparar costo neto</div><div class='insight'>Compara mismo monto y periodo</div>"
   },
   {
    "title": "Caso de resultado neto",
-   "say": "Si un fondo produce 300 dólares antes de cargos y los costos suman 100, quedan 200 antes de impuestos y otras variaciones. Una vez definida la regla, registra por qué la elegiste y qué evento la cambiaría. No conviertas cada variación pequeña en una orden; revisa cuando haya nueva información relevante o cambie tu situación. En 10,000 dólares, una comisión anual de 1 por ciento equivale a 100 dólares por año antes de otros cargos y rendimientos. Ejemplo: $300 − $100 = $200 antes de impuestos. Registra los límites de tu política y quién está autorizado a modificarlos.",
-   "board": "<div class='big'>Caso de resultado neto</div><div class=\"coins\"><span data-at='3'>En 10,000 dólares, una comisión anual de 1</span><span data-at='4'>$300 − $100 = $200 antes de impuestos</span><span data-at='4'>Ejemplo: $300 − $100 = $200 antes de impuestos.</span><span data-at='5'>Registra los límites de tu política y quién está</span></div>"
+   "say": "Hay una confusión frecuente que conviene despejar. Si un fondo produce 300 dólares antes de cargos y los costos suman 100, quedan 200 antes de impuestos y otras variaciones. Al sustituir los datos, el cálculo queda así: $300 − $100 = $200 antes de impuestos.",
+   "board": "<div class='big'>Caso de resultado neto</div><div class='formula' data-at='2'>$300 − $100 = $200 antes de impuestos</div>"
   },
   {
    "title": "Registro",
-   "say": "Guarda confirmaciones, estados y base de costo en un lugar seguro. La documentación facilita impuestos y revisión de errores. Al cerrar, explica la decisión en una frase y señala el riesgo principal. Si necesitas usar palabras que no entiendes o no puedes describir la posible pérdida, todavía falta investigar. Ejemplo: Fecha, monto, costo y comprobante. Revisa la decisión con datos nuevos, no con una promesa de rendimiento.",
-   "board": "<div class='big'>Registro</div><div class=\"coins\"><span data-at='4'>Fecha, monto, costo y comprobante</span><span data-at='4'>Ejemplo: Fecha, monto, costo y comprobante.</span><span data-at='5'>Revisa la decisión con datos nuevos</span></div>"
+   "say": "Con estas piezas, ya podemos decidir con criterio. Guarda confirmaciones, estados y base de costo en un lugar seguro. La documentación facilita impuestos y revisión de errores. El horizonte debe corresponder al momento real en que usarás el dinero, no solo a una edad o etiqueta. Si la fecha es rígida, deja margen para retrasos y caídas. Evita depender de vender un activo volátil justo cuando vence la meta.",
+   "board": "<div class='big'>Registro</div><div class='concepts'><span>Fecha</span><span>monto</span><span>costo y comprobante</span></div>"
   },
   {
    "title": "Cierre",
-   "say": "El rendimiento relevante es el que queda después de costos y obligaciones aplicables. Verifica las reglas locales antes de tomar decisiones. La práctica de hoy es educativa. Puedes usar cifras ficticias y no hace falta invertir ni compartir datos personales para completar el ejercicio. La prioridad es entender el proceso y reconocer límites. Ejemplo: Mira el resultado neto, no el anuncio. Conserva una alternativa si el resultado o el acceso no cumplen lo esperado.",
-   "board": "<div class='big'>Cierre</div><div class=\"coins\"><span data-at='5'>Mira el resultado neto, no el anuncio</span><span data-at='5'>Ejemplo: Mira el resultado neto, no el anuncio.</span><span data-at='6'>Conserva una alternativa si el resultado o el acceso</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. El rendimiento relevante es el que queda después de costos y obligaciones aplicables. Verifica las reglas locales antes de tomar decisiones.",
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Mira el resultado neto</span><span>no el anuncio</span></div>"
   }
  ],
  "questions": [

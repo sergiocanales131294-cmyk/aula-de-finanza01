@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Fecha de la meta",
-   "say": "¡Bienvenido a la clase 6 del módulo 3! Hoy veremos «Horizonte temporal y objetivos». Iremos del concepto a un cálculo o ejemplo que puedas revisar. Empieza por la fecha y flexibilidad del uso. Un plazo largo permite esperar más, pero no garantiza que el activo se recupere a tiempo. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Fecha de uso primero. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
-   "board": "<div class='big'>Horizonte temporal y objetivos</div><div class=\"coins\"><span data-at='7'>Fecha de uso primero</span><span data-at='7'>Ejemplo: Fecha de uso primero.</span><span data-at='8'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
+   "say": "¡Bienvenido a la clase 6 del módulo 3! Hoy veremos «Horizonte temporal y objetivos». Partimos de una situación concreta: Una matrícula de 2,000 dólares dentro de un año y un retiro dentro de veinte años no toleran el mismo nivel de volatilidad. Al terminar, podrás vincular fecha de uso, tolerancia a pérdidas, liquidez y asignación; distinguir una meta cercana de una de largo plazo. Empieza por la fecha y flexibilidad del uso. Un plazo largo permite esperar más, pero no garantiza que el activo se recupere a tiempo. El horizonte debe corresponder al momento real en que usarás el dinero, no solo a una edad o etiqueta. Si la fecha es rígida, deja margen para retrasos y caídas. Evita depender de vender un activo volátil justo cuando vence la meta.",
+   "board": "<div class='big'>Horizonte temporal y objetivos</div><div class='insight'>Fecha de uso primero</div>"
   },
   {
    "title": "Horizonte y volatilidad",
-   "say": "Un activo volátil puede ser inadecuado para una meta cercana, porque una caída justo antes del pago reduce el dinero disponible. Separa el hecho verificable de tu interpretación y de lo que todavía supones. Anota fuente, moneda, plazo y fecha. Esa disciplina evita que una cifra de publicidad se convierta en una conclusión personal. Ejemplo: Meta próxima necesita liquidez. Guarda la fuente de la tasa y la fecha en que consultaste sus condiciones.",
-   "board": "<div class='big'>Horizonte y volatilidad</div><div class=\"coins\"><span data-at='4'>Meta próxima necesita liquidez</span><span data-at='4'>Ejemplo: Meta próxima necesita liquidez.</span><span data-at='5'>Guarda la fuente de la tasa y la fecha en</span></div>"
+   "say": "Empecemos por el concepto. Un activo volátil puede ser inadecuado para una meta cercana, porque una caída justo antes del pago reduce el dinero disponible.",
+   "board": "<div class='big'>Horizonte y volatilidad</div><div class='insight'>Meta próxima necesita liquidez</div>"
   },
   {
    "title": "Caso: dos plazos",
-   "say": "Una matrícula de 2,000 dólares en un año y una meta de retiro a veinte años necesitan análisis distinto de liquidez y riesgo. Compara opciones en condiciones equivalentes. Usa el mismo monto, periodo, moneda y costos, e incluye un escenario desfavorable. Un cálculo exacto bajo supuestos débiles sigue siendo una estimación frágil. Ejemplo: $2,000 en 1 año ≠ inversión a 20 años. Escribe qué pérdida puedes tolerar sin afectar obligaciones cercanas ni reserva.",
-   "board": "<div class='big'>Caso: dos plazos</div><div class=\"coins\"><span data-at='4'>$2,000 en 1 año ≠ inversión a 20 años</span><span data-at='4'>Ejemplo: $2,000 en 1 año ≠ inversión a 20 años.</span><span data-at='5'>Escribe qué pérdida puedes tolerar sin afectar</span></div>"
+   "say": "Con esa base, observemos una distinción importante. Una matrícula de 2,000 dólares en un año y una meta de retiro a veinte años necesitan análisis distinto de liquidez y riesgo. El costo total incluye administración, transacción, custodia, cambio de moneda, impuestos y tiempo. Compara cifras netas y consulta obligaciones locales. Un cargo pequeño que se repite durante muchos años puede reducir el capital, aunque no aparezca destacado en la publicidad.",
+   "board": "<div class='big'>Caso: dos plazos</div><div class='concepts'><span>$2,000 · uso en 1 año</span><span>$2,000 · uso en 20 años</span><span>Plazo distinto · riesgo distinto</span></div>"
   },
   {
    "title": "Capacidad de pérdida",
-   "say": "Calcula si una caída afectaría vivienda, salud, deuda o planes esenciales. El horizonte no compensa una pérdida que no puedes soportar. Al revisar el ejemplo, pregunta quién paga, por qué y bajo qué condiciones. Si la respuesta depende de encontrar a otra persona que compre más caro, identifica la contraparte y la posibilidad de no poder salir. Ejemplo: No arriesgues dinero comprometido. Compara el costo total con una alternativa sencilla de liquidez conocida.",
-   "board": "<div class='big'>Capacidad de pérdida</div><div class=\"coins\"><span data-at='4'>No arriesgues dinero comprometido</span><span data-at='4'>Ejemplo: No arriesgues dinero comprometido.</span><span data-at='5'>Compara el costo total con una alternativa sencilla</span></div>"
+   "say": "Ahora veamos cómo se calcula. Calcula si una caída afectaría vivienda, salud, deuda o planes esenciales. El horizonte no compensa una pérdida que no puedes soportar.",
+   "board": "<div class='big'>Capacidad de pérdida</div><div class='insight'>No arriesgues dinero comprometido</div>"
   },
   {
    "title": "Secuencia de retornos",
-   "say": "El orden de subidas y caídas importa cuando haces retiros. Una caída temprana puede tener un efecto mayor que la misma caída más tarde. La información histórica puede ilustrar variaciones, pero no establece qué ocurrirá. Revisa periodo, muestra y método; no extrapoles una racha favorable como si fuera una regla del activo. Ejemplo: Retiros hacen relevante el orden. Revisa posiciones superpuestas antes de afirmar que la cartera está diversificada.",
-   "board": "<div class='big'>Secuencia de retornos</div><div class=\"coins\"><span data-at='4'>Retiros hacen relevante el orden</span><span data-at='4'>Ejemplo: Retiros hacen relevante el orden.</span><span data-at='5'>Revisa posiciones superpuestas antes de afirmar</span></div>"
+   "say": "Sigamos el proceso con los datos del caso. El orden de subidas y caídas importa cuando haces retiros. Una caída temprana puede tener un efecto mayor que la misma caída más tarde. Una política escrita ayuda a seguir un proceso durante subidas y caídas. Define propósito, horizonte, liquidez, límites de riesgo, diversificación y frecuencia de revisión. No hace falta predecir cada noticia: establece con anticipación qué cambios justificarían una decisión.",
+   "board": "<div class='big'>Secuencia de retornos</div><div class='insight'>Retiros hacen relevante el orden</div>"
   },
   {
    "title": "Ajuste al acercarse",
-   "say": "A medida que la fecha se acerca, revisa liquidez y exposición. No cambies todo por una noticia; ajusta bajo reglas previstas. Piensa en la liquidez como una condición, no como un beneficio abstracto. Si aparece una necesidad urgente, vender puede implicar demora, descuento o penalidad; mantén una alternativa para obligaciones cercanas. Ejemplo: Revisión gradual, no reacción impulsiva. Marca la fecha de uso del dinero y calcula cuánto acceso necesitas.",
-   "board": "<div class='big'>Ajuste al acercarse</div><div class=\"coins\"><span data-at='4'>Revisión gradual, no reacción impulsiva</span><span data-at='4'>Ejemplo: Revisión gradual, no reacción impulsiva.</span><span data-at='5'>Marca la fecha de uso del dinero y calcula cuánto</span></div>"
+   "say": "El resultado por sí solo no cuenta toda la historia. A medida que la fecha se acerca, revisa liquidez y exposición. No cambies todo por una noticia; ajusta bajo reglas previstas.",
+   "board": "<div class='big'>Ajuste al acercarse</div><div class='concepts'><span>Revisión gradual</span><span>no reacción impulsiva</span></div>"
   },
   {
    "title": "Metas flexibles y rígidas",
-   "say": "Una meta puede aceptar retraso o no. Identifica qué fecha es negociable y qué pago tiene vencimiento fijo. Evalúa también costos de conducta: una estrategia que requiere reaccionar cada hora puede inducir errores o no ser sostenible. Elige un proceso que puedas entender, registrar y revisar con calma. Ejemplo: Distingue fecha flexible y obligación. Espera el intervalo definido antes de responder a una subida o caída.",
-   "board": "<div class='big'>Metas flexibles y rígidas</div><div class=\"coins\"><span data-at='4'>Distingue fecha flexible y obligación</span><span data-at='4'>Ejemplo: Distingue fecha flexible y obligación.</span><span data-at='5'>Espera el intervalo definido antes de responder</span></div>"
+   "say": "Comparemos las opciones con el mismo criterio. Una meta puede aceptar retraso o no. Identifica qué fecha es negociable y qué pago tiene vencimiento fijo. La inversión es una decisión dentro de un plan financiero, no un sustituto de presupuesto o reserva. Protege necesidades y obligaciones cercanas primero. Tu resultado real depende de aportes, costos, impuestos, mercados, conducta y tiempo; ninguna clase elimina esa incertidumbre.",
+   "board": "<div class='big'>Metas flexibles y rígidas</div><div class='insight'>Distingue fecha flexible y obligación</div>"
   },
   {
    "title": "Necesidades de efectivo",
-   "say": "Considera fondos para pagos y emergencias fuera de activos que podrían caer o estar bloqueados. Antes de actuar, comprueba quién custodia los fondos y qué recurso tienes si surge una disputa. Un intermediario puede fallar, cambiar términos o limitar retiros; verifica documentos y jurisdicción. Ejemplo: Reserva líquida separada. Incluye cargos e impuestos aplicables en el registro de cada operación.",
-   "board": "<div class='big'>Necesidades de efectivo</div><div class=\"coins\"><span data-at='3'>Reserva líquida separada</span><span data-at='3'>Ejemplo: Reserva líquida separada.</span><span data-at='4'>Incluye cargos e impuestos aplicables en el registro</span></div>"
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Considera fondos para pagos y emergencias fuera de activos que podrían caer o estar bloqueados.",
+   "board": "<div class='big'>Necesidades de efectivo</div><div class='insight'>Reserva líquida separada</div>"
   },
   {
    "title": "Caso de transición",
-   "say": "Si una meta de 2,000 dólares vence en doce meses, evita depender de una venta incierta justo antes; verifica alternativas de acceso. No busques una respuesta universal. Dos personas con ingresos, dependientes, deudas y fechas distintas pueden necesitar decisiones diferentes. Este material enseña criterios generales, no reemplaza una recomendación regulada personalizada. Ejemplo: $2,000 con fecha fija: prioriza disponibilidad. Verifica licencias y custodia sin usar enlaces enviados por el promotor.",
-   "board": "<div class='big'>Caso de transición</div><div class=\"coins\"><span data-at='4'>$2,000 con fecha fija: prioriza disponibilidad</span><span data-at='4'>Ejemplo: $2,000 con fecha fija: prioriza</span><span data-at='5'>Verifica licencias y custodia sin usar enlaces</span></div>"
+   "say": "Pongamos este razonamiento a prueba con un caso. Si una meta de 2,000 dólares vence en doce meses, evita depender de una venta incierta justo antes; verifica alternativas de acceso. Todo rendimiento esperado debe leerse junto al riesgo de pérdida, el plazo y la posibilidad de retirar. Compara alternativas con la misma moneda y horizonte; una tasa mayor no significa automáticamente una decisión mejor ni apropiada para cada persona.",
+   "board": "<div class='big'>Caso de transición</div><div class='flow'><span>Meta con fecha fija</span><span>$2,000 disponibles al vencimiento</span><span>No depender de vender tras una caída</span></div>"
   },
   {
    "title": "Riesgos cambiantes",
-   "say": "Trabajo, salud, familia y costos pueden cambiar el horizonte. Revisa el plan ante cambios importantes, no solo al cierre del año. Una vez definida la regla, registra por qué la elegiste y qué evento la cambiaría. No conviertas cada variación pequeña en una orden; revisa cuando haya nueva información relevante o cambie tu situación. Una matrícula de 2,000 dólares dentro de un año y un retiro dentro de veinte años no toleran el mismo nivel de volatilidad. Ejemplo: Actualiza cuando cambie tu situación. Registra los límites de tu política y quién está autorizado a modificarlos.",
-   "board": "<div class='big'>Riesgos cambiantes</div><div class=\"coins\"><span data-at='4'>Una matrícula de 2,000 dólares dentro de un año y</span><span data-at='5'>Actualiza cuando cambie tu situación</span><span data-at='5'>Ejemplo: Actualiza cuando cambie tu situación.</span><span data-at='6'>Registra los límites de tu política y quién está</span></div>"
+   "say": "Hay una confusión frecuente que conviene despejar. Trabajo, salud, familia y costos pueden cambiar el horizonte. Revisa el plan ante cambios importantes, no solo al cierre del año.",
+   "board": "<div class='big'>Riesgos cambiantes</div><div class='insight'>Actualiza cuando cambie tu situación</div>"
   },
   {
    "title": "Escenarios de tiempo",
-   "say": "Ensaya retraso, pérdida o aumento del costo de la meta. Define una alternativa sin asumir que el mercado resolverá la diferencia. Al cerrar, explica la decisión en una frase y señala el riesgo principal. Si necesitas usar palabras que no entiendes o no puedes describir la posible pérdida, todavía falta investigar. Ejemplo: Plan A y alternativa realista. Revisa la decisión con datos nuevos, no con una promesa de rendimiento.",
-   "board": "<div class='big'>Escenarios de tiempo</div><div class=\"coins\"><span data-at='4'>Plan A y alternativa realista</span><span data-at='4'>Ejemplo: Plan A y alternativa realista.</span><span data-at='5'>Revisa la decisión con datos nuevos</span></div>"
+   "say": "Con estas piezas, ya podemos decidir con criterio. Ensaya retraso, pérdida o aumento del costo de la meta. Define una alternativa sin asumir que el mercado resolverá la diferencia. Una cartera indexada intenta seguir una regla o índice; no elimina caídas ni garantiza que el índice sea adecuado. Lee metodología, concentración, moneda, domicilio, custodio y costo total. El nombre ETF describe un formato de negociación, no una garantía de seguridad.",
+   "board": "<div class='big'>Escenarios de tiempo</div><div class='insight'>Plan A y alternativa realista</div>"
   },
   {
    "title": "Cierre",
-   "say": "Relaciona riesgo, liquidez y fecha con lo que realmente harás con el dinero. El horizonte orienta, no garantiza un resultado. La práctica de hoy es educativa. Puedes usar cifras ficticias y no hace falta invertir ni compartir datos personales para completar el ejercicio. La prioridad es entender el proceso y reconocer límites. Ejemplo: Invierte según uso y tiempo. Conserva una alternativa si el resultado o el acceso no cumplen lo esperado.",
-   "board": "<div class='big'>Cierre</div><div class=\"coins\"><span data-at='5'>Invierte según uso y tiempo</span><span data-at='5'>Ejemplo: Invierte según uso y tiempo.</span><span data-at='6'>Conserva una alternativa si el resultado o el acceso</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Relaciona riesgo, liquidez y fecha con lo que realmente harás con el dinero. El horizonte orienta, no garantiza un resultado.",
+   "board": "<div class='big'>Cierre</div><div class='insight'>Invierte según uso y tiempo</div>"
   }
  ],
  "questions": [

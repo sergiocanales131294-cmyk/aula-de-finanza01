@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Canal y público",
-   "say": "¡Bienvenido a la clase 8 del módulo 4! Hoy veremos «Atraer tráfico». No necesitas experiencia previa; construiremos la idea desde cero. Elige canales donde tu público busca ayuda y donde puedas publicar con constancia. No todos los canales encajan con todos los productos. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: Canal acorde al público. Registra horas de creación además de pagos directos y costos de plataforma.",
-   "board": "<div class='big'>Atraer tráfico</div><div class=\"coins\"><span data-at='7'>Canal acorde al público</span><span data-at='7'>Ejemplo: Canal acorde al público.</span><span data-at='8'>Registra horas de creación además de pagos directos</span></div>"
+   "say": "¡Bienvenido a la clase 8 del módulo 4! Hoy veremos «Atraer tráfico». Partimos de una situación concreta: Una página recibe 1,000 visitas y 20 compras: la conversión observada es 2 por ciento en ese periodo, no un resultado garantizado futuro. Al terminar, podrás elegir canales acordes con el público, crear información útil y medir visitas pertinentes, consentimiento, acciones y costo de adquisición. Elige canales donde tu público busca ayuda y donde puedas publicar con constancia. No todos los canales encajan con todos los productos. El tráfico es la llegada de personas; no es por sí mismo demanda ni ingreso. Mide fuentes, visitas relevantes, acciones y compras autorizadas. Respeta consentimiento, privacidad y reglas de cada canal. No compres listas ni prometas resultados que el producto no controla.",
+   "board": "<div class='big'>Atraer tráfico</div><div class='insight'>Canal acorde al público</div>"
   },
   {
    "title": "Contenido útil",
-   "say": "Responde una duda real y demuestra experiencia sin regalar afirmaciones engañosas. Incluye límites y fuentes cuando el tema lo requiera. Describe un caso reciente con contexto, frecuencia y consecuencia. Pregunta qué intentó la persona y qué le costó. Evita preguntar si compraría una idea hipotética sin mostrar condiciones reales. Ejemplo: Ayuda antes de promocionar. Anota quién experimenta el problema y cuándo volvió a ocurrir.",
-   "board": "<div class='big'>Contenido útil</div><div class=\"coins\"><span data-at='5'>Ayuda antes de promocionar</span><span data-at='5'>Ejemplo: Ayuda antes de promocionar.</span><span data-at='6'>Anota quién experimenta el problema y cuándo volvió</span></div>"
+   "say": "Empecemos por el concepto. Responde una duda real y demuestra experiencia sin regalar afirmaciones engañosas. Incluye límites y fuentes cuando el tema lo requiera.",
+   "board": "<div class='big'>Contenido útil</div><div class='insight'>Ayuda antes de promocionar</div>"
   },
   {
    "title": "Tráfico pertinente",
-   "say": "Mil visitas no equivalen a mil clientes. Mide cuántas personas pertenecen al segmento y completan una acción relevante. Registra lo que escuchas sin adornar. Distingue cita, patrón e interpretación; una anécdota ayuda a formular una hipótesis, pero no permite concluir que todo el mercado actúa igual. Ejemplo: Relevancia antes que volumen. Guarda las respuestas sin datos personales y separa observación de interpretación.",
-   "board": "<div class='big'>Tráfico pertinente</div><div class=\"coins\"><span data-at='4'>Relevancia antes que volumen</span><span data-at='4'>Ejemplo: Relevancia antes que volumen.</span><span data-at='5'>Guarda las respuestas sin datos personales y separa</span></div>"
+   "say": "Con esa base, observemos una distinción importante. Mil visitas no equivalen a mil clientes. Mide cuántas personas pertenecen al segmento y completan una acción relevante. Un lanzamiento responsable tiene alcance, fecha, presupuesto, responsable y criterio de pausa. Explica a quién sirve, qué problema resuelve y qué evidencia respalda la propuesta. No uses testimonios inventados, escasez falsa ni contadores que presionen a comprar.",
+   "board": "<div class='big'>Tráfico pertinente</div><div class='insight'>Relevancia antes que volumen</div>"
   },
   {
    "title": "Caso de conversión",
-   "say": "1,000 visitas y 20 compras dan 2 por ciento en ese periodo. La cifra no garantiza que el próximo mes se repita. Prueba la hipótesis más riesgosa primero. Si la demanda es incierta, un prototipo o una oferta transparente puede enseñar más que varias semanas construyendo funciones invisibles para usuarios. Ejemplo: 20 ÷ 1,000 = 2% observado. Define qué acción cuenta como evidencia y qué resultado sería insuficiente.",
-   "board": "<div class='big'>Caso de conversión</div><div class=\"coins\"><span data-at='4'>20 ÷ 1,000 = 2% observado</span><span data-at='4'>Ejemplo: 20 ÷ 1,000 = 2% observado.</span><span data-at='5'>Define qué acción cuenta como evidencia y qué</span></div>"
+   "say": "Ahora veamos cómo se calcula. 1,000 visitas y 20 compras dan 2 por ciento en ese periodo. La cifra no garantiza que el próximo mes se repita. Al sustituir los datos, el cálculo queda así: 20 ÷ 1,000 = 2% observado.",
+   "board": "<div class='big'>Caso de conversión</div><div class='formula' data-at='3'>20 ÷ 1,000 = 2% observado</div>"
   },
   {
    "title": "SEO y búsqueda",
-   "say": "Usa palabras que describen problemas reales, contenido original y títulos claros. No repitas palabras ni prometas posiciones. Protege la confianza: explica qué funciona, qué está en prueba y qué soporte existe. Si recibes un pago, cumple lo anunciado y ofrece una salida clara cuando no puedas entregar. Ejemplo: Contenido útil y localizable. Prueba que una persona completa la tarea antes de añadir funciones.",
-   "board": "<div class='big'>SEO y búsqueda</div><div class=\"coins\"><span data-at='4'>Contenido útil y localizable</span><span data-at='4'>Ejemplo: Contenido útil y localizable.</span><span data-at='5'>Prueba que una persona completa la tarea antes</span></div>"
+   "say": "Sigamos el proceso con los datos del caso. Usa palabras que describen problemas reales, contenido original y títulos claros. No repitas palabras ni prometas posiciones. Un negocio digital debe poder sostener costos, soporte, seguridad y obligaciones fiscales y legales. El lanzamiento no termina al publicar una página. Revisa resultados reales, escucha a clientes y decide si mejorar, cambiar el enfoque o detener una propuesta que no resuelve el problema.",
+   "board": "<div class='big'>SEO y búsqueda</div><div class='insight'>Contenido útil y localizable</div>"
   },
   {
    "title": "Redes y comunidad",
-   "say": "Participa con transparencia, respeta reglas y no envíes mensajes no solicitados. Distingue cuenta personal de publicidad. El costo de adquirir clientes y atenderlos debe caber en el precio y en tu capacidad. No uses un supuesto de ventas altas para justificar un gasto que no podrías sostener. Ejemplo: Consentimiento y normas de canal. Incluye soporte, reembolsos e impuestos al estimar el margen por venta.",
-   "board": "<div class='big'>Redes y comunidad</div><div class=\"coins\"><span data-at='4'>Consentimiento y normas de canal</span><span data-at='4'>Ejemplo: Consentimiento y normas de canal.</span><span data-at='5'>Incluye soporte, reembolsos e impuestos al estimar</span></div>"
+   "say": "El resultado por sí solo no cuenta toda la historia. Participa con transparencia, respeta reglas y no envíes mensajes no solicitados. Distingue cuenta personal de publicidad.",
+   "board": "<div class='big'>Redes y comunidad</div><div class='insight'>Consentimiento y normas de canal</div>"
   },
   {
    "title": "Correo",
-   "say": "Solicita permiso, identifica remitente e incluye salida fácil. Protege la lista y no la compres. Mide acciones relacionadas con valor: tarea completada, acceso, uso, pago autorizado y resolución de problemas. Visitas y seguidores pueden ayudar a diagnosticar, pero no prueban por sí solos una empresa sostenible. Ejemplo: Lista con consentimiento. Confirma el flujo de error y la salida manual antes de automatizar.",
-   "board": "<div class='big'>Correo</div><div class=\"coins\"><span data-at='4'>Lista con consentimiento</span><span data-at='4'>Ejemplo: Lista con consentimiento.</span><span data-at='5'>Confirma el flujo de error y la salida manual antes</span></div>"
+   "say": "Comparemos las opciones con el mismo criterio. Solicita permiso, identifica remitente e incluye salida fácil. Protege la lista y no la compres. Empieza con personas y tareas, no con una idea que parece atractiva al creador. Observa quién tiene el problema, cuándo aparece, qué consecuencia produce y cómo lo resuelve hoy. No confundas una audiencia grande con compradores que necesitan tu propuesta.",
+   "board": "<div class='big'>Correo</div><div class='insight'>Lista con consentimiento</div>"
   },
   {
    "title": "Presupuesto de adquisición",
-   "say": "Define límite de gasto y calcula costo por cliente con ingresos netos y reembolsos incluidos. Una herramienta automática es útil cuando sus excepciones están previstas. Diseña estados de error, avisos y una vía humana de recuperación; un flujo rápido que abandona clientes no es una buena entrega. Ejemplo: CAC comparado con margen neto. Mide acciones de personas pertinentes, no solo el volumen de visitas.",
-   "board": "<div class='big'>Presupuesto de adquisición</div><div class=\"coins\"><span data-at='3'>CAC comparado con margen neto</span><span data-at='3'>Ejemplo: CAC comparado con margen neto.</span><span data-at='4'>Mide acciones de personas pertinentes</span></div>"
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Define límite de gasto y calcula costo por cliente con ingresos netos y reembolsos incluidos.",
+   "board": "<div class='big'>Presupuesto de adquisición</div><div class='insight'>CAC comparado con margen neto</div>"
   },
   {
    "title": "Pruebas",
-   "say": "Prueba una creatividad y un segmento por vez; documenta periodo, costo y resultado. Evita optimizar solo clics. Recoge solo información necesaria y comunica el uso. Protege cuentas, propiedad intelectual y datos de clientes; consulta normas de privacidad y venta digital vigentes en tu jurisdicción. Ejemplo: Una hipótesis por prueba. Agrupa dudas repetidas y protege la identidad de quienes las plantearon.",
-   "board": "<div class='big'>Pruebas</div><div class=\"coins\"><span data-at='4'>Una hipótesis por prueba</span><span data-at='4'>Ejemplo: Una hipótesis por prueba.</span><span data-at='5'>Agrupa dudas repetidas y protege la identidad</span></div>"
+   "say": "Pongamos este razonamiento a prueba con un caso. Prueba una creatividad y un segmento por vez; documenta periodo, costo y resultado. Evita optimizar solo clics. Validar reduce incertidumbre, pero una encuesta o una lista de espera no garantiza ventas. Define qué señal observarás antes de empezar: una reserva legítima, una prueba completada o un pago autorizado. Explica condiciones, precio y reembolso con claridad.",
+   "board": "<div class='big'>Pruebas</div><div class='insight'>Una hipótesis por prueba</div>"
   },
   {
    "title": "Atribución",
-   "say": "La última interacción no siempre causó la compra. Combina datos de canal con preguntas voluntarias y reconoce la incertidumbre. Los comentarios ayudan si vuelven a una decisión concreta. Agrupa patrones, prioriza por impacto y prueba una mejora. No persigas cada solicitud aislada ni escondas reseñas negativas legítimas. Una página recibe 1,000 visitas y 20 compras: la conversión observada es 2 por ciento en ese periodo, no un resultado garantizado futuro. Ejemplo: Atribución es estimación. Asigna presupuesto, responsable y condición de pausa antes de publicar.",
-   "board": "<div class='big'>Atribución</div><div class=\"coins\"><span data-at='5'>Una página recibe 1,000 visitas y 20 compras</span><span data-at='6'>Atribución es estimación</span><span data-at='6'>Ejemplo: Atribución es estimación.</span><span data-at='7'>Asigna presupuesto</span></div>"
+   "say": "Hay una confusión frecuente que conviene despejar. La última interacción no siempre causó la compra. Combina datos de canal con preguntas voluntarias y reconoce la incertidumbre.",
+   "board": "<div class='big'>Atribución</div><div class='insight'>Atribución es estimación</div>"
   },
   {
    "title": "Fraude y promesas",
-   "say": "No compres seguidores ni pagues por resultados garantizados. Comprueba agencia, contrato, acceso a cuentas y propiedad de materiales. Al revisar, incluye reembolsos, soporte, impuestos y tiempo propio. Ingreso bruto no es utilidad. Si la propuesta no cubre obligaciones y no resuelve una necesidad, cambiar o detenerse es válido. Ejemplo: Controla cuentas y credenciales. Compara el resultado con la hipótesis y conserva el periodo de medición.",
-   "board": "<div class='big'>Fraude y promesas</div><div class=\"coins\"><span data-at='5'>Controla cuentas y credenciales</span><span data-at='5'>Ejemplo: Controla cuentas y credenciales.</span><span data-at='6'>Compara el resultado con la hipótesis y conserva</span></div>"
+   "say": "Con estas piezas, ya podemos decidir con criterio. No compres seguidores ni pagues por resultados garantizados. Comprueba agencia, contrato, acceso a cuentas y propiedad de materiales. El precio debe reflejar el valor percibido, los costos, el soporte, el mercado y la capacidad de pago del público. Una cifra baja no corrige una propuesta débil. Prueba una hipótesis transparente y explica qué incluye, qué no incluye y cómo se cancela.",
+   "board": "<div class='big'>Fraude y promesas</div><div class='insight'>Controla cuentas y credenciales</div>"
   },
   {
    "title": "Cierre",
-   "say": "Atraer tráfico requiere valor, confianza y medición. Mantén consentimiento y costos dentro del límite del negocio. El propósito de un primer lanzamiento es entregar una solución pequeña y aprender con honestidad. No garantiza crecimiento; valida que puedes atender a alguien de forma útil y sostenible. Ejemplo: Tráfico útil, ético y medible. Programa una fecha de revisión para decidir si mejorar o detener el producto.",
-   "board": "<div class='big'>Cierre</div><div class=\"coins\"><span data-at='4'>Tráfico útil, ético y medible</span><span data-at='4'>Ejemplo: Tráfico útil, ético y medible.</span><span data-at='5'>Programa una fecha de revisión para decidir si</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Atraer tráfico requiere valor, confianza y medición. Mantén consentimiento y costos dentro del límite del negocio.",
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Tráfico útil</span><span>ético y medible</span></div>"
   }
  ],
  "questions": [
