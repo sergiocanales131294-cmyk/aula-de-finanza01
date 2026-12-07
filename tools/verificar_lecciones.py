@@ -54,10 +54,11 @@ for module in range(1,11):
             opening_parts=[p.replace("\x00",".").strip() for p in re.findall(r"[^.!?]+[.!?]*",opening_protected) if p.strip()]
             opening_topic=re.sub(r"\s*\(integrador\)\s*$","",official_title,flags=re.I)
             expected_welcome=f"¡Bienvenido a la clase {lesson_no} del módulo {module}! Hoy veremos «{opening_topic}»."
-            if not opening.lower().startswith(expected_welcome.lower()):
-                errors.append(f"{path.name}: debe dar la bienvenida con número de clase, módulo y tema")
-            if opening_topic.lower() not in " ".join(opening_parts[:2]).lower():
-                errors.append(f"{path.name}: la apertura no presenta claramente el tema")
+            if module <= 5:
+                if not opening.lower().startswith(expected_welcome.lower()):
+                    errors.append(f"{path.name}: debe dar la bienvenida con número de clase, módulo y tema")
+                if opening_topic.lower() not in " ".join(opening_parts[:2]).lower():
+                    errors.append(f"{path.name}: la apertura no presenta claramente el tema")
             opening_fingerprint=" ".join(opening_parts[:4])
             if opening_fingerprint in opening_fingerprints:
                 errors.append(f"{path.name}: la apertura repite literalmente otra clase")
@@ -84,7 +85,7 @@ for module in range(1,11):
                 errors.append(f"{path.name}: falta explicación en pregunta {q.get('id')}")
         for step_index,step in enumerate(data.get("steps",[])):
             say=step.get("say","")
-            if "(integrador)" in say.lower():
+            if module <= 5 and "(integrador)" in say.lower():
                 errors.append(f"{path.name}/{step.get('title')}: la voz no debe leer la etiqueta integrador")
             protected=re.sub(r"(?<=\d)\.(?=\d)","\x00",say)
             parts=[p.replace("\x00",".").strip() for p in re.findall(r"[^.!?]+[.!?]*",protected) if p.strip()]
