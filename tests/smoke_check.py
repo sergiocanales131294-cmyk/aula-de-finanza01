@@ -107,11 +107,11 @@ with tempfile.TemporaryDirectory() as td:
         assert client.get("/static/instructor.png").status_code == 200
         assert client.get("/static/instructor-femenina.png").status_code == 200
         sample = client.get("/muestra")
-        assert "/static/instructor.png" in sample.text and "/static/instructor-femenina.png" in sample.text
+        assert "/static/instructor.png" in sample.text
         assert 'id="instructorImage"' in sample.text and 'id="instructorLabel"' in sample.text
         assert sample.status_code == 200 and "Clase de muestra gratuita" in sample.text
         assert "Bienvenida y objetivos" in sample.text and "Gastos fijos, variables y discrecionales" not in sample.text
-        assert 'id="voiceSel"' in sample.text and 'id="voiceSel" aria-label="Voz en español" hidden' in sample.text
+        assert 'id="voiceSel"' not in sample.text
         assert 'class="voice-primary"' in sample.text and "Audio de clase" in sample.text
         assert "Respaldo automático del dispositivo" not in sample.text
         assert "DIO es la voz principal" not in sample.text and "Voz de respaldo del navegador" not in sample.text
@@ -119,16 +119,18 @@ with tempfile.TemporaryDirectory() as td:
         assert "Ver el texto de este paso" not in sample.text
         assert "Piper" not in sample.text and "s3-pro" not in sample.text
         lesson_js = client.get("/static/lesson.js").text
-        # La voz del navegador se usa solo para una bienvenida breve; la narración principal sigue en los clips de clase.
-        assert "voiceKind" in lesson_js and "localService!==false" in lesson_js
-        assert "function startWithOpening" in lesson_js and "SpeechSynthesisUtterance" in lesson_js
-        assert "window.speechSynthesis.speak(utterance)" in lesson_js
-        assert "function updateInstructor" in lesson_js and 'voiceKind(voice)==="female"' in lesson_js
-        assert "/static/instructor-femenina.png" in sample.text
-        assert "voiceTest" in lesson_js and "vozNavegador" in lesson_js
+        # Toda la voz hablada debe venir de los clips del instructor, nunca de la síntesis del navegador.
+        assert "speechSynthesis" not in lesson_js and "SpeechSynthesisUtterance" not in lesson_js
+        assert "function startWithOpening" not in lesson_js
+        assert 'mainBtn.onclick=toggle' in lesson_js
+        assert "voiceTest" in lesson_js and "vozNavegador" not in lesson_js
         assert '"/api/audio/preview/"+(si+1)+"/"+(sk+1)' in lesson_js
         assert '"/api/audio/"+M+"/"+L+"/"+(si+1)+"/"+(sk+1)' in lesson_js
         assert "audioUnavailableKey=audioKey" in lesson_js
+        assert "board-live" not in lesson_js
+        lesson_css = client.get("/static/lesson.css").text
+        assert "justify-content:flex-start;min-height:320px" in lesson_css
+        assert "height:9rem;min-height:9rem;max-height:9rem" in lesson_css
         assert "No se usará la voz del navegador" not in lesson_js
         assert "El audio de esta frase no está disponible" in lesson_js
         assert "piper_entry.js" not in lesson_js and 'id="voiceConfirm"' not in sample.text
