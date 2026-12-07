@@ -1,0 +1,223 @@
+{
+ "title": "Plataformas P2P y rotación de capital",
+ "objective": "Analizar el ciclo de una operación P2P, estimar margen neto y capital de trabajo, y valorar límites operativos sin confundir rotación con rentabilidad segura.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "Qué es rotar capital",
+   "say": "Rotar capital es reutilizar fondos después de completar una operación, con la intención de realizar otra. Repetir el ciclo no crea margen por sí solo y puede aumentar la exposición a fraude, retrasos, cambios de precio y controles de la plataforma. Antes de pensar en volumen, documenta una operación de principio a fin y mide tiempo, costos, errores y saldo realmente disponible. No uses dinero destinado a alquiler, comida, deuda o emergencia. La actividad puede estar restringida por términos del servicio o por regulación local. Registra también lo que no sabes. Puedes marcar una cifra como provisional y establecer cuándo la confirmarás. Es mejor reconocer la incertidumbre que completar una hoja con números inventados. Una revisión breve, hecha con datos más recientes, suele ser más útil que una proyección extensa que nadie actualiza. Si una decisión depende de ese dato, espera a confirmarlo o prepara una alternativa que no requiera adivinar.",
+   "board": "<div class='big' data-at='0'>Qué es rotar capital</div><div class='coins'><span data-at='2'>Antes de pensar en volumen, documenta una operación…</span><span data-at='4'>La actividad puede estar restringida por términos del…</span><span data-at='7'>Es mejor reconocer la incertidumbre que completar una…</span></div>"
+  },
+  {
+   "title": "Capital de trabajo",
+   "say": "El capital de trabajo es el dinero que necesitas para sostener la actividad mientras cobros y pagos ocurren en momentos distintos. Si compras un activo por quinientos dólares, ese monto puede quedar inmovilizado mientras esperas el pago de la contraparte o la confirmación de la plataforma. Un negocio con margen esperado positivo puede quedarse sin liquidez si los fondos se retrasan. Calcula cuánto debe permanecer disponible para completar órdenes abiertas y cubrir gastos, sin tratar ese monto como ganancia o ahorro personal. Considera los efectos secundarios: cargos, impuestos, pérdida de acceso, tiempo de gestión y seguridad de la información. El costo no siempre aparece como una comisión visible. Antes de comparar alternativas, usa el mismo monto, plazo, moneda y condiciones para que la diferencia observada tenga sentido. Incluye también el costo de corregir un error, recuperar el acceso o presentar una reclamación si el proceso falla.",
+   "board": "<div class='big' data-at='0'>Capital de trabajo</div><div class='coins'><span data-at='1'>Si compras un activo por quinientos dólares, ese monto…</span></div>"
+  },
+  {
+   "title": "Margen antes y después de costos",
+   "say": "Supón que una operación de quinientos dólares ofrece una diferencia bruta de cinco dólares. Si la transferencia cuesta dos, la conversión uno y el retiro otro dólar, el margen restante es uno antes de impuestos, tiempo y riesgo de disputa. Registra cada cargo y usa el importe efectivamente recibido. No compares precio publicado con precio de referencia sin incluir el costo de mover fondos. Una operación puede tener margen negativo aunque el precio de venta sea superior al de compra. No necesitas cambiar todas tus decisiones a la vez. Elige una acción pequeña, observa el resultado y revisa si se ajusta a tu vida. Si la acción aumenta estrés o compromete gastos esenciales, deténla y busca otra opción. La consistencia sostenible vale más que una meta ambiciosa que no puedes mantener. Para cerrar, anota una fecha concreta para volver al plan y una señal observable que te indique si la estrategia sigue funcionando.",
+   "board": "<div class='big' data-at='0'>Margen antes y después de costos</div><div class='coins'><span data-at='0'>una operación de quinientos dólares ofrece una diferencia bruta…</span></div>"
+  },
+  {
+   "title": "Tiempo del ciclo",
+   "say": "Mide el tiempo desde que reservas fondos hasta que puedes volver a usarlos de forma segura. Una operación que parece rentable en un día puede tardar varios días por revisión, banco o disputa. Si el capital queda bloqueado, no está disponible para otra orden. No apresures liberaciones para aumentar rotación. Calcula escenarios de retraso y establece un máximo de órdenes abiertas que puedas verificar personalmente. La rapidez no compensa una transferencia no confirmada ni una vulneración de las reglas. Antes de avanzar, comprueba que la palabra clave se refiere a una cifra observada y no a una promesa futura. En una decisión cotidiana, anota el dato, la fecha y la fuente. Esa pequeña disciplina permite volver a revisar el supuesto y cambiarlo sin confundir una estimación con un hecho. Pregúntate qué evidencia te haría modificar la conclusión y dónde guardarías esa evidencia para consultarla después.",
+   "board": "<div class='big' data-at='0'>Tiempo del ciclo</div><div class='coins'><span data-at='2'>Si el capital queda bloqueado, no está disponible…</span><span data-at='4'>Calcula escenarios de retraso y establece un máximo…</span><span data-at='7'>En una decisión cotidiana, anota el dato, la…</span></div>"
+  },
+  {
+   "title": "Riesgo de precio",
+   "say": "El valor de un activo puede moverse mientras esperas completar la siguiente operación. Si compras a un precio y el mercado cambia antes de vender, el margen esperado puede desaparecer. Decide de antemano qué variación puedes tolerar y cómo pausar nuevas órdenes. No confundas una diferencia momentánea con arbitraje sin riesgo: hay demoras, límites, comisiones y riesgo de contraparte. Evita mantener inventario que no puedas asumir si pierde valor o si la plataforma restringe retiros. Haz la operación en dos pasos y conserva las unidades. Si mezclas dólares con porcentajes o años con meses, una calculadora puede mostrar un resultado preciso pero incorrecto. Escribe primero qué sabes, qué buscas y qué supuesto estás utilizando; después verifica que la respuesta tenga sentido para tu presupuesto. Una segunda comprobación manual suele detectar un cero de más o una tasa interpretada con la unidad equivocada.",
+   "board": "<div class='big' data-at='0'>Riesgo de precio</div><div class='coins'><span data-at='1'>Si compras a un precio y el mercado…</span><span data-at='4'>Evita mantener inventario que no puedas asumir si…</span><span data-at='7'>Escribe primero qué sabes, qué buscas y qué…</span></div>"
+  },
+  {
+   "title": "Límites y reglas",
+   "say": "Las plataformas y entidades de pago pueden imponer límites diarios, revisión de identidad, reservas o suspensión de cuenta. No intentes eludir controles mediante cuentas ajenas, datos falsos o fragmentación deliberada de movimientos. Lee términos y requisitos antes de publicar una oferta. Si un límite afecta la actividad, pausa y solicita explicación por soporte oficial. La cuenta puede congelarse aunque el usuario crea haber seguido una práctica común. Cumplir los procesos protege mejor que perseguir volumen sin autorización. Piensa en qué ocurriría si el ingreso llegara tarde o el costo fuera mayor. Un plan prudente no necesita acertar exactamente: debe señalar qué margen tienes y qué decisión tomarías ante un cambio. Si no hay margen, reduce el compromiso o aumenta el plazo antes de exponer dinero que necesitas. Identifica de antemano qué gasto protegerías primero y qué compromiso podrías pausar temporalmente sin penalidad.",
+   "board": "<div class='big' data-at='0'>Límites y reglas</div><div class='coins'><span data-at='2'>Lee términos y requisitos antes de publicar una…</span><span data-at='4'>La cuenta puede congelarse aunque el usuario crea…</span><span data-at='7'>Un plan prudente no necesita acertar exactamente: debe…</span></div>"
+  },
+  {
+   "title": "Capital no es ganancia",
+   "say": "Separa saldo propio, activos en tránsito, órdenes pendientes, pagos recibidos sin conciliar, comisiones y ganancia neta. Si empezaste con mil dólares y el saldo actual muestra mil veinte, no concluyas que ganaste veinte hasta restar obligaciones, retiros, costos y diferencias de valoración. Un registro por operación permite reconciliar el resultado. Mantén cuentas personales y de actividad separadas cuando corresponda y consulta obligaciones locales. No uses fondos de terceros ni mezcles depósitos cuya procedencia no puedes verificar. Contrasta la explicación con documentos oficiales y condiciones escritas del proveedor. La publicidad resume beneficios, pero los límites suelen estar en tarifas, requisitos, excepciones y fechas. Si la información no está disponible o no puedes comprobarla, deja la decisión pendiente y pide orientación independiente en tu jurisdicción. Revisa la fecha del documento: una condición antigua puede haber sido reemplazada aunque siga circulando en una página o captura.",
+   "board": "<div class='big' data-at='0'>Capital no es ganancia</div><div class='coins'><span data-at='1'>Si empezaste con mil dólares y el saldo actual…</span></div>"
+  },
+  {
+   "title": "Prueba pequeña y controles",
+   "say": "Si decides explorar una actividad permitida, define límites conservadores y prueba con un monto cuya pérdida puedas soportar. Comprueba primero identidad de la contraparte según los mecanismos disponibles, instrucciones de pago y procedimiento de disputa. Usa autenticación robusta y un dispositivo seguro. No eleves el monto por una sola operación exitosa. Una prueba pequeña no garantiza seguridad futura; solo puede revelar fricciones básicas. Detén la actividad si se presentan solicitudes inusuales, pagos de terceros o bloqueos que no comprendes. Al explicar el resultado a otra persona, separa el cálculo de la recomendación. El cálculo dice qué pasa bajo ciertos supuestos; la decisión requiere considerar necesidades, plazo y tolerancia al riesgo. Esta distinción evita convertir un ejemplo didáctico en una promesa o consejo personalizado. La misma cifra puede ser aceptable para una meta flexible y demasiado arriesgada cuando se necesita una fecha de pago inamovible.",
+   "board": "<div class='big' data-at='0'>Prueba pequeña y controles</div><div class='coins'><span data-at='2'>Usa autenticación robusta y un dispositivo seguro.</span><span data-at='4'>Una prueba pequeña no garantiza seguridad futura; solo…</span><span data-at='7'>El cálculo dice qué pasa bajo ciertos supuestos…</span></div>"
+  },
+  {
+   "title": "Reserva para incidencias",
+   "say": "Mantén recursos separados para reembolsos legítimos, cargos y retrasos, y no comprometas todo tu capital en ofertas abiertas. El monto de reserva depende de la actividad y no hay una proporción universal. Planifica qué harías ante fraude, revisión, caída del servicio o problema bancario. Guarda contactos oficiales y evidencia. Si un pago se reclama después de una liberación, coopera con la investigación a través de canales formales; no envíes dinero adicional a alguien que prometa desbloquear tu cuenta. Registra también lo que no sabes. Puedes marcar una cifra como provisional y establecer cuándo la confirmarás. Es mejor reconocer la incertidumbre que completar una hoja con números inventados. Una revisión breve, hecha con datos más recientes, suele ser más útil que una proyección extensa que nadie actualiza. Si una decisión depende de ese dato, espera a confirmarlo o prepara una alternativa que no requiera adivinar.",
+   "board": "<div class='big' data-at='0'>Reserva para incidencias</div><div class='coins'><span data-at='2'>Planifica qué harías ante fraude, revisión, caída del…</span><span data-at='4'>Si un pago se reclama después de una…</span><span data-at='7'>Es mejor reconocer la incertidumbre que completar una…</span></div>"
+  },
+  {
+   "title": "Caso de ciclo completo",
+   "say": "Un comerciante usa quinientos dólares, espera dos horas y recibe un margen bruto de cinco. Paga dos dólares de transferencia y uno de retiro; su margen queda en dos, sin valorar aún tiempo ni impuestos. Si el siguiente ciclo demora un día, no puede contar esos quinientos como disponibles durante la espera. Anota capital, hora, costo, evidencia y saldo conciliado. Si una sola disputa supera los dos dólares, la operación repetida puede terminar en pérdida. El cálculo ilustra por qué importan los datos, no solo el volumen. Considera los efectos secundarios: cargos, impuestos, pérdida de acceso, tiempo de gestión y seguridad de la información. El costo no siempre aparece como una comisión visible. Antes de comparar alternativas, usa el mismo monto, plazo, moneda y condiciones para que la diferencia observada tenga sentido. Incluye también el costo de corregir un error, recuperar el acceso o presentar una reclamación si el proceso falla.",
+   "board": "<div class='big' data-at='0'>Caso de ciclo completo</div><div class='coins'><span data-at='0'>Un comerciante usa quinientos dólares, espera dos horas y…</span></div>"
+  },
+  {
+   "title": "Indicadores útiles",
+   "say": "Revisa margen neto por operación, porcentaje de operaciones completadas, tiempo de inmovilización, costos, incidencias y fondos pendientes. No uses volumen total como medida de éxito. Un indicador puede mejorar mientras aumenta el riesgo, por ejemplo más operaciones con mayor número de reclamaciones. Compara periodos equivalentes y conserva explicaciones de cambios. Si no puedes determinar de dónde surge una diferencia, pausa el crecimiento y reconcilia. Los números sirven para detener una actividad además de ampliarla. No necesitas cambiar todas tus decisiones a la vez. Elige una acción pequeña, observa el resultado y revisa si se ajusta a tu vida. Si la acción aumenta estrés o compromete gastos esenciales, deténla y busca otra opción. La consistencia sostenible vale más que una meta ambiciosa que no puedes mantener. Para cerrar, anota una fecha concreta para volver al plan y una señal observable que te indique si la estrategia sigue funcionando.",
+   "board": "<div class='big' data-at='0'>Indicadores útiles</div><div class='coins'><span data-at='2'>Un indicador puede mejorar mientras aumenta el riesgo…</span><span data-at='5'>Los números sirven para detener una actividad además…</span><span data-at='8'>Si la acción aumenta estrés o compromete gastos…</span></div>"
+  },
+  {
+   "title": "Decidir si continuar",
+   "say": "Antes de rotar capital, comprueba legalidad, términos, capacidad de cubrir una pérdida, procedimientos y contabilidad. Escribe una condición de pausa, como una disputa sin resolver, un pago de tercero o un cargo inesperado. Define también un límite de tiempo y capital. Si la actividad compite con trabajo, salud o pagos importantes, considera detenerla. La rotación no es ingreso pasivo ni una rentabilidad fija. El resultado depende de precio, contraparte, costos, cumplimiento y acceso efectivo al dinero. Antes de avanzar, comprueba que la palabra clave se refiere a una cifra observada y no a una promesa futura. En una decisión cotidiana, anota el dato, la fecha y la fuente. Esa pequeña disciplina permite volver a revisar el supuesto y cambiarlo sin confundir una estimación con un hecho. Pregúntate qué evidencia te haría modificar la conclusión y dónde guardarías esa evidencia para consultarla después.",
+   "board": "<div class='big' data-at='0'>Decidir si continuar</div><div class='coins'><span data-at='2'>Define también un límite de tiempo y capital.</span><span data-at='4'>La rotación no es ingreso pasivo ni una…</span><span data-at='7'>En una decisión cotidiana, anota el dato, la…</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "¿Qué facilita normalmente una plataforma P2P?",
+   "options": [
+    "El encuentro entre partes y herramientas definidas por el servicio",
+    "Una ganancia garantizada",
+    "La eliminación de todos los riesgos bancarios"
+   ],
+   "answer": "El encuentro entre partes y herramientas definidas por el servicio",
+   "explanation": "El servicio no necesariamente es contraparte ni garantiza el resultado."
+  },
+  {
+   "id": "2",
+   "q": "¿Qué debes confirmar antes de aceptar una oferta?",
+   "options": [
+    "Precio total, límites, método de pago y reglas",
+    "Solo el margen anunciado",
+    "La opinión de un usuario desconocido"
+   ],
+   "answer": "Precio total, límites, método de pago y reglas",
+   "explanation": "Los términos completos determinan costos y pasos permitidos."
+  },
+  {
+   "id": "3",
+   "q": "¿Cuándo liberas un activo al vender?",
+   "options": [
+    "Después de confirmar el abono en tu propia cuenta y seguir el proceso oficial",
+    "Al recibir una captura",
+    "Cuando la contraparte lo solicita por chat"
+   ],
+   "answer": "Después de confirmar el abono en tu propia cuenta y seguir el proceso oficial",
+   "explanation": "Una captura no confirma que el pago esté acreditado."
+  },
+  {
+   "id": "4",
+   "q": "¿Qué hacer si paga una persona distinta a la contraparte?",
+   "options": [
+    "Pausar y seguir el proceso oficial; no liberar ni devolver por fuera",
+    "Liberar de inmediato",
+    "Enviar fondos a otra cuenta indicada por chat"
+   ],
+   "answer": "Pausar y seguir el proceso oficial; no liberar ni devolver por fuera",
+   "explanation": "Un tercero pagador puede implicar fraude, reclamo o incumplimiento de reglas."
+  },
+  {
+   "id": "5",
+   "q": "Una compra cuesta 500 dólares y la venta 510; los costos suman 12. ¿Cuál es el margen antes de otros efectos?",
+   "options": [
+    "Una pérdida de 2 dólares",
+    "Una ganancia de 10 dólares",
+    "Una ganancia de 12 dólares"
+   ],
+   "answer": "Una pérdida de 2 dólares",
+   "explanation": "La diferencia bruta de 10 menos 12 de costos da menos 2."
+  },
+  {
+   "id": "6",
+   "q": "¿Qué significa rotar capital?",
+   "options": [
+    "Reutilizar fondos después de completar una operación",
+    "Crear dinero al repetir órdenes",
+    "Eliminar la necesidad de liquidez"
+   ],
+   "answer": "Reutilizar fondos después de completar una operación",
+   "explanation": "La repetición no crea margen y puede aumentar exposición y retrasos."
+  },
+  {
+   "id": "7",
+   "q": "¿Qué describe el capital de trabajo?",
+   "options": [
+    "Fondos necesarios mientras cobros y pagos ocurren en momentos distintos",
+    "La ganancia ya disponible para gastar",
+    "El límite de una tarjeta personal"
+   ],
+   "answer": "Fondos necesarios mientras cobros y pagos ocurren en momentos distintos",
+   "explanation": "El capital puede quedar inmovilizado durante el ciclo de la operación."
+  },
+  {
+   "id": "8",
+   "q": "¿Qué debes hacer si el pago no se refleja?",
+   "options": [
+    "Verificar con tu entidad y no liberar el activo",
+    "Confiar en un mensaje SMS",
+    "Marcar la operación pagada para ganar tiempo"
+   ],
+   "answer": "Verificar con tu entidad y no liberar el activo",
+   "explanation": "El abono debe confirmarse en la cuenta propia."
+  },
+  {
+   "id": "9",
+   "q": "¿Qué señal puede indicar fraude o riesgo de lavado?",
+   "options": [
+    "Solicitud de recibir dinero de terceros o esconder el concepto",
+    "Uso de canales oficiales",
+    "Registro claro de costos"
+   ],
+   "answer": "Solicitud de recibir dinero de terceros o esconder el concepto",
+   "explanation": "No prestes cuentas ni ocultes origen o destino de fondos."
+  },
+  {
+   "id": "10",
+   "q": "¿Qué hacer si te envían un enlace externo para resolver una disputa?",
+   "options": [
+    "No abrirlo; usar el soporte oficial verificado",
+    "Ingresar las credenciales",
+    "Compartir códigos para confirmar identidad"
+   ],
+   "answer": "No abrirlo; usar el soporte oficial verificado",
+   "explanation": "Un enlace puede suplantar a la plataforma y robar acceso."
+  },
+  {
+   "id": "11",
+   "q": "¿Qué debes medir además del volumen de operaciones?",
+   "options": [
+    "Margen neto, tiempo, costos e incidencias",
+    "Solo el número de clics",
+    "La cantidad de mensajes recibidos"
+   ],
+   "answer": "Margen neto, tiempo, costos e incidencias",
+   "explanation": "El volumen no muestra ganancia ni riesgo total."
+  },
+  {
+   "id": "12",
+   "q": "¿Por qué el tiempo de una operación importa?",
+   "options": [
+    "El capital puede quedar bloqueado y no estar disponible",
+    "Porque siempre aumenta el margen",
+    "Porque evita verificar pagos"
+   ],
+   "answer": "El capital puede quedar bloqueado y no estar disponible",
+   "explanation": "Un retraso cambia liquidez y rendimiento por tiempo."
+  },
+  {
+   "id": "13",
+   "q": "¿Qué hacer si una cuenta queda bajo revisión?",
+   "options": [
+    "Usar el canal formal, guardar evidencias y no intentar eludir controles",
+    "Crear cuentas con datos falsos",
+    "Pagar a quien prometa desbloqueo"
+   ],
+   "answer": "Usar el canal formal, guardar evidencias y no intentar eludir controles",
+   "explanation": "La documentación y el cumplimiento son más seguros que evadir límites."
+  },
+  {
+   "id": "14",
+   "q": "¿Cuál es una condición responsable para detener una operación?",
+   "options": [
+    "Discrepancia de identidad, pago o términos",
+    "Un margen pequeño pero verificable",
+    "Una confirmación por el banco"
+   ],
+   "answer": "Discrepancia de identidad, pago o términos",
+   "explanation": "Si los datos no coinciden, pausa y resuelve antes de liberar fondos."
+  }
+ ]
+}

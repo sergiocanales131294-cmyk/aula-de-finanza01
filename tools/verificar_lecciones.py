@@ -1,0 +1,56 @@
+#!/usr/bin/env python3
+"""Valida estructura, quizzes y sincronía entre frases y pizarras de M1 y M2."""
+from __future__ import annotations
+import html, json, re, sys
+from pathlib import Path
+
+ROOT=Path(__file__).resolve().parent.parent/"app"/"content"
+errors=[]
+checked=0
+for module in (1,2):
+    for lesson_no in range(1,11):
+        path=ROOT/f"m{module:02d}"/f"l{lesson_no:02d}.json"
+        if not path.exists():
+            errors.append(f"Falta {path.relative_to(ROOT)}")
+            continue
+        try:
+            data=json.loads(path.read_text(encoding="utf-8"))
+        except Exception as exc:
+            errors.append(f"JSON inválido {path.name}: {exc}")
+            continue
+        checked+=1
+        if len(data.get("steps",[])) != 12:
+            errors.append(f"{path.name}: se esperaban 12 pasos")
+        if len(data.get("questions",[])) != 14:
+            errors.append(f"{path.name}: se esperaban 14 preguntas")
+        words=sum(len(step.get("say","").split()) for step in data.get("steps",[]))
+        if words < 1700:
+            errors.append(f"{path.name}: duración corta ({words} palabras)")
+        ids=set()
+        for q in data.get("questions",[]):
+            if q.get("id") in ids:
+                errors.append(f"{path.name}: id de pregunta repetido {q.get('id')}")
+            ids.add(q.get("id"))
+            options=q.get("options",[])
+            if len(options)<3 or q.get("answer") not in options:
+                errors.append(f"{path.name}: respuesta/opciones inválidas en {q.get('id')}")
+            if len(set(options)) != len(options):
+                errors.append(f"{path.name}: opciones duplicadas en {q.get('id')}")
+            if not q.get("explanation"):
+                errors.append(f"{path.name}: falta explicación en pregunta {q.get('id')}")
+        for step in data.get("steps",[]):
+            say=step.get("say","")
+            parts=[p.strip() for p in re.findall(r"[^.!?]+[.!?]*",say) if p.strip()]
+            board=step.get("board","")
+            for cue in re.findall(r"data-at=['\"](\d+)['\"]",board):
+                if int(cue)>=len(parts):
+                    errors.append(f"{path.name}/{step.get('title')}: data-at={cue} excede {len(parts)} frases")
+            if not board.strip() or "<div" not in board:
+                errors.append(f"{path.name}/{step.get('title')}: pizarra vacía")
+
+print(f"Lecciones revisadas: {checked}/20")
+if errors:
+    print("Errores:")
+    for error in errors: print(f"- {error}")
+    sys.exit(1)
+print("Estructura, duración, evaluaciones y marcas de sincronía: correctas.")

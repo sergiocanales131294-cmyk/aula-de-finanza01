@@ -44,17 +44,17 @@ function updateInstructor(voice){var female=!!voice&&voiceKind(voice)==="female"
  if(box)box.setAttribute("aria-label",female?"Instructora de la clase":"Instructor de la clase");
  if(label)label.textContent=female?"Instructora de Aula de Finanzas":"Instructor de Aula de Finanzas"}
 function updateVoiceTest(){$("voiceTest").hidden=false;$("voiceTest").disabled=false}
-function refreshNativeVoices(){if(!vsel)return;if(!window.speechSynthesis){vsel.disabled=true;vsel.innerHTML="<option value=''>Voz de respaldo no disponible</option>";$("voiceNotice").textContent="La narración utiliza exclusivamente clips MP3 generados con DIO. No se sustituye por una voz del navegador.";updateVoiceTest();return}
+function refreshNativeVoices(){if(!vsel)return;if(!window.speechSynthesis){vsel.disabled=true;vsel.innerHTML="<option value=''>Voz no disponible</option>";updateVoiceTest();return}
  var previous="";try{previous=localStorage.getItem("vozNavegador")||""}catch(e){}
  var all=window.speechSynthesis.getVoices();nativeVoices=all.filter(function(v){return v.localService!==false&&/^es([_-]|$)/i.test(v.lang||"")});
  function rank(v){return voiceKind(v)==="male"?0:voiceKind(v)==="female"?1:2}
  nativeVoices.sort(function(a,b){return rank(a)-rank(b)});vsel.innerHTML="";
  if(!nativeVoices.length){var empty=document.createElement("option");empty.value="";empty.textContent="No hay voz en español";vsel.appendChild(empty);vsel.disabled=true;
-  $("voiceNotice").textContent="La narración utiliza exclusivamente clips MP3 generados con DIO. No se sustituye por una voz del navegador.";updateVoiceTest();return}
+  updateVoiceTest();return}
  vsel.disabled=false;var placeholder=document.createElement("option");placeholder.value="";placeholder.textContent="Elige una voz";vsel.appendChild(placeholder);
  nativeVoices.forEach(function(v,i){var o=document.createElement("option");o.value=String(i);var kind=voiceKind(v);o.textContent=v.name+" · "+v.lang+(kind==="male"?" (masculina)":kind==="female"?" (femenina)":"");vsel.appendChild(o)});
  var idx=nativeVoices.findIndex(function(v){return v.voiceURI===previous});if(idx<0)idx=nativeVoices.findIndex(function(v){return voiceKind(v)==="male"});if(idx<0)idx=nativeVoices.findIndex(function(v){return voiceKind(v)==="female"});if(idx<0&&nativeVoices.length)idx=0;vsel.value=idx>=0?String(idx):"";
- $("voiceNotice").textContent="DIO es la voz principal. El navegador solo se usa automáticamente como respaldo si falta un clip.";updateVoiceTest();updateInstructor(chosenVoice());
+ updateVoiceTest();updateInstructor(chosenVoice());
 }
 refreshNativeVoices();if(window.speechSynthesis)window.speechSynthesis.addEventListener?window.speechSynthesis.addEventListener("voiceschanged",refreshNativeVoices):window.speechSynthesis.onvoiceschanged=refreshNativeVoices;
 vsel.onchange=function(){var v=chosenVoice();if(v)try{localStorage.setItem("vozNavegador",v.voiceURI)}catch(e){}updateVoiceTest();updateInstructor(v);
@@ -63,10 +63,10 @@ $("voiceTest").onclick=function(){
  if(started&&!finished){halt();paused=true;setMain()}else if(window.speechSynthesis)window.speechSynthesis.cancel();
  var testUrl=PREVIEW?"/api/audio/preview/1/1":"/api/audio/"+M+"/"+L+"/1/1";
  var testRun=run,audio=new Audio(testUrl),failed=false;currentAudio=audio;audio.preload="auto";audio.playbackRate=1;
- audio.onplay=function(){if(run!==testRun)return;$("status").textContent="Probando DIO";talk(true)};
- audio.onended=function(){if(run!==testRun)return;if(currentAudio===audio)currentAudio=null;talk(false);$("status").textContent="Prueba de DIO terminada."};
- audio.onerror=function(){if(run!==testRun||failed)return;failed=true;if(currentAudio===audio)currentAudio=null;talk(false);$("status").textContent="El clip de prueba DIO aún no está disponible. Espera a que termine la generación."};
- try{var promise=audio.play();if(promise&&promise.catch)promise.catch(function(){if(run===testRun&&!failed){failed=true;if(currentAudio===audio)currentAudio=null;talk(false);$("status").textContent="No se pudo reproducir el clip de prueba DIO."}})}catch(err){audio.onerror()}}
+ audio.onplay=function(){if(run!==testRun)return;$("status").textContent="Probando audio";talk(true)};
+ audio.onended=function(){if(run!==testRun)return;if(currentAudio===audio)currentAudio=null;talk(false);$("status").textContent="Prueba de audio terminada."};
+ audio.onerror=function(){if(run!==testRun||failed)return;failed=true;if(currentAudio===audio)currentAudio=null;talk(false);$("status").textContent="El audio de prueba todavía no está disponible. Inténtalo más tarde."};
+ try{var promise=audio.play();if(promise&&promise.catch)promise.catch(function(){if(run===testRun&&!failed){failed=true;if(currentAudio===audio)currentAudio=null;talk(false);$("status").textContent="No se pudo reproducir el audio de prueba."}})}catch(err){audio.onerror()}}
 function unlockAudio(){if(window.speechSynthesis)try{window.speechSynthesis.resume()}catch(e){}}
 
 /* progreso guardado en el servidor */
@@ -93,10 +93,10 @@ function showStep(){var s=steps[si];audioAttemptedKey="";audioUnavailableKey="";
   var label=words(e.textContent).filter(function(w){return w.length>3&&!stop[w]}),cue=-1;
   parts.forEach(function(p,k){var sentence=words(p),hits=label.filter(function(w){return sentence.indexOf(w)>=0}).length,score=label.length?hits/label.length:0;if(cue<0&&score>=.32)cue=k});
   return cue>=0?cue:Math.floor(j*parts.length/Math.max(1,items.length))});
- items.forEach(function(e){e.classList.add("pend")});
+ items.forEach(function(e){e.classList.add("pend");e.classList.remove("current")});
  if(sk>=parts.length)sk=0;$("status").textContent="Paso "+(si+1)+" de "+steps.length;setMain()}
 function mark(){var n=parts.length;$("cap").textContent=parts[sk];
- items.forEach(function(e,j){e.classList.toggle("pend",sk<itemCues[j])});
+ items.forEach(function(e,j){e.classList.toggle("pend",sk<itemCues[j]);e.classList.toggle("current",sk===itemCues[j])});
  $("pbar").style.width=Math.round((si+(sk+1)/n)/steps.length*100)+"%";
  if(Date.now()-lastSave>5000)save(false)}
 
@@ -106,16 +106,16 @@ function speak(my){if(my!==run)return;
  if(audioAttemptedKey!==audioKey&&audioUnavailableKey!==audioKey){
   audioAttemptedKey=audioKey;var audioUrl=PREVIEW?"/api/audio/preview/"+(si+1)+"/"+(sk+1):"/api/audio/"+M+"/"+L+"/"+(si+1)+"/"+(sk+1);
   var audio=new Audio(audioUrl),failed=false,resumeAt=audioResumeTime;currentAudio=audio;audio.preload="auto";audio.playbackRate=parseFloat(rsel.value)||1;
-  function fallback(){if(failed||my!==run)return;failed=true;audioUnavailableKey=audioKey;audioResumeTime=0;if(currentAudio===audio)currentAudio=null;talk(false);$("status").textContent="Audio DIO no disponible para esta frase. Pulsa «Repetir frase» cuando el clip esté disponible. No se usará la voz del navegador."}
+  function fallback(){if(failed||my!==run)return;failed=true;audioUnavailableKey=audioKey;audioResumeTime=0;if(currentAudio===audio)currentAudio=null;talk(false);$("status").textContent="El audio de esta frase no está disponible. Puedes volver a intentarlo más tarde."}
   audio.onloadedmetadata=function(){if(my!==run||currentAudio!==audio)return;if(resumeAt>0&&resumeAt<audio.duration){audio.currentTime=resumeAt;audioResumeTime=resumeAt}};
-  audio.onplay=function(){if(my!==run)return;mark();talk(true);$("status").textContent="Reproduciendo audio DIO"};
+  audio.onplay=function(){if(my!==run)return;mark();talk(true);$("status").textContent="Reproduciendo audio de la clase"};
   audio.ontimeupdate=function(){if(my!==run||!isFinite(audio.duration)||audio.duration<=0)return;audioResumeTime=audio.currentTime;var fraction=Math.min(1,audio.currentTime/audio.duration);$("pbar").style.width=Math.round((si+(sk+fraction)/Math.max(1,parts.length))/steps.length*100)+"%";if(Date.now()-lastSave>5000)save(false)};
   audio.onended=function(){if(my!==run)return;if(currentAudio===audio)currentAudio=null;audioResumeTime=0;talk(false);sk++;audioAttemptedKey="";speak(my)};
   audio.onerror=fallback;
   try{var promise=audio.play();if(promise&&promise.catch)promise.catch(fallback)}catch(err){fallback()}
   return;
  }
- $("status").textContent="Audio DIO no disponible para esta frase. La narración se detuvo para no sustituir a DIO por una voz genérica.";
+ $("status").textContent="El audio de esta frase no está disponible. La clase se pausó; puedes volver a intentarlo más tarde.";
  talk(false);
 }
 function next(my){if(my!==run)return;si++;if(si>=steps.length){si=steps.length-1;finish();return}

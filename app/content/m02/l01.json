@@ -1,0 +1,223 @@
+{
+ "title": "Qué es el interés compuesto",
+ "objective": "Distinguir interés simple y compuesto, calcular cómo se reinvierten los rendimientos y reconocer los límites de una proyección.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "Una idea que se acumula",
+   "say": "El interés compuesto aparece cuando los rendimientos que ya obtuviste permanecen en el ahorro y también pueden generar rendimientos futuros. No es magia ni dinero gratis: el crecimiento depende del capital, la tasa, el tiempo, los costos y las condiciones del producto. Si depositas cien dólares y recibes cinco, el siguiente periodo puede calcularse sobre ciento cinco, no solo sobre los cien iniciales. Primero entenderemos el mecanismo; después haremos una proyección y veremos cuándo no conviene confiar en ella. Contrasta la explicación con documentos oficiales y condiciones escritas del proveedor. La publicidad resume beneficios, pero los límites suelen estar en tarifas, requisitos, excepciones y fechas. Si la información no está disponible o no puedes comprobarla, deja la decisión pendiente y pide orientación independiente en tu jurisdicción. Revisa la fecha del documento: una condición antigua puede haber sido reemplazada aunque siga circulando en una página o captura.",
+   "board": "<div class='big' data-at='0'>Una idea que se acumula</div><div class='coins'><span data-at='2'>Si depositas cien dólares y recibes cinco, el siguiente…</span></div>"
+  },
+  {
+   "title": "Interés simple",
+   "say": "Con interés simple, el rendimiento se calcula siempre sobre el capital inicial. Si colocas mil dólares a una tasa anual hipotética de cinco por ciento durante tres años, cada año genera cincuenta dólares antes de costos e impuestos. El total de intereses sería ciento cincuenta y el saldo mil ciento cincuenta. Esta cuenta sirve para reconocer la base de cálculo, no para asumir que un producto real pagará esa tasa ni que mantendrá las mismas condiciones durante todo el plazo. Al explicar el resultado a otra persona, separa el cálculo de la recomendación. El cálculo dice qué pasa bajo ciertos supuestos; la decisión requiere considerar necesidades, plazo y tolerancia al riesgo. Esta distinción evita convertir un ejemplo didáctico en una promesa o consejo personalizado. La misma cifra puede ser aceptable para una meta flexible y demasiado arriesgada cuando se necesita una fecha de pago inamovible.",
+   "board": "<div class='big' data-at='0'>Interés simple</div><div class='coins'><span data-at='1'>Si colocas mil dólares a una tasa anual hipotética…</span><span data-at='2'>El total de intereses sería ciento cincuenta y el…</span></div>"
+  },
+  {
+   "title": "Interés compuesto",
+   "say": "Con capitalización anual, esos mismos mil dólares al cinco por ciento hipotético pasan a mil cincuenta al cierre del primer año. En el segundo, el cinco por ciento se calcula sobre mil cincuenta: son cincuenta y dos dólares con cincuenta centavos. Al tercero, el saldo proyectado es mil ciento cincuenta y siete dólares con sesenta y tres centavos. La diferencia frente al interés simple parece pequeña al principio, pero aumenta con el tiempo. Es una ilustración matemática, no una tasa garantizada ni una oferta. Registra también lo que no sabes. Puedes marcar una cifra como provisional y establecer cuándo la confirmarás. Es mejor reconocer la incertidumbre que completar una hoja con números inventados. Una revisión breve, hecha con datos más recientes, suele ser más útil que una proyección extensa que nadie actualiza. Si una decisión depende de ese dato, espera a confirmarlo o prepara una alternativa que no requiera adivinar.",
+   "board": "<div class='big' data-at='0'>Interés compuesto</div><div class='coins'><span data-at='0'>Con capitalización anual, esos mismos mil dólares al cinco…</span><span data-at='1'>En el segundo, el cinco por ciento se calcula…</span><span data-at='2'>Al tercero, el saldo proyectado es mil ciento cincuenta…</span></div>"
+  },
+  {
+   "title": "La fórmula paso a paso",
+   "say": "Una forma de escribir la proyección es capital final igual a capital inicial multiplicado por uno más la tasa por periodo, elevado al número de periodos. Si empiezas con mil, la tasa es cinco por ciento y capitaliza una vez al año durante tres años, calculas mil por uno coma cero cinco elevado a tres. El resultado aproximado es mil ciento cincuenta y siete con sesenta y tres. Comprueba que tasa y periodos usan la misma unidad: una tasa anual no se combina sin ajuste con meses. Considera los efectos secundarios: cargos, impuestos, pérdida de acceso, tiempo de gestión y seguridad de la información. El costo no siempre aparece como una comisión visible. Antes de comparar alternativas, usa el mismo monto, plazo, moneda y condiciones para que la diferencia observada tenga sentido. Incluye también el costo de corregir un error, recuperar el acceso o presentar una reclamación si el proceso falla.",
+   "board": "<div class='big' data-at='0'>La fórmula paso a paso</div><div class='coins'><span data-at='1'>Si empiezas con mil, la tasa es cinco por…</span></div>"
+  },
+  {
+   "title": "Aportaciones periódicas",
+   "say": "También puedes hacer aportaciones. Ahorrar cincuenta dólares al final de cada mes durante un año suma seiscientos dólares de aportes, antes de cualquier rendimiento. El resultado real depende de cuándo se deposita cada aporte, la frecuencia de capitalización, la tasa efectiva, las comisiones y los impuestos aplicables. No sumes una ganancia proyectada al total como si fuera segura. En una hoja de cálculo, separa las columnas de aportes, rendimientos y saldo para poder revisar qué parte proviene de tu esfuerzo y qué parte de la hipótesis. No necesitas cambiar todas tus decisiones a la vez. Elige una acción pequeña, observa el resultado y revisa si se ajusta a tu vida. Si la acción aumenta estrés o compromete gastos esenciales, deténla y busca otra opción. La consistencia sostenible vale más que una meta ambiciosa que no puedes mantener. Para cerrar, anota una fecha concreta para volver al plan y una señal observable que te indique si la estrategia sigue funcionando.",
+   "board": "<div class='big' data-at='0'>Aportaciones periódicas</div><div class='coins'><span data-at='1'>Ahorrar cincuenta dólares al final de cada mes durante…</span></div>"
+  },
+  {
+   "title": "Tiempo y constancia",
+   "say": "El tiempo da más periodos para que un rendimiento reinvertido forme parte de la base futura, pero no elimina el riesgo. Aportar temprano puede dar más oportunidades de acumulación que empezar más tarde con los mismos depósitos, siempre que el producto sea adecuado y las condiciones se mantengan. Si tienes deudas de alto costo, necesidades inmediatas o un fondo insuficiente, perseguir una tasa no es automáticamente la prioridad. Compara el costo cierto de la deuda con un rendimiento incierto, considerando impuestos, liquidez y riesgo. Antes de avanzar, comprueba que la palabra clave se refiere a una cifra observada y no a una promesa futura. En una decisión cotidiana, anota el dato, la fecha y la fuente. Esa pequeña disciplina permite volver a revisar el supuesto y cambiarlo sin confundir una estimación con un hecho. Pregúntate qué evidencia te haría modificar la conclusión y dónde guardarías esa evidencia para consultarla después.",
+   "board": "<div class='big' data-at='0'>Tiempo y constancia</div><div class='coins'><span data-at='3'>Compara el costo cierto de la deuda con un…</span></div>"
+  },
+  {
+   "title": "Tasa nominal y tasa efectiva",
+   "say": "La tasa nominal suele expresar una referencia anual; la tasa efectiva refleja el resultado de capitalizar durante el periodo indicado. Por ejemplo, cinco por ciento nominal con capitalización mensual no produce exactamente lo mismo que cinco por ciento efectivo anual. Antes de comparar, confirma qué tasa anuncia el contrato, cada cuánto se acredita el rendimiento y si la cifra ya descuenta comisiones. Una comparación justa usa el mismo plazo, la misma moneda y supuestos compatibles. Pregunta también si la tasa es fija, variable o promocional. Haz la operación en dos pasos y conserva las unidades. Si mezclas dólares con porcentajes o años con meses, una calculadora puede mostrar un resultado preciso pero incorrecto. Escribe primero qué sabes, qué buscas y qué supuesto estás utilizando; después verifica que la respuesta tenga sentido para tu presupuesto. Una segunda comprobación manual suele detectar un cero de más o una tasa interpretada con la unidad equivocada.",
+   "board": "<div class='big' data-at='0'>Tasa nominal y tasa efectiva</div><div class='coins'><span data-at='1'>cinco por ciento nominal con capitalización mensual no produce…</span></div>"
+  },
+  {
+   "title": "Costos, inflación e impuestos",
+   "say": "Una cifra de saldo mayor no siempre significa que aumentó tu poder de compra. Las comisiones pueden reducir el rendimiento y la inflación encarece los bienes con el paso del tiempo. Si el saldo crece cinco por ciento y los precios suben tres por ciento, el crecimiento real aproximado es cercano a dos por ciento antes de otros efectos. El cálculo exacto usa tasas compuestas, pero esta aproximación ayuda a no confundir dólares nominales con capacidad de compra. Revisa además el tratamiento fiscal vigente en tu país. Piensa en qué ocurriría si el ingreso llegara tarde o el costo fuera mayor. Un plan prudente no necesita acertar exactamente: debe señalar qué margen tienes y qué decisión tomarías ante un cambio. Si no hay margen, reduce el compromiso o aumenta el plazo antes de exponer dinero que necesitas. Identifica de antemano qué gasto protegerías primero y qué compromiso podrías pausar temporalmente sin penalidad.",
+   "board": "<div class='big' data-at='0'>Costos, inflación e impuestos</div><div class='coins'><span data-at='2'>Si el saldo crece cinco por ciento y los…</span></div>"
+  },
+  {
+   "title": "Liquidez y riesgo",
+   "say": "El interés compuesto no hace que todos los productos sean seguros o líquidos. Una cuenta puede permitir retiros inmediatos; un depósito a plazo puede imponer condiciones; una inversión puede perder valor. Lee cómo se retira el dinero, qué penalidades existen y si el saldo está protegido por un esquema oficial en tu jurisdicción. No transfieras dinero solo porque una plataforma muestra una curva ascendente. Verifica la entidad por canales independientes, confirma quién custodia los fondos y desconfía de rendimientos altos presentados como garantizados. Contrasta la explicación con documentos oficiales y condiciones escritas del proveedor. La publicidad resume beneficios, pero los límites suelen estar en tarifas, requisitos, excepciones y fechas. Si la información no está disponible o no puedes comprobarla, deja la decisión pendiente y pide orientación independiente en tu jurisdicción. Revisa la fecha del documento: una condición antigua puede haber sido reemplazada aunque siga circulando en una página o captura.",
+   "board": "<div class='big' data-at='0'>Liquidez y riesgo</div><div class='coins'><span data-at='1'>Una cuenta puede permitir retiros inmediatos; un depósito…</span><span data-at='4'>Verifica la entidad por canales independientes, confirma quién…</span><span data-at='7'>Si la información no está disponible o no…</span></div>"
+  },
+  {
+   "title": "Caso comparativo",
+   "say": "Compara dos proyecciones hipotéticas de mil dólares a cinco por ciento anual durante tres años. Con interés simple, el saldo final sería mil ciento cincuenta. Con capitalización anual, sería aproximadamente mil ciento cincuenta y siete con sesenta y tres. La brecha de siete dólares con sesenta y tres ilustra el efecto de reinvertir, no una ventaja universal entre dos productos. Si el segundo cobra una comisión mayor o bloquea el dinero, el resultado neto puede cambiar. Anota tasa, frecuencia, costos, plazo y acceso antes de decidir. Al explicar el resultado a otra persona, separa el cálculo de la recomendación. El cálculo dice qué pasa bajo ciertos supuestos; la decisión requiere considerar necesidades, plazo y tolerancia al riesgo. Esta distinción evita convertir un ejemplo didáctico en una promesa o consejo personalizado. La misma cifra puede ser aceptable para una meta flexible y demasiado arriesgada cuando se necesita una fecha de pago inamovible.",
+   "board": "<div class='big' data-at='0'>Caso comparativo</div><div class='coins'><span data-at='0'>Compara dos proyecciones hipotéticas de mil dólares a cinco…</span><span data-at='1'>Con interés simple, el saldo final sería mil ciento…</span><span data-at='3'>La brecha de siete dólares con sesenta y tres…</span></div>"
+  },
+  {
+   "title": "Una proyección honesta",
+   "say": "Para planificar, crea tres escenarios: uno prudente, uno central y uno favorable. Cambia la tasa y las aportaciones, y observa cuánto varía el resultado. No presentes el escenario favorable como pronóstico. Incluye meses sin aportes y costos previsibles; evita asumir que el rendimiento pasado se repetirá. Si el objetivo tiene fecha fija, como matrícula o reparación, prioriza que el dinero esté disponible cuando se necesite. Una hoja útil muestra sus supuestos de manera visible y permite corregirlos cuando cambian tu ingreso o las condiciones del producto. Registra también lo que no sabes. Puedes marcar una cifra como provisional y establecer cuándo la confirmarás. Es mejor reconocer la incertidumbre que completar una hoja con números inventados. Una revisión breve, hecha con datos más recientes, suele ser más útil que una proyección extensa que nadie actualiza. Si una decisión depende de ese dato, espera a confirmarlo o prepara una alternativa que no requiera adivinar.",
+   "board": "<div class='big' data-at='0'>Una proyección honesta</div><div class='coins'><span data-at='2'>No presentes el escenario favorable como pronóstico.</span><span data-at='5'>Una hoja útil muestra sus supuestos de manera…</span><span data-at='8'>Es mejor reconocer la incertidumbre que completar una…</span></div>"
+  },
+  {
+   "title": "Resumen y práctica",
+   "say": "Quédate con tres ideas: el interés simple se calcula sobre el capital inicial; el compuesto puede incluir rendimientos anteriores en la base; y ninguna fórmula garantiza el rendimiento futuro. Practica con cien dólares al cuatro por ciento anual durante dos años, capitalizando una vez por año: primero calcula cuatro dólares, luego aplica el cuatro por ciento al nuevo saldo. Después cambia la tasa a cero y observa que el capital no crece por rendimiento. Si una oferta no explica tasa, costos, plazo y retiros, detén la decisión y pide información verificable. Considera los efectos secundarios: cargos, impuestos, pérdida de acceso, tiempo de gestión y seguridad de la información. El costo no siempre aparece como una comisión visible. Antes de comparar alternativas, usa el mismo monto, plazo, moneda y condiciones para que la diferencia observada tenga sentido. Incluye también el costo de corregir un error, recuperar el acceso o presentar una reclamación si el proceso falla.",
+   "board": "<div class='big' data-at='0'>Resumen y práctica</div><div class='coins'><span data-at='1'>Practica con cien dólares al cuatro por ciento anual…</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "¿Sobre qué se calcula el interés simple en cada periodo?",
+   "options": [
+    "Sobre el capital inicial",
+    "Sobre el saldo más los rendimientos anteriores",
+    "Sobre el total de gastos"
+   ],
+   "answer": "Sobre el capital inicial",
+   "explanation": "El interés simple mantiene la misma base inicial."
+  },
+  {
+   "id": "2",
+   "q": "Con 1,000 dólares al 5% simple durante tres años, ¿cuánto interés se acumula antes de costos?",
+   "options": [
+    "150 dólares",
+    "157.63 dólares",
+    "50 dólares"
+   ],
+   "answer": "150 dólares",
+   "explanation": "Cada año suma 50 dólares sobre el capital inicial."
+  },
+  {
+   "id": "3",
+   "q": "¿Qué característica define el interés compuesto?",
+   "options": [
+    "Los rendimientos pueden incorporarse a la base futura",
+    "La tasa nunca cambia",
+    "El capital está garantizado"
+   ],
+   "answer": "Los rendimientos pueden incorporarse a la base futura",
+   "explanation": "La capitalización permite que rendimientos anteriores también generen rendimientos."
+  },
+  {
+   "id": "4",
+   "q": "¿Qué saldo aproximado da 1,000 dólares al 5% anual compuesto durante tres años?",
+   "options": [
+    "1,157.63 dólares",
+    "1,150 dólares",
+    "1,300 dólares"
+   ],
+   "answer": "1,157.63 dólares",
+   "explanation": "La cuenta es 1,000 × 1.05³, antes de costos e impuestos."
+  },
+  {
+   "id": "5",
+   "q": "¿Qué debe coincidir al usar una fórmula de capitalización?",
+   "options": [
+    "La unidad de la tasa y la frecuencia de los periodos",
+    "El nombre del banco y la moneda",
+    "La fecha de apertura y el número de aportes"
+   ],
+   "answer": "La unidad de la tasa y la frecuencia de los periodos",
+   "explanation": "Una tasa anual debe convertirse si se calcula por meses."
+  },
+  {
+   "id": "6",
+   "q": "Si aportas 50 dólares al mes durante un año, ¿cuánto aportaste sin contar rendimientos?",
+   "options": [
+    "600 dólares",
+    "650 dólares",
+    "50 dólares"
+   ],
+   "answer": "600 dólares",
+   "explanation": "Doce aportes de 50 suman 600 dólares."
+  },
+  {
+   "id": "7",
+   "q": "¿Qué tasa es más útil para comparar productos tras cargos?",
+   "options": [
+    "La tasa neta, considerando costos aplicables",
+    "La tasa promocional más alta",
+    "La tasa antes de comisiones"
+   ],
+   "answer": "La tasa neta, considerando costos aplicables",
+   "explanation": "Los cargos pueden reducir el rendimiento que realmente recibes."
+  },
+  {
+   "id": "8",
+   "q": "¿Qué significa que un saldo nominal suba?",
+   "options": [
+    "Que aumentó la cifra en dinero, no necesariamente su poder de compra",
+    "Que puedes comprar automáticamente el doble",
+    "Que no hubo inflación"
+   ],
+   "answer": "Que aumentó la cifra en dinero, no necesariamente su poder de compra",
+   "explanation": "El poder adquisitivo también depende de los precios."
+  },
+  {
+   "id": "9",
+   "q": "¿El interés compuesto vuelve seguro un producto de inversión?",
+   "options": [
+    "No; no elimina riesgo, costos ni restricciones de retiro",
+    "Sí, siempre",
+    "Solo si la tasa supera 5%"
+   ],
+   "answer": "No; no elimina riesgo, costos ni restricciones de retiro",
+   "explanation": "La fórmula describe crecimiento matemático, no seguridad del producto."
+  },
+  {
+   "id": "10",
+   "q": "¿Qué incluye un escenario prudente?",
+   "options": [
+    "Supuestos visibles y posibilidad de revisar la proyección",
+    "Solo la tasa más optimista",
+    "Una garantía de rendimiento"
+   ],
+   "answer": "Supuestos visibles y posibilidad de revisar la proyección",
+   "explanation": "Una proyección es una herramienta condicionada por sus supuestos."
+  },
+  {
+   "id": "11",
+   "q": "¿Qué decisión es más prudente si necesitas el dinero pronto?",
+   "options": [
+    "Priorizar acceso y comprender cualquier costo de retiro",
+    "Bloquearlo por la tasa más alta sin leer condiciones",
+    "Usarlo en una inversión volátil"
+   ],
+   "answer": "Priorizar acceso y comprender cualquier costo de retiro",
+   "explanation": "El plazo y la liquidez deben corresponder a la fecha de la meta."
+  },
+  {
+   "id": "12",
+   "q": "¿Qué representa el saldo final de una proyección?",
+   "options": [
+    "Una estimación bajo supuestos, no una garantía",
+    "Un pago asegurado",
+    "La ganancia neta después de todo"
+   ],
+   "answer": "Una estimación bajo supuestos, no una garantía",
+   "explanation": "Las tasas, costos y condiciones futuras pueden cambiar."
+  },
+  {
+   "id": "13",
+   "q": "¿Qué debes verificar sobre una tasa anunciada?",
+   "options": [
+    "Si es fija o variable, su frecuencia y los cargos",
+    "Solo el color de la publicidad",
+    "Que todos los productos la paguen igual"
+   ],
+   "answer": "Si es fija o variable, su frecuencia y los cargos",
+   "explanation": "Las condiciones determinan qué rendimiento se aplica realmente."
+  },
+  {
+   "id": "14",
+   "q": "¿Cuál es la mejor práctica ante una oferta poco clara?",
+   "options": [
+    "Pedir documentos verificables y no transferir hasta entenderla",
+    "Enviar un monto grande para probar",
+    "Confiar en testimonios de redes"
+   ],
+   "answer": "Pedir documentos verificables y no transferir hasta entenderla",
+   "explanation": "Una decisión informada requiere confirmar entidad, costos y reglas."
+  }
+ ]
+}
