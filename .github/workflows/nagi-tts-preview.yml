@@ -27,6 +27,11 @@ on:
         required: false
         default: "2"
         type: string
+      force:
+        description: Regenerar los clips seleccionados aunque ya existan
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -40,6 +45,7 @@ env:
   LESSON_NUMBER: ${{ github.event.client_payload.lesson || github.event.inputs.lesson || '1' }}
   LESSON_STEPS: ${{ github.event.client_payload.steps || github.event.inputs.steps || 'all' }}
   LESSON_SHARDS: ${{ github.event.client_payload.shards || github.event.inputs.shards || '2' }}
+  LESSON_FORCE: ${{ github.event.inputs.force || 'false' }}
 
 jobs:
   validate:
@@ -190,6 +196,12 @@ jobs:
         run: |
           set -o pipefail
           status=0
+          extra_args=()
+          if [[ "${LESSON_FORCE,,}" != "true" ]]; then
+            extra_args+=(--skip-existing)
+          else
+            echo "Regenerating selected clips, even when they already exist."
+          fi
           python -u tools/generate_lesson_audio.py \
             --lesson-json "$RUNNER_TEMP/lesson.json" \
             --voice-audio "$RUNNER_TEMP/dio-reference.mp3" \
@@ -198,7 +210,7 @@ jobs:
             --steps "${{ steps.shard.outputs.plan }}" \
             --upload-base-url "${RENDER_APP_URL%/}" \
             --upload-token "$AUDIO_PIPELINE_TOKEN" \
-            --skip-existing \
+            "${extra_args[@]}" \
             --time-budget-seconds "$TIME_BUDGET_SECONDS" 2>&1 | tee "$RUNNER_TEMP/generate.log" || status=$?
           if [ "$status" -eq 3 ]; then
             echo "::warning::Se agotó el tiempo de este job con clips pendientes; se reanudan en la próxima ejecución."
