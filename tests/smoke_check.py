@@ -176,6 +176,7 @@ with tempfile.TemporaryDirectory() as td:
         pipeline_headers = {"Authorization": "Bearer test-audio-pipeline-token"}
         source_response = client.get("/internal/audio-pipeline/source/1/1", headers=pipeline_headers)
         assert source_response.status_code == 200 and source_response.json()["steps"][0]["say"].startswith("Hola, me alegra acompañarte hoy.")
+        assert source_response.json()["audio_storage_format"] == "phrase-sha256-v1"
         pipeline_upload = client.post("/internal/audio-pipeline/audio/1/1/1", headers={
             **pipeline_headers, "Content-Type": "audio/mpeg"}, content=fake_mp3)
         assert pipeline_upload.status_code == 200
