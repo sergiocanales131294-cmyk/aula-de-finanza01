@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Seguros y protección de patrimonio». Una póliza cubre riesgos descritos, con límites y exclusiones; no elimina todas las pérdidas. Al terminar, podrás evaluar riesgos asegurables, límites, exclusiones, beneficiarios, costo, solvencia del proveedor y coordinación con otras medidas; una póliza no elimina todos los riesgos. En «Seguros y protección de patrimonio», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Seguros y protección de</span><span data-at='1'>Una póliza cubre riesgos descritos, con límites</span></div>"
+   "say": "Me alegra que estés aquí; continuemos este recorrido con calma. Esta vez trabajaremos «Seguros y protección de patrimonio» y dónde aparece en la vida real. Toma en mente una situación cotidiana y la usaremos como guía. Una póliza cubre riesgos descritos, con límites y exclusiones; no elimina todas las pérdidas. Al terminar, podrás evaluar riesgos asegurables, límites, exclusiones, beneficiarios, costo, solvencia del proveedor y coordinación con otras medidas; una póliza no elimina todos los riesgos. En «Seguros y protección de patrimonio», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>Una póliza cubre riesgos descritos, con límites</span></div>"
   },
   {
    "title": "La idea central",

@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "Una idea que se acumula",
-   "say": "El interés compuesto aparece cuando los rendimientos que ya obtuviste permanecen en el ahorro y también pueden generar rendimientos futuros. No es magia ni dinero gratis: el crecimiento depende del capital, la tasa, el tiempo, los costos y las condiciones del producto. Si depositas cien dólares y recibes cinco, el siguiente periodo puede calcularse sobre ciento cinco, no solo sobre los cien iniciales. Primero entenderemos el mecanismo; después haremos una proyección y veremos cuándo no conviene confiar en ella.",
-   "board": "<div class='big'>Una idea que se acumula</div><div class=\"coins\"><span data-at='2'>Si depositas cien dólares y recibes cinco</span></div>"
+   "say": "Hola, gracias por hacer un espacio para aprender. Vamos a poner en claro qué significa «Qué es el interés compuesto». Empezamos por una explicación breve y luego la ponemos a prueba. El interés compuesto aparece cuando los rendimientos que ya obtuviste permanecen en el ahorro y también pueden generar rendimientos futuros. No es magia ni dinero gratis: el crecimiento depende del capital, la tasa, el tiempo, los costos y las condiciones del producto. Si depositas cien dólares y recibes cinco, el siguiente periodo puede calcularse sobre ciento cinco, no solo sobre los cien iniciales. Primero entenderemos el mecanismo; después haremos una proyección y veremos cuándo no conviene confiar en ella.",
+   "board": "<div class='big'>Una idea que se acumula</div><div class=\"coins\"><span data-at='5'>Si depositas cien dólares y recibes cinco</span></div>"
   },
   {
    "title": "Interés simple",

@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "Los precios y tu dinero",
-   "say": "La inflación es un aumento general de precios durante un periodo; no significa que cada producto suba igual ni que todos los hogares vivan el mismo cambio. Si hoy diez dólares compran una canasta y el nivel de precios aumenta, en el futuro esos mismos diez podrían comprar menos. El saldo nominal sigue diciendo diez, pero su poder de compra cambia. Entender esta diferencia ayuda a planificar sin confundir una cantidad escrita en la cuenta con los bienes que podrá cubrir.",
-   "board": "<div class='big'>Los precios y tu dinero</div><div class=\"coins\"><span data-at='1'>Si hoy diez dólares compran una canasta</span><span data-at='3'>Entender esta diferencia ayuda a planificar sin</span></div>"
+   "say": "¡Qué gusto tenerte aquí! Sigamos aprendiendo juntos. La clase de hoy gira en torno a «Inflación: el enemigo silencioso». Iremos del concepto a un cálculo o ejemplo que puedas revisar. La inflación es un aumento general de precios durante un periodo; no significa que cada producto suba igual ni que todos los hogares vivan el mismo cambio. Si hoy diez dólares compran una canasta y el nivel de precios aumenta, en el futuro esos mismos diez podrían comprar menos. El saldo nominal sigue diciendo diez, pero su poder de compra cambia. Entender esta diferencia ayuda a planificar sin confundir una cantidad escrita en la cuenta con los bienes que podrá cubrir.",
+   "board": "<div class='big'>Los precios y tu dinero</div><div class=\"coins\"><span data-at='5'>Si hoy diez dólares compran una canasta</span><span data-at='7'>Entender esta diferencia ayuda a planificar sin</span></div>"
   },
   {
    "title": "Porcentaje de cambio",

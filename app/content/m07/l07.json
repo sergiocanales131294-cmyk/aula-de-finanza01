@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Reportes de sociedades y cuentas en el extranjero». Los reportes informativos pueden existir además del impuesto a pagar. Al terminar, podrás identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales. En «Reportes de sociedades y cuentas en el extranjero», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Reportes de sociedades y cuentas</span><span data-at='1'>Los reportes informativos pueden existir además</span></div>"
+   "say": "Hola, me alegra acompañarte hoy. Hoy nos enfocaremos en «Reportes de sociedades y cuentas en el extranjero». Partiremos de lo esencial y lo llevaremos a un caso sencillo. Los reportes informativos pueden existir además del impuesto a pagar. Al terminar, podrás identificar que pueden existir declaraciones informativas sobre entidades, cuentas o beneficiarios además del impuesto; verificar umbrales y plazos oficiales. En «Reportes de sociedades y cuentas en el extranjero», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>Los reportes informativos pueden existir además</span></div>"
   },
   {
    "title": "La idea central",

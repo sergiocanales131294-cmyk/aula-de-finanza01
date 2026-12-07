@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "Promesa irreal",
-   "say": "Retornos altos, fijos y sin riesgo son una señal para detenerse. Pide explicación documentada y verifica fuera del canal del vendedor. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Alta rentabilidad segura exige verificación. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
-   "board": "<div class='big'>Promesa irreal</div><div class=\"coins\"><span data-at='4'>Alta rentabilidad segura exige verificación</span><span data-at='4'>Ejemplo: Alta rentabilidad segura exige</span><span data-at='5'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
+   "say": "Te doy la bienvenida a esta sesión; será un gusto compartirla contigo. Hoy veremos cómo funciona «Estafas y falsas promesas de rentabilidad» y qué conviene tener presente. La meta es comprenderlo, no memorizar términos. Retornos altos, fijos y sin riesgo son una señal para detenerse. Pide explicación documentada y verifica fuera del canal del vendedor. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Alta rentabilidad segura exige verificación. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
+   "board": "<div class='big'>Promesa irreal</div><div class=\"coins\"><span data-at='7'>Alta rentabilidad segura exige verificación</span><span data-at='7'>Ejemplo: Alta rentabilidad segura exige</span><span data-at='8'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
   },
   {
    "title": "Urgencia y presión",

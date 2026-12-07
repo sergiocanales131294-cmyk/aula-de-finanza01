@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "Dos herramientas distintas",
-   "say": "Diversificar significa repartir recursos entre alternativas que no dependen exactamente del mismo riesgo; automatizar significa programar una acción repetida. Ninguna garantiza ganancias ni evita pérdidas. Una transferencia mensual automática puede mejorar la constancia, mientras que repartir ahorros entre metas puede hacer visible su propósito. Primero decide qué quieres proteger o alcanzar. Después evalúa si la complejidad adicional vale la pena. No diversifiques solo para tener más cuentas, ni automatices una transferencia que pueda dejarte sin dinero para obligaciones.",
-   "board": "<div class='big'>Dos herramientas distintas</div><div class=\"coins\"><span data-at='2'>Una transferencia mensual automática puede mejorar</span><span data-at='4'>Después evalúa si la complejidad adicional vale</span><span data-at='5'>No diversifiques solo para tener más cuentas</span></div>"
+   "say": "Gracias por seguir avanzando; hoy nos espera una clase práctica. El tema que nos reúne es «Diversificar y automatizar tu ahorro». Verás qué preguntas hacer antes de tomar una decisión. Diversificar significa repartir recursos entre alternativas que no dependen exactamente del mismo riesgo; automatizar significa programar una acción repetida. Ninguna garantiza ganancias ni evita pérdidas. Una transferencia mensual automática puede mejorar la constancia, mientras que repartir ahorros entre metas puede hacer visible su propósito. Primero decide qué quieres proteger o alcanzar. Después evalúa si la complejidad adicional vale la pena. No diversifiques solo para tener más cuentas, ni automatices una transferencia que pueda dejarte sin dinero para obligaciones.",
+   "board": "<div class='big'>Dos herramientas distintas</div><div class=\"coins\"><span data-at='5'>Una transferencia mensual automática puede mejorar</span><span data-at='7'>Después evalúa si la complejidad adicional vale</span><span data-at='8'>No diversifiques solo para tener más cuentas</span></div>"
   },
   {
    "title": "Metas con plazos diferentes",

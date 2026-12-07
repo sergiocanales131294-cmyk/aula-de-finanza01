@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "Comisión porcentual",
-   "say": "Una comisión anual porcentual se calcula sobre el saldo sujeto al cargo. Confirma si se cobra además de costos de transacción. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Tasa aplicada al saldo y periodo. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
-   "board": "<div class='big'>Comisión porcentual</div><div class=\"coins\"><span data-at='4'>Tasa aplicada al saldo y periodo</span><span data-at='4'>Ejemplo: Tasa aplicada al saldo y periodo.</span><span data-at='5'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
+   "say": "Me alegra que estés aquí; continuemos este recorrido con calma. Esta vez trabajaremos «Costos, comisiones e impuestos al invertir» y dónde aparece en la vida real. Toma en mente una situación cotidiana y la usaremos como guía. Una comisión anual porcentual se calcula sobre el saldo sujeto al cargo. Confirma si se cobra además de costos de transacción. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Tasa aplicada al saldo y periodo. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
+   "board": "<div class='big'>Comisión porcentual</div><div class=\"coins\"><span data-at='7'>Tasa aplicada al saldo y periodo</span><span data-at='7'>Ejemplo: Tasa aplicada al saldo y periodo.</span><span data-at='8'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
   },
   {
    "title": "Costos de compra y venta",

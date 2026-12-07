@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Métricas clave». Una métrica útil tiene fórmula, periodo, fuente y una decisión que ayuda a tomar. Al terminar, podrás seleccionar métricas con fórmula, periodo y fuente claros; relacionar adquisición, conversión, margen, caja, retención y calidad de servicio. En «Métricas clave», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Métricas clave».</span><span data-at='1'>Una métrica útil tiene fórmula, periodo, fuente</span></div>"
+   "say": "¡Qué gusto tenerte aquí! Sigamos aprendiendo juntos. La clase de hoy gira en torno a «Métricas clave». Iremos del concepto a un cálculo o ejemplo que puedas revisar. Una métrica útil tiene fórmula, periodo, fuente y una decisión que ayuda a tomar. Al terminar, podrás seleccionar métricas con fórmula, periodo y fuente claros; relacionar adquisición, conversión, margen, caja, retención y calidad de servicio. En «Métricas clave», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='4'>Una métrica útil tiene fórmula, periodo, fuente</span></div>"
   },
   {
    "title": "La idea central",

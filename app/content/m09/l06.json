@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Cumplimiento local y licencias». Una ciudad nueva puede exigir permisos y reglas antes de la primera venta. Al terminar, podrás identificar registros comerciales, permisos profesionales, protección de datos, consumo, empleo, impuestos y renovaciones según actividad y localidad. En «Cumplimiento local y licencias», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Cumplimiento local y licencias».</span><span data-at='1'>Una ciudad nueva puede exigir permisos y reglas</span></div>"
+   "say": "Gracias por seguir avanzando; hoy nos espera una clase práctica. El tema que nos reúne es «Cumplimiento local y licencias». Verás qué preguntas hacer antes de tomar una decisión. Una ciudad nueva puede exigir permisos y reglas antes de la primera venta. Al terminar, podrás identificar registros comerciales, permisos profesionales, protección de datos, consumo, empleo, impuestos y renovaciones según actividad y localidad. En «Cumplimiento local y licencias», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>Una ciudad nueva puede exigir permisos y reglas</span></div>"
   },
   {
    "title": "La idea central",

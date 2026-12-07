@@ -9,6 +9,7 @@ en el momento (``--upload-base-url``) y saltar los que ya están guardados
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -24,8 +25,10 @@ MODEL_ID = "Qwen/Qwen3-TTS-12Hz-0.6B-Base"
 
 
 def split_sentences(text: str) -> list[str]:
-    """Keep generated clips aligned with the exact sentence captions in the player."""
-    return [part.strip() for part in re.findall(r"[^.!?]+[.!?]*", text) if part.strip()]
+    """Split exactly like the browser, keeping decimal points inside numbers."""
+    protected = re.sub(r"(?<=\d)\.(?=\d)", "\0", text)
+    return [part.replace("\0", ".").strip()
+            for part in re.findall(r"[^.!?]+[.!?]*", protected) if part.strip()]
 
 
 def batches(items: list[tuple[int, int, str]], size: int):
@@ -89,11 +92,14 @@ def clip_name(step: int, phrase: int) -> str:
 
 
 def _api_request(url: str, token: str, *, data: bytes | None = None,
-                 method: str | None = None, timeout: float = 120.0) -> bytes:
+                 method: str | None = None, timeout: float = 120.0,
+                 headers: dict[str, str] | None = None) -> bytes:
     request = urllib.request.Request(url, data=data, method=method)
     request.add_header("Authorization", f"Bearer {token}")
     if data is not None:
         request.add_header("Content-Type", "audio/mpeg")
+    for name, value in (headers or {}).items():
+        request.add_header(name, value)
     try:
         with urllib.request.urlopen(request, timeout=timeout) as response:
             return response.read()
@@ -112,9 +118,11 @@ def fetch_existing_clips(base_url: str, token: str, module: int, lesson: int) ->
 
 
 def upload_clip(base_url: str, token: str, module: int, lesson: int,
-                step: int, phrase: int, path: Path) -> None:
+                step: int, phrase: int, text: str, path: Path) -> None:
+    digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
     _api_request(f"{base_url.rstrip('/')}/internal/audio-pipeline/audio/{module}/{lesson}/{step}/{phrase}",
-                 token, data=path.read_bytes(), method="POST")
+                 token, data=path.read_bytes(), method="POST",
+                 headers={"X-Audio-Text-SHA256": digest})
 
 
 def collect_phrases(steps: list, selected: list[int] | None) -> list[tuple[int, int, str]]:
@@ -272,12 +280,12 @@ def main() -> int:
                 raise RuntimeError(
                     f"Qwen returned {len(waveforms)} audio clips for a batch of {len(batch)} sentences."
                 )
-            for (step_index, phrase_index, _), waveform in zip(batch, waveforms):
+            for (step_index, phrase_index, phrase_text), waveform in zip(batch, waveforms):
                 name = clip_name(step_index, phrase_index)
                 mp3_path = args.output_dir / name
                 encode_mp3(waveform, sample_rate, temp / name.replace(".mp3", ".wav"), mp3_path)
                 if uploading:
-                    upload_clip(base_url, token, module, lesson_number, step_index, phrase_index, mp3_path)
+                    upload_clip(base_url, token, module, lesson_number, step_index, phrase_index, phrase_text, mp3_path)
                 saved += 1
             del waveforms
             elapsed = time.monotonic() - started_at

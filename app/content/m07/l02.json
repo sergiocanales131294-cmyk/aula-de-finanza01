@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Residencia fiscal». La residencia fiscal se determina con reglas y pruebas; ciudadanía y dirección postal no bastan. Al terminar, podrás distinguir residencia fiscal de ciudadanía, domicilio migratorio o dirección postal; revisar pruebas y reglas de cada país involucrado antes de concluir dónde se tributa. En «Residencia fiscal», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Residencia fiscal».</span><span data-at='1'>La residencia fiscal se determina con reglas y</span></div>"
+   "say": "Me alegra que estés aquí; continuemos este recorrido con calma. Esta vez trabajaremos «Residencia fiscal» y dónde aparece en la vida real. Toma en mente una situación cotidiana y la usaremos como guía. La residencia fiscal se determina con reglas y pruebas; ciudadanía y dirección postal no bastan. Al terminar, podrás distinguir residencia fiscal de ciudadanía, domicilio migratorio o dirección postal; revisar pruebas y reglas de cada país involucrado antes de concluir dónde se tributa. En «Residencia fiscal», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>La residencia fiscal se determina con reglas y</span></div>"
   },
   {
    "title": "La idea central",

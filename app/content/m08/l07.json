@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Gobierno corporativo y documentación». El gobierno corporativo define quién decide, cómo se aprueba y cómo se documenta un conflicto. Al terminar, podrás establecer autoridad, reuniones, aprobaciones, conflictos, registros y supervisión de filiales con actas y acuerdos coherentes con las decisiones efectivamente tomadas. En «Gobierno corporativo y documentación», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Gobierno corporativo y</span><span data-at='1'>El gobierno corporativo define quién decide</span></div>"
+   "say": "Hola, gracias por hacer un espacio para aprender. Vamos a poner en claro qué significa «Gobierno corporativo y documentación». Empezamos por una explicación breve y luego la ponemos a prueba. El gobierno corporativo define quién decide, cómo se aprueba y cómo se documenta un conflicto. Al terminar, podrás establecer autoridad, reuniones, aprobaciones, conflictos, registros y supervisión de filiales con actas y acuerdos coherentes con las decisiones efectivamente tomadas. En «Gobierno corporativo y documentación», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>El gobierno corporativo define quién decide</span></div>"
   },
   {
    "title": "La idea central",

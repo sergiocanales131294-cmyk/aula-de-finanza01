@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "Qué significa diversificar",
-   "say": "Repartir capital entre fuentes de riesgo distintas reduce dependencia de un solo resultado, pero no elimina el riesgo de mercado. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Diversificar reduce concentración, no todo riesgo. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
-   "board": "<div class='big'>Qué significa diversificar</div><div class=\"coins\"><span data-at='3'>Diversificar reduce concentración, no todo riesgo</span><span data-at='3'>Ejemplo: Diversificar reduce concentración, no todo</span><span data-at='4'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
+   "say": "¡Qué bueno que estés aquí! Vamos a avanzar con una idea útil. Nos toca conversar sobre «Diversificación y correlación». Al final tendrás una pauta para evaluar una decisión real. Repartir capital entre fuentes de riesgo distintas reduce dependencia de un solo resultado, pero no elimina el riesgo de mercado. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Diversificar reduce concentración, no todo riesgo. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
+   "board": "<div class='big'>Qué significa diversificar</div><div class=\"coins\"><span data-at='7'>Diversificar reduce concentración, no todo riesgo</span><span data-at='7'>Ejemplo: Diversificar reduce concentración, no todo</span><span data-at='8'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
   },
   {
    "title": "Concentración",

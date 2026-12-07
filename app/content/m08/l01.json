@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hoy nos ocupa «Qué es una holding». Una holding posee participaciones o activos; su utilidad depende de un propósito y costos justificables. Al terminar, podrás explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales. En «Qué es una holding», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='0'>Hoy nos ocupa «Qué es una holding».</span><span data-at='1'>Una holding posee participaciones o activos; su</span></div>"
+   "say": "¡Qué gusto tenerte aquí! Sigamos aprendiendo juntos. La clase de hoy gira en torno a «Qué es una holding». Iremos del concepto a un cálculo o ejemplo que puedas revisar. Una holding posee participaciones o activos; su utilidad depende de un propósito y costos justificables. Al terminar, podrás explicar una sociedad matriz como propietaria de participaciones u otros activos y evaluar su propósito, costos, gobierno y obligaciones reales. En «Qué es una holding», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='4'>Una holding posee participaciones o activos; su</span></div>"
   },
   {
    "title": "La idea central",
