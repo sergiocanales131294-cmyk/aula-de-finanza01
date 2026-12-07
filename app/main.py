@@ -1435,7 +1435,8 @@ def audio_pipeline_source(request: Request, m: int, l: int):
     expected = [f"step{s:02d}_phrase{p:02d}.mp3"
                 for s, step in enumerate(steps, start=1)
                 for p, _ in enumerate(_lesson_audio_phrases(step.get("say", "")), start=1)]
-    return JSONResponse({"module": m, "lesson": l, "expected_clips": expected,
+    return JSONResponse({"audio_storage_format": "phrase-sha256-v1", "module": m, "lesson": l,
+                         "expected_clips": expected,
                          "steps": [{"say": str(step.get("say", ""))} for step in steps]},
                         headers={"Cache-Control": "no-store"})
 

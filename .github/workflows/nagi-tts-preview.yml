@@ -153,6 +153,8 @@ jobs:
           import json, os, sys
           lesson = json.load(open(sys.argv[1], encoding="utf-8"))
           clips = json.load(open(sys.argv[2], encoding="utf-8"))
+          if lesson.get("audio_storage_format") != "phrase-sha256-v1":
+              raise SystemExit("Render todavía no desplegó la versión que vincula cada MP3 al hash de su frase; no se generó audio.")
           expected, have = len(lesson.get("expected_clips", [])), len(clips.get("clips", []))
           print(f"Pasos: {len(lesson['steps'])} | clips esperados: {expected} | ya guardados: {have} | "
                 f"almacenamiento: {clips.get('storage')}")
