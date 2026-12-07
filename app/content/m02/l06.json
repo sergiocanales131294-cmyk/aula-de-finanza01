@@ -36,7 +36,7 @@
   {
    "title": "Comisiones y margen real",
    "say": "Ser comerciante no significa que la diferencia entre precio de compra y venta sea ganancia neta. Resta costos de transferencia, comisiones, conversión, tiempo, impuestos aplicables y pérdidas por disputas. Por ejemplo, comprar por mil dólares y vender por mil diez parece dejar diez de margen bruto; si los costos suman doce, la operación pierde dos antes de otros efectos. Usa cifras reales y no ignores el valor del tiempo. Un margen pequeño puede desaparecer con un solo error o movimiento adverso. Antes de avanzar, comprueba que la palabra clave se refiere a una cifra observada y no a una promesa futura. En una decisión cotidiana, anota el dato, la fecha y la fuente. Esa pequeña disciplina permite volver a revisar el supuesto y cambiarlo sin confundir una estimación con un hecho. Pregúntate qué evidencia te haría modificar la conclusión y dónde guardarías esa evidencia para consultarla después.",
-   "board": "<div class='big' data-at='0'>Comisiones y margen real</div><div class='coins'><span data-at='2'>comprar por mil dólares y vender por mil diez…</span></div>"
+   "board": "<div class='big' data-at='0'>Comisiones y margen real</div><div class='coins'><span data-at='2'>comprar por mil dólares y vender por mil diez parece dejar diez de margen bruto; si los costos suman doce, la operación pierde dos…</span></div>"
   },
   {
    "title": "Métodos de pago",
@@ -56,7 +56,7 @@
   {
    "title": "Caso de decisión segura",
    "say": "Recibes una oferta con un margen atractivo, pero el comprador quiere pagar desde la cuenta de otra persona y pide continuar por una aplicación externa. Aunque el precio parezca conveniente, aparecen dos señales de riesgo: tercero pagador y salida del canal. No aceptes ni liberes activos. Conserva el registro y usa el mecanismo oficial para rechazar o reportar la operación. Este caso muestra que una oportunidad se evalúa por proceso, legitimidad y riesgo total, no solo por el precio anunciado. Al explicar el resultado a otra persona, separa el cálculo de la recomendación. El cálculo dice qué pasa bajo ciertos supuestos; la decisión requiere considerar necesidades, plazo y tolerancia al riesgo. Esta distinción evita convertir un ejemplo didáctico en una promesa o consejo personalizado. La misma cifra puede ser aceptable para una meta flexible y demasiado arriesgada cuando se necesita una fecha de pago inamovible.",
-   "board": "<div class='big' data-at='0'>Caso de decisión segura</div><div class='coins'><span data-at='1'>Aunque el precio parezca conveniente, aparecen dos señales…</span><span data-at='4'>Este caso muestra que una oportunidad se evalúa…</span><span data-at='7'>Esta distinción evita convertir un ejemplo didáctico en…</span></div>"
+   "board": "<div class='big' data-at='0'>Caso de decisión segura</div><div class='coins'><span data-at='1'>Aunque el precio parezca conveniente, aparecen dos señales de riesgo: tercero pagador y salida del canal.</span></div>"
   },
   {
    "title": "Antes de participar",

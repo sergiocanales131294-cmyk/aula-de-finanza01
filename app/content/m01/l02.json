@@ -11,7 +11,7 @@
   {
    "title": "Entradas y salidas reales",
    "say": "Empieza por anotar todas las entradas de dinero que efectivamente recibiste: salario neto, ventas cobradas, trabajos independientes, apoyos o rendimientos ya acreditados. Diferencia lo recibido de lo esperado. Una factura pendiente no paga la compra de hoy. Si un negocio vendió trescientos dólares pero todavía no cobró, registra la venta como pendiente y el efectivo como cero hasta que llegue. Luego anota salidas en la fecha en que se pagan, no solo cuando se planifican. Una compra con tarjeta puede ser un gasto del día de compra y el pago de la tarjeta una salida bancaria posterior; evita contarlo dos veces. Un registro confiable conserva fecha, descripción, categoría, monto y medio de pago. Puedes usar una hoja, una aplicación o una libreta. La mejor herramienta es la que actualizarás de manera consistente. Anota desde ahora cada método de pago para localizar diferencias durante la conciliación.",
-   "board": "<div class='big' data-at='0'>Entradas y salidas reales</div><div class='coins'><span data-at='2'>Una factura pendiente no paga la compra…</span><span data-at='5'>Una compra con tarjeta puede ser un…</span><span data-at='8'>La mejor herramienta es la que actualizarás…</span></div>"
+   "board": "<div class='big' data-at='0'>Entradas y salidas reales</div><div class='coins'><span data-at='2'>Una factura pendiente no paga la compra de…</span><span data-at='4'>Luego anota salidas en la fecha en que…</span><span data-at='7'>Puedes usar una hoja, una aplicación o una…</span></div>"
   },
   {
    "title": "Bruto, neto y disponible",
@@ -31,7 +31,7 @@
   {
    "title": "Calcular el flujo neto",
    "say": "Una vez que clasificaste, calcula el flujo neto: entradas cobradas menos salidas pagadas durante el mismo periodo. Si durante abril entraron mil doscientos y salieron mil ciento cincuenta, el flujo fue positivo en cincuenta. Si las salidas fueron mil doscientos ochenta, hubo un déficit de ochenta. Un flujo positivo no garantiza que todas tus finanzas estén sanas: quizá aún existan deudas costosas o metas sin financiar. Un flujo negativo tampoco demuestra por sí solo irresponsabilidad; puede deberse a un gasto médico extraordinario o a una caída temporal de ingresos. La cifra es una señal para investigar, no una etiqueta sobre ti. Compárala con meses anteriores y anota circunstancias extraordinarias. Revisa también que la suma cuadre con los movimientos de tus cuentas y efectivo. La conciliación detecta omisiones, duplicados y cargos que no reconoces. Si el resultado preocupa, identifica primero causas antes de recortar cualquier necesidad.",
-   "board": "<div class='big' data-at='0'>Calcular el flujo neto</div><div class='coins'><span data-at='2'>Si las salidas fueron mil doscientos ochenta…</span><span data-at='5'>La cifra es una señal para investigar…</span><span data-at='8'>La conciliación detecta omisiones, duplicados y cargos…</span></div>"
+   "board": "<div class='big' data-at='0'>Calcular el flujo neto</div><div class='coins'><span data-at='2'>Si las salidas fueron mil doscientos ochenta, hubo…</span><span data-at='4'>Un flujo negativo tampoco demuestra por sí solo…</span><span data-at='7'>Revisa también que la suma cuadre con los…</span></div>"
   },
   {
    "title": "Saldo no es lo mismo",
@@ -46,12 +46,12 @@
   {
    "title": "Detectar patrones y anomalías",
    "say": "Después de uno o dos meses aparecerán patrones: compras pequeñas repetidas, tarifas, gastos de transporte o pagos que se juntan al inicio del mes. Busca cambios, no culpables, y pregúntate qué los explica. Compara categorías en dólares y como proporción del ingreso neto. Una categoría que creció de cien a ciento cincuenta merece una pregunta: ¿subió el precio, cambió la conducta o hubo un evento excepcional? Revisa estados de cuenta con cuidado y consulta a la entidad financiera si encuentras un cargo desconocido; no publiques números de tarjeta ni códigos. Distingue gasto evitable de gasto valioso para ti. Reducir una compra que no aporta puede liberar dinero; eliminar una necesidad puede generar problemas mayores. El objetivo del análisis es encontrar decisiones sostenibles y corregir errores de registro, no vivir con vigilancia angustiosa ni castigarte por cada gasto. Una variación temporal no siempre es una tendencia; confirma antes de cambiar hábitos.",
-   "board": "<div class='big' data-at='0'>Detectar patrones y anomalías</div><div class='coins'><span data-at='2'>Compara categorías en dólares y como proporción…</span><span data-at='4'>Revisa estados de cuenta con cuidado y…</span><span data-at='7'>El objetivo del análisis es encontrar decisiones…</span></div>"
+   "board": "<div class='big' data-at='0'>Detectar patrones y anomalías</div><div class='coins'><span data-at='1'>Busca cambios, no culpables, y pregúntate qué los…</span><span data-at='4'>Revisa estados de cuenta con cuidado y consulta…</span><span data-at='7'>El objetivo del análisis es encontrar decisiones sostenibles…</span></div>"
   },
   {
    "title": "Errores frecuentes al registrar",
    "say": "Tres errores debilitan el flujo de caja. El primero es olvidar efectivo, pagos automáticos o ingresos pequeños; unos pocos movimientos omitidos cambian el resultado. El segundo es duplicar la compra y el pago de tarjeta como si fueran dos consumos. El tercero es mezclar transferencias internas con ingresos y gastos: mover cien dólares de una cuenta propia a otra no crea riqueza ni consumo, aunque sí puede afectar la disponibilidad en cada cuenta. Añade el cuarto error de registrar todo al final del mes desde la memoria; esa reconstrucción suele ser inexacta. Haz entradas breves al menos dos veces por semana. Usa comprobantes y estados de cuenta como apoyo, protegidos de forma segura. Si una cifra no se puede confirmar, márcala como estimada y verifica después, en lugar de fingir precisión. Un sistema sencillo y honesto vence a uno perfecto que no se mantiene. Protege el archivo con acceso seguro y una copia de respaldo periódica.",
-   "board": "<div class='big' data-at='0'>Errores frecuentes al registrar</div><div class='coins'><span data-at='2'>El segundo es duplicar la compra y…</span><span data-at='5'>Haz entradas breves al menos dos veces…</span><span data-at='8'>Un sistema sencillo y honesto vence a…</span></div>"
+   "board": "<div class='big' data-at='0'>Errores frecuentes al registrar</div><div class='coins'><span data-at='2'>El segundo es duplicar la compra y el…</span><span data-at='4'>Añade el cuarto error de registrar todo al…</span><span data-at='7'>Si una cifra no se puede confirmar, márcala…</span></div>"
   },
   {
    "title": "Caso práctico resuelto",
@@ -61,7 +61,7 @@
   {
    "title": "Rutina semanal y aplicación",
    "say": "Tu rutina puede tomar quince minutos. Elige un día fijo, registra movimientos pendientes, clasifica los nuevos, revisa cargos y compara el total con tus cuentas. Al cierre de mes, calcula entradas, salidas, flujo neto y obligaciones próximas. Anota un hallazgo y una acción concreta, por ejemplo cancelar una tarifa que no usas o apartar cada semana una parte para una factura anual. Esta semana crea tu plantilla con cinco columnas: fecha, concepto, categoría, entrada y salida. Registra siete días sin intentar cambiar todo todavía. Luego revisa si hubo compras omitidas y calcula el flujo provisional. En la próxima clase usaremos este mapa para construir un presupuesto que asigne cada dólar a un propósito y pueda adaptarse a diferentes ingresos. La meta no es controlar cada centavo para siempre; es recuperar claridad suficiente para elegir con intención. La constancia del registro importa más que la herramienta o el formato escogido.",
-   "board": "<div class='big' data-at='0'>Rutina semanal y aplicación</div><div class='coins'><span data-at='2'>Al cierre de mes, calcula entradas, salidas…</span><span data-at='5'>Registra siete días sin intentar cambiar todo…</span><span data-at='8'>La meta no es controlar cada centavo…</span></div>"
+   "board": "<div class='big' data-at='0'>Rutina semanal y aplicación</div><div class='coins'><span data-at='2'>Al cierre de mes, calcula entradas, salidas, flujo…</span><span data-at='4'>Esta semana crea tu plantilla con cinco columnas…</span><span data-at='7'>En la próxima clase usaremos este mapa para…</span></div>"
   }
  ],
  "questions": [

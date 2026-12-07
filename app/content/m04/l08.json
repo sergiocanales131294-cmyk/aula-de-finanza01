@@ -1,0 +1,223 @@
+{
+ "title": "Atraer tráfico",
+ "objective": "Elegir canales acordes con el público, crear información útil y medir visitas pertinentes, consentimiento, acciones y costo de adquisición.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "Canal y público",
+   "say": "En esta parte vamos a trabajar canal y público. Elige canales donde tu público busca ayuda y donde puedas publicar con constancia. No todos los canales encajan con todos los productos. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Llévalo a una decisión concreta: Canal acorde al público. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe canal acorde al público y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. El ejercicio puede hacerse con números ficticios. No publiques saldos, claves, contactos ni información de clientes. Si una decisión involucra dinero importante, impuestos o contratos, confirma los requisitos con una fuente oficial o una persona profesional local. Registra horas de creación además de pagos directos y costos de plataforma.",
+   "board": "<div class='big' data-at='0'>Canal y público</div><div class='coins'><span data-at='5'>Canal acorde al público</span><span data-at='7'>Para aplicarlo, escribe canal acorde al público y revísalo frente al objetivo de la clase.</span><span data-at='12'>Registra horas de creación además de pagos directos y costos de plataforma.</span></div>"
+  },
+  {
+   "title": "Contenido útil",
+   "say": "En esta parte vamos a trabajar contenido útil. Responde una duda real y demuestra experiencia sin regalar afirmaciones engañosas. Incluye límites y fuentes cuando el tema lo requiera. Describe un caso reciente con contexto, frecuencia y consecuencia. Pregunta qué intentó la persona y qué le costó. Evita preguntar si compraría una idea hipotética sin mostrar condiciones reales. Llévalo a una decisión concreta: Ayuda antes de promocionar. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe ayuda antes de promocionar y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Al final, formula una acción que puedas completar esta semana y una condición para detenerte. Una acción pequeña y revisable genera evidencia; una promesa grande sin presupuesto ni responsable solo aumenta la presión. Anota quién experimenta el problema y cuándo volvió a ocurrir.",
+   "board": "<div class='big' data-at='0'>Contenido útil</div><div class='coins'><span data-at='6'>Ayuda antes de promocionar</span><span data-at='8'>Para aplicarlo, escribe ayuda antes de promocionar y revísalo frente al objetivo de la clase.</span><span data-at='12'>Anota quién experimenta el problema y cuándo volvió a ocurrir.</span></div>"
+  },
+  {
+   "title": "Tráfico pertinente",
+   "say": "En esta parte vamos a trabajar tráfico pertinente. Mil visitas no equivalen a mil clientes. Mide cuántas personas pertenecen al segmento y completan una acción relevante. Registra lo que escuchas sin adornar. Distingue cita, patrón e interpretación; una anécdota ayuda a formular una hipótesis, pero no permite concluir que todo el mercado actúa igual. Llévalo a una decisión concreta: Relevancia antes que volumen. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe relevancia antes que volumen y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Compara la opción con lo que haces actualmente, incluido no hacer nada. Cambiar tiene costos de tiempo, aprendizaje y riesgo. La alternativa nueva debe resolver un problema real, no solo parecer novedosa o sofisticada. Guarda las respuestas sin datos personales y separa observación de interpretación.",
+   "board": "<div class='big' data-at='0'>Tráfico pertinente</div><div class='coins'><span data-at='5'>Relevancia antes que volumen</span><span data-at='7'>Para aplicarlo, escribe relevancia antes que volumen y revísalo frente al objetivo de la clase.</span><span data-at='12'>Guarda las respuestas sin datos personales y separa observación de interpretación.</span></div>"
+  },
+  {
+   "title": "Caso de conversión",
+   "say": "En esta parte vamos a trabajar caso de conversión. 1,000 visitas y 20 compras dan 2 por ciento en ese periodo. La cifra no garantiza que el próximo mes se repita. Prueba la hipótesis más riesgosa primero. Si la demanda es incierta, un prototipo o una oferta transparente puede enseñar más que varias semanas construyendo funciones invisibles para usuarios. Llévalo a una decisión concreta: 20 ÷ 1,000 = 2% observado. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe 20 ÷ 1,000 = 2% observado y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Una métrica necesita denominador y periodo. Especifica cuántas personas, cuántas operaciones o cuánto tiempo representa. Sin ese contexto, un porcentaje puede parecer impresionante y ocultar que la muestra es demasiado pequeña. Define qué acción cuenta como evidencia y qué resultado sería insuficiente.",
+   "board": "<div class='big' data-at='0'>Caso de conversión</div><div class='coins'><span data-at='5'>20 ÷ 1,000 = 2% observado</span><span data-at='7'>Para aplicarlo, escribe 20 ÷ 1,000 = 2% observado y revísalo frente al objetivo de la clase.</span><span data-at='12'>Define qué acción cuenta como evidencia y qué resultado sería insuficiente.</span></div>"
+  },
+  {
+   "title": "SEO y búsqueda",
+   "say": "En esta parte vamos a trabajar seo y búsqueda. Usa palabras que describen problemas reales, contenido original y títulos claros. No repitas palabras ni prometas posiciones. Protege la confianza: explica qué funciona, qué está en prueba y qué soporte existe. Si recibes un pago, cumple lo anunciado y ofrece una salida clara cuando no puedas entregar. Llévalo a una decisión concreta: Contenido útil y localizable. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe contenido útil y localizable y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Pide permiso antes de registrar conversaciones, usar testimonios o compartir un caso. Quita datos que identifiquen a una persona y ofrece una forma simple de retirar consentimiento cuando corresponda. Prueba que una persona completa la tarea antes de añadir funciones.",
+   "board": "<div class='big' data-at='0'>SEO y búsqueda</div><div class='coins'><span data-at='5'>Contenido útil y localizable</span><span data-at='7'>Para aplicarlo, escribe contenido útil y localizable y revísalo frente al objetivo de la clase.</span><span data-at='11'>Prueba que una persona completa la tarea antes de añadir funciones.</span></div>"
+  },
+  {
+   "title": "Redes y comunidad",
+   "say": "En esta parte vamos a trabajar redes y comunidad. Participa con transparencia, respeta reglas y no envíes mensajes no solicitados. Distingue cuenta personal de publicidad. El costo de adquirir clientes y atenderlos debe caber en el precio y en tu capacidad. No uses un supuesto de ventas altas para justificar un gasto que no podrías sostener. Llévalo a una decisión concreta: Consentimiento y normas de canal. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe consentimiento y normas de canal y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Revisa el plan cuando cambie una condición importante, no solo cuando el resultado sea favorable. Actualizar una decisión con nueva evidencia es una señal de criterio, no una falta de constancia. Incluye soporte, reembolsos e impuestos al estimar el margen por venta.",
+   "board": "<div class='big' data-at='0'>Redes y comunidad</div><div class='coins'><span data-at='5'>Consentimiento y normas de canal</span><span data-at='7'>Para aplicarlo, escribe consentimiento y normas de canal y revísalo frente al objetivo de la clase.</span><span data-at='11'>Incluye soporte, reembolsos e impuestos al estimar el margen por venta.</span></div>"
+  },
+  {
+   "title": "Correo",
+   "say": "En esta parte vamos a trabajar correo. Solicita permiso, identifica remitente e incluye salida fácil. Protege la lista y no la compres. Mide acciones relacionadas con valor: tarea completada, acceso, uso, pago autorizado y resolución de problemas. Visitas y seguidores pueden ayudar a diagnosticar, pero no prueban por sí solos una empresa sostenible. Llévalo a una decisión concreta: Lista con consentimiento. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe lista con consentimiento y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Haz una pausa y revisa una pregunta concreta: qué dato respalda la afirmación, qué información falta y quién se beneficia si aceptas la propuesta. Una respuesta verificable es más útil que una cifra redondeada o una promesa convincente. Confirma el flujo de error y la salida manual antes de automatizar.",
+   "board": "<div class='big' data-at='0'>Correo</div><div class='coins'><span data-at='5'>Lista con consentimiento</span><span data-at='7'>Para aplicarlo, escribe lista con consentimiento y revísalo frente al objetivo de la clase.</span><span data-at='11'>Confirma el flujo de error y la salida manual antes de automatizar.</span></div>"
+  },
+  {
+   "title": "Presupuesto de adquisición",
+   "say": "En esta parte vamos a trabajar presupuesto de adquisición. Define límite de gasto y calcula costo por cliente con ingresos netos y reembolsos incluidos. Una herramienta automática es útil cuando sus excepciones están previstas. Diseña estados de error, avisos y una vía humana de recuperación; un flujo rápido que abandona clientes no es una buena entrega. Llévalo a una decisión concreta: CAC comparado con margen neto. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe cac comparado con margen neto y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Mantén un registro sencillo con fecha, fuente, costo y decisión. Si más adelante corriges una hipótesis, conserva el motivo del cambio. La trazabilidad te ayudará a aprender sin culparte por un resultado que no podías conocer de antemano. Mide acciones de personas pertinentes, no solo el volumen de visitas.",
+   "board": "<div class='big' data-at='0'>Presupuesto de adquisición</div><div class='coins'><span data-at='4'>CAC comparado con margen neto</span><span data-at='6'>Para aplicarlo, escribe cac comparado con margen neto y revísalo frente al objetivo de la clase.</span><span data-at='11'>Mide acciones de personas pertinentes, no solo el volumen de visitas.</span></div>"
+  },
+  {
+   "title": "Pruebas",
+   "say": "En esta parte vamos a trabajar pruebas. Prueba una creatividad y un segmento por vez; documenta periodo, costo y resultado. Evita optimizar solo clics. Recoge solo información necesaria y comunica el uso. Protege cuentas, propiedad intelectual y datos de clientes; consulta normas de privacidad y venta digital vigentes en tu jurisdicción. Llévalo a una decisión concreta: Una hipótesis por prueba. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe una hipótesis por prueba y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Prueba el escenario contrario: imagina que el precio cae, que nadie compra o que el proveedor se retrasa. Decide qué harías antes de comprometer recursos. Si una alternativa no tiene salida razonable, reduce alcance o pospón la acción. Agrupa dudas repetidas y protege la identidad de quienes las plantearon.",
+   "board": "<div class='big' data-at='0'>Pruebas</div><div class='coins'><span data-at='5'>Una hipótesis por prueba</span><span data-at='7'>Para aplicarlo, escribe una hipótesis por prueba y revísalo frente al objetivo de la clase.</span><span data-at='12'>Agrupa dudas repetidas y protege la identidad de quienes las plantearon.</span></div>"
+  },
+  {
+   "title": "Atribución",
+   "say": "En esta parte vamos a trabajar atribución. La última interacción no siempre causó la compra. Combina datos de canal con preguntas voluntarias y reconoce la incertidumbre. Los comentarios ayudan si vuelven a una decisión concreta. Agrupa patrones, prioriza por impacto y prueba una mejora. No persigas cada solicitud aislada ni escondas reseñas negativas legítimas. Una página recibe 1,000 visitas y 20 compras: la conversión observada es 2 por ciento en ese periodo, no un resultado garantizado futuro. Llévalo a una decisión concreta: Atribución es estimación. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe atribución es estimación y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Habla de resultados con precisión. Distingue lo que observaste, lo que calculaste y lo que esperas. Esa separación protege a quien toma decisiones y evita presentar una proyección como garantía o un experimento pequeño como prueba definitiva. Asigna presupuesto, responsable y condición de pausa antes de publicar.",
+   "board": "<div class='big' data-at='0'>Atribución</div><div class='coins'><span data-at='6'>Una página recibe 1,000 visitas y 20 compras: la conversión observada es 2 por ciento en ese periodo, no un resultado garantizado futuro.</span><span data-at='7'>Atribución es estimación</span><span data-at='9'>Para aplicarlo, escribe atribución es estimación y revísalo frente al objetivo de la clase.</span><span data-at='14'>Asigna presupuesto, responsable y condición de pausa antes de publicar.</span></div>"
+  },
+  {
+   "title": "Fraude y promesas",
+   "say": "En esta parte vamos a trabajar fraude y promesas. No compres seguidores ni pagues por resultados garantizados. Comprueba agencia, contrato, acceso a cuentas y propiedad de materiales. Al revisar, incluye reembolsos, soporte, impuestos y tiempo propio. Ingreso bruto no es utilidad. Si la propuesta no cubre obligaciones y no resuelve una necesidad, cambiar o detenerse es válido. Llévalo a una decisión concreta: Controla cuentas y credenciales. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe controla cuentas y credenciales y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. El ejercicio puede hacerse con números ficticios. No publiques saldos, claves, contactos ni información de clientes. Si una decisión involucra dinero importante, impuestos o contratos, confirma los requisitos con una fuente oficial o una persona profesional local. Compara el resultado con la hipótesis y conserva el periodo de medición.",
+   "board": "<div class='big' data-at='0'>Fraude y promesas</div><div class='coins'><span data-at='6'>Controla cuentas y credenciales</span><span data-at='8'>Para aplicarlo, escribe controla cuentas y credenciales y revísalo frente al objetivo de la clase.</span><span data-at='13'>Compara el resultado con la hipótesis y conserva el periodo de medición.</span></div>"
+  },
+  {
+   "title": "Cierre",
+   "say": "En esta parte vamos a trabajar cierre. Atraer tráfico requiere valor, confianza y medición. Mantén consentimiento y costos dentro del límite del negocio. El propósito de un primer lanzamiento es entregar una solución pequeña y aprender con honestidad. No garantiza crecimiento; valida que puedes atender a alguien de forma útil y sostenible. Llévalo a una decisión concreta: Tráfico útil, ético y medible. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe tráfico útil, ético y medible y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Al final, formula una acción que puedas completar esta semana y una condición para detenerte. Una acción pequeña y revisable genera evidencia; una promesa grande sin presupuesto ni responsable solo aumenta la presión. Programa una fecha de revisión para decidir si mejorar o detener el producto.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='coins'><span data-at='5'>Tráfico útil, ético y medible</span><span data-at='7'>Para aplicarlo, escribe tráfico útil, ético y medible y revísalo frente al objetivo de la clase.</span><span data-at='11'>Programa una fecha de revisión para decidir si mejorar o detener el producto.</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "Al trabajar «Canal y público», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Canal acorde al público",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Canal acorde al público",
+   "explanation": "Canal acorde al público. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "2",
+   "q": "Al trabajar «Contenido útil», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Ayuda antes de promocionar",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Ayuda antes de promocionar",
+   "explanation": "Ayuda antes de promocionar. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "3",
+   "q": "Al trabajar «Tráfico pertinente», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Relevancia antes que volumen"
+   ],
+   "answer": "Relevancia antes que volumen",
+   "explanation": "Relevancia antes que volumen. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "4",
+   "q": "Al trabajar «Caso de conversión», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "20 ÷ 1,000 = 2% observado",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "20 ÷ 1,000 = 2% observado",
+   "explanation": "20 ÷ 1,000 = 2% observado. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "5",
+   "q": "Al trabajar «SEO y búsqueda», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contenido útil y localizable",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Contenido útil y localizable",
+   "explanation": "Contenido útil y localizable. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "6",
+   "q": "Al trabajar «Redes y comunidad», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Consentimiento y normas de canal"
+   ],
+   "answer": "Consentimiento y normas de canal",
+   "explanation": "Consentimiento y normas de canal. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "7",
+   "q": "Al trabajar «Correo», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Lista con consentimiento",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Lista con consentimiento",
+   "explanation": "Lista con consentimiento. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "8",
+   "q": "Al trabajar «Presupuesto de adquisición», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "CAC comparado con margen neto",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "CAC comparado con margen neto",
+   "explanation": "CAC comparado con margen neto. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "9",
+   "q": "Al trabajar «Pruebas», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Una hipótesis por prueba"
+   ],
+   "answer": "Una hipótesis por prueba",
+   "explanation": "Una hipótesis por prueba. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "10",
+   "q": "Al trabajar «Atribución», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Atribución es estimación",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Atribución es estimación",
+   "explanation": "Atribución es estimación. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "11",
+   "q": "Al trabajar «Fraude y promesas», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Controla cuentas y credenciales",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Controla cuentas y credenciales",
+   "explanation": "Controla cuentas y credenciales. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "12",
+   "q": "Al trabajar «Cierre», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Tráfico útil, ético y medible"
+   ],
+   "answer": "Tráfico útil, ético y medible",
+   "explanation": "Tráfico útil, ético y medible. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "13",
+   "q": "¿Qué señal justifica ampliar el producto más allá del MVP?",
+   "options": [
+    "Evidencia de que el segmento completa la tarea y existe capacidad para sostener soporte",
+    "Una lista extensa de funciones imaginadas",
+    "Muchos clics sin observar uso ni pagos"
+   ],
+   "answer": "Evidencia de que el segmento completa la tarea y existe capacidad para sostener soporte",
+   "explanation": "La ampliación debe responder a evidencia de valor y capacidad operativa."
+  },
+  {
+   "id": "14",
+   "q": "¿Qué decisión es válida si la prueba muestra poca demanda o costos insostenibles?",
+   "options": [
+    "Ajustar la hipótesis o detener el proyecto",
+    "Ocultar el resultado y aumentar publicidad sin límite",
+    "Asegurar ventas futuras sin datos"
+   ],
+   "answer": "Ajustar la hipótesis o detener el proyecto",
+   "explanation": "Cambiar o detener es parte de validar con evidencia y proteger recursos."
+  }
+ ]
+}

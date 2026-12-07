@@ -1,0 +1,223 @@
+{
+ "title": "Precio y propuesta de valor",
+ "objective": "Explicar quién recibe valor, qué resultado se ofrece, qué queda fuera y cómo probar un precio sostenible y transparente.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "Propuesta de valor",
+   "say": "En esta parte vamos a trabajar propuesta de valor. Explica usuario, problema, resultado y alcance en lenguaje claro. Evita prometer un resultado que depende de factores externos. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Llévalo a una decisión concreta: Quién, problema y resultado. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe quién, problema y resultado y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Pide permiso antes de registrar conversaciones, usar testimonios o compartir un caso. Quita datos que identifiquen a una persona y ofrece una forma simple de retirar consentimiento cuando corresponda. Registra horas de creación además de pagos directos y costos de plataforma.",
+   "board": "<div class='big' data-at='0'>Propuesta de valor</div><div class='coins'><span data-at='5'>Quién, problema y resultado</span><span data-at='7'>Para aplicarlo, escribe quién, problema y resultado y revísalo frente al objetivo de la clase.</span><span data-at='11'>Registra horas de creación además de pagos directos y costos de plataforma.</span></div>"
+  },
+  {
+   "title": "Costos completos",
+   "say": "En esta parte vamos a trabajar costos completos. Suma creación, plataforma, cobro, adquisición, soporte, reembolsos, impuestos y mantenimiento para calcular margen. Describe un caso reciente con contexto, frecuencia y consecuencia. Pregunta qué intentó la persona y qué le costó. Evita preguntar si compraría una idea hipotética sin mostrar condiciones reales. Llévalo a una decisión concreta: Costos variables y fijos. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe costos variables y fijos y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Revisa el plan cuando cambie una condición importante, no solo cuando el resultado sea favorable. Actualizar una decisión con nueva evidencia es una señal de criterio, no una falta de constancia. Anota quién experimenta el problema y cuándo volvió a ocurrir.",
+   "board": "<div class='big' data-at='0'>Costos completos</div><div class='coins'><span data-at='5'>Costos variables y fijos</span><span data-at='7'>Para aplicarlo, escribe costos variables y fijos y revísalo frente al objetivo de la clase.</span><span data-at='11'>Anota quién experimenta el problema y cuándo volvió a ocurrir.</span></div>"
+  },
+  {
+   "title": "Precio y margen",
+   "say": "En esta parte vamos a trabajar precio y margen. Precio menos costo variable deja contribución antes de costos fijos. Un precio bajo puede producir más ventas y menos sostenibilidad. Registra lo que escuchas sin adornar. Distingue cita, patrón e interpretación; una anécdota ayuda a formular una hipótesis, pero no permite concluir que todo el mercado actúa igual. Llévalo a una decisión concreta: Margen por venta = precio − costo variable. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe margen por venta = precio − costo variable y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Haz una pausa y revisa una pregunta concreta: qué dato respalda la afirmación, qué información falta y quién se beneficia si aceptas la propuesta. Una respuesta verificable es más útil que una cifra redondeada o una promesa convincente. Guarda las respuestas sin datos personales y separa observación de interpretación.",
+   "board": "<div class='big' data-at='0'>Precio y margen</div><div class='coins'><span data-at='5'>Margen por venta = precio − costo variable</span><span data-at='7'>Para aplicarlo, escribe margen por venta = precio − costo variable y revísalo frente al objetivo de la clase.</span><span data-at='11'>Guarda las respuestas sin datos personales y separa observación de interpretación.</span></div>"
+  },
+  {
+   "title": "Caso de precio",
+   "say": "En esta parte vamos a trabajar caso de precio. A 30 dólares, si cobro y soporte suman 6, quedan 24 antes de marketing, impuestos y creación. Prueba la hipótesis más riesgosa primero. Si la demanda es incierta, un prototipo o una oferta transparente puede enseñar más que varias semanas construyendo funciones invisibles para usuarios. Llévalo a una decisión concreta: $30 − $6 = $24 antes de otros costos. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe $30 − $6 = $24 antes de otros costos y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Mantén un registro sencillo con fecha, fuente, costo y decisión. Si más adelante corriges una hipótesis, conserva el motivo del cambio. La trazabilidad te ayudará a aprender sin culparte por un resultado que no podías conocer de antemano. Define qué acción cuenta como evidencia y qué resultado sería insuficiente.",
+   "board": "<div class='big' data-at='0'>Caso de precio</div><div class='coins'><span data-at='4'>$30 − $6 = $24 antes de otros costos</span><span data-at='6'>Para aplicarlo, escribe $30 − $6 = $24 antes de otros costos y revísalo frente al objetivo de la clase.</span><span data-at='11'>Define qué acción cuenta como evidencia y qué resultado sería insuficiente.</span></div>"
+  },
+  {
+   "title": "Valor percibido",
+   "say": "En esta parte vamos a trabajar valor percibido. Investiga alternativas y consecuencias del problema. No fijes precio solo copiando competidores o el ingreso que deseas obtener. Protege la confianza: explica qué funciona, qué está en prueba y qué soporte existe. Si recibes un pago, cumple lo anunciado y ofrece una salida clara cuando no puedas entregar. Llévalo a una decisión concreta: Precio conecta valor, costos y mercado. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe precio conecta valor, costos y mercado y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Prueba el escenario contrario: imagina que el precio cae, que nadie compra o que el proveedor se retrasa. Decide qué harías antes de comprometer recursos. Si una alternativa no tiene salida razonable, reduce alcance o pospón la acción. Prueba que una persona completa la tarea antes de añadir funciones.",
+   "board": "<div class='big' data-at='0'>Valor percibido</div><div class='coins'><span data-at='5'>Precio conecta valor, costos y mercado</span><span data-at='7'>Para aplicarlo, escribe precio conecta valor, costos y mercado y revísalo frente al objetivo de la clase.</span><span data-at='12'>Prueba que una persona completa la tarea antes de añadir funciones.</span></div>"
+  },
+  {
+   "title": "Pruebas transparentes",
+   "say": "En esta parte vamos a trabajar pruebas transparentes. Prueba una hipótesis de precio informando condiciones iguales. No uses precios falsos, descuentos inventados ni urgencia artificial. El costo de adquirir clientes y atenderlos debe caber en el precio y en tu capacidad. No uses un supuesto de ventas altas para justificar un gasto que no podrías sostener. Llévalo a una decisión concreta: Experimento honesto de precio. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe experimento honesto de precio y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Habla de resultados con precisión. Distingue lo que observaste, lo que calculaste y lo que esperas. Esa separación protege a quien toma decisiones y evita presentar una proyección como garantía o un experimento pequeño como prueba definitiva. Incluye soporte, reembolsos e impuestos al estimar el margen por venta.",
+   "board": "<div class='big' data-at='0'>Pruebas transparentes</div><div class='coins'><span data-at='5'>Experimento honesto de precio</span><span data-at='7'>Para aplicarlo, escribe experimento honesto de precio y revísalo frente al objetivo de la clase.</span><span data-at='12'>Incluye soporte, reembolsos e impuestos al estimar el margen por venta.</span></div>"
+  },
+  {
+   "title": "Paquetes",
+   "say": "En esta parte vamos a trabajar paquetes. Define qué incluye cada nivel, límites y soporte. Más opciones pueden confundir si las diferencias no son claras. Mide acciones relacionadas con valor: tarea completada, acceso, uso, pago autorizado y resolución de problemas. Visitas y seguidores pueden ayudar a diagnosticar, pero no prueban por sí solos una empresa sostenible. Llévalo a una decisión concreta: Cada paquete debe tener alcance claro. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe cada paquete debe tener alcance claro y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. El ejercicio puede hacerse con números ficticios. No publiques saldos, claves, contactos ni información de clientes. Si una decisión involucra dinero importante, impuestos o contratos, confirma los requisitos con una fuente oficial o una persona profesional local. Confirma el flujo de error y la salida manual antes de automatizar.",
+   "board": "<div class='big' data-at='0'>Paquetes</div><div class='coins'><span data-at='5'>Cada paquete debe tener alcance claro</span><span data-at='7'>Para aplicarlo, escribe cada paquete debe tener alcance claro y revísalo frente al objetivo de la clase.</span><span data-at='12'>Confirma el flujo de error y la salida manual antes de automatizar.</span></div>"
+  },
+  {
+   "title": "Pago y renovación",
+   "say": "En esta parte vamos a trabajar pago y renovación. Muestra moneda, impuestos, cargos recurrentes y cancelación antes de pagar. Confirma autorización para cobros futuros. Una herramienta automática es útil cuando sus excepciones están previstas. Diseña estados de error, avisos y una vía humana de recuperación; un flujo rápido que abandona clientes no es una buena entrega. Llévalo a una decisión concreta: Transparencia antes del checkout. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe transparencia antes del checkout y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Al final, formula una acción que puedas completar esta semana y una condición para detenerte. Una acción pequeña y revisable genera evidencia; una promesa grande sin presupuesto ni responsable solo aumenta la presión. Mide acciones de personas pertinentes, no solo el volumen de visitas.",
+   "board": "<div class='big' data-at='0'>Pago y renovación</div><div class='coins'><span data-at='5'>Transparencia antes del checkout</span><span data-at='7'>Para aplicarlo, escribe transparencia antes del checkout y revísalo frente al objetivo de la clase.</span><span data-at='11'>Mide acciones de personas pertinentes, no solo el volumen de visitas.</span></div>"
+  },
+  {
+   "title": "Reembolsos",
+   "say": "En esta parte vamos a trabajar reembolsos. Publica política compatible con ley local y procesa solicitudes con respeto. No uses condiciones ilegibles para impedir derechos. Recoge solo información necesaria y comunica el uso. Protege cuentas, propiedad intelectual y datos de clientes; consulta normas de privacidad y venta digital vigentes en tu jurisdicción. Llévalo a una decisión concreta: Reembolso claro y legal. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe reembolso claro y legal y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Compara la opción con lo que haces actualmente, incluido no hacer nada. Cambiar tiene costos de tiempo, aprendizaje y riesgo. La alternativa nueva debe resolver un problema real, no solo parecer novedosa o sofisticada. Agrupa dudas repetidas y protege la identidad de quienes las plantearon.",
+   "board": "<div class='big' data-at='0'>Reembolsos</div><div class='coins'><span data-at='5'>Reembolso claro y legal</span><span data-at='7'>Para aplicarlo, escribe reembolso claro y legal y revísalo frente al objetivo de la clase.</span><span data-at='12'>Agrupa dudas repetidas y protege la identidad de quienes las plantearon.</span></div>"
+  },
+  {
+   "title": "Métrica",
+   "say": "En esta parte vamos a trabajar métrica. Mide margen neto, conversión, reembolso y retención; no solo ingreso bruto o número de visitas. Los comentarios ayudan si vuelven a una decisión concreta. Agrupa patrones, prioriza por impacto y prueba una mejora. No persigas cada solicitud aislada ni escondas reseñas negativas legítimas. Si el precio es 30 dólares y el costo de cobro y soporte suma 6, quedan 24 antes de marketing, impuestos y creación. Llévalo a una decisión concreta: Mide ingreso neto y satisfacción. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe mide ingreso neto y satisfacción y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Una métrica necesita denominador y periodo. Especifica cuántas personas, cuántas operaciones o cuánto tiempo representa. Sin ese contexto, un porcentaje puede parecer impresionante y ocultar que la muestra es demasiado pequeña. Asigna presupuesto, responsable y condición de pausa antes de publicar.",
+   "board": "<div class='big' data-at='0'>Métrica</div><div class='coins'><span data-at='5'>Si el precio es 30 dólares y el costo de cobro y soporte suma 6, quedan 24 antes de marketing, impuestos y creación.</span><span data-at='6'>Mide ingreso neto y satisfacción</span><span data-at='8'>Para aplicarlo, escribe mide ingreso neto y satisfacción y revísalo frente al objetivo de la clase.</span><span data-at='13'>Asigna presupuesto, responsable y condición de pausa antes de publicar.</span></div>"
+  },
+  {
+   "title": "Ajuste de precio",
+   "say": "En esta parte vamos a trabajar ajuste de precio. Si cambias precio, explica fecha y efecto en clientes existentes. Evita cambios retroactivos no autorizados. Al revisar, incluye reembolsos, soporte, impuestos y tiempo propio. Ingreso bruto no es utilidad. Si la propuesta no cubre obligaciones y no resuelve una necesidad, cambiar o detenerse es válido. Llévalo a una decisión concreta: Cambio anunciado y documentado. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe cambio anunciado y documentado y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Pide permiso antes de registrar conversaciones, usar testimonios o compartir un caso. Quita datos que identifiquen a una persona y ofrece una forma simple de retirar consentimiento cuando corresponda. Compara el resultado con la hipótesis y conserva el periodo de medición.",
+   "board": "<div class='big' data-at='0'>Ajuste de precio</div><div class='coins'><span data-at='6'>Cambio anunciado y documentado</span><span data-at='8'>Para aplicarlo, escribe cambio anunciado y documentado y revísalo frente al objetivo de la clase.</span><span data-at='12'>Compara el resultado con la hipótesis y conserva el periodo de medición.</span></div>"
+  },
+  {
+   "title": "Cierre",
+   "say": "En esta parte vamos a trabajar cierre. Una propuesta fuerte comunica valor real y precio sostenible. Ajusta con evidencia, costos completos y obligaciones locales. El propósito de un primer lanzamiento es entregar una solución pequeña y aprender con honestidad. No garantiza crecimiento; valida que puedes atender a alguien de forma útil y sostenible. Llévalo a una decisión concreta: Precio claro, valor verificable. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe precio claro, valor verificable y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Revisa el plan cuando cambie una condición importante, no solo cuando el resultado sea favorable. Actualizar una decisión con nueva evidencia es una señal de criterio, no una falta de constancia. Programa una fecha de revisión para decidir si mejorar o detener el producto.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='coins'><span data-at='5'>Precio claro, valor verificable</span><span data-at='7'>Para aplicarlo, escribe precio claro, valor verificable y revísalo frente al objetivo de la clase.</span><span data-at='11'>Programa una fecha de revisión para decidir si mejorar o detener el producto.</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "Al trabajar «Propuesta de valor», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Quién, problema y resultado",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Quién, problema y resultado",
+   "explanation": "Quién, problema y resultado. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "2",
+   "q": "Al trabajar «Costos completos», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Costos variables y fijos",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Costos variables y fijos",
+   "explanation": "Costos variables y fijos. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "3",
+   "q": "Al trabajar «Precio y margen», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Margen por venta = precio − costo variable"
+   ],
+   "answer": "Margen por venta = precio − costo variable",
+   "explanation": "Margen por venta = precio − costo variable. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "4",
+   "q": "Al trabajar «Caso de precio», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "$30 − $6 = $24 antes de otros costos",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "$30 − $6 = $24 antes de otros costos",
+   "explanation": "$30 − $6 = $24 antes de otros costos. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "5",
+   "q": "Al trabajar «Valor percibido», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Precio conecta valor, costos y mercado",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Precio conecta valor, costos y mercado",
+   "explanation": "Precio conecta valor, costos y mercado. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "6",
+   "q": "Al trabajar «Pruebas transparentes», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Experimento honesto de precio"
+   ],
+   "answer": "Experimento honesto de precio",
+   "explanation": "Experimento honesto de precio. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "7",
+   "q": "Al trabajar «Paquetes», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Cada paquete debe tener alcance claro",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Cada paquete debe tener alcance claro",
+   "explanation": "Cada paquete debe tener alcance claro. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "8",
+   "q": "Al trabajar «Pago y renovación», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Transparencia antes del checkout",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Transparencia antes del checkout",
+   "explanation": "Transparencia antes del checkout. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "9",
+   "q": "Al trabajar «Reembolsos», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Reembolso claro y legal"
+   ],
+   "answer": "Reembolso claro y legal",
+   "explanation": "Reembolso claro y legal. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "10",
+   "q": "Al trabajar «Métrica», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Mide ingreso neto y satisfacción",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Mide ingreso neto y satisfacción",
+   "explanation": "Mide ingreso neto y satisfacción. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "11",
+   "q": "Al trabajar «Ajuste de precio», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Cambio anunciado y documentado",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Cambio anunciado y documentado",
+   "explanation": "Cambio anunciado y documentado. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "12",
+   "q": "Al trabajar «Cierre», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Precio claro, valor verificable"
+   ],
+   "answer": "Precio claro, valor verificable",
+   "explanation": "Precio claro, valor verificable. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "13",
+   "q": "¿Qué señal justifica ampliar el producto más allá del MVP?",
+   "options": [
+    "Evidencia de que el segmento completa la tarea y existe capacidad para sostener soporte",
+    "Una lista extensa de funciones imaginadas",
+    "Muchos clics sin observar uso ni pagos"
+   ],
+   "answer": "Evidencia de que el segmento completa la tarea y existe capacidad para sostener soporte",
+   "explanation": "La ampliación debe responder a evidencia de valor y capacidad operativa."
+  },
+  {
+   "id": "14",
+   "q": "¿Qué decisión es válida si la prueba muestra poca demanda o costos insostenibles?",
+   "options": [
+    "Ajustar la hipótesis o detener el proyecto",
+    "Ocultar el resultado y aumentar publicidad sin límite",
+    "Asegurar ventas futuras sin datos"
+   ],
+   "answer": "Ajustar la hipótesis o detener el proyecto",
+   "explanation": "Cambiar o detener es parte de validar con evidencia y proteger recursos."
+  }
+ ]
+}

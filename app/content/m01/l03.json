@@ -6,7 +6,7 @@
   {
    "title": "Del registro al plan",
    "say": "Ya sabes observar cuánto entra y sale. Ahora usaremos esa información para decidir de antemano qué hará cada parte de tu ingreso. Un presupuesto no es una prohibición ni una predicción perfecta: es un plan revisable. Sin él, las compras pequeñas compiten con el alquiler y las metas solo reciben lo que sobra. Con un plan, proteges primero lo importante y eliges dónde vale la pena gastar. La regla cincuenta, treinta, veinte es una referencia popular: cincuenta por ciento para necesidades, treinta para deseos y veinte para ahorro, inversión o reducción adicional de deudas. No es una ley económica ni funciona igual para todas las ciudades, hogares o etapas de vida. Hoy aprenderás a calcularla sobre ingreso neto, comprobar si es viable, crear variantes y revisar el resultado sin convertirlo en culpa. Escribe por qué asignaste cada cantidad para evaluar luego si sigue teniendo sentido.",
-   "board": "<div class='big' data-at='0'>Del registro al plan</div><div class='coins'><span data-at='2'>Un presupuesto no es una prohibición ni…</span><span data-at='4'>Con un plan, proteges primero lo importante…</span><span data-at='7'>Hoy aprenderás a calcularla sobre ingreso neto…</span></div>"
+   "board": "<div class='big' data-at='0'>Del registro al plan</div><div class='coins'><span data-at='1'>Ahora usaremos esa información para decidir de antemano…</span><span data-at='4'>Con un plan, proteges primero lo importante y…</span><span data-at='7'>Hoy aprenderás a calcularla sobre ingreso neto, comprobar…</span></div>"
   },
   {
    "title": "La base de cálculo",
@@ -16,7 +16,7 @@
   {
    "title": "Necesidades con criterio",
    "say": "En la categoría de necesidades suelen entrar vivienda, alimentación básica, servicios, transporte necesario, salud y pagos mínimos contractuales. Pero clasificar requiere criterio: una conexión de internet puede ser necesaria para trabajar, mientras un plan más caro puede incluir extras; un vehículo puede ser imprescindible en una zona y prescindible en otra. El costo de una necesidad también puede tener opciones: compartir vivienda, planificar compras, revisar tarifas o elegir transporte. No confundas “necesario” con “intocable” ni fuerces a que todo lo que disfrutas sea una necesidad. Si tus necesidades superan cincuenta por ciento, registra el dato sin vergüenza. Puede reflejar alquileres altos, dependientes, salud o ingresos bajos. El siguiente paso es buscar cambios realistas y duraderos, no recortar comida, medicamentos o seguridad para que una hoja de cálculo se vea bonita. Un cambio sostenible puede ser pequeño; no tiene que resolver todo el problema.",
-   "board": "<div class='big' data-at='0'>Necesidades con criterio</div><div class='coins'><span data-at='1'>Pero clasificar requiere criterio: una conexión de…</span><span data-at='4'>Si tus necesidades superan cincuenta por ciento…</span><span data-at='6'>El siguiente paso es buscar cambios realistas…</span></div>"
+   "board": "<div class='big' data-at='0'>Necesidades con criterio</div><div class='coins'><span data-at='1'>Pero clasificar requiere criterio: una conexión de internet…</span><span data-at='4'>Si tus necesidades superan cincuenta por ciento, registra…</span><span data-at='6'>El siguiente paso es buscar cambios realistas y…</span></div>"
   },
   {
    "title": "Deseos y calidad de vida",
@@ -51,7 +51,7 @@
   {
    "title": "Errores y ajustes mensuales",
    "say": "Un presupuesto falla cuando se construye con meses perfectos, se ignoran gastos anuales o se copian porcentajes de otra persona sin revisar la realidad. También falla si cada desviación se considera fracaso. Al final del mes, compara el plan con el resultado. Pregúntate qué categoría se apartó más de lo previsto. Luego decide si fue una excepción o un patrón que debes atender. Si el transporte subió por cambios laborales, actualiza el plan. Si una compra impulsiva ocurrió varias veces, prueba una pausa de veinticuatro horas o reduce la exposición a promociones. No cambies diez cosas a la vez. Mantén una versión inicial, registra el ajuste y evalúa después de dos o tres meses. Ajustar porcentajes es razonable cuando cambian vivienda, ingreso, salud o responsabilidades. La calidad del presupuesto se mide por la utilidad de las decisiones, no por cuánto se parece a una proporción ideal. Anota el motivo del ajuste para aprender de resultados y no de suposiciones.",
-   "board": "<div class='big' data-at='0'>Errores y ajustes mensuales</div><div class='coins'><span data-at='2'>Al final del mes, compara el plan…</span><span data-at='6'>Si una compra impulsiva ocurrió varias veces…</span><span data-at='9'>Ajustar porcentajes es razonable cuando cambian vivienda…</span></div>"
+   "board": "<div class='big' data-at='0'>Errores y ajustes mensuales</div><div class='coins'><span data-at='2'>Al final del mes, compara el plan con…</span><span data-at='6'>Si una compra impulsiva ocurrió varias veces, prueba…</span><span data-at='9'>Ajustar porcentajes es razonable cuando cambian vivienda, ingreso…</span></div>"
   },
   {
    "title": "Caso guiado",

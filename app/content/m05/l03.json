@@ -1,0 +1,223 @@
+{
+ "title": "Cobros internacionales y pasarelas de pago",
+ "objective": "Comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "El cliente y el problema",
+   "say": "En esta parte vamos a trabajar el cliente y el problema. Empieza identificando quién compra, qué tarea necesita resolver y qué alternativa usa actualmente. Una propuesta sin cliente definido dificulta estimar precio, canal, soporte y costos de adquisición. En «Cobros internacionales y pasarelas de pago», conecta este paso con el objetivo de comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Anota una persona usuaria concreta, la tarea y la evidencia observada antes de describir una solución. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe anota una persona usuaria concreta, la tarea y la evidencia observada antes de describir una solución y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Revisa si el producto resuelve una necesidad identificable y si puedes atender a quien lo compra incluso cuando el volumen crezca. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>El cliente y el problema</div><div class='coins'><span data-at='7'>Anota una persona usuaria concreta, la tarea y la evidencia observada antes de describir una solución</span></div>"
+  },
+  {
+   "title": "Propuesta de valor",
+   "say": "En esta parte vamos a trabajar propuesta de valor. Explica qué recibe el cliente, qué resultado está dentro de tu control y qué queda fuera. Alinea el mensaje con la entrega real y evita promesas de ingresos o resultados garantizados. En «Cobros internacionales y pasarelas de pago», conecta este paso con el objetivo de comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Compara la promesa con el producto disponible y elimina cualquier afirmación que no puedas respaldar. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe compara la promesa con el producto disponible y elimina cualquier afirmación que no puedas respaldar y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. No atribuyas una venta a una campaña sin revisar otras fuentes, el periodo y la calidad de los clientes que llegaron. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Propuesta de valor</div><div class='coins'><span data-at='7'>Compara la promesa con el producto disponible y elimina cualquier afirmación que no puedas respaldar</span></div>"
+  },
+  {
+   "title": "Ingresos y costos",
+   "say": "En esta parte vamos a trabajar ingresos y costos. Separa ingresos cobrados, ingresos pendientes, costos variables y gastos periódicos. Considera tarifas de pago, reembolsos, impuestos, soporte, herramientas y tiempo del equipo al estimar margen. En «Cobros internacionales y pasarelas de pago», conecta este paso con el objetivo de comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Clasifica cada cifra y registra si es cobrada, comprometida, estimada o todavía incierta. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe clasifica cada cifra y registra si es cobrada, comprometida, estimada o todavía incierta y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Confirma moneda de cobro y recepción; una conversión puede variar entre autorización, liquidación y registro bancario. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Ingresos y costos</div><div class='coins'><span data-at='7'>Clasifica cada cifra y registra si es cobrada, comprometida, estimada o todavía incierta</span></div>"
+  },
+  {
+   "title": "Margen y punto de equilibrio",
+   "say": "En esta parte vamos a trabajar margen y punto de equilibrio. El margen de contribución aproxima cuánto queda de cada venta después de costos variables. Relaciónalo con costos fijos y volumen, sin presentar el punto de equilibrio como pronóstico de ventas. En «Cobros internacionales y pasarelas de pago», conecta este paso con el objetivo de comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Calcula con supuestos claros y repite la prueba si cambian precio, costo o devoluciones. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe calcula con supuestos claros y repite la prueba si cambian precio, costo o devoluciones y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Cierra el periodo con comprobantes completos y consulta qué normas contables o fiscales aplican a tu actividad. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Margen y punto de equilibrio</div><div class='coins'><span data-at='7'>Calcula con supuestos claros y repite la prueba si cambian precio, costo o devoluciones</span></div>"
+  },
+  {
+   "title": "Ciclo de caja",
+   "say": "En esta parte vamos a trabajar ciclo de caja. La fecha de venta puede ser distinta de la fecha de liquidación y de vencimiento de facturas. Un negocio rentable en papel puede quedarse sin efectivo si cobra tarde o paga antes. En «Cobros internacionales y pasarelas de pago», conecta este paso con el objetivo de comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Ordena entradas y salidas por fecha y señala el saldo mínimo de caja del periodo. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe ordena entradas y salidas por fecha y señala el saldo mínimo de caja del periodo y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Las transferencias entre cuentas no son automáticamente ingresos; registra origen, propósito y respaldo conforme a tu forma legal. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Ciclo de caja</div><div class='coins'><span data-at='7'>Ordena entradas y salidas por fecha y señala el saldo mínimo de caja del periodo</span></div>"
+  },
+  {
+   "title": "Proceso de venta y entrega",
+   "say": "En esta parte vamos a trabajar proceso de venta y entrega. Dibuja desde el primer contacto hasta la entrega y el soporte. Define responsable, confirmación, excepción, reembolso y cierre para evitar que una compra quede sin servicio. En «Cobros internacionales y pasarelas de pago», conecta este paso con el objetivo de comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Prueba el recorrido como cliente y registra dónde falta información o intervención humana. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe prueba el recorrido como cliente y registra dónde falta información o intervención humana y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Revisa permisos y protección de datos antes de dar acceso a una aplicación o conectar cuentas de clientes. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Proceso de venta y entrega</div><div class='coins'><span data-at='7'>Prueba el recorrido como cliente y registra dónde falta información o intervención humana</span></div>"
+  },
+  {
+   "title": "Cobro y conciliación",
+   "say": "En esta parte vamos a trabajar cobro y conciliación. Compara transacciones autorizadas, liquidadas, tarifas, contracargos y depósitos bancarios. Usa reportes del proveedor y la cuenta financiera; no consideres un estado de pantalla como conciliación completa. En «Cobros internacionales y pasarelas de pago», conecta este paso con el objetivo de comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Concilia muestra, periodo y moneda, y resuelve diferencias antes de cerrar registros. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe concilia muestra, periodo y moneda, y resuelve diferencias antes de cerrar registros y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. La clasificación laboral depende de hechos y normas locales, no del nombre que se ponga en el contrato. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Cobro y conciliación</div><div class='coins'><span data-at='7'>Concilia muestra, periodo y moneda, y resuelve diferencias antes de cerrar registros</span></div>"
+  },
+  {
+   "title": "Registros y controles",
+   "say": "En esta parte vamos a trabajar registros y controles. Conserva comprobantes, contratos, decisiones y permisos con acceso limitado y respaldo. Establece revisión para pagos inusuales, cambios de cuenta, descuentos y devoluciones. En «Cobros internacionales y pasarelas de pago», conecta este paso con el objetivo de comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Asigna quién inicia, quién aprueba y quién verifica una operación material. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe asigna quién inicia, quién aprueba y quién verifica una operación material y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Usa métricas comparables; una definición distinta entre meses puede crear una mejora solo aparente. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Registros y controles</div><div class='coins'><span data-at='7'>Asigna quién inicia, quién aprueba y quién verifica una operación material</span></div>"
+  },
+  {
+   "title": "Personas y capacidad",
+   "say": "En esta parte vamos a trabajar personas y capacidad. Define carga de trabajo, habilidades y cobertura antes de aumentar ventas. Delegar requiere instrucciones, autoridad y seguimiento, no solo una transferencia de tareas. En «Cobros internacionales y pasarelas de pago», conecta este paso con el objetivo de comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Compara demanda prevista con horas disponibles y con el tiempo de soporte real. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Caso de trabajo: Una venta de 100 dólares tiene 3 dólares de tarifa y un tipo de cambio que debe confirmarse antes de registrar cuánto recibe el negocio. Para aplicarlo, escribe compara demanda prevista con horas disponibles y con el tiempo de soporte real y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. No sacrifiques tiempo de respuesta, exactitud ni seguridad para perseguir más transacciones. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Personas y capacidad</div><div class='coins'><span data-at='7'>Caso de trabajo: Una venta de 100 dólares tiene 3 dólares de tarifa y un tipo de cambio que debe confirmarse antes de registrar…</span><span data-at='8'>Compara demanda prevista con horas disponibles y con el tiempo de soporte real</span></div>"
+  },
+  {
+   "title": "Métricas de negocio",
+   "say": "En esta parte vamos a trabajar métricas de negocio. Elige indicadores con fórmula, fuente y periodo; combina cantidad con calidad, caja y satisfacción. Una tasa de conversión aislada puede ocultar devoluciones o clientes inadecuados. En «Cobros internacionales y pasarelas de pago», conecta este paso con el objetivo de comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Cada tablero debe responder una decisión concreta, no solo verse activo. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe cada tablero debe responder una decisión concreta, no solo verse activo y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Cada responsable debe saber qué puede aprobar, qué debe escalar y dónde dejar constancia. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Métricas de negocio</div><div class='coins'><span data-at='7'>Cada tablero debe responder una decisión concreta, no solo verse activo</span></div>"
+  },
+  {
+   "title": "Riesgos y continuidad",
+   "say": "En esta parte vamos a trabajar riesgos y continuidad. Identifica fallos de plataforma, pagos, proveedores, datos, personas y liquidez. Prioriza por impacto y probabilidad y prepara una respuesta proporcionada, incluyendo comunicación a clientes. En «Cobros internacionales y pasarelas de pago», conecta este paso con el objetivo de comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Documenta el primer paso, responsable y alternativa temporal para cada riesgo prioritario. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe documenta el primer paso, responsable y alternativa temporal para cada riesgo prioritario y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Prepara una alternativa si proveedor, plataforma o persona clave no está disponible. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Riesgos y continuidad</div><div class='coins'><span data-at='7'>Documenta el primer paso, responsable y alternativa temporal para cada riesgo prioritario</span></div>"
+  },
+  {
+   "title": "Revisión y decisión",
+   "say": "En esta parte vamos a trabajar revisión y decisión. Compara resultados con hipótesis, presupuesto y obligaciones. Decide continuar, ajustar o pausar con límites previamente definidos y conserva la razón para revisar más adelante. En «Cobros internacionales y pasarelas de pago», conecta este paso con el objetivo de comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. Registra qué dato falta y qué hecho de tu situación puede cambiar la respuesta. Una comprobación concreta es: Deja fecha de revisión y criterio de pausa por escrito. Registra quién realizará la tarea, qué dato necesita y qué evidencia conservarás para revisarla después. Para aplicarlo, escribe deja fecha de revisión y criterio de pausa por escrito y compáralo con el objetivo de esta clase. Si un dato no está confirmado, identifícalo como pendiente y no lo sustituyas por una suposición favorable. Revisa el plan con datos reales y adapta gastos antes de comprometer fondos que no tienes. Al cerrar, registra responsable, costo, fecha y condición de pausa para poder revisar el resultado sin depender de la memoria.",
+   "board": "<div class='big' data-at='0'>Revisión y decisión</div><div class='coins'><span data-at='7'>Deja fecha de revisión y criterio de pausa por escrito</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "Al trabajar «El cliente y el problema», ¿qué práctica es más prudente?",
+   "options": [
+    "Anota una persona usuaria concreta, la tarea y la evidencia observada antes de describir una solución",
+    "Contar toda venta autorizada como efectivo ya liquidado",
+    "Automatizar sin revisar errores ni reembolsos"
+   ],
+   "answer": "Anota una persona usuaria concreta, la tarea y la evidencia observada antes de describir una solución",
+   "explanation": "Anota una persona usuaria concreta, la tarea y la evidencia observada antes de describir una solución Esta práctica apoya el objetivo «Cobros internacionales y pasarelas de pago» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "2",
+   "q": "Al trabajar «Propuesta de valor», ¿qué práctica es más prudente?",
+   "options": [
+    "Contar toda venta autorizada como efectivo ya liquidado",
+    "Compara la promesa con el producto disponible y elimina cualquier afirmación que no puedas respaldar",
+    "Automatizar sin revisar errores ni reembolsos"
+   ],
+   "answer": "Compara la promesa con el producto disponible y elimina cualquier afirmación que no puedas respaldar",
+   "explanation": "Compara la promesa con el producto disponible y elimina cualquier afirmación que no puedas respaldar Esta práctica apoya el objetivo «Cobros internacionales y pasarelas de pago» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "3",
+   "q": "Al trabajar «Ingresos y costos», ¿qué práctica es más prudente?",
+   "options": [
+    "Contar toda venta autorizada como efectivo ya liquidado",
+    "Automatizar sin revisar errores ni reembolsos",
+    "Clasifica cada cifra y registra si es cobrada, comprometida, estimada o todavía incierta"
+   ],
+   "answer": "Clasifica cada cifra y registra si es cobrada, comprometida, estimada o todavía incierta",
+   "explanation": "Clasifica cada cifra y registra si es cobrada, comprometida, estimada o todavía incierta Esta práctica apoya el objetivo «Cobros internacionales y pasarelas de pago» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "4",
+   "q": "Al trabajar «Margen y punto de equilibrio», ¿qué práctica es más prudente?",
+   "options": [
+    "Calcula con supuestos claros y repite la prueba si cambian precio, costo o devoluciones",
+    "Contar toda venta autorizada como efectivo ya liquidado",
+    "Automatizar sin revisar errores ni reembolsos"
+   ],
+   "answer": "Calcula con supuestos claros y repite la prueba si cambian precio, costo o devoluciones",
+   "explanation": "Calcula con supuestos claros y repite la prueba si cambian precio, costo o devoluciones Esta práctica apoya el objetivo «Cobros internacionales y pasarelas de pago» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "5",
+   "q": "Al trabajar «Ciclo de caja», ¿qué práctica es más prudente?",
+   "options": [
+    "Contar toda venta autorizada como efectivo ya liquidado",
+    "Ordena entradas y salidas por fecha y señala el saldo mínimo de caja del periodo",
+    "Automatizar sin revisar errores ni reembolsos"
+   ],
+   "answer": "Ordena entradas y salidas por fecha y señala el saldo mínimo de caja del periodo",
+   "explanation": "Ordena entradas y salidas por fecha y señala el saldo mínimo de caja del periodo Esta práctica apoya el objetivo «Cobros internacionales y pasarelas de pago» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "6",
+   "q": "Al trabajar «Proceso de venta y entrega», ¿qué práctica es más prudente?",
+   "options": [
+    "Contar toda venta autorizada como efectivo ya liquidado",
+    "Automatizar sin revisar errores ni reembolsos",
+    "Prueba el recorrido como cliente y registra dónde falta información o intervención humana"
+   ],
+   "answer": "Prueba el recorrido como cliente y registra dónde falta información o intervención humana",
+   "explanation": "Prueba el recorrido como cliente y registra dónde falta información o intervención humana Esta práctica apoya el objetivo «Cobros internacionales y pasarelas de pago» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "7",
+   "q": "Al trabajar «Cobro y conciliación», ¿qué práctica es más prudente?",
+   "options": [
+    "Concilia muestra, periodo y moneda, y resuelve diferencias antes de cerrar registros",
+    "Contar toda venta autorizada como efectivo ya liquidado",
+    "Automatizar sin revisar errores ni reembolsos"
+   ],
+   "answer": "Concilia muestra, periodo y moneda, y resuelve diferencias antes de cerrar registros",
+   "explanation": "Concilia muestra, periodo y moneda, y resuelve diferencias antes de cerrar registros Esta práctica apoya el objetivo «Cobros internacionales y pasarelas de pago» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "8",
+   "q": "Al trabajar «Registros y controles», ¿qué práctica es más prudente?",
+   "options": [
+    "Contar toda venta autorizada como efectivo ya liquidado",
+    "Asigna quién inicia, quién aprueba y quién verifica una operación material",
+    "Automatizar sin revisar errores ni reembolsos"
+   ],
+   "answer": "Asigna quién inicia, quién aprueba y quién verifica una operación material",
+   "explanation": "Asigna quién inicia, quién aprueba y quién verifica una operación material Esta práctica apoya el objetivo «Cobros internacionales y pasarelas de pago» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "9",
+   "q": "Al trabajar «Personas y capacidad», ¿qué práctica es más prudente?",
+   "options": [
+    "Contar toda venta autorizada como efectivo ya liquidado",
+    "Automatizar sin revisar errores ni reembolsos",
+    "Compara demanda prevista con horas disponibles y con el tiempo de soporte real"
+   ],
+   "answer": "Compara demanda prevista con horas disponibles y con el tiempo de soporte real",
+   "explanation": "Compara demanda prevista con horas disponibles y con el tiempo de soporte real Esta práctica apoya el objetivo «Cobros internacionales y pasarelas de pago» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "10",
+   "q": "Al trabajar «Métricas de negocio», ¿qué práctica es más prudente?",
+   "options": [
+    "Cada tablero debe responder una decisión concreta, no solo verse activo",
+    "Contar toda venta autorizada como efectivo ya liquidado",
+    "Automatizar sin revisar errores ni reembolsos"
+   ],
+   "answer": "Cada tablero debe responder una decisión concreta, no solo verse activo",
+   "explanation": "Cada tablero debe responder una decisión concreta, no solo verse activo Esta práctica apoya el objetivo «Cobros internacionales y pasarelas de pago» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "11",
+   "q": "Al trabajar «Riesgos y continuidad», ¿qué práctica es más prudente?",
+   "options": [
+    "Contar toda venta autorizada como efectivo ya liquidado",
+    "Documenta el primer paso, responsable y alternativa temporal para cada riesgo prioritario",
+    "Automatizar sin revisar errores ni reembolsos"
+   ],
+   "answer": "Documenta el primer paso, responsable y alternativa temporal para cada riesgo prioritario",
+   "explanation": "Documenta el primer paso, responsable y alternativa temporal para cada riesgo prioritario Esta práctica apoya el objetivo «Cobros internacionales y pasarelas de pago» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "12",
+   "q": "Al trabajar «Revisión y decisión», ¿qué práctica es más prudente?",
+   "options": [
+    "Contar toda venta autorizada como efectivo ya liquidado",
+    "Automatizar sin revisar errores ni reembolsos",
+    "Deja fecha de revisión y criterio de pausa por escrito"
+   ],
+   "answer": "Deja fecha de revisión y criterio de pausa por escrito",
+   "explanation": "Deja fecha de revisión y criterio de pausa por escrito Esta práctica apoya el objetivo «Cobros internacionales y pasarelas de pago» y permite revisar decisiones con hechos y documentación."
+  },
+  {
+   "id": "13",
+   "q": "¿Qué diferencia principal hay entre ganancia y flujo de caja?",
+   "options": [
+    "La ganancia sigue criterios de ingresos y costos; el flujo registra cuándo entra y sale efectivo",
+    "Son siempre idénticos",
+    "El flujo de caja solo incluye ventas futuras"
+   ],
+   "answer": "La ganancia sigue criterios de ingresos y costos; el flujo registra cuándo entra y sale efectivo",
+   "explanation": "El calendario del efectivo puede diferir del reconocimiento de ingresos y costos."
+  },
+  {
+   "id": "14",
+   "q": "¿Qué conviene hacer antes de escalar una campaña?",
+   "options": [
+    "Confirmar capacidad operativa, margen, caja y calidad de servicio",
+    "Aumentar presupuesto sin revisar soporte",
+    "Medir solo visitas"
+   ],
+   "answer": "Confirmar capacidad operativa, margen, caja y calidad de servicio",
+   "explanation": "Crecer con controles protege la experiencia y la liquidez."
+  }
+ ]
+}

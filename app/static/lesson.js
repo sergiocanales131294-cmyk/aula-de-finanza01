@@ -84,8 +84,9 @@ function setMain(){mainBtn.textContent=!started?"▶ Iniciar clase":finished?"�
 
 /* pizarra y subtítulo sincronizados con la voz */
 function showStep(){var s=steps[si];audioAttemptedKey="";audioUnavailableKey="";audioResumeTime=0;$("board").innerHTML=s.board;
- parts=(s.say.match(/[^.!?]+[.!?]*/g)||[s.say]).map(function(x){return x.trim()}).filter(Boolean);
- items=[].slice.call($("board").querySelectorAll(".big,.coins span,.bars>div,.board>div:not(.big):not(.coins):not(.bars)"));
+ var narration=s.say.replace(/(\d)\.(?=\d)/g,"$1\u0000");parts=(narration.match(/[^.!?]+[.!?]*/g)||[narration]).map(function(x){return x.replace(/\u0000/g,".").trim()}).filter(Boolean);
+ var live=document.createElement("div");live.className="board-live";live.hidden=true;live.setAttribute("aria-hidden","true");$("board").appendChild(live);
+ items=[].slice.call($("board").querySelectorAll(".big,.coins span,.bars>div,.board>div:not(.big):not(.coins):not(.bars):not(.board-live)"));
  var stop={"para":1,"como":1,"desde":1,"sobre":1,"entre":1,"tus":1,"sus":1,"todo":1,"cada":1,"porque":1,"cuando":1,"donde":1,"tambien":1,"hacia":1,"antes":1,"despues":1};
  var numberWords={"0":"cero","1":"uno una un","2":"dos","3":"tres","4":"cuatro","5":"cinco","6":"seis","7":"siete","8":"ocho","9":"nueve","10":"diez","12":"doce","15":"quince","20":"veinte","24":"veinticuatro","30":"treinta","50":"cincuenta","100":"cien ciento","200":"doscientos","250":"doscientos cincuenta","300":"trescientos","400":"cuatrocientos","800":"ochocientos","1000":"mil","1100":"mil cien","3000":"tres mil","3500":"tres mil quinientos"};
  function words(t){var raw=(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().match(/[a-z0-9]+/g)||[];return raw.reduce(function(out,w){return out.concat(numberWords[w]?numberWords[w].split(" "):[w])},[])}
@@ -93,10 +94,11 @@ function showStep(){var s=steps[si];audioAttemptedKey="";audioUnavailableKey="";
   var label=words(e.textContent).filter(function(w){return w.length>3&&!stop[w]}),cue=-1;
   parts.forEach(function(p,k){var sentence=words(p),hits=label.filter(function(w){return sentence.indexOf(w)>=0}).length,score=label.length?hits/label.length:0;if(cue<0&&score>=.32)cue=k});
   return cue>=0?cue:Math.floor(j*parts.length/Math.max(1,items.length))});
- items.forEach(function(e){e.classList.add("pend");e.classList.remove("current")});
+ items.forEach(function(e){e.classList.toggle("pend",!e.classList.contains("big"));e.classList.remove("current")});
  if(sk>=parts.length)sk=0;$("status").textContent="Paso "+(si+1)+" de "+steps.length;setMain()}
-function mark(){var n=parts.length;$("cap").textContent=parts[sk];
- items.forEach(function(e,j){e.classList.toggle("pend",sk<itemCues[j]);e.classList.toggle("current",sk===itemCues[j])});
+function mark(){var n=parts.length;$("cap").textContent=parts[sk];var hasCue=false;
+ items.forEach(function(e,j){var title=e.classList.contains("big"),active=sk===itemCues[j];e.classList.toggle("pend",!title&&!active);e.classList.toggle("current",active);if(!title&&active)hasCue=true});
+ var live=$("board").querySelector(".board-live");if(live){live.hidden=hasCue;live.setAttribute("aria-hidden",hasCue?"true":"false");live.textContent=hasCue?"":parts[sk]}
  $("pbar").style.width=Math.round((si+(sk+1)/n)/steps.length*100)+"%";
  if(Date.now()-lastSave>5000)save(false)}
 

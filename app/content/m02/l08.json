@@ -56,7 +56,7 @@
   {
    "title": "Caso de seguridad",
    "say": "Una compradora envía una captura de un pago de ochocientos dólares y dice que el banco tarda unos minutos. En tu cuenta no aparece el abono y la compradora pide liberar el activo para no perder la oferta. La respuesta segura es mantener la orden abierta según el procedimiento, verificar con el banco y abrir una disputa si vence el plazo. Una captura no confirma liquidación. No liberes por presión, y no compartas credenciales para que la otra persona te ayude. Piensa en qué ocurriría si el ingreso llegara tarde o el costo fuera mayor. Un plan prudente no necesita acertar exactamente: debe señalar qué margen tienes y qué decisión tomarías ante un cambio. Si no hay margen, reduce el compromiso o aumenta el plazo antes de exponer dinero que necesitas. Identifica de antemano qué gasto protegerías primero y qué compromiso podrías pausar temporalmente sin penalidad.",
-   "board": "<div class='big' data-at='0'>Caso de seguridad</div><div class='coins'><span data-at='0'>Una compradora envía una captura de un pago de…</span></div>"
+   "board": "<div class='big' data-at='0'>Caso de seguridad</div><div class='coins'><span data-at='1'>En tu cuenta no aparece el abono y…</span><span data-at='4'>No liberes por presión, y no compartas credenciales…</span><span data-at='7'>Si no hay margen, reduce el compromiso o…</span></div>"
   },
   {
    "title": "Plan personal de protección",

@@ -1,0 +1,223 @@
+{
+ "title": "Validar antes de construir",
+ "objective": "Formular hipótesis y probar demanda con entrevistas, prototipos, preventa ética o una página clara antes de invertir en desarrollo.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "Hipótesis",
+   "say": "En esta parte vamos a trabajar hipótesis. Escribe quién tiene el problema, qué resultado busca y qué conducta demostraría interés real. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Llévalo a una decisión concreta: Hipótesis que se puede probar. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe hipótesis que se puede probar y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Revisa el plan cuando cambie una condición importante, no solo cuando el resultado sea favorable. Actualizar una decisión con nueva evidencia es una señal de criterio, no una falta de constancia. Registra horas de creación además de pagos directos y costos de plataforma.",
+   "board": "<div class='big' data-at='0'>Hipótesis</div><div class='coins'><span data-at='4'>Hipótesis que se puede probar</span><span data-at='6'>Para aplicarlo, escribe hipótesis que se puede probar y revísalo frente al objetivo de la clase.</span><span data-at='10'>Registra horas de creación además de pagos directos y costos de plataforma.</span></div>"
+  },
+  {
+   "title": "Entrevistas éticas",
+   "say": "En esta parte vamos a trabajar entrevistas éticas. Pide permiso, explica propósito y evita recolectar datos innecesarios. No conviertas la conversación en una venta encubierta. Describe un caso reciente con contexto, frecuencia y consecuencia. Pregunta qué intentó la persona y qué le costó. Evita preguntar si compraría una idea hipotética sin mostrar condiciones reales. Llévalo a una decisión concreta: Consentimiento y preguntas abiertas. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe consentimiento y preguntas abiertas y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Haz una pausa y revisa una pregunta concreta: qué dato respalda la afirmación, qué información falta y quién se beneficia si aceptas la propuesta. Una respuesta verificable es más útil que una cifra redondeada o una promesa convincente. Anota quién experimenta el problema y cuándo volvió a ocurrir.",
+   "board": "<div class='big' data-at='0'>Entrevistas éticas</div><div class='coins'><span data-at='6'>Consentimiento y preguntas abiertas</span><span data-at='8'>Para aplicarlo, escribe consentimiento y preguntas abiertas y revísalo frente al objetivo de la clase.</span><span data-at='12'>Anota quién experimenta el problema y cuándo volvió a ocurrir.</span></div>"
+  },
+  {
+   "title": "Prototipo",
+   "say": "En esta parte vamos a trabajar prototipo. Una maqueta o demostración permite observar comprensión antes de construir todo. Aclara qué es funcional y qué es simulación. Registra lo que escuchas sin adornar. Distingue cita, patrón e interpretación; una anécdota ayuda a formular una hipótesis, pero no permite concluir que todo el mercado actúa igual. Llévalo a una decisión concreta: Prueba el flujo antes del desarrollo. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe prueba el flujo antes del desarrollo y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Mantén un registro sencillo con fecha, fuente, costo y decisión. Si más adelante corriges una hipótesis, conserva el motivo del cambio. La trazabilidad te ayudará a aprender sin culparte por un resultado que no podías conocer de antemano. Guarda las respuestas sin datos personales y separa observación de interpretación.",
+   "board": "<div class='big' data-at='0'>Prototipo</div><div class='coins'><span data-at='5'>Prueba el flujo antes del desarrollo</span><span data-at='7'>Para aplicarlo, escribe prueba el flujo antes del desarrollo y revísalo frente al objetivo de la clase.</span><span data-at='12'>Guarda las respuestas sin datos personales y separa observación de interpretación.</span></div>"
+  },
+  {
+   "title": "Página de prueba",
+   "say": "En esta parte vamos a trabajar página de prueba. Describe alcance, precio y condiciones reales. Mide una acción que corresponda a la hipótesis, no solo visitas. Prueba la hipótesis más riesgosa primero. Si la demanda es incierta, un prototipo o una oferta transparente puede enseñar más que varias semanas construyendo funciones invisibles para usuarios. Llévalo a una decisión concreta: Señal de interés definida previamente. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe señal de interés definida previamente y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Prueba el escenario contrario: imagina que el precio cae, que nadie compra o que el proveedor se retrasa. Decide qué harías antes de comprometer recursos. Si una alternativa no tiene salida razonable, reduce alcance o pospón la acción. Define qué acción cuenta como evidencia y qué resultado sería insuficiente.",
+   "board": "<div class='big' data-at='0'>Página de prueba</div><div class='coins'><span data-at='5'>Señal de interés definida previamente</span><span data-at='7'>Para aplicarlo, escribe señal de interés definida previamente y revísalo frente al objetivo de la clase.</span><span data-at='12'>Define qué acción cuenta como evidencia y qué resultado sería insuficiente.</span></div>"
+  },
+  {
+   "title": "Prueba de reserva",
+   "say": "En esta parte vamos a trabajar prueba de reserva. Una reserva debe informar monto, fecha, cancelación y reembolso. No cobres como venta completa si aún no puedes entregar. Protege la confianza: explica qué funciona, qué está en prueba y qué soporte existe. Si recibes un pago, cumple lo anunciado y ofrece una salida clara cuando no puedas entregar. Llévalo a una decisión concreta: Reserva transparente y reembolsable. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe reserva transparente y reembolsable y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Habla de resultados con precisión. Distingue lo que observaste, lo que calculaste y lo que esperas. Esa separación protege a quien toma decisiones y evita presentar una proyección como garantía o un experimento pequeño como prueba definitiva. Prueba que una persona completa la tarea antes de añadir funciones.",
+   "board": "<div class='big' data-at='0'>Prueba de reserva</div><div class='coins'><span data-at='5'>Reserva transparente y reembolsable</span><span data-at='7'>Para aplicarlo, escribe reserva transparente y reembolsable y revísalo frente al objetivo de la clase.</span><span data-at='12'>Prueba que una persona completa la tarea antes de añadir funciones.</span></div>"
+  },
+  {
+   "title": "Métricas",
+   "say": "En esta parte vamos a trabajar métricas. Cuenta respuestas, registros, pagos y abandonos con denominador y periodo. Una tasa sin contexto puede engañar. El costo de adquirir clientes y atenderlos debe caber en el precio y en tu capacidad. No uses un supuesto de ventas altas para justificar un gasto que no podrías sostener. Llévalo a una decisión concreta: Define fórmula y periodo. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe define fórmula y periodo y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. El ejercicio puede hacerse con números ficticios. No publiques saldos, claves, contactos ni información de clientes. Si una decisión involucra dinero importante, impuestos o contratos, confirma los requisitos con una fuente oficial o una persona profesional local. Incluye soporte, reembolsos e impuestos al estimar el margen por venta.",
+   "board": "<div class='big' data-at='0'>Métricas</div><div class='coins'><span data-at='5'>Define fórmula y periodo</span><span data-at='7'>Para aplicarlo, escribe define fórmula y periodo y revísalo frente al objetivo de la clase.</span><span data-at='12'>Incluye soporte, reembolsos e impuestos al estimar el margen por venta.</span></div>"
+  },
+  {
+   "title": "Caso de validación",
+   "say": "En esta parte vamos a trabajar caso de validación. 20 visitas producen 4 registros y una reserva reembolsable; interpreta cada paso por separado y no extrapoles ventas automáticamente. Mide acciones relacionadas con valor: tarea completada, acceso, uso, pago autorizado y resolución de problemas. Visitas y seguidores pueden ayudar a diagnosticar, pero no prueban por sí solos una empresa sostenible. Llévalo a una decisión concreta: 20 → 4 registros → 1 reserva. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe 20 → 4 registros → 1 reserva y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Al final, formula una acción que puedas completar esta semana y una condición para detenerte. Una acción pequeña y revisable genera evidencia; una promesa grande sin presupuesto ni responsable solo aumenta la presión. Confirma el flujo de error y la salida manual antes de automatizar.",
+   "board": "<div class='big' data-at='0'>Caso de validación</div><div class='coins'><span data-at='4'>20 → 4 registros → 1 reserva</span><span data-at='6'>Para aplicarlo, escribe 20 → 4 registros → 1 reserva y revísalo frente al objetivo de la clase.</span><span data-at='10'>Confirma el flujo de error y la salida manual antes de automatizar.</span></div>"
+  },
+  {
+   "title": "Costos de prueba",
+   "say": "En esta parte vamos a trabajar costos de prueba. Limita tiempo y presupuesto. La validación debe reducir incertidumbre sin crear una obligación que no puedes cumplir. Una herramienta automática es útil cuando sus excepciones están previstas. Diseña estados de error, avisos y una vía humana de recuperación; un flujo rápido que abandona clientes no es una buena entrega. Llévalo a una decisión concreta: Límite de gasto y plazo. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe límite de gasto y plazo y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Compara la opción con lo que haces actualmente, incluido no hacer nada. Cambiar tiene costos de tiempo, aprendizaje y riesgo. La alternativa nueva debe resolver un problema real, no solo parecer novedosa o sofisticada. Mide acciones de personas pertinentes, no solo el volumen de visitas.",
+   "board": "<div class='big' data-at='0'>Costos de prueba</div><div class='coins'><span data-at='5'>Límite de gasto y plazo</span><span data-at='7'>Para aplicarlo, escribe límite de gasto y plazo y revísalo frente al objetivo de la clase.</span><span data-at='12'>Mide acciones de personas pertinentes, no solo el volumen de visitas.</span></div>"
+  },
+  {
+   "title": "Criterios de éxito",
+   "say": "En esta parte vamos a trabajar criterios de éxito. Fija de antemano qué resultado apoya, contradice o deja incierta la hipótesis. No cambies el criterio después de ver números. Recoge solo información necesaria y comunica el uso. Protege cuentas, propiedad intelectual y datos de clientes; consulta normas de privacidad y venta digital vigentes en tu jurisdicción. Llévalo a una decisión concreta: Umbral antes del experimento. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe umbral antes del experimento y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Una métrica necesita denominador y periodo. Especifica cuántas personas, cuántas operaciones o cuánto tiempo representa. Sin ese contexto, un porcentaje puede parecer impresionante y ocultar que la muestra es demasiado pequeña. Agrupa dudas repetidas y protege la identidad de quienes las plantearon.",
+   "board": "<div class='big' data-at='0'>Criterios de éxito</div><div class='coins'><span data-at='5'>Umbral antes del experimento</span><span data-at='7'>Para aplicarlo, escribe umbral antes del experimento y revísalo frente al objetivo de la clase.</span><span data-at='12'>Agrupa dudas repetidas y protege la identidad de quienes las plantearon.</span></div>"
+  },
+  {
+   "title": "Aprendizaje negativo",
+   "say": "En esta parte vamos a trabajar aprendizaje negativo. Si nadie completa la acción, revisa problema, público, confianza, precio y canal. No ocultes el resultado para justificar construir. Los comentarios ayudan si vuelven a una decisión concreta. Agrupa patrones, prioriza por impacto y prueba una mejora. No persigas cada solicitud aislada ni escondas reseñas negativas legítimas. De 20 personas que visitan una página, cuatro dejan su correo y una paga una reserva reembolsable. Registra cada acción sin llamarla garantía de ventas. Llévalo a una decisión concreta: Una prueba fallida también informa. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe una prueba fallida también informa y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Pide permiso antes de registrar conversaciones, usar testimonios o compartir un caso. Quita datos que identifiquen a una persona y ofrece una forma simple de retirar consentimiento cuando corresponda. Asigna presupuesto, responsable y condición de pausa antes de publicar.",
+   "board": "<div class='big' data-at='0'>Aprendizaje negativo</div><div class='coins'><span data-at='6'>De 20 personas que visitan una página, cuatro dejan su correo y una paga una reserva reembolsable.</span><span data-at='8'>Una prueba fallida también informa</span><span data-at='10'>Para aplicarlo, escribe una prueba fallida también informa y revísalo frente al objetivo de la clase.</span><span data-at='14'>Asigna presupuesto, responsable y condición de pausa antes de publicar.</span></div>"
+  },
+  {
+   "title": "Siguiente experimento",
+   "say": "En esta parte vamos a trabajar siguiente experimento. Cambia una variable por prueba para aprender qué causó el resultado. Conserva notas y evita presentar datos pequeños como certeza. Al revisar, incluye reembolsos, soporte, impuestos y tiempo propio. Ingreso bruto no es utilidad. Si la propuesta no cubre obligaciones y no resuelve una necesidad, cambiar o detenerse es válido. Llévalo a una decisión concreta: Una hipótesis por experimento. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe una hipótesis por experimento y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Revisa el plan cuando cambie una condición importante, no solo cuando el resultado sea favorable. Actualizar una decisión con nueva evidencia es una señal de criterio, no una falta de constancia. Compara el resultado con la hipótesis y conserva el periodo de medición.",
+   "board": "<div class='big' data-at='0'>Siguiente experimento</div><div class='coins'><span data-at='6'>Una hipótesis por experimento</span><span data-at='8'>Para aplicarlo, escribe una hipótesis por experimento y revísalo frente al objetivo de la clase.</span><span data-at='12'>Compara el resultado con la hipótesis y conserva el periodo de medición.</span></div>"
+  },
+  {
+   "title": "Cierre",
+   "say": "En esta parte vamos a trabajar cierre. Valida antes de ampliar inversión: conversa, prueba una señal concreta y comunica límites. El interés inicial no garantiza ajuste de mercado. El propósito de un primer lanzamiento es entregar una solución pequeña y aprender con honestidad. No garantiza crecimiento; valida que puedes atender a alguien de forma útil y sostenible. Llévalo a una decisión concreta: Evidencia primero, desarrollo después. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe evidencia primero, desarrollo después y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Haz una pausa y revisa una pregunta concreta: qué dato respalda la afirmación, qué información falta y quién se beneficia si aceptas la propuesta. Una respuesta verificable es más útil que una cifra redondeada o una promesa convincente. Programa una fecha de revisión para decidir si mejorar o detener el producto.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='coins'><span data-at='5'>Evidencia primero, desarrollo después</span><span data-at='7'>Para aplicarlo, escribe evidencia primero, desarrollo después y revísalo frente al objetivo de la clase.</span><span data-at='11'>Programa una fecha de revisión para decidir si mejorar o detener el producto.</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "Al trabajar «Hipótesis», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Hipótesis que se puede probar",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Hipótesis que se puede probar",
+   "explanation": "Hipótesis que se puede probar. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "2",
+   "q": "Al trabajar «Entrevistas éticas», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Consentimiento y preguntas abiertas",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Consentimiento y preguntas abiertas",
+   "explanation": "Consentimiento y preguntas abiertas. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "3",
+   "q": "Al trabajar «Prototipo», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Prueba el flujo antes del desarrollo"
+   ],
+   "answer": "Prueba el flujo antes del desarrollo",
+   "explanation": "Prueba el flujo antes del desarrollo. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "4",
+   "q": "Al trabajar «Página de prueba», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Señal de interés definida previamente",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Señal de interés definida previamente",
+   "explanation": "Señal de interés definida previamente. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "5",
+   "q": "Al trabajar «Prueba de reserva», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Reserva transparente y reembolsable",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Reserva transparente y reembolsable",
+   "explanation": "Reserva transparente y reembolsable. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "6",
+   "q": "Al trabajar «Métricas», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Define fórmula y periodo"
+   ],
+   "answer": "Define fórmula y periodo",
+   "explanation": "Define fórmula y periodo. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "7",
+   "q": "Al trabajar «Caso de validación», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "20 → 4 registros → 1 reserva",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "20 → 4 registros → 1 reserva",
+   "explanation": "20 → 4 registros → 1 reserva. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "8",
+   "q": "Al trabajar «Costos de prueba», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Límite de gasto y plazo",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Límite de gasto y plazo",
+   "explanation": "Límite de gasto y plazo. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "9",
+   "q": "Al trabajar «Criterios de éxito», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Umbral antes del experimento"
+   ],
+   "answer": "Umbral antes del experimento",
+   "explanation": "Umbral antes del experimento. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "10",
+   "q": "Al trabajar «Aprendizaje negativo», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Una prueba fallida también informa",
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Una prueba fallida también informa",
+   "explanation": "Una prueba fallida también informa. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "11",
+   "q": "Al trabajar «Siguiente experimento», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Una hipótesis por experimento",
+    "Contar visitas como ventas garantizadas"
+   ],
+   "answer": "Una hipótesis por experimento",
+   "explanation": "Una hipótesis por experimento. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "12",
+   "q": "Al trabajar «Cierre», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Construir todo antes de validar la necesidad",
+    "Contar visitas como ventas garantizadas",
+    "Evidencia primero, desarrollo después"
+   ],
+   "answer": "Evidencia primero, desarrollo después",
+   "explanation": "Evidencia primero, desarrollo después. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "13",
+   "q": "¿Qué señal justifica ampliar el producto más allá del MVP?",
+   "options": [
+    "Evidencia de que el segmento completa la tarea y existe capacidad para sostener soporte",
+    "Una lista extensa de funciones imaginadas",
+    "Muchos clics sin observar uso ni pagos"
+   ],
+   "answer": "Evidencia de que el segmento completa la tarea y existe capacidad para sostener soporte",
+   "explanation": "La ampliación debe responder a evidencia de valor y capacidad operativa."
+  },
+  {
+   "id": "14",
+   "q": "¿Qué decisión es válida si la prueba muestra poca demanda o costos insostenibles?",
+   "options": [
+    "Ajustar la hipótesis o detener el proyecto",
+    "Ocultar el resultado y aumentar publicidad sin límite",
+    "Asegurar ventas futuras sin datos"
+   ],
+   "answer": "Ajustar la hipótesis o detener el proyecto",
+   "explanation": "Cambiar o detener es parte de validar con evidencia y proteger recursos."
+  }
+ ]
+}

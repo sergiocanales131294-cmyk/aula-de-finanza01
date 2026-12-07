@@ -1,0 +1,223 @@
+{
+ "title": "Diversificación y correlación",
+ "objective": "Distribuir exposición entre fuentes de riesgo y explicar por qué activos que se mueven juntos no diversifican mucho.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "Qué significa diversificar",
+   "say": "En esta parte vamos a trabajar qué significa diversificar. Repartir capital entre fuentes de riesgo distintas reduce dependencia de un solo resultado, pero no elimina el riesgo de mercado. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Llévalo a una decisión concreta: Diversificar reduce concentración, no todo riesgo. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe diversificar reduce concentración, no todo riesgo y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Al final, formula una acción que puedas completar esta semana y una condición para detenerte. Una acción pequeña y revisable genera evidencia; una promesa grande sin presupuesto ni responsable solo aumenta la presión. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
+   "board": "<div class='big' data-at='0'>Qué significa diversificar</div><div class='coins'><span data-at='4'>Diversificar reduce concentración, no todo riesgo</span><span data-at='6'>Para aplicarlo, escribe diversificar reduce concentración, no todo riesgo y revísalo frente al objetivo de la clase.</span><span data-at='10'>Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.</span></div>"
+  },
+  {
+   "title": "Concentración",
+   "say": "En esta parte vamos a trabajar concentración. Una cartera muy dependiente de una empresa o sector puede caer por un evento específico, incluso si el mercado general se mantiene. Separa el hecho verificable de tu interpretación y de lo que todavía supones. Anota fuente, moneda, plazo y fecha. Esa disciplina evita que una cifra de publicidad se convierta en una conclusión personal. Llévalo a una decisión concreta: Mide qué parte depende de una fuente. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe mide qué parte depende de una fuente y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Compara la opción con lo que haces actualmente, incluido no hacer nada. Cambiar tiene costos de tiempo, aprendizaje y riesgo. La alternativa nueva debe resolver un problema real, no solo parecer novedosa o sofisticada. Guarda la fuente de la tasa y la fecha en que consultaste sus condiciones.",
+   "board": "<div class='big' data-at='0'>Concentración</div><div class='coins'><span data-at='5'>Mide qué parte depende de una fuente</span><span data-at='7'>Para aplicarlo, escribe mide qué parte depende de una fuente y revísalo frente al objetivo de la clase.</span><span data-at='12'>Guarda la fuente de la tasa y la fecha en que consultaste sus condiciones.</span></div>"
+  },
+  {
+   "title": "Correlación",
+   "say": "En esta parte vamos a trabajar correlación. La correlación describe cómo se mueven dos activos en un periodo; cambia y no garantiza protección futura. Compara opciones en condiciones equivalentes. Usa el mismo monto, periodo, moneda y costos, e incluye un escenario desfavorable. Un cálculo exacto bajo supuestos débiles sigue siendo una estimación frágil. Llévalo a una decisión concreta: Correlación histórica no es garantía. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe correlación histórica no es garantía y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Una métrica necesita denominador y periodo. Especifica cuántas personas, cuántas operaciones o cuánto tiempo representa. Sin ese contexto, un porcentaje puede parecer impresionante y ocultar que la muestra es demasiado pequeña. Escribe qué pérdida puedes tolerar sin afectar obligaciones cercanas ni reserva.",
+   "board": "<div class='big' data-at='0'>Correlación</div><div class='coins'><span data-at='5'>Correlación histórica no es garantía</span><span data-at='7'>Para aplicarlo, escribe correlación histórica no es garantía y revísalo frente al objetivo de la clase.</span><span data-at='12'>Escribe qué pérdida puedes tolerar sin afectar obligaciones cercanas ni reserva.</span></div>"
+  },
+  {
+   "title": "Caso: cuatro posiciones",
+   "say": "En esta parte vamos a trabajar caso: cuatro posiciones. Repartir 1,000 dólares en cuatro posiciones de 250 reduce la exposición a una sola, pero si todas dependen del mismo sector, siguen concentradas. Al revisar el ejemplo, pregunta quién paga, por qué y bajo qué condiciones. Si la respuesta depende de encontrar a otra persona que compre más caro, identifica la contraparte y la posibilidad de no poder salir. Llévalo a una decisión concreta: 4 × $250 = $1,000; mira riesgos compartidos. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe 4 × $250 = $1,000; mira riesgos compartidos y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Pide permiso antes de registrar conversaciones, usar testimonios o compartir un caso. Quita datos que identifiquen a una persona y ofrece una forma simple de retirar consentimiento cuando corresponda. Compara el costo total con una alternativa sencilla de liquidez conocida.",
+   "board": "<div class='big' data-at='0'>Caso: cuatro posiciones</div><div class='coins'><span data-at='4'>4 × $250 = $1,000; mira riesgos compartidos</span><span data-at='6'>Para aplicarlo, escribe 4 × $250 = $1,000; mira riesgos compartidos y revísalo frente al objetivo de la clase.</span><span data-at='10'>Compara el costo total con una alternativa sencilla de liquidez conocida.</span></div>"
+  },
+  {
+   "title": "Diversificar por región",
+   "say": "En esta parte vamos a trabajar diversificar por región. Países distintos pueden tener ciclos y monedas distintos, aunque crisis globales pueden afectar varios a la vez. La información histórica puede ilustrar variaciones, pero no establece qué ocurrirá. Revisa periodo, muestra y método; no extrapoles una racha favorable como si fuera una regla del activo. Llévalo a una decisión concreta: Región y moneda añaden exposiciones. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe región y moneda añaden exposiciones y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Revisa el plan cuando cambie una condición importante, no solo cuando el resultado sea favorable. Actualizar una decisión con nueva evidencia es una señal de criterio, no una falta de constancia. Revisa posiciones superpuestas antes de afirmar que la cartera está diversificada.",
+   "board": "<div class='big' data-at='0'>Diversificar por región</div><div class='coins'><span data-at='4'>Región y moneda añaden exposiciones</span><span data-at='6'>Para aplicarlo, escribe región y moneda añaden exposiciones y revísalo frente al objetivo de la clase.</span><span data-at='10'>Revisa posiciones superpuestas antes de afirmar que la cartera está diversificada.</span></div>"
+  },
+  {
+   "title": "Diversificar por clase",
+   "say": "En esta parte vamos a trabajar diversificar por clase. Acciones, bonos y efectivo reaccionan a factores distintos; su combinación depende de objetivo, plazo y capacidad de pérdida. Piensa en la liquidez como una condición, no como un beneficio abstracto. Si aparece una necesidad urgente, vender puede implicar demora, descuento o penalidad; mantén una alternativa para obligaciones cercanas. Llévalo a una decisión concreta: Combina solo lo que comprendes. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe combina solo lo que comprendes y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Haz una pausa y revisa una pregunta concreta: qué dato respalda la afirmación, qué información falta y quién se beneficia si aceptas la propuesta. Una respuesta verificable es más útil que una cifra redondeada o una promesa convincente. Marca la fecha de uso del dinero y calcula cuánto acceso necesitas.",
+   "board": "<div class='big' data-at='0'>Diversificar por clase</div><div class='coins'><span data-at='4'>Combina solo lo que comprendes</span><span data-at='6'>Para aplicarlo, escribe combina solo lo que comprendes y revísalo frente al objetivo de la clase.</span><span data-at='10'>Marca la fecha de uso del dinero y calcula cuánto acceso necesitas.</span></div>"
+  },
+  {
+   "title": "Falsas diversificaciones",
+   "say": "En esta parte vamos a trabajar falsas diversificaciones. Muchos fondos pueden poseer las mismas empresas. Revisa posiciones superpuestas y exposición total antes de contar cada producto como una fuente nueva. Evalúa también costos de conducta: una estrategia que requiere reaccionar cada hora puede inducir errores o no ser sostenible. Elige un proceso que puedas entender, registrar y revisar con calma. Llévalo a una decisión concreta: Más productos no siempre son más diversificación. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe más productos no siempre son más diversificación y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Mantén un registro sencillo con fecha, fuente, costo y decisión. Si más adelante corriges una hipótesis, conserva el motivo del cambio. La trazabilidad te ayudará a aprender sin culparte por un resultado que no podías conocer de antemano. Espera el intervalo definido antes de responder a una subida o caída.",
+   "board": "<div class='big' data-at='0'>Falsas diversificaciones</div><div class='coins'><span data-at='5'>Más productos no siempre son más diversificación</span><span data-at='7'>Para aplicarlo, escribe más productos no siempre son más diversificación y revísalo frente al objetivo de la clase.</span><span data-at='12'>Espera el intervalo definido antes de responder a una subida o caída.</span></div>"
+  },
+  {
+   "title": "Rebalanceo",
+   "say": "En esta parte vamos a trabajar rebalanceo. Rebalancear vuelve a una asignación objetivo, pero puede generar cargos, impuestos o ventas. Define frecuencia o umbrales antes de hacerlo. Antes de actuar, comprueba quién custodia los fondos y qué recurso tienes si surge una disputa. Un intermediario puede fallar, cambiar términos o limitar retiros; verifica documentos y jurisdicción. Llévalo a una decisión concreta: Regla de rebalanceo escrita y revisable. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe regla de rebalanceo escrita y revisable y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Prueba el escenario contrario: imagina que el precio cae, que nadie compra o que el proveedor se retrasa. Decide qué harías antes de comprometer recursos. Si una alternativa no tiene salida razonable, reduce alcance o pospón la acción. Incluye cargos e impuestos aplicables en el registro de cada operación.",
+   "board": "<div class='big' data-at='0'>Rebalanceo</div><div class='coins'><span data-at='5'>Regla de rebalanceo escrita y revisable</span><span data-at='7'>Para aplicarlo, escribe regla de rebalanceo escrita y revisable y revísalo frente al objetivo de la clase.</span><span data-at='12'>Incluye cargos e impuestos aplicables en el registro de cada operación.</span></div>"
+  },
+  {
+   "title": "Costo de complejidad",
+   "say": "En esta parte vamos a trabajar costo de complejidad. Más activos aumentan seguimiento y posibilidad de errores. Busca la diversificación necesaria, no una colección difícil de explicar. No busques una respuesta universal. Dos personas con ingresos, dependientes, deudas y fechas distintas pueden necesitar decisiones diferentes. Este material enseña criterios generales, no reemplaza una recomendación regulada personalizada. Llévalo a una decisión concreta: Simplicidad también reduce errores. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe simplicidad también reduce errores y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Habla de resultados con precisión. Distingue lo que observaste, lo que calculaste y lo que esperas. Esa separación protege a quien toma decisiones y evita presentar una proyección como garantía o un experimento pequeño como prueba definitiva. Verifica licencias y custodia sin usar enlaces enviados por el promotor.",
+   "board": "<div class='big' data-at='0'>Costo de complejidad</div><div class='coins'><span data-at='6'>Simplicidad también reduce errores</span><span data-at='8'>Para aplicarlo, escribe simplicidad también reduce errores y revísalo frente al objetivo de la clase.</span><span data-at='13'>Verifica licencias y custodia sin usar enlaces enviados por el promotor.</span></div>"
+  },
+  {
+   "title": "Escenario adverso",
+   "say": "En esta parte vamos a trabajar escenario adverso. Comprueba qué ocurriría si varias posiciones caen al mismo tiempo. Si el plan falla, reduce concentración o reconsidera el riesgo. Una vez definida la regla, registra por qué la elegiste y qué evento la cambiaría. No conviertas cada variación pequeña en una orden; revisa cuando haya nueva información relevante o cambie tu situación. Una cartera de 1,000 dólares en una sola acción concentra el riesgo; cuatro posiciones de 250 reducen concentración, pero no eliminan caídas compartidas. Llévalo a una decisión concreta: Prueba una caída conjunta. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe prueba una caída conjunta y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. El ejercicio puede hacerse con números ficticios. No publiques saldos, claves, contactos ni información de clientes. Si una decisión involucra dinero importante, impuestos o contratos, confirma los requisitos con una fuente oficial o una persona profesional local. Registra los límites de tu política y quién está autorizado a modificarlos.",
+   "board": "<div class='big' data-at='0'>Escenario adverso</div><div class='coins'><span data-at='5'>Una cartera de 1,000 dólares en una sola acción concentra el riesgo; cuatro posiciones de 250 reducen concentración, pero no eliminan caídas compartidas.</span><span data-at='6'>Prueba una caída conjunta</span><span data-at='8'>Para aplicarlo, escribe prueba una caída conjunta y revísalo frente al objetivo de la clase.</span><span data-at='13'>Registra los límites de tu política y quién está autorizado a modificarlos.</span></div>"
+  },
+  {
+   "title": "Revisión de exposición",
+   "say": "En esta parte vamos a trabajar revisión de exposición. Usa una vista consolidada de cuentas, fondos y activos. Revisa concentración por emisor, sector, geografía y moneda. Al cerrar, explica la decisión en una frase y señala el riesgo principal. Si necesitas usar palabras que no entiendes o no puedes describir la posible pérdida, todavía falta investigar. Llévalo a una decisión concreta: Observa la cartera total. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe observa la cartera total y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Al final, formula una acción que puedas completar esta semana y una condición para detenerte. Una acción pequeña y revisable genera evidencia; una promesa grande sin presupuesto ni responsable solo aumenta la presión. Revisa la decisión con datos nuevos, no con una promesa de rendimiento.",
+   "board": "<div class='big' data-at='0'>Revisión de exposición</div><div class='coins'><span data-at='5'>Observa la cartera total</span><span data-at='7'>Para aplicarlo, escribe observa la cartera total y revísalo frente al objetivo de la clase.</span><span data-at='11'>Revisa la decisión con datos nuevos, no con una promesa de rendimiento.</span></div>"
+  },
+  {
+   "title": "Cierre",
+   "say": "En esta parte vamos a trabajar cierre. Diversifica por factores de riesgo y verifica superposiciones. La medida más útil se ajusta al objetivo y no promete evitar pérdidas. La práctica de hoy es educativa. Puedes usar cifras ficticias y no hace falta invertir ni compartir datos personales para completar el ejercicio. La prioridad es entender el proceso y reconocer límites. Llévalo a una decisión concreta: Reparte riesgos de forma intencional. Anota la evidencia que necesitarías antes de cambiar un plan o comprometer recursos. Para aplicarlo, escribe reparte riesgos de forma intencional y revísalo frente al objetivo de la clase. Si falta una condición importante, márcala como pendiente en vez de rellenarla con una suposición. Compara la opción con lo que haces actualmente, incluido no hacer nada. Cambiar tiene costos de tiempo, aprendizaje y riesgo. La alternativa nueva debe resolver un problema real, no solo parecer novedosa o sofisticada. Conserva una alternativa si el resultado o el acceso no cumplen lo esperado.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='coins'><span data-at='6'>Reparte riesgos de forma intencional</span><span data-at='8'>Para aplicarlo, escribe reparte riesgos de forma intencional y revísalo frente al objetivo de la clase.</span><span data-at='13'>Conserva una alternativa si el resultado o el acceso no cumplen lo esperado.</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "Al trabajar «Qué significa diversificar», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Diversificar reduce concentración, no todo riesgo",
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Diversificar reduce concentración, no todo riesgo",
+   "explanation": "Diversificar reduce concentración, no todo riesgo. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "2",
+   "q": "Al trabajar «Concentración», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Mide qué parte depende de una fuente",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Mide qué parte depende de una fuente",
+   "explanation": "Mide qué parte depende de una fuente. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "3",
+   "q": "Al trabajar «Correlación», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida",
+    "Correlación histórica no es garantía"
+   ],
+   "answer": "Correlación histórica no es garantía",
+   "explanation": "Correlación histórica no es garantía. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "4",
+   "q": "Al trabajar «Caso: cuatro posiciones», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "4 × $250 = $1,000; mira riesgos compartidos",
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "4 × $250 = $1,000; mira riesgos compartidos",
+   "explanation": "4 × $250 = $1,000; mira riesgos compartidos. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "5",
+   "q": "Al trabajar «Diversificar por región», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Región y moneda añaden exposiciones",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Región y moneda añaden exposiciones",
+   "explanation": "Región y moneda añaden exposiciones. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "6",
+   "q": "Al trabajar «Diversificar por clase», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida",
+    "Combina solo lo que comprendes"
+   ],
+   "answer": "Combina solo lo que comprendes",
+   "explanation": "Combina solo lo que comprendes. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "7",
+   "q": "Al trabajar «Falsas diversificaciones», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Más productos no siempre son más diversificación",
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Más productos no siempre son más diversificación",
+   "explanation": "Más productos no siempre son más diversificación. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "8",
+   "q": "Al trabajar «Rebalanceo», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Regla de rebalanceo escrita y revisable",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Regla de rebalanceo escrita y revisable",
+   "explanation": "Regla de rebalanceo escrita y revisable. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "9",
+   "q": "Al trabajar «Costo de complejidad», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida",
+    "Simplicidad también reduce errores"
+   ],
+   "answer": "Simplicidad también reduce errores",
+   "explanation": "Simplicidad también reduce errores. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "10",
+   "q": "Al trabajar «Escenario adverso», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Prueba una caída conjunta",
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Prueba una caída conjunta",
+   "explanation": "Prueba una caída conjunta. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "11",
+   "q": "Al trabajar «Revisión de exposición», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Observa la cartera total",
+    "Ignorar costos, plazo y posibilidad de pérdida"
+   ],
+   "answer": "Observa la cartera total",
+   "explanation": "Observa la cartera total. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "12",
+   "q": "Al trabajar «Cierre», ¿qué enfoque corresponde a la clase?",
+   "options": [
+    "Asumir que rendimientos pasados garantizan resultados futuros",
+    "Ignorar costos, plazo y posibilidad de pérdida",
+    "Reparte riesgos de forma intencional"
+   ],
+   "answer": "Reparte riesgos de forma intencional",
+   "explanation": "Reparte riesgos de forma intencional. La decisión debe ajustarse a la evidencia, al objetivo y a los límites descritos en esta parte."
+  },
+  {
+   "id": "13",
+   "q": "¿Qué documento ayuda a mantener un proceso coherente ante subidas y caídas?",
+   "options": [
+    "Una política de inversión con objetivo, horizonte, límites y revisión",
+    "Una predicción de precios diaria",
+    "Una lista de activos recomendados por redes"
+   ],
+   "answer": "Una política de inversión con objetivo, horizonte, límites y revisión",
+   "explanation": "La política organiza decisiones bajo supuestos y límites personales; no predice el mercado."
+  },
+  {
+   "id": "14",
+   "q": "¿Qué debe hacerse si no se entiende la custodia o el costo de salida?",
+   "options": [
+    "Pausar y verificar condiciones con fuentes independientes",
+    "Transferir para probar con dinero esencial",
+    "Confiar en una captura del promotor"
+   ],
+   "answer": "Pausar y verificar condiciones con fuentes independientes",
+   "explanation": "Comprender custodia, cargos y retiros es necesario antes de comprometer capital."
+  }
+ ]
+}

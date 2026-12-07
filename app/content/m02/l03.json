@@ -6,7 +6,7 @@
   {
    "title": "La bola empieza pequeña",
    "say": "La imagen de una bola de nieve describe un hábito: comenzar con una cantidad manejable, repetir aportes y dejar que el saldo se acumule. El motor principal al principio suele ser el dinero que tú apartas, no un rendimiento extraordinario. Si ahorras veinte dólares por semana durante diez semanas, reúnes doscientos dólares antes de intereses. Esta cuenta simple hace visible el progreso. No necesitas esperar a tener una suma grande para empezar; sí necesitas que el aporte sea compatible con tus gastos esenciales y obligaciones. Haz la operación en dos pasos y conserva las unidades. Si mezclas dólares con porcentajes o años con meses, una calculadora puede mostrar un resultado preciso pero incorrecto. Escribe primero qué sabes, qué buscas y qué supuesto estás utilizando; después verifica que la respuesta tenga sentido para tu presupuesto. Una segunda comprobación manual suele detectar un cero de más o una tasa interpretada con la unidad equivocada.",
-   "board": "<div class='big' data-at='0'>La bola empieza pequeña</div><div class='coins'><span data-at='2'>Si ahorras veinte dólares por semana durante diez semanas…</span></div>"
+   "board": "<div class='big' data-at='0'>La bola empieza pequeña</div><div class='coins'><span data-at='2'>Si ahorras veinte dólares por semana durante diez semanas, reúnes doscientos dólares antes de intereses.</span></div>"
   },
   {
    "title": "Define para qué ahorras",
@@ -16,7 +16,7 @@
   {
    "title": "Calcula el aporte",
    "say": "Divide la meta por el número de periodos disponibles para hallar una primera referencia. Si necesitas seiscientos dólares en doce meses y empiezas desde cero, el cálculo básico es cincuenta dólares al mes, antes de rendimientos. Si no puedes apartar esa cantidad, cambia la fecha, reduce el costo de la meta o busca una combinación prudente de acciones; no recurras automáticamente a crédito caro. Si ya tienes una suma inicial, réstala del objetivo antes de dividir. Revisa el cálculo cada vez que cambie el precio o tu ingreso. Contrasta la explicación con documentos oficiales y condiciones escritas del proveedor. La publicidad resume beneficios, pero los límites suelen estar en tarifas, requisitos, excepciones y fechas. Si la información no está disponible o no puedes comprobarla, deja la decisión pendiente y pide orientación independiente en tu jurisdicción. Revisa la fecha del documento: una condición antigua puede haber sido reemplazada aunque siga circulando en una página o captura.",
-   "board": "<div class='big' data-at='0'>Calcula el aporte</div><div class='coins'><span data-at='1'>Si necesitas seiscientos dólares en doce meses y empiezas…</span></div>"
+   "board": "<div class='big' data-at='0'>Calcula el aporte</div><div class='coins'><span data-at='1'>Si necesitas seiscientos dólares en doce meses y…</span><span data-at='4'>Revisa el cálculo cada vez que cambie el…</span><span data-at='7'>Si la información no está disponible o no…</span></div>"
   },
   {
    "title": "Automatizar sin perder control",
@@ -26,7 +26,7 @@
   {
    "title": "Aportes y rendimiento",
    "say": "Separa dos fuentes de crecimiento: tus aportes y el rendimiento del producto. Si depositas cincuenta dólares cada mes durante un año, aportas seiscientos dólares, aunque el saldo final puede variar por fecha de depósito, tasa, costos e impuestos. No llames ganancia a todo el saldo. Una tabla con fecha, aporte, retiro, rendimiento y saldo ayuda a explicar el resultado. Si una plataforma solo muestra un total creciente y no permite verificar movimientos o comisiones, busca documentación y confirma quién custodia el dinero. Registra también lo que no sabes. Puedes marcar una cifra como provisional y establecer cuándo la confirmarás. Es mejor reconocer la incertidumbre que completar una hoja con números inventados. Una revisión breve, hecha con datos más recientes, suele ser más útil que una proyección extensa que nadie actualiza. Si una decisión depende de ese dato, espera a confirmarlo o prepara una alternativa que no requiera adivinar.",
-   "board": "<div class='big' data-at='0'>Aportes y rendimiento</div><div class='coins'><span data-at='1'>Si depositas cincuenta dólares cada mes durante un año…</span></div>"
+   "board": "<div class='big' data-at='0'>Aportes y rendimiento</div><div class='coins'><span data-at='2'>No llames ganancia a todo el saldo.</span><span data-at='4'>Si una plataforma solo muestra un total creciente…</span><span data-at='7'>Es mejor reconocer la incertidumbre que completar una…</span></div>"
   },
   {
    "title": "Primero, una base segura",
@@ -36,7 +36,7 @@
   {
    "title": "Separar metas",
    "say": "Usa etiquetas o subcuentas para distinguir metas, pero revisa si existen cargos por cada cuenta. Un fondo para el alquiler anual no debe confundirse con dinero disponible para ocio. Si mantienes todo en un solo saldo, registra cuánto está asignado a cada propósito. Por ejemplo, de un saldo de cuatrocientos dólares, ciento cincuenta pueden estar reservados para una factura y cien para una reparación; el dinero libre no son cuatrocientos. Una separación visible reduce errores sin exigir una aplicación específica. No necesitas cambiar todas tus decisiones a la vez. Elige una acción pequeña, observa el resultado y revisa si se ajusta a tu vida. Si la acción aumenta estrés o compromete gastos esenciales, deténla y busca otra opción. La consistencia sostenible vale más que una meta ambiciosa que no puedes mantener. Para cerrar, anota una fecha concreta para volver al plan y una señal observable que te indique si la estrategia sigue funcionando.",
-   "board": "<div class='big' data-at='0'>Separar metas</div><div class='coins'><span data-at='3'>de un saldo de cuatrocientos dólares, ciento cincuenta pueden…</span></div>"
+   "board": "<div class='big' data-at='0'>Separar metas</div><div class='coins'><span data-at='3'>de un saldo de cuatrocientos dólares, ciento cincuenta pueden estar reservados para una factura y cien para una reparación; el dinero libre no son…</span></div>"
   },
   {
    "title": "Cuando el ingreso cambia",
@@ -51,7 +51,7 @@
   {
    "title": "Caso práctico",
    "say": "María quiere reunir trescientos dólares en seis meses para una reparación preventiva. Desde cero, necesita apartar cincuenta al mes. Su ingreso cambia, así que fija treinta como aporte mínimo y añade veinte cuando un mes lo permite, después de revisar facturas próximas. Mantiene el dinero en una opción accesible y verifica sus cargos. Si al tercer mes reúne ciento veinte, calcula que faltan ciento ochenta para tres meses; puede aportar sesenta mensuales o extender el plazo. El ejemplo muestra cómo recalibrar sin recurrir a promesas de rendimiento. Piensa en qué ocurriría si el ingreso llegara tarde o el costo fuera mayor. Un plan prudente no necesita acertar exactamente: debe señalar qué margen tienes y qué decisión tomarías ante un cambio. Si no hay margen, reduce el compromiso o aumenta el plazo antes de exponer dinero que necesitas. Identifica de antemano qué gasto protegerías primero y qué compromiso podrías pausar temporalmente sin penalidad.",
-   "board": "<div class='big' data-at='0'>Caso práctico</div><div class='coins'><span data-at='0'>María quiere reunir trescientos dólares en seis meses para…</span><span data-at='2'>Su ingreso cambia, así que fija treinta como aporte…</span></div>"
+   "board": "<div class='big' data-at='0'>Caso práctico</div><div class='coins'><span data-at='2'>Su ingreso cambia, así que fija treinta como…</span><span data-at='4'>Si al tercer mes reúne ciento veinte, calcula…</span><span data-at='7'>Un plan prudente no necesita acertar exactamente: debe…</span></div>"
   },
   {
    "title": "Revisión mensual",
