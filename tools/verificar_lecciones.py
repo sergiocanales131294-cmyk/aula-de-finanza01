@@ -70,7 +70,7 @@ for module in range(1,11):
                 if not label or label not in spoken:
                     errors.append(f"{path.name}/{step.get('title')}: pizarra no coincide con frase {cue}: {label!r}")
                 if len(label)>100:
-                    errors.append(f"{path.name}/{step.get('title')}: texto de pizarra demasiado extenso")
+                    errors.append(f"{path.name}/{step.get('title')}: nota de pizarra demasiado extensa")
             if "…" in board or "..." in board:
                 errors.append(f"{path.name}/{step.get('title')}: la pizarra contiene un fragmento truncado")
 
