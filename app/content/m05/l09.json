@@ -4,64 +4,64 @@
  "video_url": "",
  "steps": [
   {
-   "title": "La decisión que vamos a resolver",
-   "say": "¡Bienvenido a la clase 9 del módulo 5! Hoy veremos «Escalar sin perder calidad». No necesitas experiencia previa; construiremos la idea desde cero. El volumen que crece también aumenta carga, errores y soporte; la capacidad debe crecer con controles. Al terminar, podrás aumentar capacidad gradualmente mediante procesos, documentación y controles; vigilar caja, soporte, errores, privacidad y dependencia de proveedores. En «Escalar sin perder calidad», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>Escalar sin perder calidad</div><div class=\"coins\"><span data-at='3'>El volumen que crece también aumenta carga</span></div>"
+   "title": "Demanda y capacidad",
+   "say": "¡Bienvenido a la clase 9 del módulo 5! Hoy veremos «Escalar sin perder calidad». Partimos de una situación concreta: Los pedidos pasan de 20 a 80 por semana, pero las respuestas de soporte se retrasan. Antes de duplicar publicidad, el equipo mejora el proceso de atención. Al terminar, podrás aumentar capacidad gradualmente mediante procesos, documentación y controles; vigilar caja, soporte, errores, privacidad y dependencia de proveedores. Antes de buscar más pedidos, estima cuántos puedes entregar manteniendo plazo y calidad.",
+   "board": "<div class='big'>Escalar sin perder calidad</div><div class='insight'>Capacidad disponible por semana</div>"
   },
   {
-   "title": "La idea central",
-   "say": "La meta de esta clase es aumentar capacidad gradualmente mediante procesos, documentación y controles; vigilar caja, soporte, errores, privacidad y dependencia de proveedores. El volumen que crece también aumenta carga, errores y soporte; la capacidad debe crecer con controles. Al estudiar «Escalar sin perder calidad», no basta con que la idea suene atractiva: identifica qué hechos sostienen la decisión en tu caso. Explica «Escalar sin perder calidad» con tus palabras; una definición clara te ayuda a detectar cuándo falta un dato.",
-   "board": "<div class='big'>La idea central</div><div class=\"coins\"><span data-at='0'>La meta de esta clase es aumentar capacidad</span><span data-at='1'>El volumen que crece también aumenta carga</span></div>"
+   "title": "Cambio de volumen",
+   "say": "Empecemos por el concepto. El caso sube de 20 a 80 pedidos semanales: la demanda se multiplica por cuatro, no necesariamente la capacidad. Al sustituir los datos, el cálculo queda así: 80 ÷ 20 = 4×.",
+   "board": "<div class='big'>Cambio de volumen</div><div class='formula' data-at='2'>80 ÷ 20 = 4×</div>"
   },
   {
-   "title": "Los datos del caso",
-   "say": "Trabajemos con esta situación: Los pedidos pasan de 20 a 80 por semana, pero las respuestas de soporte se retrasan. En «Escalar sin perder calidad», distingue qué sabemos, qué falta y quién puede confirmar cada dato. Para «Escalar sin perder calidad», marca la fuente y fecha de cada estimación; no la presentes como comprobante.",
-   "board": "<div class='big'>Los datos del caso</div><div class=\"coins\"><span data-at='0'>Trabajemos con esta situación: Los pedidos pasan</span><span data-at='1'>En «Escalar sin perder calidad», distingue qué</span></div>"
+   "title": "Encontrar el cuello",
+   "say": "Con esa base, observemos una distinción importante. Mide dónde se acumula trabajo: producción, pagos, entrega o soporte. Capacidad no es solo número de pedidos: considera horas de producción, tiempos de proveedores, errores, cobros y soporte posterior. El cuello aparece donde crece la espera o se deteriora la entrega; mide esa etapa antes de sumar volumen.",
+   "board": "<div class='big'>Encontrar el cuello</div><div class='formula'>Cuello = etapa con espera creciente</div>"
   },
   {
-   "title": "Una ruta clara para analizarlo",
-   "say": "Primero identifica el objetivo; después ordena cifras, fechas y responsables. Al analizar «Escalar sin perder calidad», compara una alternativa y anota qué condición cambiaría la respuesta. Para «Escalar sin perder calidad», usa el mismo monto, periodo y criterio al comparar. Antes de comparar opciones para «Escalar sin perder calidad», define el criterio; no lo cambies después de ver cuál parece conveniente.",
-   "board": "<div class='big'>Una ruta clara para analizarlo</div><div class=\"coins\"><span data-at='0'>Primero identifica el objetivo; después ordena</span><span data-at='1'>Al analizar «Escalar sin perder calidad»</span></div>"
+   "title": "Estandarizar el proceso",
+   "say": "Ahora veamos cómo se calcula. Documenta pasos, criterios y excepciones para que una tarea repetible no dependa de memoria.",
+   "board": "<div class='big'>Estandarizar el proceso</div><div class='flow'><span>Entrada</span><span>proceso</span><span>control</span><span>salida</span></div>"
   },
   {
-   "title": "El ejemplo sobre la pizarra",
-   "say": "Miremos el caso otra vez: Los pedidos pasan de 20 a 80 por semana, pero las respuestas de soporte se retrasan. En el ejemplo de «Escalar sin perder calidad», separa lo calculable de lo que exige verificar una regla o documento. Explica el ejemplo de «Escalar sin perder calidad» con tus palabras y nombra el supuesto que sostiene el resultado. En «Escalar sin perder calidad», conserva los datos que contradicen el supuesto; ocultarlos exageraría la seguridad del ejemplo.",
-   "board": "<div class='big'>El ejemplo sobre la pizarra</div><div class=\"coins\"><span data-at='0'>Miremos el caso otra vez: Los pedidos pasan de</span><span data-at='1'>En el ejemplo de «Escalar sin perder calidad»</span></div>"
+   "title": "Proteger calidad",
+   "say": "Sigamos el proceso con los datos del caso. Define una muestra de revisión y errores tolerables antes de elevar el volumen. Pasar de veinte a ochenta pedidos semanales multiplica por cuatro la demanda. Antes de aumentar publicidad, mide cuánto tarda producción, entrega y soporte; una cola creciente indica que el sistema no está absorbiendo el volumen previsto.",
+   "board": "<div class='big'>Proteger calidad</div><div class='formula'>Calidad = entregas correctas ÷ total</div>"
   },
   {
-   "title": "Qué significa el resultado",
-   "say": "En la pizarra queda: 20 → 80 pedidos por semana = 4× volumen; comprueba si soporte también se cuadruplica. El cálculo de «Escalar sin perder calidad» describe este caso bajo ciertos supuestos; no es una promesa ni una respuesta universal. Antes de aplicar el cálculo de «Escalar sin perder calidad», comprueba unidades, signos, fechas y base. Al recalcular «Escalar sin perder calidad», conserva moneda y periodo; si cambia una unidad, vuelve a hacer la cuenta.",
-   "board": "<div class='big'>Qué significa el resultado</div><div class='formula' data-at='0'>20 → 80 pedidos por semana = 4× volumen; comprueba si soporte también se cuadruplica</div><div class=\"coins\"><span data-at='1'>El cálculo de «Escalar sin perder calidad»</span><span data-at='2'>Antes de aplicar el cálculo de «Escalar sin</span></div>"
+   "title": "Caja para crecer",
+   "say": "El resultado por sí solo no cuenta toda la historia. Proyecta pagos adelantados, inventario, nómina y tiempo hasta cobrar las ventas adicionales.",
+   "board": "<div class='big'>Caja para crecer</div><div class='formula'>Caja necesaria = salidas antes del cobro</div>"
   },
   {
-   "title": "El límite que evita una mala conclusión",
-   "say": "El caso de «Escalar sin perder calidad» ilustra una decisión, pero no demuestra que el resultado se repetirá en otro contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Escalar sin perder calidad», si una consecuencia es difícil de revertir, solicita revisión antes de actuar.",
-   "board": "<div class='big'>El límite que evita una mala conclusión</div><div class=\"coins\"><span data-at='0'>El caso de «Escalar sin perder calidad» ilustra</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Soporte al cliente",
+   "say": "Comparemos las opciones con el mismo criterio. Calcula casos por pedido y tiempo de respuesta; agrega personal o autoservicio solo si mantiene solución efectiva.",
+   "board": "<div class='big'>Soporte al cliente</div><div class='insight'>Pedidos × tasa de consultas</div>"
   },
   {
-   "title": "Qué evidencia guardar",
-   "say": "Guarda contratos, facturas, estados de pago, conciliaciones y fecha de cada decisión. Para «Escalar sin perder calidad», vincula cada documento con una cifra, decisión, periodo o requisito; así otra persona puede reconstruir el análisis. Al archivar «Escalar sin perder calidad», evita guardar claves junto al expediente o compartirlo por un canal no verificado.",
-   "board": "<div class='big'>Qué evidencia guardar</div><div class=\"coins\"><span data-at='0'>Guarda contratos, facturas, estados de pago</span><span data-at='1'>Para «Escalar sin perder calidad», vincula cada</span></div>"
+   "title": "Proveedor y continuidad",
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Comprueba capacidad del proveedor y alternativa ante retrasos antes de prometer fechas.",
+   "board": "<div class='big'>Proveedor y continuidad</div><div class='flow'><span>Proveedor principal</span><span>respaldo</span></div>"
   },
   {
-   "title": "Pausa: ahora te toca decidir",
-   "say": "En el caso de «Escalar sin perder calidad», haz una pausa: ¿qué comprobarías primero y qué dato te haría cambiar de decisión? Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Escalar sin perder calidad», ¿cuál sería tu primer paso y a quién pedirías confirmación si falta información?",
-   "board": "<div class='big'>Pausa: ahora te toca decidir</div><div class=\"coins\"><span data-at='0'>En el caso de «Escalar sin perder calidad», haz</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Experimento gradual",
+   "say": "Pongamos este razonamiento a prueba con un caso. Aumenta un canal o volumen en pasos medibles y compara costo, calidad y devoluciones. Escala en incrementos pequeños y define límites de calidad, retrasos, caja y reembolsos. Si una señal rebasa el umbral, pausa la expansión y corrige el cuello de botella. Más pedidos solo crean valor cuando el negocio puede cumplir la promesa.",
+   "board": "<div class='big'>Experimento gradual</div><div class='flow'><span>Lote pequeño</span><span>medición</span><span>escala</span></div>"
   },
   {
-   "title": "El error frecuente",
-   "say": "Un error sería resolver «Escalar sin perder calidad» con una etiqueta, una cifra aislada o una recomendación sin contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Escalar sin perder calidad», una promesa urgente o una garantía absoluta exige detenerse y verificar la fuente.",
-   "board": "<div class='big'>El error frecuente</div><div class=\"coins\"><span data-at='0'>Un error sería resolver «Escalar sin perder</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Señales de pausa",
+   "say": "Hay una confusión frecuente que conviene despejar. Pausa si suben errores, retrasos, reembolsos o necesidad de deuda sin margen suficiente.",
+   "board": "<div class='big'>Señales de pausa</div><div class='insight'>Umbral de calidad y caja</div>"
   },
   {
-   "title": "Lista antes de actuar",
-   "say": "Antes de ejecutar «Escalar sin perder calidad», comprueba dato y fecha, regla aplicable y responsable del siguiente paso. Para «Escalar sin perder calidad», si falta autorización, requisito local o protección de gastos esenciales, pausa antes de comprometerte. Si «Escalar sin perder calidad» no está claro, la decisión aún no está lista para ejecutarse.",
-   "board": "<div class='big'>Lista antes de actuar</div><div class=\"coins\"><span data-at='0'>Antes de ejecutar «Escalar sin perder calidad»</span><span data-at='1'>Para «Escalar sin perder calidad», si falta</span></div>"
+   "title": "Revisión del crecimiento",
+   "say": "Con estas piezas, ya podemos decidir con criterio. Compara resultados con límites previos y corrige el proceso antes de aumentar otra vez. Define un límite de pedidos, retrasos, quejas o caja que obligue a pausar. Prueba un aumento pequeño, revisa calidad y reembolsos y solo entonces repite. Si el proceso no resiste el lote, ampliar publicidad multiplica el problema.",
+   "board": "<div class='big'>Revisión del crecimiento</div><div class='formula'>Crecimiento sostenible = demanda + capacidad</div>"
   },
   {
-   "title": "Cierre: una acción concreta",
-   "say": "Quédate con esto: El volumen que crece también aumenta carga, errores y soporte; la capacidad debe crecer con controles. Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Escalar sin perder calidad», programa una revisión con fecha y pregunta concreta, no solo con la intención de volver a verlo.",
-   "board": "<div class='big'>Cierre: una acción concreta</div><div class=\"coins\"><span data-at='0'>Quédate con esto: El volumen que crece también</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Plan de mejora",
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Elige un cuello de botella, asigna responsable y mide durante una semana el efecto del cambio.",
+   "board": "<div class='big'>Plan de mejora</div><div class='concepts'><span>Un cuello</span><span>una prueba</span><span>una semana</span></div>"
   }
  ],
  "questions": [

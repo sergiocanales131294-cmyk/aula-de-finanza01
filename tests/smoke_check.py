@@ -80,9 +80,22 @@ with tempfile.TemporaryDirectory() as td:
             assert published is not None, f"Falta M{module_no} clase {lesson_no}"
             assert len(published["steps"]) == 12 and len(published["questions"]) == 14
             official_title = main_module.CURSO[module_no - 1]["lessons"][lesson_no - 1]
+            assert all("(integrador)" not in step["say"].lower() for step in published["steps"])
             assert published["steps"][0]["board"].startswith(f'<div class="big">{official_title}</div>'), (
                 f"El encabezado de M{module_no}L{lesson_no} no usa el título oficial"
             )
+            assert "..." not in published["steps"][0]["board"] and "…" not in published["steps"][0]["board"]
+    # Las pizarras de ejemplo deben mostrar relaciones y opciones como diagramas, no frases duplicadas.
+    investment_board = main_module.lesson_data(3, 1)["steps"][1]["board"]
+    assert '<div class="concepts">' in investment_board
+    assert all(label in investment_board for label in ("Ahorro", "Inversión", "Especulación"))
+    assert "Ejemplo:" not in investment_board
+    investment_case = main_module.lesson_data(3, 1)["steps"][6]["board"]
+    assert '<div class="case-branches">' in investment_case and "$300" in investment_case
+    debt_case = main_module.lesson_data(1, 4)["steps"][10]["board"]
+    assert all(label in debt_case for label in ("Avalancha", "Nieve", "$80"))
+    funnel_board = main_module.lesson_data(5, 2)["steps"][0]["board"]
+    assert '<div class="flow">' in funnel_board and "compra" in funnel_board
     # Un override persistido antiguo no debe volver a mostrar un subtítulo como encabezado.
     stale = json.loads((ROOT / "app/content/m01/l08.json").read_text(encoding="utf-8"))
     stale["steps"][0]["board"] = stale["steps"][0]["board"].replace(

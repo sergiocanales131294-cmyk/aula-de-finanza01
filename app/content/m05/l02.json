@@ -4,64 +4,64 @@
  "video_url": "",
  "steps": [
   {
-   "title": "La decisión que vamos a resolver",
-   "say": "¡Bienvenido a la clase 2 del módulo 5! Hoy veremos «El embudo de ventas». Verás qué preguntas hacer antes de tomar una decisión. Cada etapa del embudo mide una acción distinta; la conversión revela dónde se pierde interés o capacidad. Al terminar, podrás mapear descubrimiento, interés, evaluación, compra y atención posterior; medir conversiones por etapa sin confundir actividad con ventas. En «El embudo de ventas», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>El embudo de ventas</div><div class=\"coins\"><span data-at='3'>Cada etapa del embudo mide una acción distinta</span></div>"
+   "title": "Etapas del recorrido",
+   "say": "¡Bienvenido a la clase 2 del módulo 5! Hoy veremos «El embudo de ventas». Partimos de una situación concreta: De 500 visitas pertinentes, 50 personas solicitan información, 20 inician el pago y 10 lo completan. Cada tasa describe una etapa, no una promesa futura. Al terminar, podrás mapear descubrimiento, interés, evaluación, compra y atención posterior; medir conversiones por etapa sin confundir actividad con ventas. Un embudo ordena el camino desde que una persona descubre una oferta hasta que compra y recibe el producto.",
+   "board": "<div class='big'>El embudo de ventas</div><div class='flow'><span>Descubre</span><span>evalúa</span><span>compra</span><span>usa</span></div>"
   },
   {
-   "title": "La idea central",
-   "say": "La meta de esta clase es mapear descubrimiento, interés, evaluación, compra y atención posterior; medir conversiones por etapa sin confundir actividad con ventas. Cada etapa del embudo mide una acción distinta; la conversión revela dónde se pierde interés o capacidad. Al estudiar «El embudo de ventas», no basta con que la idea suene atractiva: identifica qué hechos sostienen la decisión en tu caso. Explica «El embudo de ventas» con tus palabras; una definición clara te ayuda a detectar cuándo falta un dato.",
-   "board": "<div class='big'>La idea central</div><div class=\"coins\"><span data-at='0'>La meta de esta clase es mapear descubrimiento</span><span data-at='1'>Cada etapa del embudo mide una acción distinta</span></div>"
+   "title": "Denominador correcto",
+   "say": "Empecemos por el concepto. Cada tasa usa como base a las personas que llegaron a esa etapa; cambiar el denominador distorsiona la comparación.",
+   "board": "<div class='big'>Denominador correcto</div><div class='formula'>Tasa = siguiente etapa ÷ etapa actual</div>"
   },
   {
-   "title": "Los datos del caso",
-   "say": "Trabajemos con esta situación: De 500 visitas pertinentes, 50 personas solicitan información, 20 inician el pago y 10 lo completan. En «El embudo de ventas», distingue qué sabemos, qué falta y quién puede confirmar cada dato. Para «El embudo de ventas», marca la fuente y fecha de cada estimación; no la presentes como comprobante.",
-   "board": "<div class='big'>Los datos del caso</div><div class=\"coins\"><span data-at='0'>Trabajemos con esta situación: De 500 visitas</span><span data-at='1'>En «El embudo de ventas», distingue qué sabemos</span></div>"
+   "title": "Conversión inicial",
+   "say": "Con esa base, observemos una distinción importante. De 500 visitas pertinentes, 50 solicitan información; eso equivale a 10 por ciento de conversión a interés. Al sustituir los datos, el cálculo queda así: 50 ÷ 500 = 10%. Una tasa siempre necesita una base estable. Cincuenta solicitudes entre quinientas visitas no es la misma conversión que diez compras entre veinte pagos iniciados. Anota los conteos originales junto al porcentaje para que el equipo pueda detectar cambios reales.",
+   "board": "<div class='big'>Conversión inicial</div><div class='formula' data-at='2'>50 ÷ 500 = 10%</div>"
   },
   {
-   "title": "Una ruta clara para analizarlo",
-   "say": "Primero identifica el objetivo; después ordena cifras, fechas y responsables. Al analizar «El embudo de ventas», compara una alternativa y anota qué condición cambiaría la respuesta. Para «El embudo de ventas», usa el mismo monto, periodo y criterio al comparar. Antes de comparar opciones para «El embudo de ventas», define el criterio; no lo cambies después de ver cuál parece conveniente.",
-   "board": "<div class='big'>Una ruta clara para analizarlo</div><div class=\"coins\"><span data-at='0'>Primero identifica el objetivo; después ordena</span><span data-at='1'>Al analizar «El embudo de ventas», compara una</span></div>"
+   "title": "Conversión a compra",
+   "say": "Ahora veamos cómo se calcula. Si 20 inician el pago y 10 lo completan, la conversión de pago es 50 por ciento; el total de visitas a compra es 2 por ciento. Al sustituir los datos, el cálculo queda así: 10 ÷ 20 = 50%; 10 ÷ 500 = 2%.",
+   "board": "<div class='big'>Conversión a compra</div><div class='formula' data-at='2'>10 ÷ 20 = 50%; 10 ÷ 500 = 2%</div>"
   },
   {
-   "title": "El ejemplo sobre la pizarra",
-   "say": "Miremos el caso otra vez: De 500 visitas pertinentes, 50 personas solicitan información, 20 inician el pago y 10 lo completan. En el ejemplo de «El embudo de ventas», separa lo calculable de lo que exige verificar una regla o documento. Explica el ejemplo de «El embudo de ventas» con tus palabras y nombra el supuesto que sostiene el resultado. En «El embudo de ventas», conserva los datos que contradicen el supuesto; ocultarlos exageraría la seguridad del ejemplo.",
-   "board": "<div class='big'>El ejemplo sobre la pizarra</div><div class=\"coins\"><span data-at='0'>Miremos el caso otra vez: De 500 visitas</span><span data-at='1'>En el ejemplo de «El embudo de ventas», separa</span></div>"
+   "title": "Detectar el cuello",
+   "say": "Sigamos el proceso con los datos del caso. Compara cada etapa con su periodo anterior para localizar dónde se pierde más gente, sin asumir de inmediato por qué ocurre. Con quinientas visitas, cincuenta solicitudes de información equivalen al diez por ciento; veinte inicios de pago son el cuarenta por ciento de esas solicitudes, y diez compras son la mitad de quienes iniciaron el pago. El embudo completo convierte dos por ciento de visitas en compras.",
+   "board": "<div class='big'>Detectar el cuello</div><div class='flow'><span>Visitas</span><span>interés</span><span>pago</span></div>"
   },
   {
-   "title": "Qué significa el resultado",
-   "say": "En la pizarra queda: 500 → 50 → 20 → 10; conversión total: 10/500 = 2%. El cálculo de «El embudo de ventas» describe este caso bajo ciertos supuestos; no es una promesa ni una respuesta universal. Antes de aplicar el cálculo de «El embudo de ventas», comprueba unidades, signos, fechas y base. Al recalcular «El embudo de ventas», conserva moneda y periodo; si cambia una unidad, vuelve a hacer la cuenta.",
-   "board": "<div class='big'>Qué significa el resultado</div><div class='formula' data-at='0'>500 → 50 → 20 → 10; conversión total: 10/500 = 2%</div><div class=\"coins\"><span data-at='1'>El cálculo de «El embudo de ventas» describe</span><span data-at='2'>Antes de aplicar el cálculo de «El embudo de</span></div>"
+   "title": "Investigar la causa",
+   "say": "El resultado por sí solo no cuenta toda la historia. Revisa mensajes, precio, errores móviles, métodos de pago y dudas de soporte; conversa con usuarios para comprobar la causa antes de cambiar todo.",
+   "board": "<div class='big'>Investigar la causa</div><div class='flow'><span>Dato de caída</span><span>causa comprobable</span></div>"
   },
   {
-   "title": "El límite que evita una mala conclusión",
-   "say": "El caso de «El embudo de ventas» ilustra una decisión, pero no demuestra que el resultado se repetirá en otro contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «El embudo de ventas», si una consecuencia es difícil de revertir, solicita revisión antes de actuar.",
-   "board": "<div class='big'>El límite que evita una mala conclusión</div><div class=\"coins\"><span data-at='0'>El caso de «El embudo de ventas» ilustra una</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Prueba de mejora",
+   "say": "Comparemos las opciones con el mismo criterio. Cambia un elemento por vez, como claridad del precio, y conserva una versión de comparación para interpretar el resultado.",
+   "board": "<div class='big'>Prueba de mejora</div><div class='formula'>Una prueba = una variable principal</div>"
   },
   {
-   "title": "Qué evidencia guardar",
-   "say": "Guarda contratos, facturas, estados de pago, conciliaciones y fecha de cada decisión. Para «El embudo de ventas», vincula cada documento con una cifra, decisión, periodo o requisito; así otra persona puede reconstruir el análisis. Al archivar «El embudo de ventas», evita guardar claves junto al expediente o compartirlo por un canal no verificado.",
-   "board": "<div class='big'>Qué evidencia guardar</div><div class=\"coins\"><span data-at='0'>Guarda contratos, facturas, estados de pago</span><span data-at='1'>Para «El embudo de ventas», vincula cada</span></div>"
+   "title": "Calidad de las ventas",
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Una conversión mayor no basta si también aumentan cancelaciones, devoluciones o reclamos; mide qué ocurre después de pagar.",
+   "board": "<div class='big'>Calidad de las ventas</div><div class='flow'><span>Compra</span><span>uso</span><span>reembolso</span></div>"
   },
   {
-   "title": "Pausa: ahora te toca decidir",
-   "say": "En el caso de «El embudo de ventas», haz una pausa: ¿qué comprobarías primero y qué dato te haría cambiar de decisión? Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «El embudo de ventas», ¿cuál sería tu primer paso y a quién pedirías confirmación si falta información?",
-   "board": "<div class='big'>Pausa: ahora te toca decidir</div><div class=\"coins\"><span data-at='0'>En el caso de «El embudo de ventas», haz una</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Seguimiento respetuoso",
+   "say": "Pongamos este razonamiento a prueba con un caso. Envía información útil solo con base legal y consentimiento apropiado; facilita detener mensajes y evita presión artificial. Estas tasas localizan dónde investigar, pero no revelan por sí solas la causa ni prueban que una campaña produjo la venta. Conserva periodo, canal y denominador; cambia un elemento y revisa también cancelaciones, reembolsos y calidad de clientes.",
+   "board": "<div class='big'>Seguimiento respetuoso</div><div class='flow'><span>Consentimiento</span><span>utilidad</span><span>salida</span></div>"
   },
   {
-   "title": "El error frecuente",
-   "say": "Un error sería resolver «El embudo de ventas» con una etiqueta, una cifra aislada o una recomendación sin contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «El embudo de ventas», una promesa urgente o una garantía absoluta exige detenerse y verificar la fuente.",
-   "board": "<div class='big'>El error frecuente</div><div class=\"coins\"><span data-at='0'>Un error sería resolver «El embudo de ventas»</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Tamaño y periodo",
+   "say": "Hay una confusión frecuente que conviene despejar. Registra fechas, cantidad de visitas y fuente; una muestra pequeña cambia mucho con unas pocas compras.",
+   "board": "<div class='big'>Tamaño y periodo</div><div class='flow'><span>Muestra</span><span>periodo</span><span>fuente</span></div>"
   },
   {
-   "title": "Lista antes de actuar",
-   "say": "Antes de ejecutar «El embudo de ventas», comprueba dato y fecha, regla aplicable y responsable del siguiente paso. Para «El embudo de ventas», si falta autorización, requisito local o protección de gastos esenciales, pausa antes de comprometerte. Si «El embudo de ventas» no está claro, la decisión aún no está lista para ejecutarse.",
-   "board": "<div class='big'>Lista antes de actuar</div><div class=\"coins\"><span data-at='0'>Antes de ejecutar «El embudo de ventas»</span><span data-at='1'>Para «El embudo de ventas», si falta</span></div>"
+   "title": "Decisión del embudo",
+   "say": "Con estas piezas, ya podemos decidir con criterio. Elige la etapa con mayor fricción comprobada y define qué cambio esperarías ver, junto con una señal para revertirlo. Una mejora se valida con el mismo canal, audiencia y periodo, y con un volumen suficiente para interpretar variaciones. No cambies precio, página y forma de pago a la vez; si mejora la compra pero empeoran devoluciones, aún no es un resultado saludable.",
+   "board": "<div class='big'>Decisión del embudo</div><div class='flow'><span>Problema medido</span><span>prueba</span><span>revisión</span></div>"
   },
   {
-   "title": "Cierre: una acción concreta",
-   "say": "Quédate con esto: Cada etapa del embudo mide una acción distinta; la conversión revela dónde se pierde interés o capacidad. Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «El embudo de ventas», programa una revisión con fecha y pregunta concreta, no solo con la intención de volver a verlo.",
-   "board": "<div class='big'>Cierre: una acción concreta</div><div class=\"coins\"><span data-at='0'>Quédate con esto: Cada etapa del embudo mide una</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Práctica de la semana",
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Calcula las tasas con datos reales o simulados, anota denominadores y explica qué investigarías antes de aumentar publicidad.",
+   "board": "<div class='big'>Práctica de la semana</div><div class='concepts'><span>Tasa por etapa</span><span>no visitas totales</span></div>"
   }
  ],
  "questions": [

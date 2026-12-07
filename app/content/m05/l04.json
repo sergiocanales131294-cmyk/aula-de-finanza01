@@ -4,64 +4,64 @@
  "video_url": "",
  "steps": [
   {
-   "title": "La decisión que vamos a resolver",
-   "say": "¡Bienvenido a la clase 4 del módulo 5! Hoy veremos «Contabilidad básica de tu negocio». Empezamos por una explicación breve y luego la ponemos a prueba. Los registros contables convierten transacciones respaldadas en información; ingreso, utilidad y saldo bancario no son sinónimos. Al terminar, podrás organizar comprobantes y clasificar ingresos, costos, gastos, activos, pasivos y movimientos de efectivo para producir registros útiles y comprobables. En «Contabilidad básica de tu negocio», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>Contabilidad básica de tu negocio</div><div class=\"coins\"><span data-at='3'>Los registros contables convierten transacciones</span></div>"
+   "title": "Separar movimientos",
+   "say": "¡Bienvenido a la clase 4 del módulo 5! Hoy veremos «Contabilidad básica de tu negocio». Partimos de una situación concreta: Una computadora de 900 dólares se paga hoy y se utilizará varios años; el tratamiento contable y fiscal depende de reglas locales que deben confirmarse. Al terminar, podrás organizar comprobantes y clasificar ingresos, costos, gastos, activos, pasivos y movimientos de efectivo para producir registros útiles y comprobables. Ordena las operaciones por ventas, costos, gastos, activos, deudas y movimientos de propietarios.",
+   "board": "<div class='big'>Contabilidad básica de tu negocio</div><div class='insight'>Operación ≠ aporte del dueño</div>"
   },
   {
-   "title": "La idea central",
-   "say": "La meta de esta clase es organizar comprobantes y clasificar ingresos, costos, gastos, activos, pasivos y movimientos de efectivo para producir registros útiles y comprobables. Los registros contables convierten transacciones respaldadas en información; ingreso, utilidad y saldo bancario no son sinónimos. Al estudiar «Contabilidad básica de tu negocio», no basta con que la idea suene atractiva: identifica qué hechos sostienen la decisión en tu caso. Explica «Contabilidad básica de tu negocio» con tus palabras; una definición clara te ayuda a detectar cuándo falta un dato.",
-   "board": "<div class='big'>La idea central</div><div class=\"coins\"><span data-at='0'>La meta de esta clase es organizar comprobantes</span><span data-at='1'>Los registros contables convierten transacciones</span></div>"
+   "title": "Ingresos y cobros",
+   "say": "Empecemos por el concepto. Registra qué venta corresponde a cada factura y si ya se cobró; una cuenta por cobrar no es efectivo recibido.",
+   "board": "<div class='big'>Ingresos y cobros</div><div class='flow'><span>Venta</span><span>factura</span><span>cobro</span></div>"
   },
   {
-   "title": "Los datos del caso",
-   "say": "Trabajemos con esta situación: Una computadora de 900 dólares se paga hoy y se utilizará varios años; el tratamiento contable y fiscal depende de reglas locales que deben confirmarse. En «Contabilidad básica de tu negocio», distingue qué sabemos, qué falta y quién puede confirmar cada dato. Para «Contabilidad básica de tu negocio», marca la fuente y fecha de cada estimación; no la presentes como comprobante.",
-   "board": "<div class='big'>Los datos del caso</div><div class=\"coins\"><span data-at='0'>Trabajemos con esta situación: Una computadora</span><span data-at='1'>En «Contabilidad básica de tu negocio»</span></div>"
+   "title": "Costos y gastos",
+   "say": "Con esa base, observemos una distinción importante. Relaciona cada costo con su comprobante, propósito y periodo; revisa reglas locales antes de clasificarlo fiscalmente. Una factura fechada, un pago bancario y una compra no son el mismo dato contable. Cada comprobante respalda una parte del registro; conserva fecha, proveedor, propósito y categoría. Así puedes rastrear el número del reporte hasta la operación original.",
+   "board": "<div class='big'>Costos y gastos</div><div class='flow'><span>Monto</span><span>fecha</span><span>comprobante</span></div>"
   },
   {
-   "title": "Una ruta clara para analizarlo",
-   "say": "Primero identifica el objetivo; después ordena cifras, fechas y responsables. Al analizar «Contabilidad básica de tu negocio», compara una alternativa y anota qué condición cambiaría la respuesta. Para «Contabilidad básica de tu negocio», usa el mismo monto, periodo y criterio al comparar. Antes de comparar opciones para «Contabilidad básica de tu negocio», define el criterio; no lo cambies después de ver cuál parece conveniente.",
-   "board": "<div class='big'>Una ruta clara para analizarlo</div><div class=\"coins\"><span data-at='0'>Primero identifica el objetivo; después ordena</span><span data-at='1'>Al analizar «Contabilidad básica de tu negocio»</span></div>"
+   "title": "Activo o gasto",
+   "say": "Ahora veamos cómo se calcula. Una computadora de 900 dólares puede usarse varios años; el pago sale hoy, pero su tratamiento contable depende de política y norma aplicable.",
+   "board": "<div class='big'>Activo o gasto</div><div class='insight'>Pago hoy ≠ gasto completo hoy</div>"
   },
   {
-   "title": "El ejemplo sobre la pizarra",
-   "say": "Miremos el caso otra vez: Una computadora de 900 dólares se paga hoy y se utilizará varios años; el tratamiento contable y fiscal depende de reglas locales que deben confirmarse. En el ejemplo de «Contabilidad básica de tu negocio», separa lo calculable de lo que exige verificar una regla o documento. Explica el ejemplo de «Contabilidad básica de tu negocio» con tus palabras y nombra el supuesto que sostiene el resultado. En «Contabilidad básica de tu negocio», conserva los datos que contradicen el supuesto; ocultarlos exageraría la seguridad del ejemplo.",
-   "board": "<div class='big'>El ejemplo sobre la pizarra</div><div class=\"coins\"><span data-at='0'>Miremos el caso otra vez: Una computadora de 900</span><span data-at='1'>En el ejemplo de «Contabilidad básica de tu</span></div>"
+   "title": "Cuentas por pagar",
+   "say": "Sigamos el proceso con los datos del caso. Registra obligaciones, proveedor y vencimiento aunque todavía no se hayan pagado; así proyectas caja y evitas omisiones. Una computadora de novecientos dólares puede utilizarse varios años; pagarla completa hoy no responde por sí solo cómo se reconoce contablemente. Separa movimiento de efectivo, activo, gasto y regla fiscal, y confirma el tratamiento local antes de presentar cifras.",
+   "board": "<div class='big'>Cuentas por pagar</div><div class='flow'><span>Factura pendiente</span><span>fecha de pago</span></div>"
   },
   {
-   "title": "Qué significa el resultado",
-   "say": "En la pizarra queda: $900 salen de caja hoy; tratamiento contable y fiscal requiere verificar la regla aplicable. El cálculo de «Contabilidad básica de tu negocio» describe este caso bajo ciertos supuestos; no es una promesa ni una respuesta universal. Antes de aplicar el cálculo de «Contabilidad básica de tu negocio», comprueba unidades, signos, fechas y base. Al recalcular «Contabilidad básica de tu negocio», conserva moneda y periodo; si cambia una unidad, vuelve a hacer la cuenta.",
-   "board": "<div class='big'>Qué significa el resultado</div><div class='formula' data-at='0'>$900 salen de caja hoy; tratamiento contable y fiscal requiere verificar la regla aplicable</div><div class=\"coins\"><span data-at='1'>El cálculo de «Contabilidad básica de tu</span><span data-at='2'>Antes de aplicar el cálculo de «Contabilidad</span></div>"
+   "title": "Conciliación bancaria",
+   "say": "El resultado por sí solo no cuenta toda la historia. Compara libro y banco, identifica tarifas, depósitos en tránsito y cargos duplicados, y explica cada diferencia.",
+   "board": "<div class='big'>Conciliación bancaria</div><div class='formula'>Saldo libro − diferencias = saldo conciliado</div>"
   },
   {
-   "title": "El límite que evita una mala conclusión",
-   "say": "El caso de «Contabilidad básica de tu negocio» ilustra una decisión, pero no demuestra que el resultado se repetirá en otro contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Contabilidad básica de tu negocio», si una consecuencia es difícil de revertir, solicita revisión antes de actuar.",
-   "board": "<div class='big'>El límite que evita una mala conclusión</div><div class=\"coins\"><span data-at='0'>El caso de «Contabilidad básica de tu negocio»</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Resultado del periodo",
+   "say": "Comparemos las opciones con el mismo criterio. Compara ingresos y costos del periodo bajo la base contable utilizada; no confundas utilidad con dinero disponible.",
+   "board": "<div class='big'>Resultado del periodo</div><div class='insight'>Ingresos − costos del periodo</div>"
   },
   {
-   "title": "Qué evidencia guardar",
-   "say": "Guarda contratos, facturas, estados de pago, conciliaciones y fecha de cada decisión. Para «Contabilidad básica de tu negocio», vincula cada documento con una cifra, decisión, periodo o requisito; así otra persona puede reconstruir el análisis. Al archivar «Contabilidad básica de tu negocio», evita guardar claves junto al expediente o compartirlo por un canal no verificado.",
-   "board": "<div class='big'>Qué evidencia guardar</div><div class=\"coins\"><span data-at='0'>Guarda contratos, facturas, estados de pago</span><span data-at='1'>Para «Contabilidad básica de tu negocio»</span></div>"
+   "title": "Documentos de respaldo",
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Conecta cada importe con factura, recibo, contrato o nota de ajuste y conserva una secuencia que otra persona pueda revisar.",
+   "board": "<div class='big'>Documentos de respaldo</div><div class='insight'>Cifra ↔ documento ↔ propósito</div>"
   },
   {
-   "title": "Pausa: ahora te toca decidir",
-   "say": "En el caso de «Contabilidad básica de tu negocio», haz una pausa: ¿qué comprobarías primero y qué dato te haría cambiar de decisión? Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Contabilidad básica de tu negocio», ¿cuál sería tu primer paso y a quién pedirías confirmación si falta información?",
-   "board": "<div class='big'>Pausa: ahora te toca decidir</div><div class=\"coins\"><span data-at='0'>En el caso de «Contabilidad básica de tu</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Cierre mensual",
+   "say": "Pongamos este razonamiento a prueba con un caso. Define una fecha de corte, registra movimientos pendientes y compara el periodo con el anterior usando las mismas categorías. Al cierre, concilia cada registro con banco, facturas y comprobantes. Si un saldo no coincide, busca la transacción, fecha, moneda o comisión que lo explica. Ajusta con una referencia trazable; no cambies el número para que el reporte simplemente cuadre.",
+   "board": "<div class='big'>Cierre mensual</div><div class='flow'><span>Corte</span><span>clasificación</span><span>revisión</span></div>"
   },
   {
-   "title": "El error frecuente",
-   "say": "Un error sería resolver «Contabilidad básica de tu negocio» con una etiqueta, una cifra aislada o una recomendación sin contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Contabilidad básica de tu negocio», una promesa urgente o una garantía absoluta exige detenerse y verificar la fuente.",
-   "board": "<div class='big'>El error frecuente</div><div class=\"coins\"><span data-at='0'>Un error sería resolver «Contabilidad básica de</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Detectar variaciones",
+   "say": "Hay una confusión frecuente que conviene despejar. Si sube un gasto, busca el comprobante y la causa: más volumen, precio mayor, error o pago excepcional.",
+   "board": "<div class='big'>Detectar variaciones</div><div class='formula'>Variación = actual − anterior</div>"
   },
   {
-   "title": "Lista antes de actuar",
-   "say": "Antes de ejecutar «Contabilidad básica de tu negocio», comprueba dato y fecha, regla aplicable y responsable del siguiente paso. Para «Contabilidad básica de tu negocio», si falta autorización, requisito local o protección de gastos esenciales, pausa antes de comprometerte. Si «Contabilidad básica de tu negocio» no está claro, la decisión aún no está lista para ejecutarse.",
-   "board": "<div class='big'>Lista antes de actuar</div><div class=\"coins\"><span data-at='0'>Antes de ejecutar «Contabilidad básica de tu</span><span data-at='1'>Para «Contabilidad básica de tu negocio», si</span></div>"
+   "title": "Reporte útil",
+   "say": "Con estas piezas, ya podemos decidir con criterio. Resume ventas, costos, caja, deudas y pendientes con definiciones constantes; cada cifra debe mostrar periodo y fuente. El cierre mensual busca explicar diferencias, no forzar coincidencias. Compara efectivo, cuentas pendientes, costos y activos; revisa transacciones sin soporte y documenta ajustes. En materia fiscal, confirma las reglas locales antes de usar una clasificación como deducción.",
+   "board": "<div class='big'>Reporte útil</div><div class='flow'><span>Indicador</span><span>periodo</span><span>fuente</span></div>"
   },
   {
-   "title": "Cierre: una acción concreta",
-   "say": "Quédate con esto: Los registros contables convierten transacciones respaldadas en información; ingreso, utilidad y saldo bancario no son sinónimos. Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Contabilidad básica de tu negocio», programa una revisión con fecha y pregunta concreta, no solo con la intención de volver a verlo.",
-   "board": "<div class='big'>Cierre: una acción concreta</div><div class=\"coins\"><span data-at='0'>Quédate con esto: Los registros contables</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Práctica de cierre",
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Elige una cuenta, concíliala y documenta dos diferencias o confirma que no hay ninguna.",
+   "board": "<div class='big'>Práctica de cierre</div><div class='concepts'><span>Conciliar</span><span>explicar y archivar</span></div>"
   }
  ],
  "questions": [

@@ -4,64 +4,64 @@
  "video_url": "",
  "steps": [
   {
-   "title": "La decisión que vamos a resolver",
-   "say": "¡Bienvenido a la clase 5 del módulo 5! Hoy veremos «Separar finanzas personales y del negocio». Partiremos de lo esencial y lo llevaremos a un caso sencillo. Una transferencia personal al negocio debe conservar su naturaleza; mover dinero no la convierte automáticamente en venta. Al terminar, podrás mantener cuentas, medios de pago y registros diferenciados; documentar aportes y retiros según la forma legal y las reglas aplicables. En «Separar finanzas personales y del negocio», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>Separar finanzas personales y del negocio</div><div class=\"coins\"><span data-at='3'>Una transferencia personal al negocio debe</span></div>"
+   "title": "Cuentas separadas",
+   "say": "¡Bienvenido a la clase 5 del módulo 5! Hoy veremos «Separar finanzas personales y del negocio». Partimos de una situación concreta: La dueña transfiere 200 dólares personales a la cuenta del negocio para cubrir una factura; registra el origen y la naturaleza de la operación, no la clasifica automáticamente como venta. Al terminar, podrás mantener cuentas, medios de pago y registros diferenciados; documentar aportes y retiros según la forma legal y las reglas aplicables. Usa cuentas y medios de pago distintos para que los movimientos personales no se mezclen con ventas y costos del negocio.",
+   "board": "<div class='big'>Separar finanzas personales y del negocio</div><div class='insight'>Una cuenta por propósito</div>"
   },
   {
-   "title": "La idea central",
-   "say": "La meta de esta clase es mantener cuentas, medios de pago y registros diferenciados; documentar aportes y retiros según la forma legal y las reglas aplicables. Una transferencia personal al negocio debe conservar su naturaleza; mover dinero no la convierte automáticamente en venta. Al estudiar «Separar finanzas personales y del negocio», no basta con que la idea suene atractiva: identifica qué hechos sostienen la decisión en tu caso. Explica «Separar finanzas personales y del negocio» con tus palabras; una definición clara te ayuda a detectar cuándo falta un dato.",
-   "board": "<div class='big'>La idea central</div><div class=\"coins\"><span data-at='0'>La meta de esta clase es mantener cuentas</span><span data-at='1'>Una transferencia personal al negocio debe</span></div>"
+   "title": "Aporte del propietario",
+   "say": "Empecemos por el concepto. Los 200 dólares transferidos por la dueña son un aporte o préstamo según su acuerdo, no una venta a un cliente.",
+   "board": "<div class='big'>Aporte del propietario</div><div class='insight'>Aporte ≠ ingreso por venta</div>"
   },
   {
-   "title": "Los datos del caso",
-   "say": "Trabajemos con esta situación: La dueña transfiere 200 dólares personales a la cuenta del negocio para cubrir una factura; registra el origen y la naturaleza de la operación, no la clasifica automáticamente como venta. En «Separar finanzas personales y del negocio», distingue qué sabemos, qué falta y quién puede confirmar cada dato. Para «Separar finanzas personales y del negocio», marca la fuente y fecha de cada estimación; no la presentes como comprobante.",
-   "board": "<div class='big'>Los datos del caso</div><div class=\"coins\"><span data-at='0'>Trabajemos con esta situación: La dueña</span><span data-at='1'>En «Separar finanzas personales y del negocio»</span></div>"
+   "title": "Retiros y pagos",
+   "say": "Con esa base, observemos una distinción importante. Registra retiros del dueño por separado de gastos operativos y conserva el motivo y aprobación correspondiente. Registrar una transferencia no basta: identifica quién aporta, quién recibe y para qué se usa. El origen personal de los fondos debe quedar visible incluso cuando ambos saldos pertenecen a la misma persona; la forma legal define el tratamiento formal.",
+   "board": "<div class='big'>Retiros y pagos</div><div class='insight'>Retiro ≠ costo del negocio</div>"
   },
   {
-   "title": "Una ruta clara para analizarlo",
-   "say": "Primero identifica el objetivo; después ordena cifras, fechas y responsables. Al analizar «Separar finanzas personales y del negocio», compara una alternativa y anota qué condición cambiaría la respuesta. Para «Separar finanzas personales y del negocio», usa el mismo monto, periodo y criterio al comparar. Antes de comparar opciones para «Separar finanzas personales y del negocio», define el criterio; no lo cambies después de ver cuál parece conveniente.",
-   "board": "<div class='big'>Una ruta clara para analizarlo</div><div class=\"coins\"><span data-at='0'>Primero identifica el objetivo; después ordena</span><span data-at='1'>Al analizar «Separar finanzas personales y del</span></div>"
+   "title": "Compras con fondos",
+   "say": "Ahora veamos cómo se calcula. Antes de pagar una compra, identifica quién la usa, a qué actividad pertenece y qué comprobante la respalda.",
+   "board": "<div class='big'>Compras con fondos</div><div class='flow'><span>Uso</span><span>titular</span><span>comprobante</span></div>"
   },
   {
-   "title": "El ejemplo sobre la pizarra",
-   "say": "Miremos el caso otra vez: La dueña transfiere 200 dólares personales a la cuenta del negocio para cubrir una factura; registra el origen y la naturaleza de la operación, no la clasifica automáticamente como venta. En el ejemplo de «Separar finanzas personales y del negocio», separa lo calculable de lo que exige verificar una regla o documento. Explica el ejemplo de «Separar finanzas personales y del negocio» con tus palabras y nombra el supuesto que sostiene el resultado. En «Separar finanzas personales y del negocio», conserva los datos que contradicen el supuesto; ocultarlos exageraría la seguridad del ejemplo.",
-   "board": "<div class='big'>El ejemplo sobre la pizarra</div><div class=\"coins\"><span data-at='0'>Miremos el caso otra vez: La dueña transfiere</span><span data-at='1'>En el ejemplo de «Separar finanzas personales y</span></div>"
+   "title": "Registro de transferencias",
+   "say": "Sigamos el proceso con los datos del caso. Documenta fecha, cuenta de origen, destino, moneda y clasificación para cada movimiento entre persona y negocio. Si la dueña transfiere doscientos dólares a la cuenta comercial para pagar una factura, el movimiento no proviene de un cliente. El registro debe mostrar origen, propósito y contrapartida; su clasificación final depende de la entidad y las reglas aplicables.",
+   "board": "<div class='big'>Registro de transferencias</div><div class='flow'><span>Origen</span><span>destino</span><span>motivo</span></div>"
   },
   {
-   "title": "Qué significa el resultado",
-   "say": "En la pizarra queda: $200 personales → negocio: clasifica como aporte, préstamo u otra operación con respaldo. El cálculo de «Separar finanzas personales y del negocio» describe este caso bajo ciertos supuestos; no es una promesa ni una respuesta universal. Antes de aplicar el cálculo de «Separar finanzas personales y del negocio», comprueba unidades, signos, fechas y base. Al recalcular «Separar finanzas personales y del negocio», conserva moneda y periodo; si cambia una unidad, vuelve a hacer la cuenta.",
-   "board": "<div class='big'>Qué significa el resultado</div><div class='formula' data-at='0'>$200 personales → negocio: clasifica como aporte, préstamo u otra operación con respaldo</div><div class=\"coins\"><span data-at='1'>El cálculo de «Separar finanzas personales y del</span><span data-at='2'>Antes de aplicar el cálculo de «Separar finanzas</span></div>"
+   "title": "Conciliar ambos lados",
+   "say": "El resultado por sí solo no cuenta toda la historia. Compara el registro personal y el de la entidad para confirmar que una transferencia no aparezca duplicada ni como ingreso.",
+   "board": "<div class='big'>Conciliar ambos lados</div><div class='concepts'><span>Una transferencia</span><span>dos registros</span></div>"
   },
   {
-   "title": "El límite que evita una mala conclusión",
-   "say": "El caso de «Separar finanzas personales y del negocio» ilustra una decisión, pero no demuestra que el resultado se repetirá en otro contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Separar finanzas personales y del negocio», si una consecuencia es difícil de revertir, solicita revisión antes de actuar.",
-   "board": "<div class='big'>El límite que evita una mala conclusión</div><div class=\"coins\"><span data-at='0'>El caso de «Separar finanzas personales y del</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Gobierno y autorización",
+   "say": "Comparemos las opciones con el mismo criterio. Define quién puede mover fondos, aprobar pagos y consultar saldos; limita accesos al personal que los necesita.",
+   "board": "<div class='big'>Gobierno y autorización</div><div class='flow'><span>Permiso mínimo</span><span>evidencia</span></div>"
   },
   {
-   "title": "Qué evidencia guardar",
-   "say": "Guarda contratos, facturas, estados de pago, conciliaciones y fecha de cada decisión. Para «Separar finanzas personales y del negocio», vincula cada documento con una cifra, decisión, periodo o requisito; así otra persona puede reconstruir el análisis. Al archivar «Separar finanzas personales y del negocio», evita guardar claves junto al expediente o compartirlo por un canal no verificado.",
-   "board": "<div class='big'>Qué evidencia guardar</div><div class=\"coins\"><span data-at='0'>Guarda contratos, facturas, estados de pago</span><span data-at='1'>Para «Separar finanzas personales y del</span></div>"
+   "title": "Impuestos y forma legal",
+   "say": "Cambiemos un supuesto y observemos qué se modifica. La clasificación fiscal depende de entidad y jurisdicción; consulta el tratamiento de aportes, préstamos y distribuciones.",
+   "board": "<div class='big'>Impuestos y forma legal</div><div class='insight'>Clasificación según forma y ley</div>"
   },
   {
-   "title": "Pausa: ahora te toca decidir",
-   "say": "En el caso de «Separar finanzas personales y del negocio», haz una pausa: ¿qué comprobarías primero y qué dato te haría cambiar de decisión? Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Separar finanzas personales y del negocio», ¿cuál sería tu primer paso y a quién pedirías confirmación si falta información?",
-   "board": "<div class='big'>Pausa: ahora te toca decidir</div><div class=\"coins\"><span data-at='0'>En el caso de «Separar finanzas personales y del</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Caso de 200 dólares",
+   "say": "Pongamos este razonamiento a prueba con un caso. La transferencia cubre una factura: registra el movimiento y la factura por separado, y luego concilia el pago. La separación facilita saber si la operación produce margen y evita mezclar gastos personales con costos del negocio. Usa cuentas y medios de pago distintos, conserva recibos y concilia transferencias en ambos lados antes de preparar el reporte mensual.",
+   "board": "<div class='big'>Caso de 200 dólares</div><div class='flow'><span>$200 aporte</span><span>pago de factura</span></div>"
   },
   {
-   "title": "El error frecuente",
-   "say": "Un error sería resolver «Separar finanzas personales y del negocio» con una etiqueta, una cifra aislada o una recomendación sin contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Separar finanzas personales y del negocio», una promesa urgente o una garantía absoluta exige detenerse y verificar la fuente.",
-   "board": "<div class='big'>El error frecuente</div><div class=\"coins\"><span data-at='0'>Un error sería resolver «Separar finanzas</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Control de gastos",
+   "say": "Hay una confusión frecuente que conviene despejar. Establece límites de compra y autorización para que gastos personales no pasen desapercibidos dentro de la operación.",
+   "board": "<div class='big'>Control de gastos</div><div class='flow'><span>Límite</span><span>autorización</span><span>recibo</span></div>"
   },
   {
-   "title": "Lista antes de actuar",
-   "say": "Antes de ejecutar «Separar finanzas personales y del negocio», comprueba dato y fecha, regla aplicable y responsable del siguiente paso. Para «Separar finanzas personales y del negocio», si falta autorización, requisito local o protección de gastos esenciales, pausa antes de comprometerte. Si «Separar finanzas personales y del negocio» no está claro, la decisión aún no está lista para ejecutarse.",
-   "board": "<div class='big'>Lista antes de actuar</div><div class=\"coins\"><span data-at='0'>Antes de ejecutar «Separar finanzas personales y</span><span data-at='1'>Para «Separar finanzas personales y del</span></div>"
+   "title": "Revisión mensual",
+   "say": "Con estas piezas, ya podemos decidir con criterio. Busca pagos cruzados, cargos personales, transferencias sin concepto y comprobantes faltantes; corrige con una nota trazable. Un control simple asigna autorización, pago y conciliación a pasos revisables. Si una sola persona realiza todo, añade evidencia y revisión periódica. Eso reduce errores, pagos duplicados y dudas al preparar estados o responder preguntas de socios y autoridades.",
+   "board": "<div class='big'>Revisión mensual</div><div class='flow'><span>Excepción</span><span>explicación</span><span>ajuste</span></div>"
   },
   {
-   "title": "Cierre: una acción concreta",
-   "say": "Quédate con esto: Una transferencia personal al negocio debe conservar su naturaleza; mover dinero no la convierte automáticamente en venta. Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Separar finanzas personales y del negocio», programa una revisión con fecha y pregunta concreta, no solo con la intención de volver a verlo.",
-   "board": "<div class='big'>Cierre: una acción concreta</div><div class=\"coins\"><span data-at='0'>Quédate con esto: Una transferencia personal al</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Hábito financiero",
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Al cerrar la semana, clasifica movimientos y separa cualquier uso personal antes de preparar el cierre del negocio.",
+   "board": "<div class='big'>Hábito financiero</div><div class='concepts'><span>Separar primero</span><span>conciliar después</span></div>"
   }
  ],
  "questions": [

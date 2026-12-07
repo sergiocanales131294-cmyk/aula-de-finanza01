@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Sesgos comunes",
-   "say": "¡Bienvenido a la clase 7 del módulo 3! Hoy veremos «Psicología del inversionista». No necesitas experiencia previa; construiremos la idea desde cero. El miedo, la euforia y el exceso de confianza pueden distorsionar decisiones. Reconocerlos ayuda a crear pausas y límites. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Nombra la emoción antes de actuar. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
-   "board": "<div class='big'>Psicología del inversionista</div><div class=\"coins\"><span data-at='7'>Nombra la emoción antes de actuar</span><span data-at='7'>Ejemplo: Nombra la emoción antes de actuar.</span><span data-at='8'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
+   "say": "¡Bienvenido a la clase 7 del módulo 3! Hoy veremos «Psicología del inversionista». Partimos de una situación concreta: Una cartera de 1,000 dólares cae 10 por ciento y luego recupera parte. Vender por pánico convierte una variación en una decisión irreversible. Al terminar, podrás reconocer miedo, euforia, aversión a pérdidas, exceso de confianza y presión social; construir reglas para decidir con calma. El miedo, la euforia y el exceso de confianza pueden distorsionar decisiones. Reconocerlos ayuda a crear pausas y límites. Una caída temporal puede sentirse como una pérdida definitiva y una subida reciente puede parecer permanente. Antes de actuar, vuelve a tu objetivo y a las razones registradas. No tomes decisiones por presión, publicaciones virales o temor a quedarte fuera.",
+   "board": "<div class='big'>Psicología del inversionista</div><div class='insight'>Nombra la emoción antes de actuar</div>"
   },
   {
    "title": "Aversión a pérdidas",
-   "say": "Una caída suele sentirse más intensa que una ganancia equivalente. No confundas malestar con prueba de que la estrategia dejó de servir. Separa el hecho verificable de tu interpretación y de lo que todavía supones. Anota fuente, moneda, plazo y fecha. Esa disciplina evita que una cifra de publicidad se convierta en una conclusión personal. Ejemplo: Emoción no sustituye análisis. Guarda la fuente de la tasa y la fecha en que consultaste sus condiciones.",
-   "board": "<div class='big'>Aversión a pérdidas</div><div class=\"coins\"><span data-at='5'>Emoción no sustituye análisis</span><span data-at='5'>Ejemplo: Emoción no sustituye análisis.</span><span data-at='6'>Guarda la fuente de la tasa y la fecha en</span></div>"
+   "say": "Empecemos por el concepto. Una caída suele sentirse más intensa que una ganancia equivalente. No confundas malestar con prueba de que la estrategia dejó de servir.",
+   "board": "<div class='big'>Aversión a pérdidas</div><div class='insight'>Emoción no sustituye análisis</div>"
   },
   {
    "title": "Perseguir rendimiento",
-   "say": "Comprar después de una subida porque temes perderte algo puede llevar a entrar tarde y asumir riesgo no evaluado. Compara opciones en condiciones equivalentes. Usa el mismo monto, periodo, moneda y costos, e incluye un escenario desfavorable. Un cálculo exacto bajo supuestos débiles sigue siendo una estimación frágil. Ejemplo: No persigas la subida reciente. Escribe qué pérdida puedes tolerar sin afectar obligaciones cercanas ni reserva.",
-   "board": "<div class='big'>Perseguir rendimiento</div><div class=\"coins\"><span data-at='4'>No persigas la subida reciente</span><span data-at='4'>Ejemplo: No persigas la subida reciente.</span><span data-at='5'>Escribe qué pérdida puedes tolerar sin afectar</span></div>"
+   "say": "Con esa base, observemos una distinción importante. Comprar después de una subida porque temes perderte algo puede llevar a entrar tarde y asumir riesgo no evaluado. La promesa de retorno alto, fijo y sin riesgo no es evidencia. Verifica la licencia en el registro oficial, la identidad legal, la custodia y las reglas de retiro. No envíes fondos a una billetera indicada por un desconocido ni pagues para desbloquear una supuesta ganancia.",
+   "board": "<div class='big'>Perseguir rendimiento</div><div class='insight'>No persigas la subida reciente</div>"
   },
   {
    "title": "Caso de caída",
-   "say": "Una cartera de 1,000 dólares cae 10 por ciento hasta 900. Decide con objetivo, plazo y política, no solo con la pantalla roja. Al revisar el ejemplo, pregunta quién paga, por qué y bajo qué condiciones. Si la respuesta depende de encontrar a otra persona que compre más caro, identifica la contraparte y la posibilidad de no poder salir. Ejemplo: $1,000 → $900; revisa el plan. Compara el costo total con una alternativa sencilla de liquidez conocida.",
-   "board": "<div class='big'>Caso de caída</div><div class=\"coins\"><span data-at='4'>$1,000 → $900; revisa el plan</span><span data-at='4'>Ejemplo: $1,000 → $900; revisa el plan.</span><span data-at='5'>Compara el costo total con una alternativa sencilla</span></div>"
+   "say": "Ahora veamos cómo se calcula. Una cartera de 1,000 dólares cae 10 por ciento hasta 900. Decide con objetivo, plazo y política, no solo con la pantalla roja.",
+   "board": "<div class='big'>Caso de caída</div><div class='flow'><span>$1,000</span><span>$900; revisa el plan</span></div>"
   },
   {
    "title": "Exceso de confianza",
-   "say": "Una operación exitosa no demuestra habilidad repetible. Registra decisiones y resultados, incluida la suerte y el riesgo asumido. La información histórica puede ilustrar variaciones, pero no establece qué ocurrirá. Revisa periodo, muestra y método; no extrapoles una racha favorable como si fuera una regla del activo. Ejemplo: Resultado pasado no valida método. Revisa posiciones superpuestas antes de afirmar que la cartera está diversificada.",
-   "board": "<div class='big'>Exceso de confianza</div><div class=\"coins\"><span data-at='4'>Resultado pasado no valida método</span><span data-at='4'>Ejemplo: Resultado pasado no valida método.</span><span data-at='5'>Revisa posiciones superpuestas antes de afirmar</span></div>"
+   "say": "Sigamos el proceso con los datos del caso. Una operación exitosa no demuestra habilidad repetible. Registra decisiones y resultados, incluida la suerte y el riesgo asumido. Cuando compares una alternativa, conserva el cálculo, la fuente y la fecha. Separa dato observado de hipótesis y vuelve a comprobar los cargos antes de ejecutar. Si no puedes responder una pregunta importante, deja la decisión pendiente en vez de improvisar.",
+   "board": "<div class='big'>Exceso de confianza</div><div class='insight'>Resultado pasado no valida método</div>"
   },
   {
    "title": "Comparación social",
-   "say": "Las capturas de ganancias omiten pérdidas, costos y horizonte. Compara tu decisión con tu propia meta, no con una historia incompleta. Piensa en la liquidez como una condición, no como un beneficio abstracto. Si aparece una necesidad urgente, vender puede implicar demora, descuento o penalidad; mantén una alternativa para obligaciones cercanas. Ejemplo: No copies carteras de redes. Marca la fecha de uso del dinero y calcula cuánto acceso necesitas.",
-   "board": "<div class='big'>Comparación social</div><div class=\"coins\"><span data-at='4'>No copies carteras de redes</span><span data-at='4'>Ejemplo: No copies carteras de redes.</span><span data-at='5'>Marca la fecha de uso del dinero y calcula cuánto</span></div>"
+   "say": "El resultado por sí solo no cuenta toda la historia. Las capturas de ganancias omiten pérdidas, costos y horizonte. Compara tu decisión con tu propia meta, no con una historia incompleta.",
+   "board": "<div class='big'>Comparación social</div><div class='insight'>No copies carteras de redes</div>"
   },
   {
    "title": "Pausa deliberada",
-   "say": "Antes de comprar o vender, espera un intervalo definido y revisa tres datos: razón, costo y efecto sobre la meta. Evalúa también costos de conducta: una estrategia que requiere reaccionar cada hora puede inducir errores o no ser sostenible. Elige un proceso que puedas entender, registrar y revisar con calma. Ejemplo: Pausa, verifica, decide. Espera el intervalo definido antes de responder a una subida o caída.",
-   "board": "<div class='big'>Pausa deliberada</div><div class=\"coins\"><span data-at='3'>Pausa, verifica, decide</span><span data-at='3'>Ejemplo: Pausa, verifica, decide.</span><span data-at='4'>Espera el intervalo definido antes de responder</span></div>"
+   "say": "Comparemos las opciones con el mismo criterio. Antes de comprar o vender, espera un intervalo definido y revisa tres datos: razón, costo y efecto sobre la meta. No llames inversión a cualquier compra que esperas revender. Pregunta qué activo o flujo puede producir valor, quién lo respalda y qué condiciones podrían impedir recuperar el capital. Si no puedes explicarlo con palabras sencillas, pausa y estudia antes de comprometer dinero.",
+   "board": "<div class='big'>Pausa deliberada</div><div class='concepts'><span>Pausa</span><span>verifica</span><span>decide</span></div>"
   },
   {
    "title": "Reglas previas",
-   "say": "Define cuándo revisar y qué evento justifica cambiar la asignación. Evita modificarla por cada titular o movimiento diario. Antes de actuar, comprueba quién custodia los fondos y qué recurso tienes si surge una disputa. Un intermediario puede fallar, cambiar términos o limitar retiros; verifica documentos y jurisdicción. Ejemplo: Criterios antes de la volatilidad. Incluye cargos e impuestos aplicables en el registro de cada operación.",
-   "board": "<div class='big'>Reglas previas</div><div class=\"coins\"><span data-at='4'>Criterios antes de la volatilidad</span><span data-at='4'>Ejemplo: Criterios antes de la volatilidad.</span><span data-at='5'>Incluye cargos e impuestos aplicables en el registro</span></div>"
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Define cuándo revisar y qué evento justifica cambiar la asignación. Evita modificarla por cada titular o movimiento diario.",
+   "board": "<div class='big'>Reglas previas</div><div class='insight'>Criterios antes de la volatilidad</div>"
   },
   {
    "title": "Automatizar con cuidado",
-   "say": "Aportes regulares reducen algunas decisiones emocionales, pero revisa monto y liquidez para no automatizar una estrategia inadecuada. No busques una respuesta universal. Dos personas con ingresos, dependientes, deudas y fechas distintas pueden necesitar decisiones diferentes. Este material enseña criterios generales, no reemplaza una recomendación regulada personalizada. Ejemplo: Automatización con supervisión. Verifica licencias y custodia sin usar enlaces enviados por el promotor.",
-   "board": "<div class='big'>Automatizar con cuidado</div><div class=\"coins\"><span data-at='4'>Automatización con supervisión</span><span data-at='4'>Ejemplo: Automatización con supervisión.</span><span data-at='5'>Verifica licencias y custodia sin usar enlaces</span></div>"
+   "say": "Pongamos este razonamiento a prueba con un caso. Aportes regulares reducen algunas decisiones emocionales, pero revisa monto y liquidez para no automatizar una estrategia inadecuada. Los nombres de los activos no describen por sí solos su riesgo. Mira qué derechos recibes, quién custodia, cómo se valora y qué mercado permite vender. La liquidez mostrada en una pantalla puede desaparecer, especialmente durante tensión o baja negociación.",
+   "board": "<div class='big'>Automatizar con cuidado</div><div class='insight'>Automatización con supervisión</div>"
   },
   {
    "title": "Diario de decisiones",
-   "say": "Anota qué sabías, qué suponías y qué podía salir mal. Luego compara la decisión con el proceso, no solo con el resultado final. Una vez definida la regla, registra por qué la elegiste y qué evento la cambiaría. No conviertas cada variación pequeña en una orden; revisa cuando haya nueva información relevante o cambie tu situación. Una cartera de 1,000 dólares cae 10 por ciento y luego recupera parte. Vender por pánico convierte una variación en una decisión irreversible. Ejemplo: Registra razones y supuestos. Registra los límites de tu política y quién está autorizado a modificarlos.",
-   "board": "<div class='big'>Diario de decisiones</div><div class=\"coins\"><span data-at='4'>Una cartera de 1,000 dólares cae 10 por ciento</span><span data-at='6'>Registra razones y supuestos</span><span data-at='6'>Ejemplo: Registra razones y supuestos.</span><span data-at='7'>Registra los límites de tu política y quién está</span></div>"
+   "say": "Hay una confusión frecuente que conviene despejar. Anota qué sabías, qué suponías y qué podía salir mal. Luego compara la decisión con el proceso, no solo con el resultado final.",
+   "board": "<div class='big'>Diario de decisiones</div><div class='insight'>Registra razones y supuestos</div>"
   },
   {
    "title": "Ayuda independiente",
-   "say": "Una persona asesora debe explicar credenciales, honorarios y conflictos. No entregues control o credenciales a quien te presiona. Al cerrar, explica la decisión en una frase y señala el riesgo principal. Si necesitas usar palabras que no entiendes o no puedes describir la posible pérdida, todavía falta investigar. Ejemplo: Comprueba incentivos y credenciales. Revisa la decisión con datos nuevos, no con una promesa de rendimiento.",
-   "board": "<div class='big'>Ayuda independiente</div><div class=\"coins\"><span data-at='4'>Comprueba incentivos y credenciales</span><span data-at='4'>Ejemplo: Comprueba incentivos y credenciales.</span><span data-at='5'>Revisa la decisión con datos nuevos</span></div>"
+   "say": "Con estas piezas, ya podemos decidir con criterio. Una persona asesora debe explicar credenciales, honorarios y conflictos. No entregues control o credenciales a quien te presiona. La diversificación reduce el peso de un evento específico, pero no impide que varios activos caigan al mismo tiempo. No cuentes posiciones parecidas como diversificación suficiente. Revisa fuentes de riesgo, sectores, países y monedas con una medida coherente.",
+   "board": "<div class='big'>Ayuda independiente</div><div class='insight'>Comprueba incentivos y credenciales</div>"
   },
   {
    "title": "Cierre",
-   "say": "La psicología no se corrige con fuerza de voluntad solamente. Reglas sencillas, datos y pausas ayudan a sostener un proceso prudente. La práctica de hoy es educativa. Puedes usar cifras ficticias y no hace falta invertir ni compartir datos personales para completar el ejercicio. La prioridad es entender el proceso y reconocer límites. Ejemplo: Diseña el proceso para días difíciles. Conserva una alternativa si el resultado o el acceso no cumplen lo esperado.",
-   "board": "<div class='big'>Cierre</div><div class=\"coins\"><span data-at='5'>Diseña el proceso para días difíciles</span><span data-at='5'>Ejemplo: Diseña el proceso para días difíciles.</span><span data-at='6'>Conserva una alternativa si el resultado o el acceso</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. La psicología no se corrige con fuerza de voluntad solamente. Reglas sencillas, datos y pausas ayudan a sostener un proceso prudente.",
+   "board": "<div class='big'>Cierre</div><div class='insight'>Diseña el proceso para días difíciles</div>"
   }
  ],
  "questions": [

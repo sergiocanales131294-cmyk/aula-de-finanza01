@@ -4,64 +4,64 @@
  "video_url": "",
  "steps": [
   {
-   "title": "La decisión que vamos a resolver",
-   "say": "¡Bienvenido a la clase 10 del módulo 5! Hoy veremos «Plan operativo (integrador)». Toma en mente una situación cotidiana y la usaremos como guía. Un plan de 90 días necesita responsables, presupuesto, hitos y condiciones para ajustar o detener. Al terminar, podrás convertir la estrategia en un plan de 90 días con responsables, presupuesto, procesos, métricas, cumplimiento y criterios para ajustar o detener. En «Plan operativo (integrador)», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>Plan operativo (integrador)</div><div class=\"coins\"><span data-at='3'>Un plan de 90 días necesita responsables</span></div>"
+   "title": "Objetivo de 90 días",
+   "say": "¡Bienvenido a la clase 10 del módulo 5! Hoy veremos «Plan operativo». Partimos de una situación concreta: Un plan trimestral asigna responsable y presupuesto a una prueba de canal, reserva fondos para reembolsos y define una revisión semanal de caja y calidad. Al terminar, podrás convertir la estrategia en un plan de 90 días con responsables, presupuesto, procesos, métricas, cumplimiento y criterios para ajustar o detener. Convierte la estrategia en un resultado observable al final del trimestre y define la línea de partida.",
+   "board": "<div class='big'>Plan operativo (integrador)</div><div class='flow'><span>Meta</span><span>punto de partida</span></div>"
   },
   {
-   "title": "La idea central",
-   "say": "La meta de esta clase es convertir la estrategia en un plan de 90 días con responsables, presupuesto, procesos, métricas, cumplimiento y criterios para ajustar o detener. Un plan de 90 días necesita responsables, presupuesto, hitos y condiciones para ajustar o detener. Al estudiar «Plan operativo (integrador)», no basta con que la idea suene atractiva: identifica qué hechos sostienen la decisión en tu caso. Explica «Plan operativo (integrador)» con tus palabras; una definición clara te ayuda a detectar cuándo falta un dato.",
-   "board": "<div class='big'>La idea central</div><div class=\"coins\"><span data-at='0'>La meta de esta clase es convertir la estrategia</span><span data-at='1'>Un plan de 90 días necesita responsables</span></div>"
+   "title": "Tres hitos",
+   "say": "Empecemos por el concepto. Divide el periodo en preparación, prueba y revisión para detectar desvíos antes del cierre.",
+   "board": "<div class='big'>Tres hitos</div><div class='flow'><span>Días 1–30</span><span>31–60</span><span>61–90</span></div>"
   },
   {
-   "title": "Los datos del caso",
-   "say": "Trabajemos con esta situación: Un plan trimestral asigna responsable y presupuesto a una prueba de canal, reserva fondos para reembolsos y define una revisión semanal de caja y calidad. En «Plan operativo (integrador)», distingue qué sabemos, qué falta y quién puede confirmar cada dato. Para «Plan operativo (integrador)», marca la fuente y fecha de cada estimación; no la presentes como comprobante.",
-   "board": "<div class='big'>Los datos del caso</div><div class=\"coins\"><span data-at='0'>Trabajemos con esta situación: Un plan</span><span data-at='1'>En «Plan operativo (integrador)», distingue qué</span></div>"
+   "title": "Responsables",
+   "say": "Con esa base, observemos una distinción importante. Cada tarea necesita una persona que la ejecute y otra forma de escalar una decisión bloqueada. Cada hito de noventa días debe convertirse en una tarea visible, una persona responsable y una evidencia fechada. El presupuesto incluye operación y contingencia; una campaña sin reserva para devoluciones puede consumir el dinero de obligaciones prioritarias.",
+   "board": "<div class='big'>Responsables</div><div class='flow'><span>Tarea</span><span>responsable</span><span>fecha</span></div>"
   },
   {
-   "title": "Una ruta clara para analizarlo",
-   "say": "Primero identifica el objetivo; después ordena cifras, fechas y responsables. Al analizar «Plan operativo (integrador)», compara una alternativa y anota qué condición cambiaría la respuesta. Para «Plan operativo (integrador)», usa el mismo monto, periodo y criterio al comparar. Antes de comparar opciones para «Plan operativo (integrador)», define el criterio; no lo cambies después de ver cuál parece conveniente.",
-   "board": "<div class='big'>Una ruta clara para analizarlo</div><div class=\"coins\"><span data-at='0'>Primero identifica el objetivo; después ordena</span><span data-at='1'>Al analizar «Plan operativo (integrador)»</span></div>"
+   "title": "Presupuesto",
+   "say": "Ahora veamos cómo se calcula. Separa costos de lanzamiento, operación, cobros, soporte y reserva para reembolsos.",
+   "board": "<div class='big'>Presupuesto</div><div class='formula'>Presupuesto = costo + margen de contingencia</div>"
   },
   {
-   "title": "El ejemplo sobre la pizarra",
-   "say": "Miremos el caso otra vez: Un plan trimestral asigna responsable y presupuesto a una prueba de canal, reserva fondos para reembolsos y define una revisión semanal de caja y calidad. En el ejemplo de «Plan operativo (integrador)», separa lo calculable de lo que exige verificar una regla o documento. Explica el ejemplo de «Plan operativo (integrador)» con tus palabras y nombra el supuesto que sostiene el resultado. En «Plan operativo (integrador)», conserva los datos que contradicen el supuesto; ocultarlos exageraría la seguridad del ejemplo.",
-   "board": "<div class='big'>El ejemplo sobre la pizarra</div><div class=\"coins\"><span data-at='0'>Miremos el caso otra vez: Un plan trimestral</span><span data-at='1'>En el ejemplo de «Plan operativo (integrador)»</span></div>"
+   "title": "Proceso de venta",
+   "say": "Sigamos el proceso con los datos del caso. Dibuja cómo una persona conoce, evalúa, paga y recibe el producto; prueba cada traspaso. En un plan trimestral, los días uno a treinta preparan la prueba; del treinta y uno al sesenta se observa su operación; del sesenta y uno al noventa se revisan resultados y obligaciones. Cada hito necesita responsable, fecha y evidencia.",
+   "board": "<div class='big'>Proceso de venta</div><div class='flow'><span>Descubre</span><span>compra</span><span>recibe</span></div>"
   },
   {
-   "title": "Qué significa el resultado",
-   "say": "En la pizarra queda: 90 días → tres revisiones mensuales y un control semanal de caja y calidad. El cálculo de «Plan operativo (integrador)» describe este caso bajo ciertos supuestos; no es una promesa ni una respuesta universal. Antes de aplicar el cálculo de «Plan operativo (integrador)», comprueba unidades, signos, fechas y base. Al recalcular «Plan operativo (integrador)», conserva moneda y periodo; si cambia una unidad, vuelve a hacer la cuenta.",
-   "board": "<div class='big'>Qué significa el resultado</div><div class='formula' data-at='0'>90 días → tres revisiones mensuales y un control semanal de caja y calidad</div><div class=\"coins\"><span data-at='1'>El cálculo de «Plan operativo (integrador)»</span><span data-at='2'>Antes de aplicar el cálculo de «Plan operativo</span></div>"
+   "title": "Control de caja",
+   "say": "El resultado por sí solo no cuenta toda la historia. Proyecta entradas y salidas semanales y conserva efectivo para obligaciones próximas.",
+   "board": "<div class='big'>Control de caja</div><div class='flow'><span>Saldo inicial</span><span>entradas − salidas</span></div>"
   },
   {
-   "title": "El límite que evita una mala conclusión",
-   "say": "El caso de «Plan operativo (integrador)» ilustra una decisión, pero no demuestra que el resultado se repetirá en otro contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Plan operativo (integrador)», si una consecuencia es difícil de revertir, solicita revisión antes de actuar.",
-   "board": "<div class='big'>El límite que evita una mala conclusión</div><div class=\"coins\"><span data-at='0'>El caso de «Plan operativo (integrador)» ilustra</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Métrica de avance",
+   "say": "Comparemos las opciones con el mismo criterio. Selecciona una medida por hito con denominador, fuente y fecha de corte.",
+   "board": "<div class='big'>Métrica de avance</div><div class='flow'><span>Indicador</span><span>fuente</span><span>periodo</span></div>"
   },
   {
-   "title": "Qué evidencia guardar",
-   "say": "Guarda contratos, facturas, estados de pago, conciliaciones y fecha de cada decisión. Para «Plan operativo (integrador)», vincula cada documento con una cifra, decisión, periodo o requisito; así otra persona puede reconstruir el análisis. Al archivar «Plan operativo (integrador)», evita guardar claves junto al expediente o compartirlo por un canal no verificado.",
-   "board": "<div class='big'>Qué evidencia guardar</div><div class=\"coins\"><span data-at='0'>Guarda contratos, facturas, estados de pago</span><span data-at='1'>Para «Plan operativo (integrador)», vincula cada</span></div>"
+   "title": "Cumplimiento y permisos",
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Lista requisitos de venta, privacidad, impuestos y propiedad intelectual que correspondan al producto y lugar.",
+   "board": "<div class='big'>Cumplimiento y permisos</div><div class='flow'><span>Requisito</span><span>autoridad</span><span>vencimiento</span></div>"
   },
   {
-   "title": "Pausa: ahora te toca decidir",
-   "say": "En el caso de «Plan operativo (integrador)», haz una pausa: ¿qué comprobarías primero y qué dato te haría cambiar de decisión? Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Plan operativo (integrador)», ¿cuál sería tu primer paso y a quién pedirías confirmación si falta información?",
-   "board": "<div class='big'>Pausa: ahora te toca decidir</div><div class=\"coins\"><span data-at='0'>En el caso de «Plan operativo (integrador)», haz</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Prueba de canal",
+   "say": "Pongamos este razonamiento a prueba con un caso. Asigna tope de gasto y criterio de éxito antes de iniciar la campaña. El presupuesto debe reservar efectivo para costos, cobros tardíos y reembolsos. Define de antemano qué resultado justifica continuar y qué deterioro exige pausar. Así la decisión final responde a datos y calidad, no a la inversión ya gastada.",
+   "board": "<div class='big'>Prueba de canal</div><div class='insight'>Experimento: presupuesto y umbral</div>"
   },
   {
-   "title": "El error frecuente",
-   "say": "Un error sería resolver «Plan operativo (integrador)» con una etiqueta, una cifra aislada o una recomendación sin contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Plan operativo (integrador)», una promesa urgente o una garantía absoluta exige detenerse y verificar la fuente.",
-   "board": "<div class='big'>El error frecuente</div><div class=\"coins\"><span data-at='0'>Un error sería resolver «Plan operativo</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Riesgo operativo",
+   "say": "Hay una confusión frecuente que conviene despejar. Define qué harás si falla el proveedor, se retrasa el cobro o aumenta el soporte.",
+   "board": "<div class='big'>Riesgo operativo</div><div class='flow'><span>Riesgo</span><span>respuesta</span><span>responsable</span></div>"
   },
   {
-   "title": "Lista antes de actuar",
-   "say": "Antes de ejecutar «Plan operativo (integrador)», comprueba dato y fecha, regla aplicable y responsable del siguiente paso. Para «Plan operativo (integrador)», si falta autorización, requisito local o protección de gastos esenciales, pausa antes de comprometerte. Si «Plan operativo (integrador)» no está claro, la decisión aún no está lista para ejecutarse.",
-   "board": "<div class='big'>Lista antes de actuar</div><div class=\"coins\"><span data-at='0'>Antes de ejecutar «Plan operativo (integrador)»</span><span data-at='1'>Para «Plan operativo (integrador)», si falta</span></div>"
+   "title": "Revisión semanal",
+   "say": "Con estas piezas, ya podemos decidir con criterio. Compara plan y resultado, registra la diferencia y decide si continuar, ajustar o pausar. En la revisión compara lo planificado con caja, calidad y cumplimiento. Continúa solo si la evidencia respalda la hipótesis; ajusta si el problema es corregible y detente si el costo o el riesgo supera el límite acordado.",
+   "board": "<div class='big'>Revisión semanal</div><div class='flow'><span>Plan y resultado</span><span>decisión</span></div>"
   },
   {
-   "title": "Cierre: una acción concreta",
-   "say": "Quédate con esto: Un plan de 90 días necesita responsables, presupuesto, hitos y condiciones para ajustar o detener. Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Plan operativo (integrador)», programa una revisión con fecha y pregunta concreta, no solo con la intención de volver a verlo.",
-   "board": "<div class='big'>Cierre: una acción concreta</div><div class=\"coins\"><span data-at='0'>Quédate con esto: Un plan de 90 días necesita</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Primeros siete días",
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Empieza con una tarea verificable, una fecha y una cifra base; reserva la revisión del primer viernes.",
+   "board": "<div class='big'>Primeros siete días</div><div class='flow'><span>Acción</span><span>fecha</span><span>evidencia</span></div>"
   }
  ],
  "questions": [

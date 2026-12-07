@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Alcance del lanzamiento",
-   "say": "¡Bienvenido a la clase 10 del módulo 4! Hoy veremos «Lanza tu primer producto (integrador)». La meta es comprenderlo, no memorizar términos. Define producto, segmento, fecha y lo que queda fuera. Un lanzamiento pequeño reduce riesgo y facilita aprender. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: Alcance y límites por escrito. Registra horas de creación además de pagos directos y costos de plataforma.",
-   "board": "<div class='big'>Lanza tu primer producto (integrador)</div><div class=\"coins\"><span data-at='7'>Alcance y límites por escrito</span><span data-at='7'>Ejemplo: Alcance y límites por escrito.</span><span data-at='8'>Registra horas de creación además de pagos directos</span></div>"
+   "say": "¡Bienvenido a la clase 10 del módulo 4! Hoy veremos «Lanza tu primer producto». Partimos de una situación concreta: Un plan de cuatro semanas asigna 5 entrevistas, una prueba, una página y un presupuesto máximo de 200 dólares con revisiones semanales. Al terminar, podrás coordinar problema, MVP, precio, canal, entrega, métricas, soporte y presupuesto en un lanzamiento con límites y criterios de pausa. Define producto, segmento, fecha y lo que queda fuera. Un lanzamiento pequeño reduce riesgo y facilita aprender. Un lanzamiento responsable tiene alcance, fecha, presupuesto, responsable y criterio de pausa. Explica a quién sirve, qué problema resuelve y qué evidencia respalda la propuesta. No uses testimonios inventados, escasez falsa ni contadores que presionen a comprar.",
+   "board": "<div class='big'>Lanza tu primer producto (integrador)</div><div class='insight'>Alcance y límites por escrito</div>"
   },
   {
    "title": "Presupuesto",
-   "say": "Asigna límite a creación, canal, cobros y soporte; conserva margen para reembolsos y errores. Describe un caso reciente con contexto, frecuencia y consecuencia. Pregunta qué intentó la persona y qué le costó. Evita preguntar si compraría una idea hipotética sin mostrar condiciones reales. Ejemplo: Presupuesto con reserva operativa. Anota quién experimenta el problema y cuándo volvió a ocurrir.",
-   "board": "<div class='big'>Presupuesto</div><div class=\"coins\"><span data-at='4'>Presupuesto con reserva operativa</span><span data-at='4'>Ejemplo: Presupuesto con reserva operativa.</span><span data-at='5'>Anota quién experimenta el problema y cuándo volvió</span></div>"
+   "say": "Empecemos por el concepto. Asigna límite a creación, canal, cobros y soporte; conserva margen para reembolsos y errores. Reserva margen para cambios, devoluciones y pagos tardíos.",
+   "board": "<div class='big'>Presupuesto</div><div class='insight'>Presupuesto con reserva operativa</div>"
   },
   {
    "title": "Plan de cuatro semanas",
-   "say": "Cinco entrevistas, una prueba, una página y tope de 200 dólares: organiza tareas semanales y mide cada etapa. Registra lo que escuchas sin adornar. Distingue cita, patrón e interpretación; una anécdota ayuda a formular una hipótesis, pero no permite concluir que todo el mercado actúa igual. Ejemplo: 4 semanas; tope de $200. Guarda las respuestas sin datos personales y separa observación de interpretación.",
-   "board": "<div class='big'>Plan de cuatro semanas</div><div class=\"coins\"><span data-at='3'>4 semanas; tope de $200</span><span data-at='3'>Ejemplo: 4 semanas; tope de $200.</span><span data-at='4'>Guarda las respuestas sin datos personales y separa</span></div>"
+   "say": "Con esa base, observemos una distinción importante. Cinco entrevistas, una prueba, una página y tope de 200 dólares: organiza tareas semanales y mide cada etapa. Un negocio digital debe poder sostener costos, soporte, seguridad y obligaciones fiscales y legales. El lanzamiento no termina al publicar una página. Revisa resultados reales, escucha a clientes y decide si mejorar, cambiar el enfoque o detener una propuesta que no resuelve el problema.",
+   "board": "<div class='big'>Plan de cuatro semanas</div><div class='flow'><span>Semana 1 · entrevistas</span><span>Semana 2 · prueba</span><span>Semana 3 · página</span><span>Semana 4 · revisión · tope $200</span></div>"
   },
   {
    "title": "Página y mensaje",
-   "say": "Explica problema, público, resultado, precio, requisitos y soporte sin prometer resultados no controlables. Prueba la hipótesis más riesgosa primero. Si la demanda es incierta, un prototipo o una oferta transparente puede enseñar más que varias semanas construyendo funciones invisibles para usuarios. Ejemplo: Propuesta clara antes de cobrar. Define qué acción cuenta como evidencia y qué resultado sería insuficiente.",
-   "board": "<div class='big'>Página y mensaje</div><div class=\"coins\"><span data-at='3'>Propuesta clara antes de cobrar</span><span data-at='3'>Ejemplo: Propuesta clara antes de cobrar.</span><span data-at='4'>Define qué acción cuenta como evidencia y qué</span></div>"
+   "say": "Ahora veamos cómo se calcula. Explica problema, público, resultado, precio, requisitos y soporte sin prometer resultados no controlables.",
+   "board": "<div class='big'>Página y mensaje</div><div class='insight'>Propuesta clara antes de cobrar</div>"
   },
   {
    "title": "Prueba previa",
-   "say": "Simula compra y acceso; confirma móvil, pagos, correos, cancelación, privacidad y reembolso. Protege la confianza: explica qué funciona, qué está en prueba y qué soporte existe. Si recibes un pago, cumple lo anunciado y ofrece una salida clara cuando no puedas entregar. Ejemplo: Ensaya recorrido de principio a fin. Prueba que una persona completa la tarea antes de añadir funciones.",
-   "board": "<div class='big'>Prueba previa</div><div class=\"coins\"><span data-at='3'>Ensaya recorrido de principio a fin</span><span data-at='3'>Ejemplo: Ensaya recorrido de principio a fin.</span><span data-at='4'>Prueba que una persona completa la tarea antes</span></div>"
+   "say": "Sigamos el proceso con los datos del caso. Simula compra y acceso; confirma móvil, pagos, correos, cancelación, privacidad y reembolso. Empieza con personas y tareas, no con una idea que parece atractiva al creador. Observa quién tiene el problema, cuándo aparece, qué consecuencia produce y cómo lo resuelve hoy. No confundas una audiencia grande con compradores que necesitan tu propuesta.",
+   "board": "<div class='big'>Prueba previa</div><div class='insight'>Ensaya recorrido de principio a fin</div>"
   },
   {
    "title": "Canal inicial",
-   "say": "Elige uno o dos canales que puedas mantener y documenta costos, alcance pertinente y conversiones. El costo de adquirir clientes y atenderlos debe caber en el precio y en tu capacidad. No uses un supuesto de ventas altas para justificar un gasto que no podrías sostener. Ejemplo: Canal manejable y medible. Incluye soporte, reembolsos e impuestos al estimar el margen por venta.",
-   "board": "<div class='big'>Canal inicial</div><div class=\"coins\"><span data-at='3'>Canal manejable y medible</span><span data-at='3'>Ejemplo: Canal manejable y medible.</span><span data-at='4'>Incluye soporte, reembolsos e impuestos al estimar</span></div>"
+   "say": "El resultado por sí solo no cuenta toda la historia. Elige uno o dos canales que puedas mantener y documenta costos, alcance pertinente y conversiones.",
+   "board": "<div class='big'>Canal inicial</div><div class='insight'>Canal manejable y medible</div>"
   },
   {
    "title": "Soporte",
-   "say": "Asigna quién responde, horario, guía y escalamiento. Prepara solución si el producto o proveedor falla. Mide acciones relacionadas con valor: tarea completada, acceso, uso, pago autorizado y resolución de problemas. Visitas y seguidores pueden ayudar a diagnosticar, pero no prueban por sí solos una empresa sostenible. Ejemplo: Responsable y contingencia. Confirma el flujo de error y la salida manual antes de automatizar.",
-   "board": "<div class='big'>Soporte</div><div class=\"coins\"><span data-at='4'>Responsable y contingencia</span><span data-at='4'>Ejemplo: Responsable y contingencia.</span><span data-at='5'>Confirma el flujo de error y la salida manual antes</span></div>"
+   "say": "Comparemos las opciones con el mismo criterio. Asigna quién responde, horario, guía y escalamiento. Prepara solución si el producto o proveedor falla. Validar reduce incertidumbre, pero una encuesta o una lista de espera no garantiza ventas. Define qué señal observarás antes de empezar: una reserva legítima, una prueba completada o un pago autorizado. Explica condiciones, precio y reembolso con claridad.",
+   "board": "<div class='big'>Soporte</div><div class='insight'>Responsable y contingencia</div>"
   },
   {
    "title": "Métricas",
-   "say": "Define objetivo mínimo, periodo, denominador, reembolso y señal de pausa antes de abrir ventas. Una herramienta automática es útil cuando sus excepciones están previstas. Diseña estados de error, avisos y una vía humana de recuperación; un flujo rápido que abandona clientes no es una buena entrega. Ejemplo: Criterio previo, no después. Mide acciones de personas pertinentes, no solo el volumen de visitas.",
-   "board": "<div class='big'>Métricas</div><div class=\"coins\"><span data-at='3'>Criterio previo, no después</span><span data-at='3'>Ejemplo: Criterio previo, no después.</span><span data-at='4'>Mide acciones de personas pertinentes</span></div>"
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Define objetivo mínimo, periodo, denominador, reembolso y señal de pausa antes de abrir ventas.",
+   "board": "<div class='big'>Métricas</div><div class='concepts'><span>Criterio previo</span><span>no después</span></div>"
   },
   {
    "title": "Lanzamiento",
-   "say": "Publica información real y evita escasez falsa. Si hay cupos por capacidad, explica el límite verificable. Recoge solo información necesaria y comunica el uso. Protege cuentas, propiedad intelectual y datos de clientes; consulta normas de privacidad y venta digital vigentes en tu jurisdicción. Ejemplo: Honestidad en la oferta. Agrupa dudas repetidas y protege la identidad de quienes las plantearon.",
-   "board": "<div class='big'>Lanzamiento</div><div class=\"coins\"><span data-at='4'>Honestidad en la oferta</span><span data-at='4'>Ejemplo: Honestidad en la oferta.</span><span data-at='5'>Agrupa dudas repetidas y protege la identidad</span></div>"
+   "say": "Pongamos este razonamiento a prueba con un caso. Publica información real y evita escasez falsa. Si hay cupos por capacidad, explica el límite verificable. El precio debe reflejar el valor percibido, los costos, el soporte, el mercado y la capacidad de pago del público. Una cifra baja no corrige una propuesta débil. Prueba una hipótesis transparente y explica qué incluye, qué no incluye y cómo se cancela.",
+   "board": "<div class='big'>Lanzamiento</div><div class='insight'>Honestidad en la oferta</div>"
   },
   {
    "title": "Revisión",
-   "say": "Al terminar, compara hipótesis con datos, comentarios y costos. Decide continuar, ajustar o detener sin ocultar pérdidas. Los comentarios ayudan si vuelven a una decisión concreta. Agrupa patrones, prioriza por impacto y prueba una mejora. No persigas cada solicitud aislada ni escondas reseñas negativas legítimas. Un plan de cuatro semanas asigna 5 entrevistas, una prueba, una página y un presupuesto máximo de 200 dólares con revisiones semanales. Ejemplo: Aprender también puede ser cerrar. Asigna presupuesto, responsable y condición de pausa antes de publicar.",
-   "board": "<div class='big'>Revisión</div><div class=\"coins\"><span data-at='5'>Un plan de cuatro semanas asigna 5 entrevistas</span><span data-at='6'>Aprender también puede ser cerrar</span><span data-at='6'>Ejemplo: Aprender también puede ser cerrar.</span><span data-at='7'>Asigna presupuesto</span></div>"
+   "say": "Hay una confusión frecuente que conviene despejar. Al terminar, compara hipótesis con datos, comentarios y costos. Decide continuar, ajustar o detener sin ocultar pérdidas.",
+   "board": "<div class='big'>Revisión</div><div class='insight'>Aprender también puede ser cerrar</div>"
   },
   {
    "title": "Obligaciones",
-   "say": "Revisa impuestos, privacidad, propiedad intelectual, términos y reglas de venta digital aplicables a tu país. Al revisar, incluye reembolsos, soporte, impuestos y tiempo propio. Ingreso bruto no es utilidad. Si la propuesta no cubre obligaciones y no resuelve una necesidad, cambiar o detenerse es válido. Ejemplo: Cumple reglas locales. Compara el resultado con la hipótesis y conserva el periodo de medición.",
-   "board": "<div class='big'>Obligaciones</div><div class=\"coins\"><span data-at='4'>Cumple reglas locales</span><span data-at='4'>Ejemplo: Cumple reglas locales.</span><span data-at='5'>Compara el resultado con la hipótesis y conserva</span></div>"
+   "say": "Con estas piezas, ya podemos decidir con criterio. Revisa impuestos, privacidad, propiedad intelectual, términos y reglas de venta digital aplicables a tu país. Si el umbral no se cumple, el plan debe decir qué pausar, cuánto proteger para reembolsos y qué aprender antes de repetir. El tráfico es la llegada de personas; no es por sí mismo demanda ni ingreso. Mide fuentes, visitas relevantes, acciones y compras autorizadas. Respeta consentimiento, privacidad y reglas de cada canal. No compres listas ni prometas resultados que el producto no controla.",
+   "board": "<div class='big'>Obligaciones</div><div class='insight'>Cumple reglas locales</div>"
   },
   {
    "title": "Cierre",
-   "say": "Lanza una prueba acotada, atiende a compradores y revisa evidencia. El objetivo inicial es aprender y entregar valor, no aparentar escala. El propósito de un primer lanzamiento es entregar una solución pequeña y aprender con honestidad. No garantiza crecimiento; valida que puedes atender a alguien de forma útil y sostenible. Ejemplo: Lanzamiento responsable y revisable. Programa una fecha de revisión para decidir si mejorar o detener el producto.",
-   "board": "<div class='big'>Cierre</div><div class=\"coins\"><span data-at='4'>Lanzamiento responsable y revisable</span><span data-at='4'>Ejemplo: Lanzamiento responsable y revisable.</span><span data-at='5'>Programa una fecha de revisión para decidir si</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Lanza una prueba acotada, atiende a compradores y revisa evidencia. El objetivo inicial es aprender y entregar valor, no aparentar escala. Comienza con una prueba pequeña y escala únicamente cuando la entrega y el soporte funcionen.",
+   "board": "<div class='big'>Cierre</div><div class='insight'>Lanzamiento responsable y revisable</div>"
   }
  ],
  "questions": [

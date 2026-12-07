@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Hipótesis principal",
-   "say": "¡Bienvenido a la clase 5 del módulo 4! Hoy veremos «Crear tu producto mínimo viable». Lo veremos sin prisa y cerraremos con un ejemplo práctico. El MVP debe probar una hipótesis de valor, no imitar un producto grande con menos funciones. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: Una hipótesis prioritaria. Registra horas de creación además de pagos directos y costos de plataforma.",
-   "board": "<div class='big'>Crear tu producto mínimo viable</div><div class=\"coins\"><span data-at='6'>Una hipótesis prioritaria</span><span data-at='6'>Ejemplo: Una hipótesis prioritaria.</span><span data-at='7'>Registra horas de creación además de pagos directos</span></div>"
+   "say": "¡Bienvenido a la clase 5 del módulo 4! Hoy veremos «Crear tu producto mínimo viable». Partimos de una situación concreta: En vez de desarrollar 20 funciones, una primera versión permite completar una tarea principal en tres pasos y recoger comentarios consentidos. Al terminar, podrás reducir el alcance a la función principal, definir una experiencia segura y probar con usuarios antes de añadir características. El MVP debe probar una hipótesis de valor, no imitar un producto grande con menos funciones. El producto mínimo viable es la versión más pequeña que permite comprobar una hipótesis importante. No significa entregar algo inseguro o incompleto sin advertirlo. Retira funciones que no ayudan a resolver el problema y conserva las necesarias para una experiencia útil.",
+   "board": "<div class='big'>Crear tu producto mínimo viable</div><div class='insight'>Una hipótesis prioritaria</div>"
   },
   {
    "title": "Tarea central",
-   "say": "Define qué acción debe completar la persona para obtener valor. Retira pasos que no apoyan esa tarea. Describe un caso reciente con contexto, frecuencia y consecuencia. Pregunta qué intentó la persona y qué le costó. Evita preguntar si compraría una idea hipotética sin mostrar condiciones reales. Ejemplo: Una tarea que el usuario logra. Anota quién experimenta el problema y cuándo volvió a ocurrir.",
-   "board": "<div class='big'>Tarea central</div><div class=\"coins\"><span data-at='5'>Una tarea que el usuario logra</span><span data-at='5'>Ejemplo: Una tarea que el usuario logra.</span><span data-at='6'>Anota quién experimenta el problema y cuándo volvió</span></div>"
+   "say": "Empecemos por el concepto. Define qué acción debe completar la persona para obtener valor. Retira pasos que no apoyan esa tarea.",
+   "board": "<div class='big'>Tarea central</div><div class='insight'>Una tarea que el usuario logra</div>"
   },
   {
    "title": "Alcance mínimo",
-   "say": "Separa imprescindible, útil y postergable. Protege seguridad, accesibilidad y cumplimiento; no recortes lo que evita daño. Registra lo que escuchas sin adornar. Distingue cita, patrón e interpretación; una anécdota ayuda a formular una hipótesis, pero no permite concluir que todo el mercado actúa igual. Ejemplo: Mínimo no significa inseguro. Guarda las respuestas sin datos personales y separa observación de interpretación.",
-   "board": "<div class='big'>Alcance mínimo</div><div class=\"coins\"><span data-at='4'>Mínimo no significa inseguro</span><span data-at='4'>Ejemplo: Mínimo no significa inseguro.</span><span data-at='5'>Guarda las respuestas sin datos personales y separa</span></div>"
+   "say": "Con esa base, observemos una distinción importante. Separa imprescindible, útil y postergable. Protege seguridad, accesibilidad y cumplimiento; no recortes lo que evita daño. Automatiza tareas repetidas después de entender el proceso manual. Un flujo de pago, acceso, bienvenida y soporte debe tener confirmaciones y una salida para excepciones. Si una integración falla, la persona necesita una manera clara de pedir ayuda y recuperar acceso.",
+   "board": "<div class='big'>Alcance mínimo</div><div class='insight'>Mínimo no significa inseguro</div>"
   },
   {
    "title": "Prototipo",
-   "say": "Prueba la secuencia con usuarios antes de programar. Explica límites y recoge consentimiento para observar. Prueba la hipótesis más riesgosa primero. Si la demanda es incierta, un prototipo o una oferta transparente puede enseñar más que varias semanas construyendo funciones invisibles para usuarios. Ejemplo: Prototipo para aprender. Define qué acción cuenta como evidencia y qué resultado sería insuficiente.",
-   "board": "<div class='big'>Prototipo</div><div class=\"coins\"><span data-at='4'>Prototipo para aprender</span><span data-at='4'>Ejemplo: Prototipo para aprender.</span><span data-at='5'>Define qué acción cuenta como evidencia y qué</span></div>"
+   "say": "Ahora veamos cómo se calcula. Prueba la secuencia con usuarios antes de programar. Explica límites y recoge consentimiento para observar.",
+   "board": "<div class='big'>Prototipo</div><div class='insight'>Prototipo para aprender</div>"
   },
   {
    "title": "Caso de reducción",
-   "say": "En vez de 20 funciones, prueba una tarea principal en tres pasos con un grupo pequeño y mide finalización. Protege la confianza: explica qué funciona, qué está en prueba y qué soporte existe. Si recibes un pago, cumple lo anunciado y ofrece una salida clara cuando no puedas entregar. Ejemplo: 20 funciones → 1 tarea central. Prueba que una persona completa la tarea antes de añadir funciones.",
-   "board": "<div class='big'>Caso de reducción</div><div class=\"coins\"><span data-at='3'>20 funciones → 1 tarea central</span><span data-at='4'>Prueba que una persona completa la tarea antes</span></div>"
+   "say": "Sigamos el proceso con los datos del caso. En vez de 20 funciones, prueba una tarea principal en tres pasos con un grupo pequeño y mide finalización. El soporte y las devoluciones son parte del producto. Define plazos de respuesta realistas, una forma de reportar problemas y un proceso de reembolso acorde con la ley local. Usa las dudas repetidas para mejorar instrucciones, pero no publiques datos de clientes.",
+   "board": "<div class='big'>Caso de reducción</div><div class='flow'><span>20 funciones</span><span>1 tarea central</span></div>"
   },
   {
    "title": "Pruebas",
-   "say": "Incluye errores, móviles, accesibilidad, privacidad, pagos y recuperación antes de invitar clientes a usar el producto. El costo de adquirir clientes y atenderlos debe caber en el precio y en tu capacidad. No uses un supuesto de ventas altas para justificar un gasto que no podrías sostener. Ejemplo: Prueba los casos de error. Incluye soporte, reembolsos e impuestos al estimar el margen por venta.",
-   "board": "<div class='big'>Pruebas</div><div class=\"coins\"><span data-at='3'>Prueba los casos de error</span><span data-at='3'>Ejemplo: Prueba los casos de error.</span><span data-at='4'>Incluye soporte, reembolsos e impuestos al estimar</span></div>"
+   "say": "El resultado por sí solo no cuenta toda la historia. Incluye errores, móviles, accesibilidad, privacidad, pagos y recuperación antes de invitar clientes a usar el producto.",
+   "board": "<div class='big'>Pruebas</div><div class='insight'>Prueba los casos de error</div>"
   },
   {
    "title": "Calidad mínima",
-   "say": "Un MVP debe comunicar con claridad, funcionar según lo prometido y ofrecer una vía de soporte. Mide acciones relacionadas con valor: tarea completada, acceso, uso, pago autorizado y resolución de problemas. Visitas y seguidores pueden ayudar a diagnosticar, pero no prueban por sí solos una empresa sostenible. Ejemplo: Entrega honesta y usable. Confirma el flujo de error y la salida manual antes de automatizar.",
-   "board": "<div class='big'>Calidad mínima</div><div class=\"coins\"><span data-at='3'>Entrega honesta y usable</span><span data-at='3'>Ejemplo: Entrega honesta y usable.</span><span data-at='4'>Confirma el flujo de error y la salida manual antes</span></div>"
+   "say": "Comparemos las opciones con el mismo criterio. Un MVP debe comunicar con claridad, funcionar según lo prometido y ofrecer una vía de soporte. Mide pocos indicadores conectados con la hipótesis: activación, uso, pago, reembolso y recomendación voluntaria. Define su fórmula y periodo. Si una métrica sube pero también suben quejas o devoluciones, investiga antes de llamarlo éxito.",
+   "board": "<div class='big'>Calidad mínima</div><div class='insight'>Entrega honesta y usable</div>"
   },
   {
    "title": "Aprendizaje",
-   "say": "Registra dónde las personas abandonan y qué les impide completar la tarea. No añadas funciones antes de entender la fricción. Una herramienta automática es útil cuando sus excepciones están previstas. Diseña estados de error, avisos y una vía humana de recuperación; un flujo rápido que abandona clientes no es una buena entrega. Ejemplo: Observa el flujo completo. Mide acciones de personas pertinentes, no solo el volumen de visitas.",
-   "board": "<div class='big'>Aprendizaje</div><div class=\"coins\"><span data-at='4'>Observa el flujo completo</span><span data-at='4'>Ejemplo: Observa el flujo completo.</span><span data-at='5'>Mide acciones de personas pertinentes</span></div>"
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Registra dónde las personas abandonan y qué les impide completar la tarea. No añadas funciones antes de entender la fricción.",
+   "board": "<div class='big'>Aprendizaje</div><div class='insight'>Observa el flujo completo</div>"
   },
   {
    "title": "Iterar",
-   "say": "Cambia una parte a la vez y vuelve a probar. Conserva versiones y explica cambios relevantes a quienes participan. Recoge solo información necesaria y comunica el uso. Protege cuentas, propiedad intelectual y datos de clientes; consulta normas de privacidad y venta digital vigentes en tu jurisdicción. Ejemplo: Una mejora verificable por ciclo. Agrupa dudas repetidas y protege la identidad de quienes las plantearon.",
-   "board": "<div class='big'>Iterar</div><div class=\"coins\"><span data-at='4'>Una mejora verificable por ciclo</span><span data-at='4'>Ejemplo: Una mejora verificable por ciclo.</span><span data-at='5'>Agrupa dudas repetidas y protege la identidad</span></div>"
+   "say": "Pongamos este razonamiento a prueba con un caso. Cambia una parte a la vez y vuelve a probar. Conserva versiones y explica cambios relevantes a quienes participan. Un producto digital entrega información, herramientas o acceso mediante tecnología; no significa que sea fácil de vender ni que no tenga costos. El valor surge cuando resuelve un problema concreto para personas identificables y puede entregarse de forma confiable.",
+   "board": "<div class='big'>Iterar</div><div class='insight'>Una mejora verificable por ciclo</div>"
   },
   {
    "title": "Privacidad",
-   "say": "Recolecta solo datos necesarios, limita acceso y establece retención. No uses información de prueba real sin autorización. Los comentarios ayudan si vuelven a una decisión concreta. Agrupa patrones, prioriza por impacto y prueba una mejora. No persigas cada solicitud aislada ni escondas reseñas negativas legítimas. En vez de desarrollar 20 funciones, una primera versión permite completar una tarea principal en tres pasos y recoger comentarios consentidos. Ejemplo: Minimiza datos desde el inicio. Asigna presupuesto, responsable y condición de pausa antes de publicar.",
-   "board": "<div class='big'>Privacidad</div><div class=\"coins\"><span data-at='5'>En vez de desarrollar 20 funciones</span><span data-at='6'>Minimiza datos desde el inicio</span><span data-at='6'>Ejemplo: Minimiza datos desde el inicio.</span><span data-at='7'>Asigna presupuesto</span></div>"
+   "say": "Hay una confusión frecuente que conviene despejar. Recolecta solo datos necesarios, limita acceso y establece retención. No uses información de prueba real sin autorización.",
+   "board": "<div class='big'>Privacidad</div><div class='insight'>Minimiza datos desde el inicio</div>"
   },
   {
    "title": "Cuándo ampliar",
-   "say": "Amplía cuando la tarea se completa con consistencia y la evidencia justifica inversión adicional; define una métrica umbral. Al revisar, incluye reembolsos, soporte, impuestos y tiempo propio. Ingreso bruto no es utilidad. Si la propuesta no cubre obligaciones y no resuelve una necesidad, cambiar o detenerse es válido. Ejemplo: Criterio de ampliación previo. Compara el resultado con la hipótesis y conserva el periodo de medición.",
-   "board": "<div class='big'>Cuándo ampliar</div><div class=\"coins\"><span data-at='4'>Criterio de ampliación previo</span><span data-at='4'>Ejemplo: Criterio de ampliación previo.</span><span data-at='5'>Compara el resultado con la hipótesis y conserva</span></div>"
+   "say": "Con estas piezas, ya podemos decidir con criterio. Amplía cuando la tarea se completa con consistencia y la evidencia justifica inversión adicional; define una métrica umbral. Una entrevista sirve para aprender de experiencias reales, no para presionar a alguien a elogiar tu idea. Pregunta por la última vez que ocurrió el problema, el costo de la solución actual y qué intentó la persona. Registra frases y patrones, protegiendo sus datos.",
+   "board": "<div class='big'>Cuándo ampliar</div><div class='insight'>Criterio de ampliación previo</div>"
   },
   {
    "title": "Cierre",
-   "say": "Un MVP reduce incertidumbre con un producto pequeño, seguro y medible. No es excusa para incumplir una promesa o abandonar soporte. El propósito de un primer lanzamiento es entregar una solución pequeña y aprender con honestidad. No garantiza crecimiento; valida que puedes atender a alguien de forma útil y sostenible. Ejemplo: Pequeño, útil, seguro y medible. Programa una fecha de revisión para decidir si mejorar o detener el producto.",
-   "board": "<div class='big'>Cierre</div><div class=\"coins\"><span data-at='4'>Pequeño, útil, seguro y medible</span><span data-at='4'>Ejemplo: Pequeño, útil, seguro y medible.</span><span data-at='5'>Programa una fecha de revisión para decidir si</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Un MVP reduce incertidumbre con un producto pequeño, seguro y medible. No es excusa para incumplir una promesa o abandonar soporte.",
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Pequeño</span><span>útil</span><span>seguro y medible</span></div>"
   }
  ],
  "questions": [

@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Soporte diseñado",
-   "say": "¡Bienvenido a la clase 9 del módulo 4! Hoy veremos «Soporte, reseñas y mejora continua». Toma en mente una situación cotidiana y la usaremos como guía. Define dónde pedir ayuda, qué información aportar y qué tiempo de respuesta esperar. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: Canal y horario claros. Registra horas de creación además de pagos directos y costos de plataforma.",
-   "board": "<div class='big'>Soporte, reseñas y mejora continua</div><div class=\"coins\"><span data-at='6'>Canal y horario claros</span><span data-at='6'>Ejemplo: Canal y horario claros.</span><span data-at='7'>Registra horas de creación además de pagos directos</span></div>"
+   "say": "¡Bienvenido a la clase 9 del módulo 4! Hoy veremos «Soporte, reseñas y mejora continua». Partimos de una situación concreta: Si 6 de 30 clientes preguntan cómo iniciar, mejora la bienvenida y vuelve a medir consultas y activación durante el siguiente periodo. Al terminar, podrás atender dudas, reembolsos y problemas; usar comentarios con consentimiento y mejorar el producto sin exponer datos ni manipular testimonios. Define dónde pedir ayuda, qué información aportar y qué tiempo de respuesta esperar. El soporte y las devoluciones son parte del producto. Define plazos de respuesta realistas, una forma de reportar problemas y un proceso de reembolso acorde con la ley local. Usa las dudas repetidas para mejorar instrucciones, pero no publiques datos de clientes.",
+   "board": "<div class='big'>Soporte, reseñas y mejora continua</div><div class='insight'>Canal y horario claros</div>"
   },
   {
    "title": "Preguntas repetidas",
-   "say": "Si varias personas preguntan lo mismo, revisa instrucciones y diseño antes de culpar al cliente. Describe un caso reciente con contexto, frecuencia y consecuencia. Pregunta qué intentó la persona y qué le costó. Evita preguntar si compraría una idea hipotética sin mostrar condiciones reales. Ejemplo: Duda frecuente señala fricción. Anota quién experimenta el problema y cuándo volvió a ocurrir.",
-   "board": "<div class='big'>Preguntas repetidas</div><div class=\"coins\"><span data-at='4'>Duda frecuente señala fricción</span><span data-at='4'>Ejemplo: Duda frecuente señala fricción.</span><span data-at='5'>Anota quién experimenta el problema y cuándo volvió</span></div>"
+   "say": "Empecemos por el concepto. Si varias personas preguntan lo mismo, revisa instrucciones y diseño antes de culpar al cliente. Una duda repetida señala dónde las instrucciones fallan.",
+   "board": "<div class='big'>Preguntas repetidas</div><div class='insight'>Duda frecuente señala fricción</div>"
   },
   {
    "title": "Caso de activación",
-   "say": "Seis de 30 clientes preguntan cómo empezar; mejora bienvenida y vuelve a medir consultas en el siguiente periodo. Registra lo que escuchas sin adornar. Distingue cita, patrón e interpretación; una anécdota ayuda a formular una hipótesis, pero no permite concluir que todo el mercado actúa igual. Ejemplo: 6 de 30 = 20% con fricción inicial. Guarda las respuestas sin datos personales y separa observación de interpretación.",
-   "board": "<div class='big'>Caso de activación</div><div class=\"coins\"><span data-at='3'>6 de 30 = 20% con fricción inicial</span><span data-at='3'>Ejemplo: 6 de 30 = 20% con fricción inicial.</span><span data-at='4'>Guarda las respuestas sin datos personales y separa</span></div>"
+   "say": "Con esa base, observemos una distinción importante. Seis de 30 clientes preguntan cómo empezar; mejora bienvenida y vuelve a medir consultas en el siguiente periodo. Al sustituir los datos, el cálculo queda así: 6 de 30 = 20% con fricción inicial. Mide pocos indicadores conectados con la hipótesis: activación, uso, pago, reembolso y recomendación voluntaria. Define su fórmula y periodo. Si una métrica sube pero también suben quejas o devoluciones, investiga antes de llamarlo éxito.",
+   "board": "<div class='big'>Caso de activación</div><div class='formula' data-at='2'>6 de 30 = 20% con fricción inicial</div>"
   },
   {
    "title": "Reembolsos",
-   "say": "Registra razones de reembolso y procesa según términos y ley local. No hagas difícil ejercer derechos. Prueba la hipótesis más riesgosa primero. Si la demanda es incierta, un prototipo o una oferta transparente puede enseñar más que varias semanas construyendo funciones invisibles para usuarios. Ejemplo: Reembolso como dato y derecho. Define qué acción cuenta como evidencia y qué resultado sería insuficiente.",
-   "board": "<div class='big'>Reembolsos</div><div class=\"coins\"><span data-at='4'>Reembolso como dato y derecho</span><span data-at='4'>Ejemplo: Reembolso como dato y derecho.</span><span data-at='5'>Define qué acción cuenta como evidencia y qué</span></div>"
+   "say": "Ahora veamos cómo se calcula. Registra razones de reembolso y procesa según términos y ley local. No hagas difícil ejercer derechos.",
+   "board": "<div class='big'>Reembolsos</div><div class='insight'>Reembolso como dato y derecho</div>"
   },
   {
    "title": "Reseñas honestas",
-   "say": "Pide opinión sin condicionar recompensa a una reseña positiva. No inventes testimonios ni edites citas engañosamente. Protege la confianza: explica qué funciona, qué está en prueba y qué soporte existe. Si recibes un pago, cumple lo anunciado y ofrece una salida clara cuando no puedas entregar. Ejemplo: Opinión genuina y voluntaria. Prueba que una persona completa la tarea antes de añadir funciones.",
-   "board": "<div class='big'>Reseñas honestas</div><div class=\"coins\"><span data-at='4'>Opinión genuina y voluntaria</span><span data-at='4'>Ejemplo: Opinión genuina y voluntaria.</span><span data-at='5'>Prueba que una persona completa la tarea antes</span></div>"
+   "say": "Sigamos el proceso con los datos del caso. Pide opinión sin condicionar recompensa a una reseña positiva. No inventes testimonios ni edites citas engañosamente. Un producto digital entrega información, herramientas o acceso mediante tecnología; no significa que sea fácil de vender ni que no tenga costos. El valor surge cuando resuelve un problema concreto para personas identificables y puede entregarse de forma confiable.",
+   "board": "<div class='big'>Reseñas honestas</div><div class='insight'>Opinión genuina y voluntaria</div>"
   },
   {
    "title": "Privacidad",
-   "say": "Solicita permiso antes de compartir casos y elimina datos identificables. Una reseña pública no autoriza usar otros datos. El costo de adquirir clientes y atenderlos debe caber en el precio y en tu capacidad. No uses un supuesto de ventas altas para justificar un gasto que no podrías sostener. Ejemplo: Consentimiento específico. Incluye soporte, reembolsos e impuestos al estimar el margen por venta.",
-   "board": "<div class='big'>Privacidad</div><div class=\"coins\"><span data-at='4'>Consentimiento específico</span><span data-at='4'>Ejemplo: Consentimiento específico.</span><span data-at='5'>Incluye soporte, reembolsos e impuestos al estimar</span></div>"
+   "say": "El resultado por sí solo no cuenta toda la historia. Solicita permiso antes de compartir casos y elimina datos identificables. Una reseña pública no autoriza usar otros datos.",
+   "board": "<div class='big'>Privacidad</div><div class='insight'>Consentimiento específico</div>"
   },
   {
    "title": "Mejora continua",
-   "say": "Ordena mejoras por frecuencia, impacto y esfuerzo. Informa cambios relevantes a clientes actuales. Mide acciones relacionadas con valor: tarea completada, acceso, uso, pago autorizado y resolución de problemas. Visitas y seguidores pueden ayudar a diagnosticar, pero no prueban por sí solos una empresa sostenible. Ejemplo: Prioriza problema repetido. Confirma el flujo de error y la salida manual antes de automatizar.",
-   "board": "<div class='big'>Mejora continua</div><div class=\"coins\"><span data-at='4'>Prioriza problema repetido</span><span data-at='4'>Ejemplo: Prioriza problema repetido.</span><span data-at='5'>Confirma el flujo de error y la salida manual antes</span></div>"
+   "say": "Comparemos las opciones con el mismo criterio. Ordena mejoras por frecuencia, impacto y esfuerzo. Informa cambios relevantes a clientes actuales. Una entrevista sirve para aprender de experiencias reales, no para presionar a alguien a elogiar tu idea. Pregunta por la última vez que ocurrió el problema, el costo de la solución actual y qué intentó la persona. Registra frases y patrones, protegiendo sus datos.",
+   "board": "<div class='big'>Mejora continua</div><div class='insight'>Prioriza problema repetido</div>"
   },
   {
    "title": "Incidentes",
-   "say": "Documenta errores, alcance y resolución; comunica con claridad si se afecta acceso o información personal. Una herramienta automática es útil cuando sus excepciones están previstas. Diseña estados de error, avisos y una vía humana de recuperación; un flujo rápido que abandona clientes no es una buena entrega. Ejemplo: Respuesta temprana y transparente. Mide acciones de personas pertinentes, no solo el volumen de visitas.",
-   "board": "<div class='big'>Incidentes</div><div class=\"coins\"><span data-at='3'>Respuesta temprana y transparente</span><span data-at='3'>Ejemplo: Respuesta temprana y transparente.</span><span data-at='4'>Mide acciones de personas pertinentes</span></div>"
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Documenta errores, alcance y resolución; comunica con claridad si se afecta acceso o información personal.",
+   "board": "<div class='big'>Incidentes</div><div class='insight'>Respuesta temprana y transparente</div>"
   },
   {
    "title": "Indicadores de servicio",
-   "say": "Mide tiempo de respuesta, resolución, uso y reembolso con periodos comparables. No sustituyas escucha por puntuación. Recoge solo información necesaria y comunica el uso. Protege cuentas, propiedad intelectual y datos de clientes; consulta normas de privacidad y venta digital vigentes en tu jurisdicción. Ejemplo: Métrica más contexto cualitativo. Agrupa dudas repetidas y protege la identidad de quienes las plantearon.",
-   "board": "<div class='big'>Indicadores de servicio</div><div class=\"coins\"><span data-at='4'>Métrica más contexto cualitativo</span><span data-at='4'>Ejemplo: Métrica más contexto cualitativo.</span><span data-at='5'>Agrupa dudas repetidas y protege la identidad</span></div>"
+   "say": "Pongamos este razonamiento a prueba con un caso. Mide tiempo de respuesta, resolución, uso y reembolso con periodos comparables. No sustituyas escucha por puntuación. Mide visitas pertinentes y tareas completadas por canal; el alcance alto sin intención de compra no valida la propuesta. El producto mínimo viable es la versión más pequeña que permite comprobar una hipótesis importante. No significa entregar algo inseguro o incompleto sin advertirlo. Retira funciones que no ayudan a resolver el problema y conserva las necesarias para una experiencia útil.",
+   "board": "<div class='big'>Indicadores de servicio</div><div class='insight'>Métrica más contexto cualitativo</div>"
   },
   {
    "title": "Retención",
-   "say": "La continuidad debe venir de valor sostenido, no de obstáculos para cancelar. Revisa renovaciones y recordatorios. Los comentarios ayudan si vuelven a una decisión concreta. Agrupa patrones, prioriza por impacto y prueba una mejora. No persigas cada solicitud aislada ni escondas reseñas negativas legítimas. Si 6 de 30 clientes preguntan cómo iniciar, mejora la bienvenida y vuelve a medir consultas y activación durante el siguiente periodo. Ejemplo: Fidelidad voluntaria. Asigna presupuesto, responsable y condición de pausa antes de publicar.",
-   "board": "<div class='big'>Retención</div><div class=\"coins\"><span data-at='5'>Si 6 de 30 clientes preguntan cómo iniciar</span><span data-at='6'>Fidelidad voluntaria</span><span data-at='6'>Ejemplo: Fidelidad voluntaria.</span><span data-at='7'>Asigna presupuesto</span></div>"
+   "say": "Hay una confusión frecuente que conviene despejar. La continuidad debe venir de valor sostenido, no de obstáculos para cancelar. Revisa renovaciones y recordatorios.",
+   "board": "<div class='big'>Retención</div><div class='insight'>Fidelidad voluntaria</div>"
   },
   {
    "title": "Aprendizaje",
-   "say": "Convierte cada comentario en hipótesis y prueba una mejora. No asumas que una opinión aislada representa a todo el mercado. Al revisar, incluye reembolsos, soporte, impuestos y tiempo propio. Ingreso bruto no es utilidad. Si la propuesta no cubre obligaciones y no resuelve una necesidad, cambiar o detenerse es válido. Ejemplo: Comentario → hipótesis → prueba. Compara el resultado con la hipótesis y conserva el periodo de medición.",
-   "board": "<div class='big'>Aprendizaje</div><div class=\"coins\"><span data-at='5'>Comentario → hipótesis → prueba</span><span data-at='6'>Compara el resultado con la hipótesis y conserva</span></div>"
+   "say": "Con estas piezas, ya podemos decidir con criterio. Convierte cada comentario en hipótesis y prueba una mejora. No asumas que una opinión aislada representa a todo el mercado. Automatiza tareas repetidas después de entender el proceso manual. Un flujo de pago, acceso, bienvenida y soporte debe tener confirmaciones y una salida para excepciones. Si una integración falla, la persona necesita una manera clara de pedir ayuda y recuperar acceso.",
+   "board": "<div class='big'>Aprendizaje</div><div class='flow'><span>Comentario</span><span>hipótesis</span><span>prueba</span></div>"
   },
   {
    "title": "Cierre",
-   "say": "Soporte y reseñas ayudan a mejorar un producto cuando se manejan con empatía, consentimiento y datos. El propósito de un primer lanzamiento es entregar una solución pequeña y aprender con honestidad. No garantiza crecimiento; valida que puedes atender a alguien de forma útil y sostenible. Ejemplo: Escucha sin manipular. Programa una fecha de revisión para decidir si mejorar o detener el producto.",
-   "board": "<div class='big'>Cierre</div><div class=\"coins\"><span data-at='3'>Escucha sin manipular</span><span data-at='3'>Ejemplo: Escucha sin manipular.</span><span data-at='4'>Programa una fecha de revisión para decidir si</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Soporte y reseñas ayudan a mejorar un producto cuando se manejan con empatía, consentimiento y datos.",
+   "board": "<div class='big'>Cierre</div><div class='insight'>Escucha sin manipular</div>"
   }
  ],
  "questions": [

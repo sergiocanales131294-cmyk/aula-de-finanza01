@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Promesa irreal",
-   "say": "¡Bienvenido a la clase 9 del módulo 3! Hoy veremos «Estafas y falsas promesas de rentabilidad». La meta es comprenderlo, no memorizar términos. Retornos altos, fijos y sin riesgo son una señal para detenerse. Pide explicación documentada y verifica fuera del canal del vendedor. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Alta rentabilidad segura exige verificación. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
-   "board": "<div class='big'>Estafas y falsas promesas de rentabilidad</div><div class=\"coins\"><span data-at='7'>Alta rentabilidad segura exige verificación</span><span data-at='7'>Ejemplo: Alta rentabilidad segura exige</span><span data-at='8'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
+   "say": "¡Bienvenido a la clase 9 del módulo 3! Hoy veremos «Estafas y falsas promesas de rentabilidad». Partimos de una situación concreta: Una oferta promete 5 por ciento mensual fijo y pide transferir hoy a una billetera personal. La cifra y la urgencia requieren detenerse y verificar. Al terminar, podrás detectar garantías imposibles, presión, licencias falsas, esquemas piramidales, custodia opaca y solicitudes de claves o pagos extra. Retornos altos, fijos y sin riesgo son una señal para detenerse. Pide explicación documentada y verifica fuera del canal del vendedor. La promesa de retorno alto, fijo y sin riesgo no es evidencia. Verifica la licencia en el registro oficial, la identidad legal, la custodia y las reglas de retiro. No envíes fondos a una billetera indicada por un desconocido ni pagues para desbloquear una supuesta ganancia.",
+   "board": "<div class='big'>Estafas y falsas promesas de rentabilidad</div><div class='insight'>Alta rentabilidad segura exige verificación</div>"
   },
   {
    "title": "Urgencia y presión",
-   "say": "Contadores, amenazas de perder cupo o exigencia de transferir hoy intentan reducir tiempo de revisión. No envíes fondos bajo presión. Separa el hecho verificable de tu interpretación y de lo que todavía supones. Anota fuente, moneda, plazo y fecha. Esa disciplina evita que una cifra de publicidad se convierta en una conclusión personal. Ejemplo: La urgencia es señal de alerta. Guarda la fuente de la tasa y la fecha en que consultaste sus condiciones.",
-   "board": "<div class='big'>Urgencia y presión</div><div class=\"coins\"><span data-at='5'>La urgencia es señal de alerta</span><span data-at='5'>Ejemplo: La urgencia es señal de alerta.</span><span data-at='6'>Guarda la fuente de la tasa y la fecha en</span></div>"
+   "say": "Empecemos por el concepto. Contadores, amenazas de perder cupo o exigencia de transferir hoy intentan reducir tiempo de revisión. No envíes fondos bajo presión.",
+   "board": "<div class='big'>Urgencia y presión</div><div class='insight'>La urgencia es señal de alerta</div>"
   },
   {
    "title": "Licencia y entidad",
-   "say": "Busca razón social y autorización en el registro oficial de tu país. Un logo o certificado enviado por el promotor puede ser falso. Compara opciones en condiciones equivalentes. Usa el mismo monto, periodo, moneda y costos, e incluye un escenario desfavorable. Un cálculo exacto bajo supuestos débiles sigue siendo una estimación frágil. Ejemplo: Verifica registro en fuente oficial. Escribe qué pérdida puedes tolerar sin afectar obligaciones cercanas ni reserva.",
-   "board": "<div class='big'>Licencia y entidad</div><div class=\"coins\"><span data-at='5'>Verifica registro en fuente oficial</span><span data-at='5'>Ejemplo: Verifica registro en fuente oficial.</span><span data-at='6'>Escribe qué pérdida puedes tolerar sin afectar</span></div>"
+   "say": "Con esa base, observemos una distinción importante. Busca razón social y autorización en el registro oficial de tu país. Un logo o certificado enviado por el promotor puede ser falso. Cuando compares una alternativa, conserva el cálculo, la fuente y la fecha. Separa dato observado de hipótesis y vuelve a comprobar los cargos antes de ejecutar. Si no puedes responder una pregunta importante, deja la decisión pendiente en vez de improvisar.",
+   "board": "<div class='big'>Licencia y entidad</div><div class='insight'>Verifica registro en fuente oficial</div>"
   },
   {
    "title": "Caso de retorno",
-   "say": "Una oferta promete 5 por ciento mensual fijo y pide hoy una transferencia a billetera personal. Pausa y verifica entidad, contrato y custodia. Al revisar el ejemplo, pregunta quién paga, por qué y bajo qué condiciones. Si la respuesta depende de encontrar a otra persona que compre más caro, identifica la contraparte y la posibilidad de no poder salir. Ejemplo: 5% mensual fijo no es garantía legítima. Compara el costo total con una alternativa sencilla de liquidez conocida.",
-   "board": "<div class='big'>Caso de retorno</div><div class=\"coins\"><span data-at='4'>5% mensual fijo no es garantía legítima</span><span data-at='4'>Ejemplo: 5% mensual fijo no es garantía legítima.</span><span data-at='5'>Compara el costo total con una alternativa sencilla</span></div>"
+   "say": "Ahora veamos cómo se calcula. Una oferta promete 5 por ciento mensual fijo y pide hoy una transferencia a billetera personal. Pausa y verifica entidad, contrato y custodia.",
+   "board": "<div class='big'>Caso de retorno</div><div class='formula'>5% mensual fijo no es garantía legítima</div>"
   },
   {
    "title": "Esquemas piramidales",
-   "say": "Si el pago depende principalmente de reclutar nuevas personas y no de un producto verificable, el riesgo de esquema piramidal aumenta. La información histórica puede ilustrar variaciones, pero no establece qué ocurrirá. Revisa periodo, muestra y método; no extrapoles una racha favorable como si fuera una regla del activo. Ejemplo: Reclutamiento no prueba valor económico. Revisa posiciones superpuestas antes de afirmar que la cartera está diversificada.",
-   "board": "<div class='big'>Esquemas piramidales</div><div class=\"coins\"><span data-at='3'>Reclutamiento no prueba valor económico</span><span data-at='3'>Ejemplo: Reclutamiento no prueba valor económico.</span><span data-at='4'>Revisa posiciones superpuestas antes de afirmar</span></div>"
+   "say": "Sigamos el proceso con los datos del caso. Si el pago depende principalmente de reclutar nuevas personas y no de un producto verificable, el riesgo de esquema piramidal aumenta. No llames inversión a cualquier compra que esperas revender. Pregunta qué activo o flujo puede producir valor, quién lo respalda y qué condiciones podrían impedir recuperar el capital. Si no puedes explicarlo con palabras sencillas, pausa y estudia antes de comprometer dinero.",
+   "board": "<div class='big'>Esquemas piramidales</div><div class='insight'>Reclutamiento no prueba valor económico</div>"
   },
   {
    "title": "Custodia opaca",
-   "say": "Averigua dónde están los activos, quién controla claves y qué sucede si el servicio cierra. No entregues frases semilla. Piensa en la liquidez como una condición, no como un beneficio abstracto. Si aparece una necesidad urgente, vender puede implicar demora, descuento o penalidad; mantén una alternativa para obligaciones cercanas. Ejemplo: Sin custodia clara, no transfieras. Marca la fecha de uso del dinero y calcula cuánto acceso necesitas.",
-   "board": "<div class='big'>Custodia opaca</div><div class=\"coins\"><span data-at='4'>Sin custodia clara, no transfieras</span><span data-at='4'>Ejemplo: Sin custodia clara, no transfieras.</span><span data-at='5'>Marca la fecha de uso del dinero y calcula cuánto</span></div>"
+   "say": "El resultado por sí solo no cuenta toda la historia. Averigua dónde están los activos, quién controla claves y qué sucede si el servicio cierra. No entregues frases semilla.",
+   "board": "<div class='big'>Custodia opaca</div><div class='concepts'><span>Sin custodia clara</span><span>no transfieras</span></div>"
   },
   {
    "title": "Rendimientos simulados",
-   "say": "Un panel puede mostrar cifras sin que exista una inversión o retiro real. Intenta verificar documentos independientes y evita pagar cargos sorpresa. Evalúa también costos de conducta: una estrategia que requiere reaccionar cada hora puede inducir errores o no ser sostenible. Elige un proceso que puedas entender, registrar y revisar con calma. Ejemplo: Saldo en pantalla no demuestra fondos. Espera el intervalo definido antes de responder a una subida o caída.",
-   "board": "<div class='big'>Rendimientos simulados</div><div class=\"coins\"><span data-at='4'>Saldo en pantalla no demuestra fondos</span><span data-at='4'>Ejemplo: Saldo en pantalla no demuestra fondos.</span><span data-at='5'>Espera el intervalo definido antes de responder</span></div>"
+   "say": "Comparemos las opciones con el mismo criterio. Un panel puede mostrar cifras sin que exista una inversión o retiro real. Intenta verificar documentos independientes y evita pagar cargos sorpresa. Los nombres de los activos no describen por sí solos su riesgo. Mira qué derechos recibes, quién custodia, cómo se valora y qué mercado permite vender. La liquidez mostrada en una pantalla puede desaparecer, especialmente durante tensión o baja negociación.",
+   "board": "<div class='big'>Rendimientos simulados</div><div class='insight'>Saldo en pantalla no demuestra fondos</div>"
   },
   {
    "title": "Suplantación",
-   "say": "Comprueba dominios y teléfonos por una fuente independiente. No uses enlaces recibidos por mensaje ni compartas códigos temporales. Antes de actuar, comprueba quién custodia los fondos y qué recurso tienes si surge una disputa. Un intermediario puede fallar, cambiar términos o limitar retiros; verifica documentos y jurisdicción. Ejemplo: Entra por canal conocido. Incluye cargos e impuestos aplicables en el registro de cada operación.",
-   "board": "<div class='big'>Suplantación</div><div class=\"coins\"><span data-at='4'>Entra por canal conocido</span><span data-at='4'>Ejemplo: Entra por canal conocido.</span><span data-at='5'>Incluye cargos e impuestos aplicables en el registro</span></div>"
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Comprueba dominios y teléfonos por una fuente independiente. No uses enlaces recibidos por mensaje ni compartas códigos temporales.",
+   "board": "<div class='big'>Suplantación</div><div class='insight'>Entra por canal conocido</div>"
   },
   {
    "title": "Pago para liberar ganancias",
-   "say": "Exigir otro depósito para pagar impuestos, seguro o desbloqueo puede ser una segunda estafa. Consulta a entidad y autoridad oficial. No busques una respuesta universal. Dos personas con ingresos, dependientes, deudas y fechas distintas pueden necesitar decisiones diferentes. Este material enseña criterios generales, no reemplaza una recomendación regulada personalizada. Ejemplo: No pagues cargos inesperados para retirar. Verifica licencias y custodia sin usar enlaces enviados por el promotor.",
-   "board": "<div class='big'>Pago para liberar ganancias</div><div class=\"coins\"><span data-at='5'>No pagues cargos inesperados para retirar</span><span data-at='5'>Ejemplo: No pagues cargos inesperados para retirar.</span><span data-at='6'>Verifica licencias y custodia sin usar enlaces</span></div>"
+   "say": "Pongamos este razonamiento a prueba con un caso. Exigir otro depósito para pagar impuestos, seguro o desbloqueo puede ser una segunda estafa. Consulta a entidad y autoridad oficial. La diversificación reduce el peso de un evento específico, pero no impide que varios activos caigan al mismo tiempo. No cuentes posiciones parecidas como diversificación suficiente. Revisa fuentes de riesgo, sectores, países y monedas con una medida coherente.",
+   "board": "<div class='big'>Pago para liberar ganancias</div><div class='insight'>No pagues cargos inesperados para retirar</div>"
   },
   {
    "title": "Proteger pruebas",
-   "say": "Guarda mensajes, comprobantes y fechas; contacta banco, plataforma y autoridad por canales oficiales si sospechas fraude. Una vez definida la regla, registra por qué la elegiste y qué evento la cambiaría. No conviertas cada variación pequeña en una orden; revisa cuando haya nueva información relevante o cambie tu situación. Una oferta promete 5 por ciento mensual fijo y pide transferir hoy a una billetera personal. La cifra y la urgencia requieren detenerse y verificar. Ejemplo: Documenta y reporta pronto. Registra los límites de tu política y quién está autorizado a modificarlos.",
-   "board": "<div class='big'>Proteger pruebas</div><div class=\"coins\"><span data-at='3'>Una oferta promete 5 por ciento mensual fijo y pide</span><span data-at='5'>Documenta y reporta pronto</span><span data-at='5'>Ejemplo: Documenta y reporta pronto.</span><span data-at='6'>Registra los límites de tu política y quién está</span></div>"
+   "say": "Hay una confusión frecuente que conviene despejar. Guarda mensajes, comprobantes y fechas; contacta banco, plataforma y autoridad por canales oficiales si sospechas fraude.",
+   "board": "<div class='big'>Proteger pruebas</div><div class='insight'>Documenta y reporta pronto</div>"
   },
   {
    "title": "Asesoría independiente",
-   "say": "Busca orientación sin conflicto de interés y no tomes como prueba el testimonio de quien gana comisión por captar fondos. Al cerrar, explica la decisión en una frase y señala el riesgo principal. Si necesitas usar palabras que no entiendes o no puedes describir la posible pérdida, todavía falta investigar. Ejemplo: Confirma incentivos y credenciales. Revisa la decisión con datos nuevos, no con una promesa de rendimiento.",
-   "board": "<div class='big'>Asesoría independiente</div><div class=\"coins\"><span data-at='3'>Confirma incentivos y credenciales</span><span data-at='3'>Ejemplo: Confirma incentivos y credenciales.</span><span data-at='4'>Revisa la decisión con datos nuevos</span></div>"
+   "say": "Con estas piezas, ya podemos decidir con criterio. Busca orientación sin conflicto de interés y no tomes como prueba el testimonio de quien gana comisión por captar fondos. Una caída temporal puede sentirse como una pérdida definitiva y una subida reciente puede parecer permanente. Antes de actuar, vuelve a tu objetivo y a las razones registradas. No tomes decisiones por presión, publicaciones virales o temor a quedarte fuera.",
+   "board": "<div class='big'>Asesoría independiente</div><div class='insight'>Confirma incentivos y credenciales</div>"
   },
   {
    "title": "Cierre",
-   "say": "La mejor protección puede ser no participar. No hay obligación de invertir; conserva privacidad y verifica cada dato antes de transferir. La práctica de hoy es educativa. Puedes usar cifras ficticias y no hace falta invertir ni compartir datos personales para completar el ejercicio. La prioridad es entender el proceso y reconocer límites. Ejemplo: Detente si la oferta no se puede verificar. Conserva una alternativa si el resultado o el acceso no cumplen lo esperado.",
-   "board": "<div class='big'>Cierre</div><div class=\"coins\"><span data-at='5'>Detente si la oferta no se puede verificar</span><span data-at='5'>Ejemplo: Detente si la oferta no se puede verificar.</span><span data-at='6'>Conserva una alternativa si el resultado o el acceso</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. La mejor protección puede ser no participar. No hay obligación de invertir; conserva privacidad y verifica cada dato antes de transferir.",
+   "board": "<div class='big'>Cierre</div><div class='insight'>Detente si la oferta no se puede verificar</div>"
   }
  ],
  "questions": [

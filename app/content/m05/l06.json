@@ -4,64 +4,64 @@
  "video_url": "",
  "steps": [
   {
-   "title": "La decisión que vamos a resolver",
-   "say": "¡Bienvenido a la clase 6 del módulo 5! Hoy veremos «Herramientas y automatización». Lo veremos sin prisa y cerraremos con un ejemplo práctico. Automatiza una tarea repetible después de probar fallos, duplicados, permisos y recuperación manual. Al terminar, podrás elegir herramientas por una tarea y un volumen reales, evaluar seguridad, costo total, exportación de datos, respaldo y ruta manual ante fallos. En «Herramientas y automatización», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>Herramientas y automatización</div><div class=\"coins\"><span data-at='3'>Automatiza una tarea repetible después de probar</span></div>"
+   "title": "Tarea antes de herramienta",
+   "say": "¡Bienvenido a la clase 6 del módulo 5! Hoy veremos «Herramientas y automatización». Partimos de una situación concreta: Una tienda automatiza confirmaciones de pago, pero debe revisar pedidos duplicados y disponer de una forma de corregir un acceso que no se entregó. Al terminar, podrás elegir herramientas por una tarea y un volumen reales, evaluar seguridad, costo total, exportación de datos, respaldo y ruta manual ante fallos. Describe el proceso manual, quién lo realiza, cuánto tarda y en qué punto ocurren errores antes de buscar software.",
+   "board": "<div class='big'>Herramientas y automatización</div><div class='flow'><span>Problema medido</span><span>herramienta</span></div>"
   },
   {
-   "title": "La idea central",
-   "say": "La meta de esta clase es elegir herramientas por una tarea y un volumen reales, evaluar seguridad, costo total, exportación de datos, respaldo y ruta manual ante fallos. Automatiza una tarea repetible después de probar fallos, duplicados, permisos y recuperación manual. Al estudiar «Herramientas y automatización», no basta con que la idea suene atractiva: identifica qué hechos sostienen la decisión en tu caso. Explica «Herramientas y automatización» con tus palabras; una definición clara te ayuda a detectar cuándo falta un dato.",
-   "board": "<div class='big'>La idea central</div><div class=\"coins\"><span data-at='0'>La meta de esta clase es elegir herramientas por</span><span data-at='1'>Automatiza una tarea repetible después de probar</span></div>"
+   "title": "Requisitos reales",
+   "say": "Empecemos por el concepto. Prioriza funciones necesarias y define qué información debe entrar, quién puede verla y qué resultado debe salir.",
+   "board": "<div class='big'>Requisitos reales</div><div class='flow'><span>Entrada</span><span>regla</span><span>salida</span></div>"
   },
   {
-   "title": "Los datos del caso",
-   "say": "Trabajemos con esta situación: Una tienda automatiza confirmaciones de pago, pero debe revisar pedidos duplicados y disponer de una forma de corregir un acceso que no se entregó. En «Herramientas y automatización», distingue qué sabemos, qué falta y quién puede confirmar cada dato. Para «Herramientas y automatización», marca la fuente y fecha de cada estimación; no la presentes como comprobante.",
-   "board": "<div class='big'>Los datos del caso</div><div class=\"coins\"><span data-at='0'>Trabajemos con esta situación: Una tienda</span><span data-at='1'>En «Herramientas y automatización», distingue</span></div>"
+   "title": "Costo total",
+   "say": "Con esa base, observemos una distinción importante. Suma suscripción, configuración, capacitación, integración, comisiones y tiempo de mantenimiento. Escribe requisitos antes de elegir software: tarea, usuarios, permisos, datos, costo y resultado esperado. Una lista corta permite comparar alternativas sin dejarse guiar por funciones vistosas que no resuelven el cuello de botella medido.",
+   "board": "<div class='big'>Costo total</div><div class='formula'>Costo total = licencia + operación</div>"
   },
   {
-   "title": "Una ruta clara para analizarlo",
-   "say": "Primero identifica el objetivo; después ordena cifras, fechas y responsables. Al analizar «Herramientas y automatización», compara una alternativa y anota qué condición cambiaría la respuesta. Para «Herramientas y automatización», usa el mismo monto, periodo y criterio al comparar. Antes de comparar opciones para «Herramientas y automatización», define el criterio; no lo cambies después de ver cuál parece conveniente.",
-   "board": "<div class='big'>Una ruta clara para analizarlo</div><div class=\"coins\"><span data-at='0'>Primero identifica el objetivo; después ordena</span><span data-at='1'>Al analizar «Herramientas y automatización»</span></div>"
+   "title": "Seguridad y acceso",
+   "say": "Ahora veamos cómo se calcula. Usa permisos por función, autenticación segura y revisiones de acceso cuando una persona deja el equipo.",
+   "board": "<div class='big'>Seguridad y acceso</div><div class='insight'>Acceso mínimo necesario</div>"
   },
   {
-   "title": "El ejemplo sobre la pizarra",
-   "say": "Miremos el caso otra vez: Una tienda automatiza confirmaciones de pago, pero debe revisar pedidos duplicados y disponer de una forma de corregir un acceso que no se entregó. En el ejemplo de «Herramientas y automatización», separa lo calculable de lo que exige verificar una regla o documento. Explica el ejemplo de «Herramientas y automatización» con tus palabras y nombra el supuesto que sostiene el resultado. En «Herramientas y automatización», conserva los datos que contradicen el supuesto; ocultarlos exageraría la seguridad del ejemplo.",
-   "board": "<div class='big'>El ejemplo sobre la pizarra</div><div class=\"coins\"><span data-at='0'>Miremos el caso otra vez: Una tienda automatiza</span><span data-at='1'>En el ejemplo de «Herramientas y</span></div>"
+   "title": "Prueba pequeña",
+   "say": "Sigamos el proceso con los datos del caso. Conecta primero un flujo de bajo riesgo y compara resultados automáticos con una revisión manual. Una tienda puede confirmar el pago y entregar acceso, pero también puede duplicar un pedido o fallar al enviar el correo. Diseña esos estados antes de automatizar: quién detecta el error, cómo se corrige y cómo recibe ayuda el cliente.",
+   "board": "<div class='big'>Prueba pequeña</div><div class='flow'><span>Piloto</span><span>comparación manual</span></div>"
   },
   {
-   "title": "Qué significa el resultado",
-   "say": "En la pizarra queda: Pago confirmado → acceso entregado → revisión de duplicados y canal de corrección. El cálculo de «Herramientas y automatización» describe este caso bajo ciertos supuestos; no es una promesa ni una respuesta universal. Antes de aplicar el cálculo de «Herramientas y automatización», comprueba unidades, signos, fechas y base. Al recalcular «Herramientas y automatización», conserva moneda y periodo; si cambia una unidad, vuelve a hacer la cuenta.",
-   "board": "<div class='big'>Qué significa el resultado</div><div class='formula' data-at='0'>Pago confirmado → acceso entregado → revisión de duplicados y canal de corrección</div><div class=\"coins\"><span data-at='1'>El cálculo de «Herramientas y automatización»</span><span data-at='2'>Antes de aplicar el cálculo de «Herramientas y</span></div>"
+   "title": "Errores y excepciones",
+   "say": "El resultado por sí solo no cuenta toda la historia. Ensaya pagos duplicados, correo fallido y pérdida de conexión; registra quién detecta y corrige cada caso.",
+   "board": "<div class='big'>Errores y excepciones</div><div class='flow'><span>Error detectado</span><span>responsable</span><span>arreglo</span></div>"
   },
   {
-   "title": "El límite que evita una mala conclusión",
-   "say": "El caso de «Herramientas y automatización» ilustra una decisión, pero no demuestra que el resultado se repetirá en otro contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Herramientas y automatización», si una consecuencia es difícil de revertir, solicita revisión antes de actuar.",
-   "board": "<div class='big'>El límite que evita una mala conclusión</div><div class=\"coins\"><span data-at='0'>El caso de «Herramientas y automatización»</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Datos y exportación",
+   "say": "Comparemos las opciones con el mismo criterio. Comprueba si puedes exportar registros en un formato utilizable y cuánto tiempo conserva la plataforma la información.",
+   "board": "<div class='big'>Datos y exportación</div><div class='flow'><span>Datos portables</span><span>respaldo</span></div>"
   },
   {
-   "title": "Qué evidencia guardar",
-   "say": "Guarda contratos, facturas, estados de pago, conciliaciones y fecha de cada decisión. Para «Herramientas y automatización», vincula cada documento con una cifra, decisión, periodo o requisito; así otra persona puede reconstruir el análisis. Al archivar «Herramientas y automatización», evita guardar claves junto al expediente o compartirlo por un canal no verificado.",
-   "board": "<div class='big'>Qué evidencia guardar</div><div class=\"coins\"><span data-at='0'>Guarda contratos, facturas, estados de pago</span><span data-at='1'>Para «Herramientas y automatización», vincula</span></div>"
+   "title": "Ruta manual",
+   "say": "Cambiemos un supuesto y observemos qué se modifica. Define cómo operar temporalmente si la herramienta deja de funcionar, sin exponer datos ni perder pedidos.",
+   "board": "<div class='big'>Ruta manual</div><div class='insight'>Alternativa manual documentada</div>"
   },
   {
-   "title": "Pausa: ahora te toca decidir",
-   "say": "En el caso de «Herramientas y automatización», haz una pausa: ¿qué comprobarías primero y qué dato te haría cambiar de decisión? Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Herramientas y automatización», ¿cuál sería tu primer paso y a quién pedirías confirmación si falta información?",
-   "board": "<div class='big'>Pausa: ahora te toca decidir</div><div class=\"coins\"><span data-at='0'>En el caso de «Herramientas y automatización»</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Tiempo recuperado",
+   "say": "Pongamos este razonamiento a prueba con un caso. Compara tiempo de gestión antes y después, incluyendo corrección de fallos y atención al cliente. El costo real incluye configuración, capacitación, integración, mantenimiento, tiempo de corregir fallos y posibilidad de exportar datos. Comienza con un flujo de bajo riesgo y compara la salida automática con una revisión manual antes de delegar operaciones críticas.",
+   "board": "<div class='big'>Tiempo recuperado</div><div class='formula'>Ahorro neto = tiempo útil − soporte</div>"
   },
   {
-   "title": "El error frecuente",
-   "say": "Un error sería resolver «Herramientas y automatización» con una etiqueta, una cifra aislada o una recomendación sin contexto. Una proyección no prueba demanda ni caja futura. Separa el dato observado del supuesto y define cuándo pausar. En «Herramientas y automatización», una promesa urgente o una garantía absoluta exige detenerse y verificar la fuente.",
-   "board": "<div class='big'>El error frecuente</div><div class=\"coins\"><span data-at='0'>Un error sería resolver «Herramientas y</span><span data-at='1'>Una proyección no prueba demanda ni caja futura.</span></div>"
+   "title": "Rentabilidad de automatizar",
+   "say": "Hay una confusión frecuente que conviene despejar. Contrasta el valor del tiempo recuperado con suscripción, implementación y errores durante el mismo periodo.",
+   "board": "<div class='big'>Rentabilidad de automatizar</div><div class='formula'>Beneficio neto = ahorro − costo</div>"
   },
   {
-   "title": "Lista antes de actuar",
-   "say": "Antes de ejecutar «Herramientas y automatización», comprueba dato y fecha, regla aplicable y responsable del siguiente paso. Para «Herramientas y automatización», si falta autorización, requisito local o protección de gastos esenciales, pausa antes de comprometerte. Si «Herramientas y automatización» no está claro, la decisión aún no está lista para ejecutarse.",
-   "board": "<div class='big'>Lista antes de actuar</div><div class=\"coins\"><span data-at='0'>Antes de ejecutar «Herramientas y</span><span data-at='1'>Para «Herramientas y automatización», si falta</span></div>"
+   "title": "Elegir y documentar",
+   "say": "Con estas piezas, ya podemos decidir con criterio. Selecciona la opción que resuelve el cuello medido, con contrato, responsable y salida clara si deja de convenir. El piloto debe tener un límite, una alternativa manual y una manera de recuperar datos. Si el sistema falla, documenta quién toma pedidos y cómo evita duplicados. La automatización se amplía solo después de verificar precisión y atención al cliente.",
+   "board": "<div class='big'>Elegir y documentar</div><div class='flow'><span>Necesidad</span><span>costo</span><span>salida</span></div>"
   },
   {
-   "title": "Cierre: una acción concreta",
-   "say": "Quédate con esto: Automatiza una tarea repetible después de probar fallos, duplicados, permisos y recuperación manual. Elige una cifra o proceso real, documenta su fuente y fija una fecha para revisar el resultado. Para «Herramientas y automatización», programa una revisión con fecha y pregunta concreta, no solo con la intención de volver a verlo.",
-   "board": "<div class='big'>Cierre: una acción concreta</div><div class=\"coins\"><span data-at='0'>Quédate con esto: Automatiza una tarea repetible</span><span data-at='1'>Elige una cifra o proceso real, documenta su</span></div>"
+   "title": "Revisión trimestral",
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Cada trimestre confirma que la herramienta siga siendo útil, segura, accesible y compatible con el volumen actual.",
+   "board": "<div class='big'>Revisión trimestral</div><div class='concepts'><span>Medir</span><span>revisar</span><span>ajustar</span></div>"
   }
  ],
  "questions": [
