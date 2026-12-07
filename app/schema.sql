@@ -21,7 +21,8 @@ CREATE TABLE IF NOT EXISTS users (
     course_completed_at TEXT,
     alumni_until TEXT,
     ref_window_until TEXT,
-    admin_suspended INTEGER NOT NULL DEFAULT 0
+    admin_suspended INTEGER NOT NULL DEFAULT 0,
+    test_access INTEGER NOT NULL DEFAULT 0
 );
 
 -- Progreso de exámenes

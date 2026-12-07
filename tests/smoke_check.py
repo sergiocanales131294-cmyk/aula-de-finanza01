@@ -86,6 +86,14 @@ with tempfile.TemporaryDirectory() as td:
     assert main_module.lesson_data(8, 1)["title"] == "Qué es una holding"
     assert main_module.lesson_data(9, 1)["title"] == "Conectar estructura internacional y operación local"
     assert main_module.lesson_data(10, 1)["title"] == "Qué es patrimonio y cómo se mide"
+    test_student = {"email": main_module.TEST_STUDENT_EMAIL, "test_access": 1,
+                    "admin_suspended": 0, "sub_status": "none", "alumni_until": None,
+                    "ends_at": None, "course_completed_at": None, "ref_window_until": None}
+    assert main_module.is_test_student(test_student)
+    assert main_module.is_active(test_student)
+    assert main_module.can_open(test_student, set(), 10, 10)
+    assert not main_module.ref_eligible(test_student)
+    assert not main_module.is_active({**test_student, "admin_suspended": 1})
     with TestClient(app) as client:
         assert client.get("/healthz").status_code == 200
         assert client.get("/terminos").status_code == 200
@@ -254,7 +262,7 @@ with tempfile.TemporaryDirectory() as td:
         assert client.get("/curso", follow_redirects=False).status_code == 200
         with TestClient(app) as student:
             student_reg = student.post("/registro", headers={"Origin": "http://testserver"}, data={
-                "name":"Alumno de Prueba", "email":"alumno@example.com", "country":"Nicaragua",
+                "name":"Alumno de Prueba", "email":main_module.TEST_STUDENT_EMAIL, "country":"Nicaragua",
                 "password":"ClaveSegura123", "password2":"ClaveSegura123", "terms":"on"
             }, follow_redirects=False)
             assert student_reg.status_code == 303
@@ -264,4 +272,15 @@ with tempfile.TemporaryDirectory() as td:
             assert "Completar mi compra" in subscribe_page.text and "Mi curso" not in subscribe_page.text
             assert 'action="/pagar/stripe"' not in subscribe_page.text
             assert student.post("/pagar/stripe", headers={"Origin":"http://testserver"}, follow_redirects=False).status_code == 503
+            with get_db() as conn:
+                test_id = conn.execute("SELECT id FROM users WHERE email=?", (main_module.TEST_STUDENT_EMAIL,)).fetchone()["id"]
+            detail = client.get(f"/admin/usuario/{test_id}")
+            assert detail.status_code == 200 and "Habilitar curso completo para pruebas" in detail.text
+            enabled = client.post(f"/admin/usuario/{test_id}/acceso-prueba", headers={"Origin":"http://testserver"},
+                                  data={"enabled":"1"}, follow_redirects=False)
+            assert enabled.status_code == 303
+            test_course = student.get("/curso")
+            assert test_course.status_code == 200 and "Cuenta de prueba" in test_course.text
+            assert student.get("/leccion/10/10").status_code == 200
+            assert student.get("/admin/panel", follow_redirects=False).headers["location"] == "/curso"
 print("OK: esquema, health check, landing, muestra pública limitada, aula privada, CSRF de origen, registro, CMS, subida de imagen, pagos bloqueados sin datos/configuración legal, webhook HMAC e idempotencia")

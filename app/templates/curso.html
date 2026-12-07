@@ -3,7 +3,7 @@
   <div>
     <span class="eyebrow">Mi curso</span>
     <h1 style="margin:.2rem 0 .3rem">Ruta de aprendizaje</h1>
-    <p class="note" style="margin:0">Avanza en orden: cada módulo se abre al aprobar el anterior y cada clase al aprobar la anterior (80%).</p>
+    <p class="note" style="margin:0">{% if test_student %}Cuenta de prueba: todas las clases están abiertas para que recorras el curso como estudiante.{% else %}Avanza en orden: cada módulo se abre al aprobar el anterior y cada clase al aprobar la anterior (80%).{% endif %}</p>
   </div>
   <a class="btn ghost" href="/panel">Mi panel</a>
 </div>
