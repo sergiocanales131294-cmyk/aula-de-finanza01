@@ -1,5 +1,5 @@
 """Pruebas locales de humo. Ejecutar: python tests/smoke_check.py"""
-import os, sys, tempfile
+import json, os, sys, tempfile
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -23,6 +23,7 @@ class LandingStructureCheck(HTMLParser):
                 break
 assert first_sentences("Una frase. Dos! Tres?", 2) == "Una frase. Dos!"
 assert lesson_sample(1, 1, 2).startswith("¡Bienvenido a la clase 1 del módulo 1! Hoy veremos «Cómo funciona tu dinero».")
+assert json.loads((ROOT / "app/content/m01/l01.json").read_text(encoding="utf-8"))["steps"][0]["board"].startswith("<div class='big'>Cómo funciona tu dinero</div>")
 from tools.generate_lesson_audio import batches, clip_name, parse_steps, split_sentences, step_specs, token_budget
 assert split_sentences("Primera frase. Otra más, y sigue! ¿Una pregunta? Sí.") == ["Primera frase.", "Otra más, y sigue!", "¿Una pregunta?", "Sí."]
 assert split_sentences("El saldo subió 1.5 puntos. Luego bajó 0.25.") == ["El saldo subió 1.5 puntos.", "Luego bajó 0.25."]
@@ -78,6 +79,22 @@ with tempfile.TemporaryDirectory() as td:
             published = main_module.lesson_data(module_no, lesson_no)
             assert published is not None, f"Falta M{module_no} clase {lesson_no}"
             assert len(published["steps"]) == 12 and len(published["questions"]) == 14
+            official_title = main_module.CURSO[module_no - 1]["lessons"][lesson_no - 1]
+            assert published["steps"][0]["board"].startswith(f'<div class="big">{official_title}</div>'), (
+                f"El encabezado de M{module_no}L{lesson_no} no usa el título oficial"
+            )
+    # Un override persistido antiguo no debe volver a mostrar un subtítulo como encabezado.
+    stale = json.loads((ROOT / "app/content/m01/l08.json").read_text(encoding="utf-8"))
+    stale["steps"][0]["board"] = stale["steps"][0]["board"].replace(
+        "Metas financieras medibles", "Del deseo a una meta", 1
+    )
+    with get_db() as conn:
+        conn.execute("INSERT OR REPLACE INTO lesson_overrides(key,data_json,published) VALUES(?,?,1)",
+                     ("1-8", json.dumps(stale, ensure_ascii=False)))
+    stale_override_result = main_module.lesson_data(1, 8)
+    assert stale_override_result["steps"][0]["board"].startswith('<div class="big">Metas financieras medibles</div>')
+    with get_db() as conn:
+        conn.execute("DELETE FROM lesson_overrides WHERE key='1-8'")
     assert main_module._lesson_audio_phrases("El saldo subió 1.5 puntos. Luego bajó 0.25.") == ["El saldo subió 1.5 puntos.", "Luego bajó 0.25."]
     assert main_module.lesson_data(2, 1)["title"] == "Qué es el interés compuesto"
     assert main_module.lesson_data(3, 1)["title"] == "Qué es invertir y qué no es"

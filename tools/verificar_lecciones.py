@@ -5,6 +5,7 @@ import html, json, re, sys, unicodedata
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parent.parent/"app"/"content"
+COURSE=json.loads((ROOT/"curso.json").read_text(encoding="utf-8"))["modules"]
 errors=[]
 checked=0
 lesson_fingerprints={module:set() for module in range(1,11)}
@@ -43,12 +44,15 @@ for module in range(1,11):
             errors.append(f"{path.name}: contenido insuficiente ({words} palabras)")
         if any(len(step.get("say","").split()) < 20 for step in data.get("steps",[])):
             errors.append(f"{path.name}: un paso necesita más desarrollo oral")
+        official_title=COURSE[module-1]["lessons"][lesson_no-1]
+        if data.get("title")!=official_title:
+            errors.append(f"{path.name}: el título debe coincidir con el título oficial de curso.json")
         if data.get("steps"):
             first=data["steps"][0]
             opening=first.get("say","")
             opening_protected=re.sub(r"(?<=\d)\.(?=\d)","\x00",opening)
             opening_parts=[p.replace("\x00",".").strip() for p in re.findall(r"[^.!?]+[.!?]*",opening_protected) if p.strip()]
-            opening_topic=data["title"]
+            opening_topic=official_title
             expected_welcome=f"¡Bienvenido a la clase {lesson_no} del módulo {module}! Hoy veremos «{opening_topic}»."
             if not opening.lower().startswith(expected_welcome.lower()):
                 errors.append(f"{path.name}: debe dar la bienvenida con número de clase, módulo y tema")
@@ -78,11 +82,16 @@ for module in range(1,11):
                 errors.append(f"{path.name}: opciones duplicadas en {q.get('id')}")
             if not q.get("explanation"):
                 errors.append(f"{path.name}: falta explicación en pregunta {q.get('id')}")
-        for step in data.get("steps",[]):
+        for step_index,step in enumerate(data.get("steps",[])):
             say=step.get("say","")
             protected=re.sub(r"(?<=\d)\.(?=\d)","\x00",say)
             parts=[p.replace("\x00",".").strip() for p in re.findall(r"[^.!?]+[.!?]*",protected) if p.strip()]
             board=step.get("board","")
+            if step_index==0:
+                heading=re.search(r"<div\b[^>]*class=['\"]big['\"][^>]*>(.*?)</div>",board,re.I|re.S)
+                board_title=html.unescape(re.sub(r"<[^>]+>","",heading.group(1))).strip() if heading else ""
+                if board_title!=official_title:
+                    errors.append(f"{path.name}: la primera pizarra debe mostrar el título oficial de la clase")
             cues=[int(cue) for cue in re.findall(r"data-at=['\"](\d+)['\"]",board)]
             for cue in cues:
                 if cue>=len(parts):

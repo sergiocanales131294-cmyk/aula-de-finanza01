@@ -6,7 +6,7 @@
   {
    "title": "La fotografía del mes",
    "say": "¡Bienvenido a la clase 2 del módulo 1! Hoy veremos «Ingresos, gastos y flujo de caja». Lo veremos sin prisa y cerraremos con un ejemplo práctico. En la clase anterior vimos el dinero como un flujo. Hoy vamos a convertir esa idea en una fotografía que puedas leer y usar. El flujo de caja personal responde tres preguntas: cuánto dinero entra, cuánto sale y en qué fechas ocurre cada movimiento. No es una contabilidad complicada ni una evaluación moral. Es una herramienta para decidir antes de que el saldo te sorprenda. Imagina a Lucía, que recibe mil doscientos dólares al mes. Al mirar solo el saldo de hoy cree que va bien; cuando registra el mes completo descubre que sus gastos superan los ingresos por setenta dólares. Sin registro, ese déficit parece mala suerte. Con datos, puede identificar qué lo produce y corregirlo. En esta sesión aprenderás a construir el registro, clasificar movimientos, distinguir saldo de flujo y revisar el resultado con una rutina sencilla. Usa cifras de ejemplo o tuyas, sin compartir información sensible. Un dato pequeño, registrado correctamente, también puede cambiar tu decisión mensual.",
-   "board": "<div class='big'>La fotografía del mes</div><div class=\"coins\"><span data-at='8'>Imagina a Lucía, que recibe mil doscientos dólares</span></div>"
+   "board": "<div class='big'>Ingresos, gastos y flujo de caja</div><div class=\"coins\"><span data-at='8'>Imagina a Lucía, que recibe mil doscientos dólares</span></div>"
   },
   {
    "title": "Entradas y salidas reales",

@@ -340,8 +340,18 @@ def sanitize_board(value):
     parser.close()
     return "".join(parser.parts)
 
-def _prepare_lesson(data):
+def _prepare_lesson(data, official_title=None):
     if not isinstance(data, dict) or not isinstance(data.get("steps"), list): return None
+    if official_title and data["steps"] and isinstance(data["steps"][0], dict):
+        first = data["steps"][0]
+        board = str(first.get("board", ""))
+        heading = r"""(<div\b[^>]*class=['"][^'"]*\bbig\b[^'"]*['"][^>]*>).*?(</div>)"""
+        board, count = re.subn(heading, lambda match: match.group(1) + escape(official_title) + match.group(2),
+                               board, count=1, flags=re.IGNORECASE | re.DOTALL)
+        if not count:
+            board = f"<div class='big'>{escape(official_title)}</div>" + board
+        first["board"] = board
+        data["title"] = official_title
     for step in data["steps"]:
         if isinstance(step, dict):
             step["board"] = sanitize_board(step.get("board", ""))
@@ -352,6 +362,7 @@ def _prepare_lesson(data):
 def lesson_data(m, l):
     if not (1 <= int(m) <= len(CURSO) and 1 <= int(l) <= LESSONS_PER_MODULE):
         return None
+    official_title = CURSO[int(m) - 1]["lessons"][int(l) - 1]
     # Contenido gestionado desde /admin/contenido: si hay override, manda él.
     # published=0 despublica la lección; data_json reemplaza el archivo JSON.
     try:
@@ -362,7 +373,7 @@ def lesson_data(m, l):
             if not ov["published"]: return None
             if ov["data_json"]:
                 try:
-                    return _prepare_lesson(json.loads(ov["data_json"]))
+                    return _prepare_lesson(json.loads(ov["data_json"]), official_title=official_title)
                 except json.JSONDecodeError:
                     return None
     except sqlite3.OperationalError:
@@ -370,7 +381,7 @@ def lesson_data(m, l):
     p = BASE / "content" / f"m{m:02d}" / f"l{l:02d}.json"
     if not p.exists(): return None
     try:
-        return _prepare_lesson(json.loads(p.read_text("utf-8")))
+        return _prepare_lesson(json.loads(p.read_text("utf-8")), official_title=official_title)
     except (OSError, UnicodeDecodeError, json.JSONDecodeError):
         return None
 
