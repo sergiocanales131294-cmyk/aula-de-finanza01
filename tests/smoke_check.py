@@ -22,7 +22,7 @@ class LandingStructureCheck(HTMLParser):
                 self.stack = self.stack[:i]
                 break
 assert first_sentences("Una frase. Dos! Tres?", 2) == "Una frase. Dos!"
-assert lesson_sample(1, 1, 1).startswith("Hola, me alegra acompañarte hoy.")
+assert lesson_sample(1, 1, 2).startswith("¡Bienvenido a la clase 1 del módulo 1! Hoy veremos «Cómo funciona tu dinero».")
 from tools.generate_lesson_audio import batches, clip_name, parse_steps, split_sentences, step_specs, token_budget
 assert split_sentences("Primera frase. Otra más, y sigue! ¿Una pregunta? Sí.") == ["Primera frase.", "Otra más, y sigue!", "¿Una pregunta?", "Sí."]
 assert split_sentences("El saldo subió 1.5 puntos. Luego bajó 0.25.") == ["El saldo subió 1.5 puntos.", "Luego bajó 0.25."]
@@ -175,7 +175,7 @@ with tempfile.TemporaryDirectory() as td:
         assert client.get("/internal/audio-pipeline/source/1/1").status_code == 404
         pipeline_headers = {"Authorization": "Bearer test-audio-pipeline-token"}
         source_response = client.get("/internal/audio-pipeline/source/1/1", headers=pipeline_headers)
-        assert source_response.status_code == 200 and source_response.json()["steps"][0]["say"].startswith("Hola, me alegra acompañarte hoy.")
+        assert source_response.status_code == 200 and source_response.json()["steps"][0]["say"].startswith("¡Bienvenido a la clase 1 del módulo 1! Hoy veremos «Cómo funciona tu dinero».")
         assert source_response.json()["audio_storage_format"] == "phrase-sha256-v1"
         pipeline_upload = client.post("/internal/audio-pipeline/audio/1/1/1", headers={
             **pipeline_headers, "Content-Type": "audio/mpeg"}, content=fake_mp3)

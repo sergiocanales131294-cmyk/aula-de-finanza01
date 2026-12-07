@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "Hipótesis principal",
-   "say": "Qué gusto coincidir contigo. Empecemos por una idea clara. En esta sesión pondremos atención a «Crear tu producto mínimo viable». Lo veremos sin prisa y cerraremos con un ejemplo práctico. El MVP debe probar una hipótesis de valor, no imitar un producto grande con menos funciones. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: Una hipótesis prioritaria. Registra horas de creación además de pagos directos y costos de plataforma.",
-   "board": "<div class='big'>Hipótesis principal</div><div class=\"coins\"><span data-at='7'>Una hipótesis prioritaria</span><span data-at='7'>Ejemplo: Una hipótesis prioritaria.</span><span data-at='8'>Registra horas de creación además de pagos directos</span></div>"
+   "say": "¡Bienvenido a la clase 5 del módulo 4! Hoy veremos «Crear tu producto mínimo viable». Lo veremos sin prisa y cerraremos con un ejemplo práctico. El MVP debe probar una hipótesis de valor, no imitar un producto grande con menos funciones. Empieza por el trabajo que la persona intenta realizar. Un producto es una hipótesis sobre una solución; el formato, las funciones y el canal deben seguir a la evidencia del problema. Ejemplo: Una hipótesis prioritaria. Registra horas de creación además de pagos directos y costos de plataforma.",
+   "board": "<div class='big'>Hipótesis principal</div><div class=\"coins\"><span data-at='6'>Una hipótesis prioritaria</span><span data-at='6'>Ejemplo: Una hipótesis prioritaria.</span><span data-at='7'>Registra horas de creación además de pagos directos</span></div>"
   },
   {
    "title": "Tarea central",

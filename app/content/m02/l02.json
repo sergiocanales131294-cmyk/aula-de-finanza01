@@ -5,7 +5,7 @@
  "steps": [
   {
    "title": "Una estimación rápida",
-   "say": "Hola, me alegra acompañarte hoy. Hoy nos enfocaremos en «La regla del 72». Partiremos de lo esencial y lo llevaremos a un caso sencillo. La regla del 72 es una aproximación mental: divide 72 entre una tasa anual expresada como porcentaje para estimar cuántos años tardaría en duplicarse un capital si esa tasa se mantuviera y se reinvirtieran los rendimientos. A una tasa hipotética de seis por ciento, 72 dividido entre seis da cerca de doce años. La cuenta es rápida, no una promesa. Antes de usarla, identifica si la tasa es nominal o efectiva y recuerda que costos, impuestos, inflación y cambios de mercado afectan el resultado real.",
+   "say": "¡Bienvenido a la clase 2 del módulo 2! Hoy veremos «La regla del 72». Partiremos de lo esencial y lo llevaremos a un caso sencillo. La regla del 72 es una aproximación mental: divide 72 entre una tasa anual expresada como porcentaje para estimar cuántos años tardaría en duplicarse un capital si esa tasa se mantuviera y se reinvirtieran los rendimientos. A una tasa hipotética de seis por ciento, 72 dividido entre seis da cerca de doce años. La cuenta es rápida, no una promesa. Antes de usarla, identifica si la tasa es nominal o efectiva y recuerda que costos, impuestos, inflación y cambios de mercado afectan el resultado real.",
    "board": "<div class='big'>Una estimación rápida</div><div class=\"coins\"><span data-at='3'>La regla del 72 es una aproximación mental</span><span data-at='4'>A una tasa hipotética de seis por ciento</span><span data-at='6'>Antes de usarla, identifica si la tasa es nominal</span></div>"
   },
   {

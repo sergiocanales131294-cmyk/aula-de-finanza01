@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "Qué es un índice",
-   "say": "Qué gusto coincidir contigo. Empecemos por una idea clara. En esta sesión pondremos atención a «Fondos indexados y ETF». Lo veremos sin prisa y cerraremos con un ejemplo práctico. Un índice aplica reglas para seleccionar y ponderar activos. Revisa quién lo mantiene, qué contiene y con qué frecuencia cambia. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Índice = reglas de selección y ponderación. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
-   "board": "<div class='big'>Qué es un índice</div><div class=\"coins\"><span data-at='8'>Índice = reglas de selección y ponderación</span><span data-at='8'>Ejemplo: Índice = reglas de selección y ponderación.</span><span data-at='9'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
+   "say": "¡Bienvenido a la clase 4 del módulo 3! Hoy veremos «Fondos indexados y ETF». Lo veremos sin prisa y cerraremos con un ejemplo práctico. Un índice aplica reglas para seleccionar y ponderar activos. Revisa quién lo mantiene, qué contiene y con qué frecuencia cambia. Formula la decisión en una pregunta que puedas responder con datos: qué buscas, cuándo usarás el dinero y qué pérdida sería inaceptable. Un objetivo vago dificulta comparar opciones y evaluar después si la estrategia funcionó. Ejemplo: Índice = reglas de selección y ponderación. Anota el objetivo y vuelve a comprobarlo antes de aumentar el capital comprometido.",
+   "board": "<div class='big'>Qué es un índice</div><div class=\"coins\"><span data-at='7'>Índice = reglas de selección y ponderación</span><span data-at='7'>Ejemplo: Índice = reglas de selección y ponderación.</span><span data-at='8'>Anota el objetivo y vuelve a comprobarlo antes</span></div>"
   },
   {
    "title": "Fondo indexado",

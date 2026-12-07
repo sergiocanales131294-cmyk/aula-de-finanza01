@@ -5,7 +5,7 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "Hola, sigamos paso a paso; no hace falta tener todo resuelto antes de empezar. Vamos a explorar «Escalar sin perder calidad» con ejemplos concretos. No necesitas experiencia previa; construiremos la idea desde cero. El volumen que crece también aumenta carga, errores y soporte; la capacidad debe crecer con controles. Al terminar, podrás aumentar capacidad gradualmente mediante procesos, documentación y controles; vigilar caja, soporte, errores, privacidad y dependencia de proveedores. En «Escalar sin perder calidad», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "say": "¡Bienvenido a la clase 9 del módulo 5! Hoy veremos «Escalar sin perder calidad». No necesitas experiencia previa; construiremos la idea desde cero. El volumen que crece también aumenta carga, errores y soporte; la capacidad debe crecer con controles. Al terminar, podrás aumentar capacidad gradualmente mediante procesos, documentación y controles; vigilar caja, soporte, errores, privacidad y dependencia de proveedores. En «Escalar sin perder calidad», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
    "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>El volumen que crece también aumenta carga</span></div>"
   },
   {

@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "¡Qué bueno que estés aquí! Vamos a avanzar con una idea útil. Nos toca conversar sobre «Contratar y delegar». Al final tendrás una pauta para evaluar una decisión real. La entrega contratada debe definir alcance, fecha, aceptación, pago y derechos sobre el trabajo. Al terminar, podrás definir resultados, autoridad, presupuesto, comunicación y controles al asignar trabajo; distinguir empleo y contratación conforme a la ley aplicable. En «Contratar y delegar», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='4'>La entrega contratada debe definir alcance</span></div>"
+   "say": "¡Bienvenido a la clase 7 del módulo 5! Hoy veremos «Contratar y delegar». Al final tendrás una pauta para evaluar una decisión real. La entrega contratada debe definir alcance, fecha, aceptación, pago y derechos sobre el trabajo. Al terminar, podrás definir resultados, autoridad, presupuesto, comunicación y controles al asignar trabajo; distinguir empleo y contratación conforme a la ley aplicable. En «Contratar y delegar», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>La entrega contratada debe definir alcance</span></div>"
   },
   {
    "title": "La idea central",

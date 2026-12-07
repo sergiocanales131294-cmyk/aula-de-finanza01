@@ -5,8 +5,8 @@
  "steps": [
   {
    "title": "La decisión que vamos a resolver",
-   "say": "¡Qué bueno que estés aquí! Vamos a avanzar con una idea útil. Nos toca conversar sobre «Propiedad directa e indirecta». Al final tendrás una pauta para evaluar una decisión real. La participación económica indirecta se calcula por porcentajes, pero no revela todos los derechos de control. Al terminar, podrás distinguir titularidad legal, control, beneficiario económico y derechos a través de sociedades o acuerdos; conservar un mapa actualizado y verificable. En «Propiedad directa e indirecta», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
-   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='4'>La participación económica indirecta se calcula</span></div>"
+   "say": "¡Bienvenido a la clase 2 del módulo 10! Hoy veremos «Propiedad directa e indirecta». Al final tendrás una pauta para evaluar una decisión real. La participación económica indirecta se calcula por porcentajes, pero no revela todos los derechos de control. Al terminar, podrás distinguir titularidad legal, control, beneficiario económico y derechos a través de sociedades o acuerdos; conservar un mapa actualizado y verificable. En «Propiedad directa e indirecta», define el resultado que buscas y una señal concreta que confirme que se alcanzó.",
+   "board": "<div class='big'>La decisión que vamos a resolver</div><div class=\"coins\"><span data-at='3'>La participación económica indirecta se calcula</span></div>"
   },
   {
    "title": "La idea central",

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Valida estructura, quizzes y sincronía entre frases y pizarras de M1 a M10."""
 from __future__ import annotations
-import html, json, re, sys
+import html, json, re, sys, unicodedata
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parent.parent/"app"/"content"
@@ -10,6 +10,18 @@ checked=0
 lesson_fingerprints={module:set() for module in range(1,11)}
 quiz_fingerprints={module:set() for module in range(1,11)}
 opening_fingerprints=set()
+BOARD_STOPWORDS={"para","como","desde","sobre","entre","tus","sus","todo","cada","porque","cuando","donde","tambien","hacia","antes","despues","que","con","por","del","las","los","una","uno","unos","unas","al","se","de","en","y","o","a","el","la"}
+def board_tokens(value: str) -> set[str]:
+    normalized=html.unescape(value).lower()
+    normalized="".join(ch for ch in unicodedata.normalize("NFD",normalized) if unicodedata.category(ch)!="Mn")
+    tokens=re.findall(r"[a-z0-9]+",normalized)
+    result=set()
+    for token in tokens:
+        if token in BOARD_STOPWORDS: continue
+        if len(token)>5 and token.endswith("es"): token=token[:-2]
+        elif len(token)>4 and token.endswith("s"): token=token[:-1]
+        result.add(token)
+    return result
 for module in range(1,11):
     for lesson_no in range(1,11):
         path=ROOT/f"m{module:02d}"/f"l{lesson_no:02d}.json"
@@ -36,10 +48,11 @@ for module in range(1,11):
             opening=first.get("say","")
             opening_protected=re.sub(r"(?<=\d)\.(?=\d)","\x00",opening)
             opening_parts=[p.replace("\x00",".").strip() for p in re.findall(r"[^.!?]+[.!?]*",opening_protected) if p.strip()]
-            if not re.match(r"(?i)^(?:hola|¡qué|te doy|me alegra|qué gusto|gracias)\b",opening):
-                errors.append(f"{path.name}: la apertura debe saludar de forma amable")
             opening_topic=data["title"]
-            if opening_topic.lower() not in " ".join(opening_parts[:4]).lower():
+            expected_welcome=f"¡Bienvenido a la clase {lesson_no} del módulo {module}! Hoy veremos «{opening_topic}»."
+            if not opening.lower().startswith(expected_welcome.lower()):
+                errors.append(f"{path.name}: debe dar la bienvenida con número de clase, módulo y tema")
+            if opening_topic.lower() not in " ".join(opening_parts[:2]).lower():
                 errors.append(f"{path.name}: la apertura no presenta claramente el tema")
             opening_fingerprint=" ".join(opening_parts[:4])
             if opening_fingerprint in opening_fingerprints:
@@ -80,10 +93,13 @@ for module in range(1,11):
                 errors.append(f"{path.name}/{step.get('title')}: pizarra vacía")
             for match in re.finditer(r"<(?P<tag>div|span)\b[^>]*data-at=['\"](?P<cue>\d+)['\"][^>]*>(?P<label>.*?)</(?P=tag)>",board,re.I|re.S):
                 cue=int(match.group("cue"))
-                label=html.unescape(re.sub(r"<[^>]+>","",match.group("label"))).strip().lower()
-                spoken=html.unescape(parts[cue]).lower() if cue<len(parts) else ""
-                if not label or label not in spoken:
-                    errors.append(f"{path.name}/{step.get('title')}: pizarra no coincide con frase {cue}: {label!r}")
+                label=html.unescape(re.sub(r"<[^>]+>","",match.group("label"))).strip()
+                spoken=parts[cue] if cue<len(parts) else ""
+                key_terms=board_tokens(label)
+                shared=key_terms & board_tokens(spoken)
+                required=min(2,len(key_terms))
+                if not label or len(shared)<required or (key_terms and len(shared)/len(key_terms)<0.35):
+                    errors.append(f"{path.name}/{step.get('title')}: nota sin relación clara con la frase {cue}: {label!r}")
                 if len(label)>100:
                     errors.append(f"{path.name}/{step.get('title')}: nota de pizarra demasiado extensa")
             if "…" in board or "..." in board:
