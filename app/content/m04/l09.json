@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Soporte diseñado",
-   "say": "¡Bienvenido a la clase 9 del módulo 4! Hoy veremos «Soporte, reseñas y mejora continua». Partimos de una situación concreta: Si 6 de 30 clientes preguntan cómo iniciar, mejora la bienvenida y vuelve a medir consultas y activación durante el siguiente periodo. Al terminar, podrás atender dudas, reembolsos y problemas; usar comentarios con consentimiento y mejorar el producto sin exponer datos ni manipular testimonios. Define dónde pedir ayuda, qué información aportar y qué tiempo de respuesta esperar. El soporte y las devoluciones son parte del producto. Define plazos de respuesta realistas, una forma de reportar problemas y un proceso de reembolso acorde con la ley local. Usa las dudas repetidas para mejorar instrucciones, pero no publiques datos de clientes.",
-   "board": "<div class='big'>Soporte, reseñas y mejora continua</div><div class='insight'>Canal y horario claros</div>"
+   "say": "¡Bienvenido a la clase 9 del módulo 4! Hoy veremos «Soporte, reseñas y mejora continua».  Esta clase continúa lo que trabajamos en «Atraer tráfico». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Si 6 de 30 clientes preguntan cómo iniciar, mejora la bienvenida y vuelve a medir consultas y activación durante el siguiente periodo. Al terminar, podrás atender dudas, reembolsos y problemas; usar comentarios con consentimiento y mejorar el producto sin exponer datos ni manipular testimonios. Define dónde pedir ayuda, qué información aportar y qué tiempo de respuesta esperar. El soporte y las devoluciones son parte del producto. Define plazos de respuesta realistas, una forma de reportar problemas y un proceso de reembolso acorde con la ley local. Usa las dudas repetidas para mejorar instrucciones, pero no publiques datos de clientes.",
+   "board": "<div class='big' data-at='0'>Soporte, reseñas y mejora continua</div><div class='insight' data-at='7'>Canal y horario claros</div>"
   },
   {
    "title": "Preguntas repetidas",
    "say": "Empecemos por el concepto. Si varias personas preguntan lo mismo, revisa instrucciones y diseño antes de culpar al cliente. Una duda repetida señala dónde las instrucciones fallan.",
-   "board": "<div class='big'>Preguntas repetidas</div><div class='insight'>Duda frecuente señala fricción</div>"
+   "board": "<div class='big' data-at='0'>Preguntas repetidas</div><div class='insight' data-at='2'>Duda frecuente señala fricción</div>"
   },
   {
    "title": "Caso de activación",
    "say": "Con esa base, observemos una distinción importante. Seis de 30 clientes preguntan cómo empezar; mejora bienvenida y vuelve a medir consultas en el siguiente periodo. Al sustituir los datos, el cálculo queda así: 6 de 30 = 20% con fricción inicial. Mide pocos indicadores conectados con la hipótesis: activación, uso, pago, reembolso y recomendación voluntaria. Define su fórmula y periodo. Si una métrica sube pero también suben quejas o devoluciones, investiga antes de llamarlo éxito.",
-   "board": "<div class='big'>Caso de activación</div><div class='formula' data-at='2'>6 de 30 = 20% con fricción inicial</div>"
+   "board": "<div class='big' data-at='0'>Caso de activación</div><div class='formula' data-at='2'>6 de 30 = 20% con fricción inicial</div>"
   },
   {
    "title": "Reembolsos",
    "say": "Ahora veamos cómo se calcula. Registra razones de reembolso y procesa según términos y ley local. No hagas difícil ejercer derechos.",
-   "board": "<div class='big'>Reembolsos</div><div class='insight'>Reembolso como dato y derecho</div>"
+   "board": "<div class='big' data-at='0'>Reembolsos</div><div class='insight' data-at='1'>Reembolso como dato y derecho</div>"
   },
   {
    "title": "Reseñas honestas",
    "say": "Sigamos el proceso con los datos del caso. Pide opinión sin condicionar recompensa a una reseña positiva. No inventes testimonios ni edites citas engañosamente. Un producto digital entrega información, herramientas o acceso mediante tecnología; no significa que sea fácil de vender ni que no tenga costos. El valor surge cuando resuelve un problema concreto para personas identificables y puede entregarse de forma confiable.",
-   "board": "<div class='big'>Reseñas honestas</div><div class='insight'>Opinión genuina y voluntaria</div>"
+   "board": "<div class='big' data-at='0'>Reseñas honestas</div><div class='insight' data-at='1'>Opinión genuina y voluntaria</div>"
   },
   {
    "title": "Privacidad",
    "say": "El resultado por sí solo no cuenta toda la historia. Solicita permiso antes de compartir casos y elimina datos identificables. Una reseña pública no autoriza usar otros datos.",
-   "board": "<div class='big'>Privacidad</div><div class='insight'>Consentimiento específico</div>"
+   "board": "<div class='big' data-at='0'>Privacidad</div><div class='insight' data-at='2'>Consentimiento específico</div>"
   },
   {
    "title": "Mejora continua",
    "say": "Comparemos las opciones con el mismo criterio. Ordena mejoras por frecuencia, impacto y esfuerzo. Informa cambios relevantes a clientes actuales. Una entrevista sirve para aprender de experiencias reales, no para presionar a alguien a elogiar tu idea. Pregunta por la última vez que ocurrió el problema, el costo de la solución actual y qué intentó la persona. Registra frases y patrones, protegiendo sus datos.",
-   "board": "<div class='big'>Mejora continua</div><div class='insight'>Prioriza problema repetido</div>"
+   "board": "<div class='big' data-at='0'>Mejora continua</div><div class='insight' data-at='4'>Prioriza problema repetido</div>"
   },
   {
    "title": "Incidentes",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Documenta errores, alcance y resolución; comunica con claridad si se afecta acceso o información personal.",
-   "board": "<div class='big'>Incidentes</div><div class='insight'>Respuesta temprana y transparente</div>"
+   "board": "<div class='big' data-at='0'>Incidentes</div><div class='insight' data-at='1'>Respuesta temprana y transparente</div>"
   },
   {
    "title": "Indicadores de servicio",
    "say": "Pongamos este razonamiento a prueba con un caso. Mide tiempo de respuesta, resolución, uso y reembolso con periodos comparables. No sustituyas escucha por puntuación. Mide visitas pertinentes y tareas completadas por canal; el alcance alto sin intención de compra no valida la propuesta. El producto mínimo viable es la versión más pequeña que permite comprobar una hipótesis importante. No significa entregar algo inseguro o incompleto sin advertirlo. Retira funciones que no ayudan a resolver el problema y conserva las necesarias para una experiencia útil.",
-   "board": "<div class='big'>Indicadores de servicio</div><div class='insight'>Métrica más contexto cualitativo</div>"
+   "board": "<div class='big' data-at='0'>Indicadores de servicio</div><div class='insight' data-at='6'>Métrica más contexto cualitativo</div>"
   },
   {
    "title": "Retención",
    "say": "Hay una confusión frecuente que conviene despejar. La continuidad debe venir de valor sostenido, no de obstáculos para cancelar. Revisa renovaciones y recordatorios.",
-   "board": "<div class='big'>Retención</div><div class='insight'>Fidelidad voluntaria</div>"
+   "board": "<div class='big' data-at='0'>Retención</div><div class='insight' data-at='2'>Fidelidad voluntaria</div>"
   },
   {
    "title": "Soporte que protege el ingreso",
    "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, luis vende una guía por doscientos cincuenta córdobas; reserva tiempo para responder y separa una parte para devoluciones válidas. De diez compradores, dos reportan una instrucción confusa; corregirla cuesta menos que ocultar la queja o culpar al usuario. Registra tipo de problema, tiempo de respuesta y reembolso, sin guardar datos de pago innecesarios. La reputación se construye con entrega clara y solución honesta, no con reseñas compradas.",
-   "board": "<div class='big'>Soporte que protege el ingreso</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>10 ventas → 2 incidencias → corregir causa</div><div class='concepts'><span data-at='2'>Respuesta</span><span data-at='2'>Reembolso</span><span data-at='2'>Mejora y privacidad</span></div><div class='insight' data-at='3'>El soporte también tiene costo</div>"
+   "board": "<div class='big' data-at='0'>Soporte que protege el ingreso</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>10 ventas → 2 incidencias → corregir causa</div><div class='concepts'><span data-at='2'>Respuesta</span><span data-at='2'>Reembolso</span><span data-at='2'>Mejora y privacidad</span></div><div class='insight' data-at='3'>El soporte también tiene costo</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Soporte y reseñas ayudan a mejorar un producto cuando se manejan con empatía, consentimiento y datos.",
-   "board": "<div class='big'>Cierre</div><div class='insight'>Escucha sin manipular</div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Soporte y reseñas ayudan a mejorar un producto cuando se manejan con empatía, consentimiento y datos. En la siguiente clase conectaremos esta base con «Lanza tu primer producto». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='insight' data-at='1'>Escucha sin manipular</div><div class='insight' data-at='3'>Siguiente: Lanza tu primer producto (integrador)</div>"
   }
  ],
  "questions": [

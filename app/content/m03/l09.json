@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Promesa irreal",
-   "say": "¡Bienvenido a la clase 9 del módulo 3! Hoy veremos «Estafas y falsas promesas de rentabilidad». Partimos de una situación concreta: Una oferta promete 5 por ciento mensual fijo y pide transferir hoy a una billetera personal. La cifra y la urgencia requieren detenerse y verificar. Al terminar, podrás detectar garantías imposibles, presión, licencias falsas, esquemas piramidales, custodia opaca y solicitudes de claves o pagos extra. Retornos altos, fijos y sin riesgo son una señal para detenerse. Pide explicación documentada y verifica fuera del canal del vendedor. La promesa de retorno alto, fijo y sin riesgo no es evidencia. Verifica la licencia en el registro oficial, la identidad legal, la custodia y las reglas de retiro. No envíes fondos a una billetera indicada por un desconocido ni pagues para desbloquear una supuesta ganancia.",
-   "board": "<div class='big'>Estafas y falsas promesas de rentabilidad</div><div class='insight'>Alta rentabilidad segura exige verificación</div>"
+   "say": "¡Bienvenido a la clase 9 del módulo 3! Hoy veremos «Estafas y falsas promesas de rentabilidad».  Esta clase continúa lo que trabajamos en «Costos, comisiones e impuestos al invertir». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Una oferta promete 5 por ciento mensual fijo y pide transferir hoy a una billetera personal. La cifra y la urgencia requieren detenerse y verificar. Al terminar, podrás detectar garantías imposibles, presión, licencias falsas, esquemas piramidales, custodia opaca y solicitudes de claves o pagos extra. Retornos altos, fijos y sin riesgo son una señal para detenerse. Pide explicación documentada y verifica fuera del canal del vendedor. La promesa de retorno alto, fijo y sin riesgo no es evidencia. Verifica la licencia en el registro oficial, la identidad legal, la custodia y las reglas de retiro. No envíes fondos a una billetera indicada por un desconocido ni pagues para desbloquear una supuesta ganancia.",
+   "board": "<div class='big' data-at='0'>Estafas y falsas promesas de rentabilidad</div><div class='insight' data-at='1'>Alta rentabilidad segura exige verificación</div>"
   },
   {
    "title": "Urgencia y presión",
    "say": "Empecemos por el concepto. Contadores, amenazas de perder cupo o exigencia de transferir hoy intentan reducir tiempo de revisión. No envíes fondos bajo presión.",
-   "board": "<div class='big'>Urgencia y presión</div><div class='insight'>La urgencia es señal de alerta</div>"
+   "board": "<div class='big' data-at='0'>Urgencia y presión</div><div class='insight' data-at='2'>La urgencia es señal de alerta</div>"
   },
   {
    "title": "Licencia y entidad",
    "say": "Con esa base, observemos una distinción importante. Busca razón social y autorización en el registro oficial de tu país. Un logo o certificado enviado por el promotor puede ser falso. Cuando compares una alternativa, conserva el cálculo, la fuente y la fecha. Separa dato observado de hipótesis y vuelve a comprobar los cargos antes de ejecutar. Si no puedes responder una pregunta importante, deja la decisión pendiente en vez de improvisar.",
-   "board": "<div class='big'>Licencia y entidad</div><div class='insight'>Verifica registro en fuente oficial</div>"
+   "board": "<div class='big' data-at='0'>Licencia y entidad</div><div class='insight' data-at='1'>Verifica registro en fuente oficial</div>"
   },
   {
    "title": "Caso de retorno",
    "say": "Ahora veamos cómo se calcula. Una oferta promete 5 por ciento mensual fijo y pide hoy una transferencia a billetera personal. Pausa y verifica entidad, contrato y custodia.",
-   "board": "<div class='big'>Caso de retorno</div><div class='formula' data-at='1'>5% mensual fijo no es garantía legítima</div>"
+   "board": "<div class='big' data-at='0'>Caso de retorno</div><div class='formula' data-at='1'>5% mensual fijo no es garantía legítima</div>"
   },
   {
    "title": "Esquemas piramidales",
    "say": "Sigamos el proceso con los datos del caso. Si el pago depende principalmente de reclutar nuevas personas y no de un producto verificable, el riesgo de esquema piramidal aumenta. No llames inversión a cualquier compra que esperas revender. Pregunta qué activo o flujo puede producir valor, quién lo respalda y qué condiciones podrían impedir recuperar el capital. Si no puedes explicarlo con palabras sencillas, pausa y estudia antes de comprometer dinero.",
-   "board": "<div class='big'>Esquemas piramidales</div><div class='insight'>Reclutamiento no prueba valor económico</div>"
+   "board": "<div class='big' data-at='0'>Esquemas piramidales</div><div class='insight' data-at='3'>Reclutamiento no prueba valor económico</div>"
   },
   {
    "title": "Custodia opaca",
    "say": "El resultado por sí solo no cuenta toda la historia. Averigua dónde están los activos, quién controla claves y qué sucede si el servicio cierra. No entregues frases semilla.",
-   "board": "<div class='big'>Custodia opaca</div><div class='concepts'><span data-at='2'>Sin custodia clara</span><span data-at='2'>no transfieras</span></div>"
+   "board": "<div class='big' data-at='0'>Custodia opaca</div><div class='concepts'><span data-at='2'>Sin custodia clara</span><span data-at='2'>no transfieras</span></div>"
   },
   {
    "title": "Rendimientos simulados",
    "say": "Comparemos las opciones con el mismo criterio. Un panel puede mostrar cifras sin que exista una inversión o retiro real. Intenta verificar documentos independientes y evita pagar cargos sorpresa. Los nombres de los activos no describen por sí solos su riesgo. Mira qué derechos recibes, quién custodia, cómo se valora y qué mercado permite vender. La liquidez mostrada en una pantalla puede desaparecer, especialmente durante tensión o baja negociación.",
-   "board": "<div class='big'>Rendimientos simulados</div><div class='insight'>Saldo en pantalla no demuestra fondos</div>"
+   "board": "<div class='big' data-at='0'>Rendimientos simulados</div><div class='insight' data-at='5'>Saldo en pantalla no demuestra fondos</div>"
   },
   {
    "title": "Suplantación",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Comprueba dominios y teléfonos por una fuente independiente. No uses enlaces recibidos por mensaje ni compartas códigos temporales.",
-   "board": "<div class='big'>Suplantación</div><div class='insight'>Entra por canal conocido</div>"
+   "board": "<div class='big' data-at='0'>Suplantación</div><div class='insight' data-at='2'>Entra por canal conocido</div>"
   },
   {
    "title": "Pago para liberar ganancias",
    "say": "Pongamos este razonamiento a prueba con un caso. Exigir otro depósito para pagar impuestos, seguro o desbloqueo puede ser una segunda estafa. Consulta a entidad y autoridad oficial. La diversificación reduce el peso de un evento específico, pero no impide que varios activos caigan al mismo tiempo. No cuentes posiciones parecidas como diversificación suficiente. Revisa fuentes de riesgo, sectores, países y monedas con una medida coherente.",
-   "board": "<div class='big'>Pago para liberar ganancias</div><div class='insight'>No pagues cargos inesperados para retirar</div>"
+   "board": "<div class='big' data-at='0'>Pago para liberar ganancias</div><div class='insight' data-at='5'>No pagues cargos inesperados para retirar</div>"
   },
   {
    "title": "Proteger pruebas",
    "say": "Hay una confusión frecuente que conviene despejar. Guarda mensajes, comprobantes y fechas; contacta banco, plataforma y autoridad por canales oficiales si sospechas fraude.",
-   "board": "<div class='big'>Proteger pruebas</div><div class='insight'>Documenta y reporta pronto</div>"
+   "board": "<div class='big' data-at='0'>Proteger pruebas</div><div class='insight' data-at='1'>Documenta y reporta pronto</div>"
   },
   {
    "title": "Una promesa debe pasar la prueba",
    "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, a Pedro le ofrecen cinco por ciento mensual fijo sobre dos mil córdobas, aunque ese dinero corresponde a varios meses de ahorro. La proyección compuesta daría casi tres mil quinientos noventa y dos córdobas al cabo de doce meses si la tasa se repitiera, una promesa extraordinaria que exige verificación independiente. Pide registro legal, custodia, riesgos, estados auditables y reglas de retiro; testimonios, urgencia o pago para liberar fondos no son evidencia. No envíes dinero mientras no puedas verificar quién lo recibe, qué compras y qué pérdida podrías afrontar.",
-   "board": "<div class='big'>Una promesa debe pasar la prueba</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='concepts'><span data-at='1'>Promesa fija 5% mensual</span><span data-at='1'>Verificar antes de enviar</span></div><div class='formula' data-at='2'>C$2,000 × 1.05^12 ≈ C$3,592</div><div class='concepts'><span data-at='2'>Proyección condicional</span><span data-at='2'>Verificar licencia y custodia</span><span data-at='2'>Nunca pagar por desbloquear</span></div><div class='insight' data-at='3'>Una cifra alta no prueba que sea real</div>"
+   "board": "<div class='big' data-at='0'>Una promesa debe pasar la prueba</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='concepts'><span data-at='1'>Promesa fija 5% mensual</span><span data-at='1'>Verificar antes de enviar</span></div><div class='formula' data-at='2'>C$2,000 × 1.05^12 ≈ C$3,592</div><div class='concepts'><span data-at='2'>Proyección condicional</span><span data-at='2'>Verificar licencia y custodia</span><span data-at='2'>Nunca pagar por desbloquear</span></div><div class='insight' data-at='3'>Una cifra alta no prueba que sea real</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. La mejor protección puede ser no participar. No hay obligación de invertir; conserva privacidad y verifica cada dato antes de transferir.",
-   "board": "<div class='big'>Cierre</div><div class='insight'>Detente si la oferta no se puede verificar</div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. La mejor protección puede ser no participar. No hay obligación de invertir; conserva privacidad y verifica cada dato antes de transferir. En la siguiente clase conectaremos esta base con «Tu política de inversión». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='insight' data-at='1'>Detente si la oferta no se puede verificar</div><div class='insight' data-at='4'>Siguiente: Tu política de inversión (integrador)</div>"
   }
  ],
  "questions": [

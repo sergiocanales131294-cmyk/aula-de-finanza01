@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "El plan completo",
-   "say": "¡Bienvenido a la clase 10 del módulo 2! Hoy veremos «Plan de capital y ahorro compuesto». Conectaremos la idea con pasos que sí puedes aplicar. En esta clase vas a unir lo aprendido en un plan de capital: una meta concreta, aportes compatibles con tu presupuesto, un lugar adecuado para el dinero y revisiones programadas. No se trata de maximizar una cifra proyectada a cualquier costo. La prioridad puede ser pagar obligaciones, crear una reserva y luego trabajar metas de plazo distinto. Un plan útil distingue dinero disponible, dinero comprometido y rendimientos hipotéticos. No necesitas compartir datos personales; puedes usar el caso de ejemplo y adaptar solo lo que te resulte seguro.",
-   "board": "<div class='big'>Plan de capital y ahorro compuesto (integrador)</div><div class='concepts'><span data-at='1'>ahorro</span><span data-at='1'>compuesto</span><span data-at='3'>capital</span><span data-at='6'>Plan</span></div>"
+   "say": "¡Bienvenido a la clase 10 del módulo 2! Hoy veremos «Plan de capital y ahorro compuesto».  Esta clase continúa lo que trabajamos en «Diversificar y automatizar tu ahorro». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Conectaremos la idea con pasos que sí puedes aplicar. En esta clase vas a unir lo aprendido en un plan de capital: una meta concreta, aportes compatibles con tu presupuesto, un lugar adecuado para el dinero y revisiones programadas. No se trata de maximizar una cifra proyectada a cualquier costo. La prioridad puede ser pagar obligaciones, crear una reserva y luego trabajar metas de plazo distinto. Un plan útil distingue dinero disponible, dinero comprometido y rendimientos hipotéticos. No necesitas compartir datos personales; puedes usar el caso de ejemplo y adaptar solo lo que te resulte seguro.",
+   "board": "<div class='big' data-at='0'>Plan de capital y ahorro compuesto (integrador)</div><div class='concepts'><span data-at='1'>ahorro</span><span data-at='1'>compuesto</span><span data-at='3'>capital</span><span data-at='6'>Plan</span></div>"
   },
   {
    "title": "Fotografía inicial",
    "say": "Empieza con una fotografía sencilla: saldo por cuenta, deudas, ingreso neto, gastos esenciales y fechas de cobro y pago. No incluyas contraseñas ni números completos de cuenta. Separa el dinero propio de fondos de terceros o de un negocio. Si un dato es estimado, márcalo como tal. Esta base ayuda a descubrir cuánto puedes asignar sin dejar obligaciones sin cubrir. Un saldo bancario alto puede incluir pagos próximos, por eso la disponibilidad debe calcularse después de compromisos y reservas.",
-   "board": "<div class='big'>Fotografía inicial</div><div class='concepts'><span data-at='0'>Fotografía</span><span data-at='5'>inicial</span></div>"
+   "board": "<div class='big' data-at='0'>Fotografía inicial</div><div class='concepts'><span data-at='0'>Fotografía</span><span data-at='5'>inicial</span></div>"
   },
   {
    "title": "Elige una meta medible",
    "say": "Define qué quieres financiar, cuánto cuesta hoy y cuándo necesitas el dinero. Supón una meta de mil doscientos dólares en dos años. Si partes de cero y no cuentas rendimientos, una división simple da cincuenta dólares mensuales. Esa cifra es una base para probar, no una obligación si no cabe en tu presupuesto. Confirma el precio con el proveedor y actualiza la fecha. Si el objetivo es flexible, puedes cambiar monto o plazo; si es esencial, quizá convenga priorizarlo frente a una meta discrecional.",
-   "board": "<div class='big'>Elige una meta medible</div><div class='flow'><span data-at='5'>Meta</span><span data-at='5'>Aporte</span><span data-at='5'>Plazo</span></div>"
+   "board": "<div class='big' data-at='0'>Elige una meta medible</div><div class='flow'><span data-at='5'>Meta</span><span data-at='5'>Aporte</span><span data-at='5'>Plazo</span></div>"
   },
   {
    "title": "Primero las obligaciones",
    "say": "Antes de asignar aportes, revisa vivienda, alimentación, salud, servicios y pagos acordados. Si hay deuda de costo alto, compara cuidadosamente el costo de mantenerla con el rendimiento incierto del ahorro. No sacrifiques una necesidad inmediata por una proyección a largo plazo. Mantén pagos mínimos y busca opciones de renegociación con el acreedor si existe dificultad, confirmando condiciones por escrito. Las decisiones financieras dependen de tu situación y jurisdicción; el plan general no sustituye asesoría profesional.",
-   "board": "<div class='big'>Primero las obligaciones</div><div class='concepts'><span data-at='4'>obligaciones</span></div>"
+   "board": "<div class='big' data-at='0'>Primero las obligaciones</div><div class='concepts'><span data-at='4'>obligaciones</span></div>"
   },
   {
    "title": "Fondo accesible",
    "say": "Elige un nivel inicial de reserva que puedas construir gradualmente y que corresponda a tus riesgos: estabilidad laboral, dependientes, salud, seguros y acceso a ayuda. Mantén ese dinero en una opción que priorice disponibilidad y comprensión de costos. No hay un número universal de meses adecuado para todas las personas. Si usas parte de la reserva, registra el motivo y un plan para reponerla. Evita contar como emergencia un activo que podría perder valor o estar bloqueado cuando necesites pagar.",
-   "board": "<div class='big'>Fondo accesible</div><div class='flow'><span data-at='4'>Meta</span><span data-at='4'>Aporte</span><span data-at='4'>Plazo</span></div>"
+   "board": "<div class='big' data-at='0'>Fondo accesible</div><div class='flow'><span data-at='4'>Meta</span><span data-at='4'>Aporte</span><span data-at='4'>Plazo</span></div>"
   },
   {
    "title": "Escoge dónde ahorrar",
    "say": "Para cada meta, compara institución y producto por seguridad, protección aplicable, liquidez, moneda, comisiones y plazo. Una cuenta para gastos próximos debe permitir acceso en la fecha; una meta lejana puede evaluarse aparte. Verifica autorización con fuentes oficiales y lee condiciones vigentes. No elijas solo por una tasa promocional o un mensaje en redes. Anota el costo neto estimado y las restricciones. Si no entiendes cómo recuperar el dinero o presentar un reclamo, no transfieras hasta aclararlo.",
-   "board": "<div class='big'>Escoge dónde ahorrar</div><div class='concepts'><span data-at='5'>Escoge</span></div>"
+   "board": "<div class='big' data-at='0'>Escoge dónde ahorrar</div><div class='concepts'><span data-at='5'>Escoge</span></div>"
   },
   {
    "title": "Proyección compuesta",
    "say": "Haz una proyección con supuestos visibles. Para una suma inicial, usa capital por uno más la tasa por periodo, elevado al número de periodos. Para aportes regulares, emplea una herramienta que incorpore fecha y frecuencia de cada depósito. No mezcles tasa anual con periodos mensuales sin conversión. Compara una proyección sin rendimiento con otra hipotética después de costos. Si el plan solo funciona con el escenario optimista, reduce el riesgo o cambia la meta. El rendimiento futuro no está garantizado.",
-   "board": "<div class='big'>Proyección compuesta</div><div class='concepts'><span data-at='4'>Proyección</span><span data-at='6'>compuesta</span></div>"
+   "board": "<div class='big' data-at='0'>Proyección compuesta</div><div class='concepts'><span data-at='4'>Proyección</span><span data-at='6'>compuesta</span></div>"
   },
   {
    "title": "Ajusta por inflación",
    "say": "Si la meta está lejos, su costo puede cambiar. Consulta el precio actual y usa escenarios de inflación, sin tratar un porcentaje histórico como pronóstico seguro. Si un curso cuesta mil doscientos hoy y supones un aumento anual de tres por ciento, la referencia de dos años sería aproximadamente mil doscientos setenta y tres. Verifica el precio real cuando se acerque la fecha. Ajustar la meta puede requerir aumentar aportes o extender plazo; no necesariamente asumir más riesgo.",
-   "board": "<div class='big'>Ajusta por inflación</div><div class='flow'><span data-at='4'>Capital</span><span data-at='4'>Tasa</span><span data-at='4'>Tiempo</span></div>"
+   "board": "<div class='big' data-at='0'>Ajusta por inflación</div><div class='flow'><span data-at='4'>Capital</span><span data-at='4'>Tasa</span><span data-at='4'>Tiempo</span></div>"
   },
   {
    "title": "Plan de aportes",
    "say": "Decide una cantidad base y una fecha de aporte que coincida con el ingreso real. Si tu ingreso es variable, prueba una contribución mínima y una regla para añadir dinero en meses mejores después de cubrir compromisos. Mantén flexibilidad para pausar si ocurre una emergencia. Un débito automático debe ser fácil de revisar y cancelar. Registra cuánto aportas frente a cuánto proviene del rendimiento. No uses una tarjeta o préstamo para aparentar que cumpliste el plan de ahorro.",
-   "board": "<div class='big'>Plan de aportes</div><div class='flow'><span data-at='0'>Aporte</span><span data-at='5'>Meta</span><span data-at='5'>Plazo</span></div>"
+   "board": "<div class='big' data-at='0'>Plan de aportes</div><div class='flow'><span data-at='0'>Aporte</span><span data-at='5'>Meta</span><span data-at='5'>Plazo</span></div>"
   },
   {
    "title": "Riesgos y límites",
    "say": "Escribe qué puede salir mal: caída de valor, retraso de retiro, inflación mayor, comisión nueva, pérdida de ingreso o fraude. Para cada riesgo, define una acción de protección y un límite de pausa. No mantengas más dinero del que podrías perder en una actividad que no comprendes. Evita plataformas no verificadas y promesas de retorno fijo excepcional. Si ocurre una incidencia, guarda evidencia y contacta entidades por canales oficiales. Prevenir también significa no participar en una operación incompatible con tus necesidades.",
-   "board": "<div class='big'>Riesgos y límites</div><div class='flow'><span data-at='1'>Riesgo</span><span data-at='5'>Impacto</span><span data-at='5'>Cobertura</span></div>"
+   "board": "<div class='big' data-at='0'>Riesgos y límites</div><div class='flow'><span data-at='1'>Riesgo</span><span data-at='5'>Impacto</span><span data-at='5'>Cobertura</span></div>"
   },
   {
    "title": "Plan mensual con reinversión prudente",
    "say": "Con un sueldo neto de dieciocho mil córdobas, Carlos mantiene primero sus pagos, una reserva líquida y un monto mensual para metas. Solo después asigna mil córdobas a una opción de largo plazo y, si participa legalmente en P2P, limita la prueba a quinientos córdobas separados. Las ganancias netas cobradas pueden añadirse al capital; si hay pérdida, la base baja y no se recupera aumentando el riesgo a ciegas. El plan anota objetivo, plazo, costos, límites, fecha de revisión y una condición clara para detenerse.",
-   "board": "<div class='big'>Plan mensual con reinversión prudente</div><div class='case-value' data-at='0'>C$18,000 netos · presupuesto del estudiante</div><div class='formula' data-at='1'>Sueldo → obligaciones → reserva → capital de riesgo</div><div class='concepts'><span data-at='2'>Aporte de largo plazo C$1,000</span><span data-at='2'>Prueba P2P máxima C$500</span><span data-at='2'>Revisión mensual y pausa</span></div><div class='insight' data-at='3'>Interés compuesto funciona en alzas y también en pérdidas</div>"
+   "board": "<div class='big' data-at='0'>Plan mensual con reinversión prudente</div><div class='case-value' data-at='0'>C$18,000 netos · presupuesto del estudiante</div><div class='formula' data-at='1'>Sueldo → obligaciones → reserva → capital de riesgo</div><div class='concepts'><span data-at='2'>Aporte de largo plazo C$1,000</span><span data-at='2'>Prueba P2P máxima C$500</span><span data-at='2'>Revisión mensual y pausa</span></div><div class='insight' data-at='3'>Interés compuesto funciona en alzas y también en pérdidas</div>"
   },
   {
    "title": "Tu hoja de ruta",
-   "say": "Completa cinco campos: meta y fecha; saldo inicial; aporte que sí puedes sostener; lugar elegido y razones; fecha de revisión. Añade una alternativa si el ingreso baja y una condición para pausar ante riesgo o costo inesperado. Esta semana confirma un dato pendiente y realiza solo una acción verificable, como crear una categoría o consultar condiciones oficiales. No necesitas abrir una cuenta nueva ni comprar un activo para completar el ejercicio. La calidad del plan está en su claridad, realismo y capacidad de adaptación.",
-   "board": "<div class='big'>Tu hoja de ruta</div><div class='case-value' data-at='4'>Plan revisable</div><div class='concepts'><span data-at='0'>Meta + fecha</span><span data-at='0'>Aporte sostenible</span><span data-at='3'>Cuenta y condiciones</span><span data-at='4'>Revisión + límite de pausa</span></div>"
+   "say": "Completa cinco campos: meta y fecha; saldo inicial; aporte que sí puedes sostener; lugar elegido y razones; fecha de revisión. Añade una alternativa si el ingreso baja y una condición para pausar ante riesgo o costo inesperado. Esta semana confirma un dato pendiente y realiza solo una acción verificable, como crear una categoría o consultar condiciones oficiales. No necesitas abrir una cuenta nueva ni comprar un activo para completar el ejercicio. La calidad del plan está en su claridad, realismo y capacidad de adaptación. En la siguiente clase conectaremos esta base con «Qué es invertir y qué no es». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Tu hoja de ruta</div><div class='case-value' data-at='4'>Plan revisable</div><div class='concepts'><span data-at='0'>Meta + fecha</span><span data-at='0'>Aporte sostenible</span><span data-at='3'>Cuenta y condiciones</span><span data-at='4'>Revisión + límite de pausa</span></div><div class='insight' data-at='6'>Siguiente: Qué es invertir y qué no es</div>"
   }
  ],
  "questions": [

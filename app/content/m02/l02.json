@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Una estimación rápida",
-   "say": "¡Bienvenido a la clase 2 del módulo 2! Hoy veremos «La regla del 72». Partiremos de lo esencial y lo llevaremos a un caso sencillo. La regla del 72 es una aproximación mental: divide 72 entre una tasa anual expresada como porcentaje para estimar cuántos años tardaría en duplicarse un capital si esa tasa se mantuviera y se reinvirtieran los rendimientos. A una tasa hipotética de seis por ciento, 72 dividido entre seis da cerca de doce años. La cuenta es rápida, no una promesa. Antes de usarla, identifica si la tasa es nominal o efectiva y recuerda que costos, impuestos, inflación y cambios de mercado afectan el resultado real.",
-   "board": "<div class='big'>La regla del 72</div><div class='concepts'><span data-at='3'>regla</span></div>"
+   "say": "¡Bienvenido a la clase 2 del módulo 2! Hoy veremos «La regla del 72».  Esta clase continúa lo que trabajamos en «Qué es el interés compuesto». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partiremos de lo esencial y lo llevaremos a un caso sencillo. La regla del 72 es una aproximación mental: divide 72 entre una tasa anual expresada como porcentaje para estimar cuántos años tardaría en duplicarse un capital si esa tasa se mantuviera y se reinvirtieran los rendimientos. A una tasa hipotética de seis por ciento, 72 dividido entre seis da cerca de doce años. La cuenta es rápida, no una promesa. Antes de usarla, identifica si la tasa es nominal o efectiva y recuerda que costos, impuestos, inflación y cambios de mercado afectan el resultado real.",
+   "board": "<div class='big' data-at='0'>La regla del 72</div><div class='concepts'><span data-at='3'>regla</span></div>"
   },
   {
    "title": "De dónde sale el número",
    "say": "La duplicación compuesta se calcula resolviendo cuándo el capital inicial multiplicado por uno más la tasa, elevado al tiempo, alcanza el doble. El número 72 ofrece una aproximación cómoda para tasas habituales, porque tiene varios divisores útiles. A ocho por ciento, 72 dividido entre ocho estima nueve años. La fórmula exacta usa logaritmos y puede dar un valor distinto. Para una conversación o una primera comparación, la regla ayuda; para firmar un contrato o planificar una meta, calcula con los términos reales.",
-   "board": "<div class='big'>De dónde sale el número</div><div class='insight'>De dónde sale el número</div>"
+   "board": "<div class='big' data-at='0'>De dónde sale el número</div><div class='insight' data-at='1'>De dónde sale el número</div>"
   },
   {
    "title": "Cómo hacer la división",
    "say": "Escribe primero la tasa como número porcentual, sin convertirla a decimal para la división mental. Si la tasa anual es cuatro por ciento, calcula 72 dividido entre cuatro: el resultado aproximado es dieciocho años. Si es nueve por ciento, la estimación es ocho años. No dividas 72 entre cero coma cero cuatro, porque cambiarías la escala y obtendrías un resultado incorrecto. Mantén clara la unidad: la respuesta está en años solo si la tasa usada es anual.",
-   "board": "<div class='big'>Cómo hacer la división</div><div class='concepts'><span data-at='0'>división</span></div>"
+   "board": "<div class='big' data-at='0'>Cómo hacer la división</div><div class='concepts'><span data-at='0'>división</span></div>"
   },
   {
    "title": "Tasas distintas, tiempos distintos",
    "say": "La regla muestra la relación inversa entre tasa y tiempo: cuanto mayor sea la tasa asumida, menor será el tiempo estimado para duplicar. A tres por ciento, el cálculo mental da veinticuatro años; a doce por ciento, da seis. Esa comparación describe únicamente la matemática bajo tasas constantes. No significa que una opción con tasa más alta sea mejor: puede implicar mayor riesgo, costos superiores, bloqueo del dinero o una oferta engañosa. Evalúa primero seguridad, liquidez y condiciones.",
-   "board": "<div class='big'>Tasas distintas, tiempos distintos</div><div class='flow'><span data-at='0'>Tiempo</span><span data-at='3'>Tasa</span><span data-at='4'>Capital</span></div>"
+   "board": "<div class='big' data-at='0'>Tasas distintas, tiempos distintos</div><div class='flow'><span data-at='0'>Tiempo</span><span data-at='3'>Tasa</span><span data-at='4'>Capital</span></div>"
   },
   {
    "title": "Efecto de las comisiones",
    "say": "Supón que una inversión anuncia ocho por ciento anual antes de costos, pero cobra una comisión que reduce el rendimiento neto a seis por ciento. La regla pasa de estimar nueve años con la tasa bruta a unos doce con la neta. La diferencia muestra por qué hay que leer qué cifra se presenta y quién cobra. Si la comisión es un porcentaje del saldo, puede crecer en dinero a medida que el capital aumenta. Pide un ejemplo de cargos totales en el plazo que te interesa.",
-   "board": "<div class='big'>Efecto de las comisiones</div><div class='concepts'><span data-at='4'>Efecto</span><span data-at='4'>comisiones</span></div>"
+   "board": "<div class='big' data-at='0'>Efecto de las comisiones</div><div class='concepts'><span data-at='4'>Efecto</span><span data-at='4'>comisiones</span></div>"
   },
   {
    "title": "Inflación: duplicar no es comprar el doble",
    "say": "Duplicar el saldo nominal no necesariamente duplica lo que puedes comprar. Si los precios también suben durante esos años, el poder adquisitivo aumenta menos. La regla del 72 puede usarse como aproximación para estimar cuánto tardan en duplicarse los precios con una inflación constante, pero la inflación real cambia y afecta distintos hogares de manera distinta. Compara tasas en la misma moneda y periodo, y no presentes una cifra nominal como ganancia real. Para metas, importa el costo futuro del bien.",
-   "board": "<div class='big'>Inflación: duplicar no es comprar el doble</div><div class='flow'><span data-at='4'>Capital</span><span data-at='4'>Tasa</span><span data-at='4'>Tiempo</span></div>"
+   "board": "<div class='big' data-at='0'>Inflación: duplicar no es comprar el doble</div><div class='flow'><span data-at='4'>Capital</span><span data-at='4'>Tasa</span><span data-at='4'>Tiempo</span></div>"
   },
   {
    "title": "Aportes y retiros cambian el cálculo",
    "say": "La regla básica supone que no añades ni retiras dinero y que el rendimiento se reinvierte a una tasa constante. Si haces aportaciones mensuales, el saldo puede alcanzar el doble antes, pero parte del aumento se deberá a tus nuevos depósitos, no solo al interés. Si retiras dinero, puede tardar más o no duplicarse. Separa aportes, retiros y rendimiento en cualquier cálculo. La regla sirve para una suma inicial aislada; una meta de ahorro periódica necesita una proyección distinta.",
-   "board": "<div class='big'>Aportes y retiros cambian el cálculo</div><div class='flow'><span data-at='4'>Meta</span><span data-at='4'>Aporte</span><span data-at='4'>Plazo</span></div>"
+   "board": "<div class='big' data-at='0'>Aportes y retiros cambian el cálculo</div><div class='flow'><span data-at='4'>Meta</span><span data-at='4'>Aporte</span><span data-at='4'>Plazo</span></div>"
   },
   {
    "title": "Tasas variables",
    "say": "Un producto puede cambiar su tasa con el tiempo, y una inversión puede subir o bajar de valor. Aplicar una tasa de hoy a todos los años crea una simplificación. Para visualizar el efecto, estima un escenario bajo, uno intermedio y uno alto, sin asumir que alguno ocurrirá. La regla del 72 puede dar una referencia para cada escenario, pero no calcula la secuencia de tasas ni el riesgo de pérdidas. Si no puedes tolerar una caída o necesitas fecha fija, revisa si el producto corresponde a tu objetivo.",
-   "board": "<div class='big'>Tasas variables</div><div class='flow'><span data-at='0'>Tiempo</span><span data-at='1'>Tasa</span><span data-at='4'>Capital</span></div>"
+   "board": "<div class='big' data-at='0'>Tasas variables</div><div class='flow'><span data-at='0'>Tiempo</span><span data-at='1'>Tasa</span><span data-at='4'>Capital</span></div>"
   },
   {
    "title": "Comparar sin dejarse llevar",
    "say": "Imagina dos ofertas: una comunica una tasa de cuatro por ciento y otra de diez por ciento. La regla del 72 estima dieciocho años para duplicar al cuatro por ciento y poco más de siete al diez. No tomes la diferencia como recomendación automática. Pregunta si la tasa está garantizada, qué entidad responde, qué comisiones aplican, si puedes retirar y qué protección existe. Una oferta que promete diez por ciento fijo sin riesgo merece verificación independiente, especialmente si exige transferir fondos con urgencia.",
-   "board": "<div class='big'>Comparar sin dejarse llevar</div><div class='case-value' data-at='4'>Dos tasas · misma regla</div><div class='concepts'><span data-at='1'>10% → poco más de 7 años</span><span data-at='4'>4% → 18 años aprox.</span><span data-at='4'>La tasa alta no elimina el riesgo</span></div>"
+   "board": "<div class='big' data-at='0'>Comparar sin dejarse llevar</div><div class='case-value' data-at='4'>Dos tasas · misma regla</div><div class='concepts'><span data-at='1'>10% → poco más de 7 años</span><span data-at='4'>4% → 18 años aprox.</span><span data-at='4'>La tasa alta no elimina el riesgo</span></div>"
   },
   {
    "title": "Límites de precisión",
    "say": "La regla del 72 no es igualmente precisa para cualquier tasa, y el redondeo puede ser importante en horizontes largos. A tasas muy bajas o muy altas, compara con la fórmula exacta o una calculadora que muestre los supuestos. Si una meta depende de uno o dos años, una diferencia de meses puede importar. Usa la regla para estimar orden de magnitud, no para afirmar una fecha exacta. Indica siempre la tasa asumida, la moneda, si es antes o después de costos y el carácter ilustrativo.",
-   "board": "<div class='big'>Límites de precisión</div><div class='concepts'><span data-at='4'>Límites</span><span data-at='4'>precisión</span></div>"
+   "board": "<div class='big' data-at='0'>Límites de precisión</div><div class='concepts'><span data-at='4'>Límites</span><span data-at='4'>precisión</span></div>"
   },
   {
    "title": "Regla del 72 sin promesas",
    "say": "María puede separar quinientos córdobas mensuales de su sueldo para una meta lejana, pero la regla del setenta y dos no calcula sus aportes. Si una inversión hipotética rindiera seis por ciento anual constante, setenta y dos dividido entre seis da unos doce años para duplicar un saldo inicial. La regla omite impuestos, comisiones, aportes nuevos y cambios de mercado; no dice cuánto tendrá María ni cuándo podrá retirarlo. Úsala como estimación mental para comparar supuestos, nunca como promesa de duplicación o motivo para asumir más riesgo.",
-   "board": "<div class='big'>Regla del 72 sin promesas</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>72 ÷ 6% ≈ 12 años</div><div class='concepts'><span data-at='2'>Estimación, no fecha segura</span><span data-at='2'>No incluye aportes</span><span data-at='2'>No incluye costos ni pérdidas</span></div><div class='insight' data-at='3'>Aporte mensual C$500 es otro cálculo</div>"
+   "board": "<div class='big' data-at='0'>Regla del 72 sin promesas</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>72 ÷ 6% ≈ 12 años</div><div class='concepts'><span data-at='2'>Estimación, no fecha segura</span><span data-at='2'>No incluye aportes</span><span data-at='2'>No incluye costos ni pérdidas</span></div><div class='insight' data-at='3'>Aporte mensual C$500 es otro cálculo</div>"
   },
   {
    "title": "Resumen y uso responsable",
-   "say": "La regla del 72 convierte una tasa anual en una estimación rápida de tiempo para duplicar; por ejemplo, seis por ciento produce cerca de doce años. Su simplicidad también es su límite: asume capitalización constante, no incorpora depósitos, retiros, impuestos, costos ni pérdidas. Antes de decidir, consulta las condiciones escritas y calcula el rendimiento neto en distintos escenarios. Si una persona usa esta regla para garantizarte ganancias o presionarte a invertir, considéralo una señal de alerta y verifica los datos por tu cuenta.",
-   "board": "<div class='big'>Resumen y uso responsable</div><div class='concepts'><span data-at='3'>uso</span><span data-at='3'>responsable</span></div>"
+   "say": "La regla del 72 convierte una tasa anual en una estimación rápida de tiempo para duplicar; por ejemplo, seis por ciento produce cerca de doce años. Su simplicidad también es su límite: asume capitalización constante, no incorpora depósitos, retiros, impuestos, costos ni pérdidas. Antes de decidir, consulta las condiciones escritas y calcula el rendimiento neto en distintos escenarios. Si una persona usa esta regla para garantizarte ganancias o presionarte a invertir, considéralo una señal de alerta y verifica los datos por tu cuenta. En la siguiente clase conectaremos esta base con «El ahorro como bola de nieve». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Resumen y uso responsable</div><div class='concepts'><span data-at='3'>uso</span><span data-at='3'>responsable</span></div><div class='insight' data-at='5'>Siguiente: El ahorro como bola de nieve</div>"
   }
  ],
  "questions": [

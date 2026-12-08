@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Propuesta de valor",
-   "say": "¡Bienvenido a la clase 6 del módulo 4! Hoy veremos «Precio y propuesta de valor». Partimos de una situación concreta: Si el precio es 30 dólares y el costo de cobro y soporte suma 6, quedan 24 antes de marketing, impuestos y creación. Al terminar, podrás explicar quién recibe valor, qué resultado se ofrece, qué queda fuera y cómo probar un precio sostenible y transparente. Explica usuario, problema, resultado y alcance en lenguaje claro. Evita prometer un resultado que depende de factores externos. El precio debe reflejar el valor percibido, los costos, el soporte, el mercado y la capacidad de pago del público. Una cifra baja no corrige una propuesta débil. Prueba una hipótesis transparente y explica qué incluye, qué no incluye y cómo se cancela.",
-   "board": "<div class='big'>Precio y propuesta de valor</div><div class='concepts'><span data-at='4'>problema y resultado</span><span data-at='8'>Quién</span></div>"
+   "say": "¡Bienvenido a la clase 6 del módulo 4! Hoy veremos «Precio y propuesta de valor».  Esta clase continúa lo que trabajamos en «Crear tu producto mínimo viable». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Si el precio es 30 dólares y el costo de cobro y soporte suma 6, quedan 24 antes de marketing, impuestos y creación. Al terminar, podrás explicar quién recibe valor, qué resultado se ofrece, qué queda fuera y cómo probar un precio sostenible y transparente. Explica usuario, problema, resultado y alcance en lenguaje claro. Evita prometer un resultado que depende de factores externos. El precio debe reflejar el valor percibido, los costos, el soporte, el mercado y la capacidad de pago del público. Una cifra baja no corrige una propuesta débil. Prueba una hipótesis transparente y explica qué incluye, qué no incluye y cómo se cancela.",
+   "board": "<div class='big' data-at='0'>Precio y propuesta de valor</div><div class='concepts'><span data-at='4'>problema y resultado</span><span data-at='8'>Quién</span></div>"
   },
   {
    "title": "Costos completos",
    "say": "Empecemos por el concepto. Suma creación, plataforma, cobro, adquisición, soporte, reembolsos, impuestos y mantenimiento para calcular margen. Incluye producción, cobro, soporte y tiempo propio.",
-   "board": "<div class='big'>Costos completos</div><div class='insight'>Costos variables y fijos</div>"
+   "board": "<div class='big' data-at='0'>Costos completos</div><div class='insight' data-at='2'>Costos variables y fijos</div>"
   },
   {
    "title": "Precio y margen",
    "say": "Con esa base, observemos una distinción importante. Precio menos costo variable deja contribución antes de costos fijos. Un precio bajo puede producir más ventas y menos sostenibilidad. El tráfico es la llegada de personas; no es por sí mismo demanda ni ingreso. Mide fuentes, visitas relevantes, acciones y compras autorizadas. Respeta consentimiento, privacidad y reglas de cada canal. No compres listas ni prometas resultados que el producto no controla.",
-   "board": "<div class='big'>Precio y margen</div><div class='formula' data-at='1'>Margen por venta = precio − costo variable</div>"
+   "board": "<div class='big' data-at='0'>Precio y margen</div><div class='formula' data-at='1'>Margen por venta = precio − costo variable</div>"
   },
   {
    "title": "Caso de precio",
    "say": "Ahora veamos cómo se calcula. A 30 dólares, si cobro y soporte suman 6, quedan 24 antes de marketing, impuestos y creación. Al sustituir los datos, el cálculo queda así: $30 − $6 = $24 antes de otros costos.",
-   "board": "<div class='big'>Caso de precio</div><div class='formula' data-at='2'>$30 − $6 = $24 antes de otros costos</div>"
+   "board": "<div class='big' data-at='0'>Caso de precio</div><div class='formula' data-at='2'>$30 − $6 = $24 antes de otros costos</div>"
   },
   {
    "title": "Valor percibido",
    "say": "Sigamos el proceso con los datos del caso. Investiga alternativas y consecuencias del problema. No fijes precio solo copiando competidores o el ingreso que deseas obtener. Un lanzamiento responsable tiene alcance, fecha, presupuesto, responsable y criterio de pausa. Explica a quién sirve, qué problema resuelve y qué evidencia respalda la propuesta. No uses testimonios inventados, escasez falsa ni contadores que presionen a comprar.",
-   "board": "<div class='big'>Valor percibido</div><div class='concepts'><span data-at='5'>Precio conecta valor</span><span data-at='5'>costos y mercado</span></div>"
+   "board": "<div class='big' data-at='0'>Valor percibido</div><div class='concepts'><span data-at='5'>Precio conecta valor</span><span data-at='5'>costos y mercado</span></div>"
   },
   {
    "title": "Pruebas transparentes",
    "say": "El resultado por sí solo no cuenta toda la historia. Prueba una hipótesis de precio informando condiciones iguales. No uses precios falsos, descuentos inventados ni urgencia artificial.",
-   "board": "<div class='big'>Pruebas transparentes</div><div class='insight'>Experimento honesto de precio</div>"
+   "board": "<div class='big' data-at='0'>Pruebas transparentes</div><div class='insight' data-at='1'>Experimento honesto de precio</div>"
   },
   {
    "title": "Paquetes",
    "say": "Comparemos las opciones con el mismo criterio. Define qué incluye cada nivel, límites y soporte. Más opciones pueden confundir si las diferencias no son claras. Un negocio digital debe poder sostener costos, soporte, seguridad y obligaciones fiscales y legales. El lanzamiento no termina al publicar una página. Revisa resultados reales, escucha a clientes y decide si mejorar, cambiar el enfoque o detener una propuesta que no resuelve el problema.",
-   "board": "<div class='big'>Paquetes</div><div class='insight'>Cada paquete debe tener alcance claro</div>"
+   "board": "<div class='big' data-at='0'>Paquetes</div><div class='insight' data-at='3'>Cada paquete debe tener alcance claro</div>"
   },
   {
    "title": "Pago y renovación",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Muestra moneda, impuestos, cargos recurrentes y cancelación antes de pagar. Confirma autorización para cobros futuros.",
-   "board": "<div class='big'>Pago y renovación</div><div class='insight'>Transparencia antes del checkout</div>"
+   "board": "<div class='big' data-at='0'>Pago y renovación</div><div class='insight' data-at='2'>Transparencia antes del checkout</div>"
   },
   {
    "title": "Reembolsos",
    "say": "Pongamos este razonamiento a prueba con un caso. Publica política compatible con ley local y procesa solicitudes con respeto. No uses condiciones ilegibles para impedir derechos. Empieza con personas y tareas, no con una idea que parece atractiva al creador. Observa quién tiene el problema, cuándo aparece, qué consecuencia produce y cómo lo resuelve hoy. No confundas una audiencia grande con compradores que necesitan tu propuesta.",
-   "board": "<div class='big'>Reembolsos</div><div class='insight'>Reembolso claro y legal</div>"
+   "board": "<div class='big' data-at='0'>Reembolsos</div><div class='insight' data-at='5'>Reembolso claro y legal</div>"
   },
   {
    "title": "Métrica",
    "say": "Hay una confusión frecuente que conviene despejar. Mide margen neto, conversión, reembolso y retención; no solo ingreso bruto o número de visitas.",
-   "board": "<div class='big'>Métrica</div><div class='insight'>Mide ingreso neto y satisfacción</div>"
+   "board": "<div class='big' data-at='0'>Métrica</div><div class='insight' data-at='1'>Mide ingreso neto y satisfacción</div>"
   },
   {
    "title": "Precio que cubre el trabajo",
    "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, marta calcula cuánto cuesta preparar y entregar cada unidad de su plantilla, además de responder preguntas. Si vende a doscientos córdobas y cobra veinte córdobas de comisión y ochenta córdobas de tiempo y soporte, quedan cien córdobas antes de impuestos y otros costos. Con cinco ventas mensuales serían quinientos córdobas de margen preliminar, no mil córdobas de beneficio; el salario sigue cubriendo el hogar. Prueba el precio con clientes y explica condiciones, límites y reembolsos antes de cobrar.",
-   "board": "<div class='big'>Precio que cubre el trabajo</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$200 − C$20 − C$80 = C$100 por unidad</div><div class='concepts'><span data-at='2'>Precio claro</span><span data-at='2'>Comisión</span><span data-at='2'>Tiempo y soporte</span></div><div class='insight' data-at='3'>Margen preliminar ≠ ingreso neto personal</div>"
+   "board": "<div class='big' data-at='0'>Precio que cubre el trabajo</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$200 − C$20 − C$80 = C$100 por unidad</div><div class='concepts'><span data-at='2'>Precio claro</span><span data-at='2'>Comisión</span><span data-at='2'>Tiempo y soporte</span></div><div class='insight' data-at='3'>Margen preliminar ≠ ingreso neto personal</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Una propuesta fuerte comunica valor real y precio sostenible. Ajusta con evidencia, costos completos y obligaciones locales.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='1'>Precio claro</span><span data-at='1'>valor verificable</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Una propuesta fuerte comunica valor real y precio sostenible. Ajusta con evidencia, costos completos y obligaciones locales. En la siguiente clase conectaremos esta base con «Entrega y automatización». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='concepts'><span data-at='1'>Precio claro</span><span data-at='1'>valor verificable</span></div><div class='insight' data-at='4'>Siguiente: Entrega y automatización</div>"
   }
  ],
  "questions": [

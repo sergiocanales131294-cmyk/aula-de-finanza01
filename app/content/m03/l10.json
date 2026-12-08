@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Propósito y plazo",
-   "say": "¡Bienvenido a la clase 10 del módulo 3! Hoy veremos «Tu política de inversión». Partimos de una situación concreta: Una persona con 5,000 dólares, una meta a ocho años y reserva separada define aportes, límites de riesgo y una revisión trimestral. Al terminar, podrás redactar una política personal con objetivos, horizonte, liquidez, límites de pérdida, diversificación, costos y reglas de revisión. Una política comienza por qué objetivo financia la cartera, cuándo se usará el dinero y qué necesidades quedan fuera. Una política escrita ayuda a seguir un proceso durante subidas y caídas. Define propósito, horizonte, liquidez, límites de riesgo, diversificación y frecuencia de revisión. No hace falta predecir cada noticia: establece con anticipación qué cambios justificarían una decisión.",
-   "board": "<div class='big'>Tu política de inversión (integrador)</div><div class='insight'>Escribe objetivo y fecha de uso</div>"
+   "say": "¡Bienvenido a la clase 10 del módulo 3! Hoy veremos «Tu política de inversión».  Esta clase continúa lo que trabajamos en «Estafas y falsas promesas de rentabilidad». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Una persona con 5,000 dólares, una meta a ocho años y reserva separada define aportes, límites de riesgo y una revisión trimestral. Al terminar, podrás redactar una política personal con objetivos, horizonte, liquidez, límites de pérdida, diversificación, costos y reglas de revisión. Una política comienza por qué objetivo financia la cartera, cuándo se usará el dinero y qué necesidades quedan fuera. Una política escrita ayuda a seguir un proceso durante subidas y caídas. Define propósito, horizonte, liquidez, límites de riesgo, diversificación y frecuencia de revisión. No hace falta predecir cada noticia: establece con anticipación qué cambios justificarían una decisión.",
+   "board": "<div class='big' data-at='0'>Tu política de inversión (integrador)</div><div class='insight' data-at='4'>Escribe objetivo y fecha de uso</div>"
   },
   {
    "title": "Situación y capacidad",
    "say": "Empecemos por el concepto. Describe ingresos, deudas, reserva, dependientes y capacidad de pérdida sin incluir contraseñas ni datos que no sean necesarios.",
-   "board": "<div class='big'>Situación y capacidad</div><div class='insight'>Evalúa capacidad real de pérdida</div>"
+   "board": "<div class='big' data-at='0'>Situación y capacidad</div><div class='insight' data-at='1'>Evalúa capacidad real de pérdida</div>"
   },
   {
    "title": "Asignación",
    "say": "Con esa base, observemos una distinción importante. Define una mezcla objetivo que entiendas y por qué sirve a la meta. No existe una asignación universal. La inversión es una decisión dentro de un plan financiero, no un sustituto de presupuesto o reserva. Protege necesidades y obligaciones cercanas primero. Tu resultado real depende de aportes, costos, impuestos, mercados, conducta y tiempo; ninguna clase elimina esa incertidumbre.",
-   "board": "<div class='big'>Asignación</div><div class='insight'>Porcentaje elegido con motivo y riesgo</div>"
+   "board": "<div class='big' data-at='0'>Asignación</div><div class='insight' data-at='5'>Porcentaje elegido con motivo y riesgo</div>"
   },
   {
    "title": "Límite de riesgo",
    "say": "Ahora veamos cómo se calcula. Describe una pérdida o condición que te haría revisar. El límite debe basarse en capacidad, no en adivinar el mercado.",
-   "board": "<div class='big'>Límite de riesgo</div><div class='insight'>Define una condición para revisar</div>"
+   "board": "<div class='big' data-at='0'>Límite de riesgo</div><div class='insight' data-at='1'>Define una condición para revisar</div>"
   },
   {
    "title": "Liquidez",
    "say": "Sigamos el proceso con los datos del caso. Separa dinero para obligaciones cercanas y especifica cuánto debe estar disponible sin vender activos volátiles. Todo rendimiento esperado debe leerse junto al riesgo de pérdida, el plazo y la posibilidad de retirar. Compara alternativas con la misma moneda y horizonte; una tasa mayor no significa automáticamente una decisión mejor ni apropiada para cada persona.",
-   "board": "<div class='big'>Liquidez</div><div class='insight'>Reserva y cartera tienen funciones distintas</div>"
+   "board": "<div class='big' data-at='0'>Liquidez</div><div class='insight' data-at='3'>Reserva y cartera tienen funciones distintas</div>"
   },
   {
    "title": "Diversificación",
    "say": "El resultado por sí solo no cuenta toda la historia. Establece límites de concentración por activo, sector, región o moneda y revisa las posiciones que se superponen.",
-   "board": "<div class='big'>Diversificación</div><div class='insight'>Límite claro por fuente de riesgo</div>"
+   "board": "<div class='big' data-at='0'>Diversificación</div><div class='insight' data-at='1'>Límite claro por fuente de riesgo</div>"
   },
   {
    "title": "Costos",
    "say": "Comparemos las opciones con el mismo criterio. Anota costos máximos aceptables y cómo comprobarás comisiones, impuestos y conflictos antes de cada operación. Una cartera indexada intenta seguir una regla o índice; no elimina caídas ni garantiza que el índice sea adecuado. Lee metodología, concentración, moneda, domicilio, custodio y costo total. El nombre ETF describe un formato de negociación, no una garantía de seguridad.",
-   "board": "<div class='big'>Costos</div><div class='insight'>Revisa costo neto antes de operar</div>"
+   "board": "<div class='big' data-at='0'>Costos</div><div class='insight' data-at='3'>Revisa costo neto antes de operar</div>"
   },
   {
    "title": "Aportes",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Define frecuencia y monto que caben en el flujo real; permite pausarlos si cambian ingresos u obligaciones.",
-   "board": "<div class='big'>Aportes</div><div class='insight'>Aporte sostenible y revisable</div>"
+   "board": "<div class='big' data-at='0'>Aportes</div><div class='insight' data-at='1'>Aporte sostenible y revisable</div>"
   },
   {
    "title": "Rebalanceo",
    "say": "Pongamos este razonamiento a prueba con un caso. Elige frecuencia o umbral para revisar y documenta efectos fiscales y costos antes de vender. El horizonte debe corresponder al momento real en que usarás el dinero, no solo a una edad o etiqueta. Si la fecha es rígida, deja margen para retrasos y caídas. Evita depender de vender un activo volátil justo cuando vence la meta.",
-   "board": "<div class='big'>Rebalanceo</div><div class='insight'>Regla de rebalanceo antes de actuar</div>"
+   "board": "<div class='big' data-at='0'>Rebalanceo</div><div class='insight' data-at='4'>Regla de rebalanceo antes de actuar</div>"
   },
   {
    "title": "Caso: cartera de $5,000",
    "say": "Hay una confusión frecuente que conviene despejar. Con 5,000 dólares y una meta a ocho años, la persona define una reserva separada y un rango de riesgo que pueda sostener.",
-   "board": "<div class='big'>Caso: cartera de $5,000</div><div class='flow'><span data-at='1'>Meta</span><span data-at='1'>Reserva</span><span data-at='1'>Capital invertible</span></div>"
+   "board": "<div class='big' data-at='0'>Caso: cartera de $5,000</div><div class='flow'><span data-at='1'>Meta</span><span data-at='1'>Reserva</span><span data-at='1'>Capital invertible</span></div>"
   },
   {
    "title": "Política de inversión con sueldo real",
    "say": "Con dieciocho mil córdobas netos, Natalia cubre compromisos, conserva la reserva y aporta mil córdobas mensuales a una meta de largo plazo. Su política define objetivo, fecha, productos permitidos, límite de concentración, costos aceptables y una frecuencia trimestral de revisión. Si pierde ingreso o surge una necesidad, pausa aportes nuevos antes de tocar el fondo de emergencia o tomar deuda para invertir. El documento reduce decisiones impulsivas, pero no predice el mercado ni garantiza que se alcance la meta.",
-   "board": "<div class='big'>Política de inversión con sueldo real</div><div class='case-value' data-at='0'>C$18,000 netos · presupuesto del estudiante</div><div class='formula' data-at='1'>Sueldo → gastos → reserva → aporte C$1,000</div><div class='concepts'><span data-at='2'>Objetivo y fecha</span><span data-at='2'>Límite de riesgo</span><span data-at='2'>Revisión trimestral</span></div><div class='insight' data-at='3'>Pausar es una decisión válida</div>"
+   "board": "<div class='big' data-at='0'>Política de inversión con sueldo real</div><div class='case-value' data-at='0'>C$18,000 netos · presupuesto del estudiante</div><div class='formula' data-at='1'>Sueldo → gastos → reserva → aporte C$1,000</div><div class='concepts'><span data-at='2'>Objetivo y fecha</span><span data-at='2'>Límite de riesgo</span><span data-at='2'>Revisión trimestral</span></div><div class='insight' data-at='3'>Pausar es una decisión válida</div>"
   },
   {
    "title": "Cierre",
    "say": "Para cerrar, resumamos qué cambia en la práctica. Firma una política simple, guarda fecha y versión y consulta a un profesional regulado si necesitas orientación personalizada. En la semana siguiente, revisa el criterio con datos nuevos y registra qué cambió en tu decisión.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='1'>Política clara</span><span data-at='2'>escrita y revisable</span></div>"
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='concepts'><span data-at='1'>Política clara</span><span data-at='2'>escrita y revisable</span></div><div class='insight' data-at='2'>Siguiente: Economía de los productos digitales</div>"
   }
  ],
  "questions": [

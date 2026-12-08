@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Fecha de la meta",
-   "say": "¡Bienvenido a la clase 6 del módulo 3! Hoy veremos «Horizonte temporal y objetivos». Partimos de una situación concreta: Una matrícula de 2,000 dólares dentro de un año y un retiro dentro de veinte años no toleran el mismo nivel de volatilidad. Al terminar, podrás vincular fecha de uso, tolerancia a pérdidas, liquidez y asignación; distinguir una meta cercana de una de largo plazo. Empieza por la fecha y flexibilidad del uso. Un plazo largo permite esperar más, pero no garantiza que el activo se recupere a tiempo. El horizonte debe corresponder al momento real en que usarás el dinero, no solo a una edad o etiqueta. Si la fecha es rígida, deja margen para retrasos y caídas. Evita depender de vender un activo volátil justo cuando vence la meta.",
-   "board": "<div class='big'>Horizonte temporal y objetivos</div><div class='insight'>Fecha de uso primero</div>"
+   "say": "¡Bienvenido a la clase 6 del módulo 3! Hoy veremos «Horizonte temporal y objetivos».  Esta clase continúa lo que trabajamos en «Diversificación y correlación». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Una matrícula de 2,000 dólares dentro de un año y un retiro dentro de veinte años no toleran el mismo nivel de volatilidad. Al terminar, podrás vincular fecha de uso, tolerancia a pérdidas, liquidez y asignación; distinguir una meta cercana de una de largo plazo. Empieza por la fecha y flexibilidad del uso. Un plazo largo permite esperar más, pero no garantiza que el activo se recupere a tiempo. El horizonte debe corresponder al momento real en que usarás el dinero, no solo a una edad o etiqueta. Si la fecha es rígida, deja margen para retrasos y caídas. Evita depender de vender un activo volátil justo cuando vence la meta.",
+   "board": "<div class='big' data-at='0'>Horizonte temporal y objetivos</div><div class='insight' data-at='7'>Fecha de uso primero</div>"
   },
   {
    "title": "Horizonte y volatilidad",
    "say": "Empecemos por el concepto. Un activo volátil puede ser inadecuado para una meta cercana, porque una caída justo antes del pago reduce el dinero disponible.",
-   "board": "<div class='big'>Horizonte y volatilidad</div><div class='insight'>Meta próxima necesita liquidez</div>"
+   "board": "<div class='big' data-at='0'>Horizonte y volatilidad</div><div class='insight' data-at='1'>Meta próxima necesita liquidez</div>"
   },
   {
    "title": "Caso: dos plazos",
    "say": "Con esa base, observemos una distinción importante. Una matrícula de 2,000 dólares en un año y una meta de retiro a veinte años necesitan análisis distinto de liquidez y riesgo. El costo total incluye administración, transacción, custodia, cambio de moneda, impuestos y tiempo. Compara cifras netas y consulta obligaciones locales. Un cargo pequeño que se repite durante muchos años puede reducir el capital, aunque no aparezca destacado en la publicidad.",
-   "board": "<div class='big'>Caso: dos plazos</div><div class='concepts'><span data-at='1'>$2,000 · uso en 1 año</span><span data-at='1'>$2,000 · uso en 20 años</span><span data-at='1'>Plazo distinto · riesgo distinto</span></div>"
+   "board": "<div class='big' data-at='0'>Caso: dos plazos</div><div class='concepts'><span data-at='1'>$2,000 · uso en 1 año</span><span data-at='1'>$2,000 · uso en 20 años</span><span data-at='1'>Plazo distinto · riesgo distinto</span></div>"
   },
   {
    "title": "Capacidad de pérdida",
    "say": "Ahora veamos cómo se calcula. Calcula si una caída afectaría vivienda, salud, deuda o planes esenciales. El horizonte no compensa una pérdida que no puedes soportar.",
-   "board": "<div class='big'>Capacidad de pérdida</div><div class='insight'>No arriesgues dinero comprometido</div>"
+   "board": "<div class='big' data-at='0'>Capacidad de pérdida</div><div class='insight' data-at='2'>No arriesgues dinero comprometido</div>"
   },
   {
    "title": "Secuencia de retornos",
    "say": "Sigamos el proceso con los datos del caso. El orden de subidas y caídas importa cuando haces retiros. Una caída temprana puede tener un efecto mayor que la misma caída más tarde. Una política escrita ayuda a seguir un proceso durante subidas y caídas. Define propósito, horizonte, liquidez, límites de riesgo, diversificación y frecuencia de revisión. No hace falta predecir cada noticia: establece con anticipación qué cambios justificarían una decisión.",
-   "board": "<div class='big'>Secuencia de retornos</div><div class='insight'>Retiros hacen relevante el orden</div>"
+   "board": "<div class='big' data-at='0'>Secuencia de retornos</div><div class='insight' data-at='1'>Retiros hacen relevante el orden</div>"
   },
   {
    "title": "Ajuste al acercarse",
    "say": "El resultado por sí solo no cuenta toda la historia. A medida que la fecha se acerca, revisa liquidez y exposición. No cambies todo por una noticia; ajusta bajo reglas previstas.",
-   "board": "<div class='big'>Ajuste al acercarse</div><div class='concepts'><span data-at='2'>Revisión gradual</span><span data-at='2'>no reacción impulsiva</span></div>"
+   "board": "<div class='big' data-at='0'>Ajuste al acercarse</div><div class='concepts'><span data-at='2'>Revisión gradual</span><span data-at='2'>no reacción impulsiva</span></div>"
   },
   {
    "title": "Metas flexibles y rígidas",
    "say": "Comparemos las opciones con el mismo criterio. Una meta puede aceptar retraso o no. Identifica qué fecha es negociable y qué pago tiene vencimiento fijo. La inversión es una decisión dentro de un plan financiero, no un sustituto de presupuesto o reserva. Protege necesidades y obligaciones cercanas primero. Tu resultado real depende de aportes, costos, impuestos, mercados, conducta y tiempo; ninguna clase elimina esa incertidumbre.",
-   "board": "<div class='big'>Metas flexibles y rígidas</div><div class='insight'>Distingue fecha flexible y obligación</div>"
+   "board": "<div class='big' data-at='0'>Metas flexibles y rígidas</div><div class='insight' data-at='2'>Distingue fecha flexible y obligación</div>"
   },
   {
    "title": "Necesidades de efectivo",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Considera fondos para pagos y emergencias fuera de activos que podrían caer o estar bloqueados.",
-   "board": "<div class='big'>Necesidades de efectivo</div><div class='insight'>Reserva líquida separada</div>"
+   "board": "<div class='big' data-at='0'>Necesidades de efectivo</div><div class='insight' data-at='1'>Reserva líquida separada</div>"
   },
   {
    "title": "Caso de transición",
    "say": "Pongamos este razonamiento a prueba con un caso. Si una meta de 2,000 dólares vence en doce meses, evita depender de una venta incierta justo antes; verifica alternativas de acceso. Todo rendimiento esperado debe leerse junto al riesgo de pérdida, el plazo y la posibilidad de retirar. Compara alternativas con la misma moneda y horizonte; una tasa mayor no significa automáticamente una decisión mejor ni apropiada para cada persona.",
-   "board": "<div class='big'>Caso de transición</div><div class='flow'><span data-at='1'>$2,000 disponibles al vencimiento</span><span data-at='3'>Meta con fecha fija</span><span data-at='3'>No depender de vender tras una caída</span></div>"
+   "board": "<div class='big' data-at='0'>Caso de transición</div><div class='flow'><span data-at='1'>$2,000 disponibles al vencimiento</span><span data-at='3'>Meta con fecha fija</span><span data-at='3'>No depender de vender tras una caída</span></div>"
   },
   {
    "title": "Riesgos cambiantes",
    "say": "Hay una confusión frecuente que conviene despejar. Trabajo, salud, familia y costos pueden cambiar el horizonte. Revisa el plan ante cambios importantes, no solo al cierre del año.",
-   "board": "<div class='big'>Riesgos cambiantes</div><div class='insight'>Actualiza cuando cambie tu situación</div>"
+   "board": "<div class='big' data-at='0'>Riesgos cambiantes</div><div class='insight' data-at='2'>Actualiza cuando cambie tu situación</div>"
   },
   {
    "title": "Plazo ligado a la fecha de uso",
    "say": "Laura gana dieciocho mil córdobas y ahorra dos mil córdobas para estudios que pagará dentro de un año; esa parte no debe depender de vender acciones tras una caída. El dinero que no necesitará por quince años admite comparar alternativas distintas, según su capacidad de pérdida. Si la meta cercana cae quince por ciento, dos mil córdobas se convierten en mil setecientos córdobas justo antes del pago; el calendario importa tanto como la tasa. Separa los dos objetivos y revisa el plan si cambia la fecha, el ingreso o el costo de estudios.",
-   "board": "<div class='big'>Plazo ligado a la fecha de uso</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>Meta 1 año → liquidez | Meta 15 años → evaluar riesgo</div><div class='concepts'><span data-at='2'>C$2,000 − 15% = C$1,700</span><span data-at='2'>Fecha fija protegida</span><span data-at='2'>Horizonte largo separado</span></div><div class='insight' data-at='3'>No financies una fecha cercana con venta incierta</div>"
+   "board": "<div class='big' data-at='0'>Plazo ligado a la fecha de uso</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>Meta 1 año → liquidez | Meta 15 años → evaluar riesgo</div><div class='concepts'><span data-at='2'>C$2,000 − 15% = C$1,700</span><span data-at='2'>Fecha fija protegida</span><span data-at='2'>Horizonte largo separado</span></div><div class='insight' data-at='3'>No financies una fecha cercana con venta incierta</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Relaciona riesgo, liquidez y fecha con lo que realmente harás con el dinero. El horizonte orienta, no garantiza un resultado.",
-   "board": "<div class='big'>Cierre</div><div class='insight'>Invierte según uso y tiempo</div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Relaciona riesgo, liquidez y fecha con lo que realmente harás con el dinero. El horizonte orienta, no garantiza un resultado. En la siguiente clase conectaremos esta base con «Psicología del inversionista». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='insight' data-at='2'>Invierte según uso y tiempo</div><div class='insight' data-at='4'>Siguiente: Psicología del inversionista</div>"
   }
  ],
  "questions": [

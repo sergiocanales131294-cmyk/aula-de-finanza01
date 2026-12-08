@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "El lugar depende del propósito",
-   "say": "¡Bienvenido a la clase 4 del módulo 2! Hoy veremos «Dónde guardar tu ahorro». Al final tendrás una pauta para evaluar una decisión real. No existe una única cuenta ideal para todo ahorro. Una reserva de emergencia necesita acceso oportuno y bajo riesgo de pérdida; una meta a varios años podría aceptar otras condiciones, si entiendes sus riesgos. Empieza por definir cuándo usarás el dinero y qué pérdida o demora podrías tolerar. Después compara entidades, moneda, costos, protección aplicable y condiciones de retiro. No elijas solo por una tasa anunciada. En esta clase usaremos criterios verificables y evitaremos tratar una plataforma o marca como recomendación universal.",
-   "board": "<div class='big'>Dónde guardar tu ahorro</div><div class='concepts'><span data-at='3'>ahorro</span></div>"
+   "say": "¡Bienvenido a la clase 4 del módulo 2! Hoy veremos «Dónde guardar tu ahorro».  Esta clase continúa lo que trabajamos en «El ahorro como bola de nieve». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Al final tendrás una pauta para evaluar una decisión real. No existe una única cuenta ideal para todo ahorro. Una reserva de emergencia necesita acceso oportuno y bajo riesgo de pérdida; una meta a varios años podría aceptar otras condiciones, si entiendes sus riesgos. Empieza por definir cuándo usarás el dinero y qué pérdida o demora podrías tolerar. Después compara entidades, moneda, costos, protección aplicable y condiciones de retiro. No elijas solo por una tasa anunciada. En esta clase usaremos criterios verificables y evitaremos tratar una plataforma o marca como recomendación universal.",
+   "board": "<div class='big' data-at='0'>Dónde guardar tu ahorro</div><div class='concepts'><span data-at='3'>ahorro</span></div>"
   },
   {
    "title": "Cuenta bancaria o cooperativa",
    "say": "Una cuenta de depósito puede ofrecer acceso cotidiano, estados de cuenta y transferencias, pero sus condiciones varían. Revisa comisiones de mantenimiento, saldo mínimo, retiros, transferencias y cargos por inactividad. Confirma si la entidad está autorizada y qué esquema de protección de depósitos aplica en tu país; los límites, exclusiones y entidades cubiertas no son universales. Busca la información en el regulador o institución oficial, no solo en publicidad. Guarda los datos de contacto obtenidos de fuentes independientes y activa controles de seguridad disponibles.",
-   "board": "<div class='big'>Cuenta bancaria o cooperativa</div><div class='concepts'><span data-at='4'>bancaria</span><span data-at='4'>cooperativa</span></div>"
+   "board": "<div class='big' data-at='0'>Cuenta bancaria o cooperativa</div><div class='concepts'><span data-at='4'>bancaria</span><span data-at='4'>cooperativa</span></div>"
   },
   {
    "title": "Efectivo en casa",
    "say": "Guardar efectivo puede facilitar una necesidad inmediata, pero implica riesgos de robo, pérdida, incendio y deterioro, además de no generar rendimiento. Considera cuánto necesitas realmente para interrupciones de servicios o pagos que no aceptan otros medios. No compartas públicamente dónde lo guardas. Una reserva doméstica no sustituye automáticamente una cuenta segura ni conviene mantener allí toda tu riqueza. Ajusta el monto al contexto local, a la seguridad del hogar y a la facilidad de reponerlo, sin comprometer dinero necesario para pagos próximos.",
-   "board": "<div class='big'>Efectivo en casa</div><div class='concepts'><span data-at='0'>Efectivo</span><span data-at='4'>casa</span></div>"
+   "board": "<div class='big' data-at='0'>Efectivo en casa</div><div class='concepts'><span data-at='0'>Efectivo</span><span data-at='4'>casa</span></div>"
   },
   {
    "title": "Depósitos a plazo",
    "say": "Un depósito a plazo puede ofrecer una tasa definida durante un periodo, pero quizá limite retiros anticipados o cobre penalidad. Lee duración, tasa efectiva, renovación automática, impuestos, cargos y qué sucede al vencimiento. Un plazo de doce meses no sirve para un dinero que podrías necesitar el próximo mes. Compara el rendimiento neto con una alternativa accesible y verifica si el producto y la entidad tienen protección oficial. No supongas que la palabra depósito significa riesgo cero ni que las condiciones promocionales durarán después del primer periodo.",
-   "board": "<div class='big'>Depósitos a plazo</div><div class='concepts'><span data-at='2'>plazo</span><span data-at='4'>Depósitos</span></div>"
+   "board": "<div class='big' data-at='0'>Depósitos a plazo</div><div class='concepts'><span data-at='2'>plazo</span><span data-at='4'>Depósitos</span></div>"
   },
   {
    "title": "Moneda y poder adquisitivo",
    "say": "Ahorrar en una moneda distinta de la que usarás introduce riesgo cambiario. Si recibes córdobas y tu gasto futuro será en dólares, el tipo de cambio puede moverse en ambas direcciones; no hay una conversión futura garantizada. Considera moneda de ingresos, moneda del objetivo y gastos previsibles. Evita cambiar todo por miedo a un titular. Compara el costo de conversión y la disponibilidad real, y consulta fuentes oficiales para entender reglas locales. Mantener diversidad de monedas no elimina el riesgo ni asegura una ganancia.",
-   "board": "<div class='big'>Moneda y poder adquisitivo</div><div class='concepts'><span data-at='2'>Moneda</span><span data-at='5'>poder</span><span data-at='5'>adquisitivo</span></div>"
+   "board": "<div class='big' data-at='0'>Moneda y poder adquisitivo</div><div class='concepts'><span data-at='2'>Moneda</span><span data-at='5'>poder</span><span data-at='5'>adquisitivo</span></div>"
   },
   {
    "title": "Inflación y tasa neta",
    "say": "Compara la tasa después de comisiones e impuestos con la inflación relevante para tu objetivo. Una tasa nominal positiva puede no conservar el poder adquisitivo si los precios suben más. Aun así, una reserva de emergencia prioriza liquidez y estabilidad; no necesariamente debe perseguir la mayor tasa real. Expresa la comparación como aproximada porque la inflación de tu hogar depende de lo que compras. Revisa las cifras oficiales recientes y evita usar un promedio nacional como descripción exacta de cada gasto personal.",
-   "board": "<div class='big'>Inflación y tasa neta</div><div class='flow'><span data-at='2'>Tasa</span><span data-at='4'>Capital</span><span data-at='4'>Tiempo</span></div>"
+   "board": "<div class='big' data-at='0'>Inflación y tasa neta</div><div class='flow'><span data-at='2'>Tasa</span><span data-at='4'>Capital</span><span data-at='4'>Tiempo</span></div>"
   },
   {
    "title": "Billeteras y plataformas",
    "say": "Una billetera digital puede ser útil para pagos, pero el saldo no siempre equivale a un depósito bancario protegido. Investiga quién custodia fondos, cómo se separan del dinero de la empresa, qué límites de retiro hay, cómo se resuelven reclamos y qué ocurre si la plataforma cierra. Lee los términos antes de transferir y prueba primero una operación pequeña cuando tenga sentido. Nunca entregues códigos de un solo uso ni instales aplicaciones por enlaces recibidos en mensajes. Verifica el dominio escribiendo la dirección conocida.",
-   "board": "<div class='big'>Billeteras y plataformas</div><div class='concepts'><span data-at='4'>Billeteras</span><span data-at='4'>plataformas</span></div>"
+   "board": "<div class='big' data-at='0'>Billeteras y plataformas</div><div class='concepts'><span data-at='4'>Billeteras</span><span data-at='4'>plataformas</span></div>"
   },
   {
    "title": "Diversificar acceso",
    "say": "Puedes repartir una reserva entre opciones para equilibrar acceso y exposición, pero más cuentas también pueden añadir comisiones, contraseñas y trabajo de seguimiento. Mantén un registro seguro de instituciones, propósitos, titulares y contactos. Revisa límites de cobertura por entidad y titular; no des por hecho que dividir saldos amplía protección bajo cualquier regla. Si dependes de un único teléfono para entrar a tus cuentas, prepara un método seguro de recuperación. La diversificación debe resolver un riesgo identificado, no convertirse en complejidad innecesaria.",
-   "board": "<div class='big'>Diversificar acceso</div><div class='concepts'><span data-at='0'>acceso</span><span data-at='4'>Diversificar</span></div>"
+   "board": "<div class='big' data-at='0'>Diversificar acceso</div><div class='concepts'><span data-at='0'>acceso</span><span data-at='4'>Diversificar</span></div>"
   },
   {
    "title": "Verificación y señales de alerta",
    "say": "Desconfía de quien presiona para transferir hoy, promete rentabilidad alta y fija o impide retirar sin pagar nuevos cargos inesperados. Comprueba licencia y razón social en fuentes oficiales independientes. Una imagen de certificado o un testimonio no prueba autorización. No envíes documentos personales por canales no verificados y no compartas claves. Si ya transferiste y aparece un problema, guarda evidencias y contacta de inmediato a tu banco o autoridad competente por medios oficiales. La rapidez protege mejor cuando se acompaña de verificación, no de impulsividad.",
-   "board": "<div class='big'>Verificación y señales de alerta</div><div class='concepts'><span data-at='5'>Verificación</span><span data-at='5'>señales</span><span data-at='5'>alerta</span></div>"
+   "board": "<div class='big' data-at='0'>Verificación y señales de alerta</div><div class='concepts'><span data-at='5'>Verificación</span><span data-at='5'>señales</span><span data-at='5'>alerta</span></div>"
   },
   {
    "title": "Caso de selección",
    "say": "Imagina que necesitas mil dólares para una factura dentro de cuatro meses y tienes otros mil para una meta de tres años. El primer monto requiere acceso en la fecha; bloquearlo por una tasa superior puede ser inadecuado. El segundo permite comparar opciones de plazo, siempre considerando riesgo y liquidez. En ambos casos revisa regulación, comisiones, moneda y retiro. Esta comparación no selecciona una entidad concreta: muestra cómo el propósito cambia los criterios. Escribe qué dato falta antes de comprometer cada suma.",
-   "board": "<div class='big'>Caso de selección</div><div class='case-value' data-at='5'>Dos metas de $1,000</div><div class='concepts'><span data-at='0'>Factura · 4 meses · liquidez</span><span data-at='2'>Ahorro · 3 años · comparar plazo</span><span data-at='5'>Mismo monto, distinto propósito</span></div>"
+   "board": "<div class='big' data-at='0'>Caso de selección</div><div class='case-value' data-at='5'>Dos metas de $1,000</div><div class='concepts'><span data-at='0'>Factura · 4 meses · liquidez</span><span data-at='2'>Ahorro · 3 años · comparar plazo</span><span data-at='5'>Mismo monto, distinto propósito</span></div>"
   },
   {
    "title": "Elegir dónde guardar cada meta",
    "say": "El sueldo neto de Lucía es dieciocho mil córdobas y guarda doce mil córdobas para una reparación que podría necesitar en cuatro meses. Para esa meta prioriza acceso, seguridad y condiciones de retiro; una tasa promocional no compensa un bloqueo que la deje sin dinero. El ahorro para una meta de cinco años puede evaluarse distinto, siempre que la opción y el riesgo correspondan al plazo y a la regulación aplicable. Separa el fondo cercano del dinero de largo plazo para no vender una inversión en mal momento por una factura inmediata.",
-   "board": "<div class='big'>Elegir dónde guardar cada meta</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>Meta próxima → liquidez | Meta lejana → comparar plazo</div><div class='concepts'><span data-at='2'>Reparación · 4 meses</span><span data-at='2'>Fondo protegido</span><span data-at='2'>Revisar tasa neta y retiro</span></div><div class='insight' data-at='3'>La cuenta se elige por propósito, no por anuncio</div>"
+   "board": "<div class='big' data-at='0'>Elegir dónde guardar cada meta</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>Meta próxima → liquidez | Meta lejana → comparar plazo</div><div class='concepts'><span data-at='2'>Reparación · 4 meses</span><span data-at='2'>Fondo protegido</span><span data-at='2'>Revisar tasa neta y retiro</span></div><div class='insight' data-at='3'>La cuenta se elige por propósito, no por anuncio</div>"
   },
   {
    "title": "Decisión revisable",
-   "say": "Elige una opción que corresponda al propósito actual y revisa las condiciones cada cierto tiempo o cuando cambien tus necesidades. Un producto adecuado para una meta puede dejar de serlo al vencer una promoción, surgir un gasto o cambiar la regulación. Anota por qué lo elegiste y qué te haría reconsiderarlo. Mantén un monto accesible para urgencias y no busques un rendimiento que te obligue a asumir una pérdida que no puedes soportar. Tu tarea es comparar información verificable, no predecir el mercado.",
-   "board": "<div class='big'>Decisión revisable</div><div class='flow'><span data-at='4'>Señal</span><span data-at='4'>Pausa</span><span data-at='4'>Regla</span></div>"
+   "say": "Elige una opción que corresponda al propósito actual y revisa las condiciones cada cierto tiempo o cuando cambien tus necesidades. Un producto adecuado para una meta puede dejar de serlo al vencer una promoción, surgir un gasto o cambiar la regulación. Anota por qué lo elegiste y qué te haría reconsiderarlo. Mantén un monto accesible para urgencias y no busques un rendimiento que te obligue a asumir una pérdida que no puedes soportar. Tu tarea es comparar información verificable, no predecir el mercado. En la siguiente clase conectaremos esta base con «Inflación: el enemigo silencioso». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Decisión revisable</div><div class='flow'><span data-at='4'>Señal</span><span data-at='4'>Pausa</span><span data-at='4'>Regla</span></div><div class='insight' data-at='6'>Siguiente: Inflación: el enemigo silencioso</div>"
   }
  ],
  "questions": [

@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Alcance del lanzamiento",
-   "say": "¡Bienvenido a la clase 10 del módulo 4! Hoy veremos «Lanza tu primer producto». Partimos de una situación concreta: Un plan de cuatro semanas asigna 5 entrevistas, una prueba, una página y un presupuesto máximo de 200 dólares con revisiones semanales. Al terminar, podrás coordinar problema, MVP, precio, canal, entrega, métricas, soporte y presupuesto en un lanzamiento con límites y criterios de pausa. Define producto, segmento, fecha y lo que queda fuera. Un lanzamiento pequeño reduce riesgo y facilita aprender. Un lanzamiento responsable tiene alcance, fecha, presupuesto, responsable y criterio de pausa. Explica a quién sirve, qué problema resuelve y qué evidencia respalda la propuesta. No uses testimonios inventados, escasez falsa ni contadores que presionen a comprar.",
-   "board": "<div class='big'>Lanza tu primer producto (integrador)</div><div class='insight'>Alcance y límites por escrito</div>"
+   "say": "¡Bienvenido a la clase 10 del módulo 4! Hoy veremos «Lanza tu primer producto».  Esta clase continúa lo que trabajamos en «Soporte, reseñas y mejora continua». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Un plan de cuatro semanas asigna 5 entrevistas, una prueba, una página y un presupuesto máximo de 200 dólares con revisiones semanales. Al terminar, podrás coordinar problema, MVP, precio, canal, entrega, métricas, soporte y presupuesto en un lanzamiento con límites y criterios de pausa. Define producto, segmento, fecha y lo que queda fuera. Un lanzamiento pequeño reduce riesgo y facilita aprender. Un lanzamiento responsable tiene alcance, fecha, presupuesto, responsable y criterio de pausa. Explica a quién sirve, qué problema resuelve y qué evidencia respalda la propuesta. No uses testimonios inventados, escasez falsa ni contadores que presionen a comprar.",
+   "board": "<div class='big' data-at='0'>Lanza tu primer producto (integrador)</div><div class='insight' data-at='6'>Alcance y límites por escrito</div>"
   },
   {
    "title": "Presupuesto",
    "say": "Empecemos por el concepto. Asigna límite a creación, canal, cobros y soporte; conserva margen para reembolsos y errores. Reserva margen para cambios, devoluciones y pagos tardíos.",
-   "board": "<div class='big'>Presupuesto</div><div class='insight'>Presupuesto con reserva operativa</div>"
+   "board": "<div class='big' data-at='0'>Presupuesto</div><div class='insight' data-at='2'>Presupuesto con reserva operativa</div>"
   },
   {
    "title": "Plan de cuatro semanas",
    "say": "Con esa base, observemos una distinción importante. Cinco entrevistas, una prueba, una página y tope de 200 dólares: organiza tareas semanales y mide cada etapa. Un negocio digital debe poder sostener costos, soporte, seguridad y obligaciones fiscales y legales. El lanzamiento no termina al publicar una página. Revisa resultados reales, escucha a clientes y decide si mejorar, cambiar el enfoque o detener una propuesta que no resuelve el problema.",
-   "board": "<div class='big'>Plan de cuatro semanas</div><div class='flow'><span data-at='1'>Semana 4 · revisión · tope $200</span><span data-at='4'>Semana 1 · entrevistas</span><span data-at='4'>Semana 2 · prueba</span><span data-at='4'>Semana 3 · página</span></div>"
+   "board": "<div class='big' data-at='0'>Plan de cuatro semanas</div><div class='flow'><span data-at='1'>Semana 4 · revisión · tope $200</span><span data-at='4'>Semana 1 · entrevistas</span><span data-at='4'>Semana 2 · prueba</span><span data-at='4'>Semana 3 · página</span></div>"
   },
   {
    "title": "Página y mensaje",
    "say": "Ahora veamos cómo se calcula. Explica problema, público, resultado, precio, requisitos y soporte sin prometer resultados no controlables.",
-   "board": "<div class='big'>Página y mensaje</div><div class='insight'>Propuesta clara antes de cobrar</div>"
+   "board": "<div class='big' data-at='0'>Página y mensaje</div><div class='insight' data-at='1'>Propuesta clara antes de cobrar</div>"
   },
   {
    "title": "Prueba previa",
    "say": "Sigamos el proceso con los datos del caso. Simula compra y acceso; confirma móvil, pagos, correos, cancelación, privacidad y reembolso. Empieza con personas y tareas, no con una idea que parece atractiva al creador. Observa quién tiene el problema, cuándo aparece, qué consecuencia produce y cómo lo resuelve hoy. No confundas una audiencia grande con compradores que necesitan tu propuesta.",
-   "board": "<div class='big'>Prueba previa</div><div class='insight'>Ensaya recorrido de principio a fin</div>"
+   "board": "<div class='big' data-at='0'>Prueba previa</div><div class='insight' data-at='4'>Ensaya recorrido de principio a fin</div>"
   },
   {
    "title": "Canal inicial",
    "say": "El resultado por sí solo no cuenta toda la historia. Elige uno o dos canales que puedas mantener y documenta costos, alcance pertinente y conversiones.",
-   "board": "<div class='big'>Canal inicial</div><div class='insight'>Canal manejable y medible</div>"
+   "board": "<div class='big' data-at='0'>Canal inicial</div><div class='insight' data-at='1'>Canal manejable y medible</div>"
   },
   {
    "title": "Soporte",
    "say": "Comparemos las opciones con el mismo criterio. Asigna quién responde, horario, guía y escalamiento. Prepara solución si el producto o proveedor falla. Validar reduce incertidumbre, pero una encuesta o una lista de espera no garantiza ventas. Define qué señal observarás antes de empezar: una reserva legítima, una prueba completada o un pago autorizado. Explica condiciones, precio y reembolso con claridad.",
-   "board": "<div class='big'>Soporte</div><div class='insight'>Responsable y contingencia</div>"
+   "board": "<div class='big' data-at='0'>Soporte</div><div class='insight' data-at='5'>Responsable y contingencia</div>"
   },
   {
    "title": "Métricas",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Define objetivo mínimo, periodo, denominador, reembolso y señal de pausa antes de abrir ventas.",
-   "board": "<div class='big'>Métricas</div><div class='concepts'><span data-at='1'>Criterio previo</span><span data-at='1'>no después</span></div>"
+   "board": "<div class='big' data-at='0'>Métricas</div><div class='concepts'><span data-at='1'>Criterio previo</span><span data-at='1'>no después</span></div>"
   },
   {
    "title": "Lanzamiento",
    "say": "Pongamos este razonamiento a prueba con un caso. Publica información real y evita escasez falsa. Si hay cupos por capacidad, explica el límite verificable. El precio debe reflejar el valor percibido, los costos, el soporte, el mercado y la capacidad de pago del público. Una cifra baja no corrige una propuesta débil. Prueba una hipótesis transparente y explica qué incluye, qué no incluye y cómo se cancela.",
-   "board": "<div class='big'>Lanzamiento</div><div class='insight'>Honestidad en la oferta</div>"
+   "board": "<div class='big' data-at='0'>Lanzamiento</div><div class='insight' data-at='5'>Honestidad en la oferta</div>"
   },
   {
    "title": "Revisión",
    "say": "Hay una confusión frecuente que conviene despejar. Al terminar, compara hipótesis con datos, comentarios y costos. Decide continuar, ajustar o detener sin ocultar pérdidas.",
-   "board": "<div class='big'>Revisión</div><div class='insight'>Aprender también puede ser cerrar</div>"
+   "board": "<div class='big' data-at='0'>Revisión</div><div class='insight' data-at='2'>Aprender también puede ser cerrar</div>"
   },
   {
    "title": "Lanzamiento en pequeño",
    "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, con mil córdobas de excedente máximo, Sara planifica entrevistas, una prueba pagada y una página sencilla en cuatro semanas. Gasta doscientos córdobas en la prueba y reserva trescientos córdobas para reembolsos, dejando quinientos córdobas sin comprometer hasta ver ventas cobradas. Si el costo por cliente supera el margen o aparecen fallas, pausa; si el servicio funciona, reinvierte una parte de la ganancia neta. El sueldo sostiene el hogar mientras el producto demuestra si puede sostenerse por sí mismo.",
-   "board": "<div class='big'>Lanzamiento en pequeño</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='insight' data-at='1'>C$1,000 = C$200 prueba + C$300 reserva + C$500 sin comprometer</div><div class='concepts'><span data-at='2'>Semana 1 · escuchar</span><span data-at='2'>Semana 2 · probar</span><span data-at='2'>Semana 3–4 · medir</span></div><div class='insight' data-at='3'>Reinvertir solo después de costos y devoluciones</div>"
+   "board": "<div class='big' data-at='0'>Lanzamiento en pequeño</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='insight' data-at='1'>C$1,000 = C$200 prueba + C$300 reserva + C$500 sin comprometer</div><div class='concepts'><span data-at='2'>Semana 1 · escuchar</span><span data-at='2'>Semana 2 · probar</span><span data-at='2'>Semana 3–4 · medir</span></div><div class='insight' data-at='3'>Reinvertir solo después de costos y devoluciones</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Lanza una prueba acotada, atiende a compradores y revisa evidencia. El objetivo inicial es aprender y entregar valor, no aparentar escala. Comienza con una prueba pequeña y escala únicamente cuando la entrega y el soporte funcionen.",
-   "board": "<div class='big'>Cierre</div><div class='insight'>Lanzamiento responsable y revisable</div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Lanza una prueba acotada, atiende a compradores y revisa evidencia. El objetivo inicial es aprender y entregar valor, no aparentar escala. Comienza con una prueba pequeña y escala únicamente cuando la entrega y el soporte funcionen. En la siguiente clase conectaremos esta base con «Modelo de negocio y flujo de caja». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='insight' data-at='3'>Lanzamiento responsable y revisable</div><div class='insight' data-at='5'>Siguiente: Modelo de negocio y flujo de caja</div>"
   }
  ],
  "questions": [

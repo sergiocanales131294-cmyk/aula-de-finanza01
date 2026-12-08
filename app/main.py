@@ -1473,6 +1473,31 @@ def audio_pipeline_clips(request: Request, m: int, l: int):
     return JSONResponse({"module": m, "lesson": l, "clips": reusable, "storage": _r2_status()},
                         headers={"Cache-Control": "no-store"})
 
+@app.post("/internal/audio-pipeline/reset-course")
+def audio_pipeline_reset_course(request: Request):
+    """One-time, authenticated reset of lesson audio and editorial overrides.
+
+    Course JSON files remain the source of published content. This is only for
+    an explicitly authorized course-wide replacement; it removes stored clips
+    for all 100 lessons and clears database overrides so the deployed files win.
+    """
+    if not _audio_pipeline_authorized(request):
+        raise HTTPException(404)
+    deleted_lessons = 0
+    try:
+        for module in range(1, len(CURSO) + 1):
+            for lesson in range(1, LESSONS_PER_MODULE + 1):
+                _clear_lesson_audio(module, lesson)
+                deleted_lessons += 1
+        with get_db() as conn:
+            conn.execute("DELETE FROM lesson_overrides")
+        audit("system", "audio_course_reset", "all", f"clips cleared for {deleted_lessons} lessons")
+    except Exception as exc:
+        audit("system", "audio_course_reset_failed", "all", type(exc).__name__)
+        raise HTTPException(503, "No se pudo completar el borrado de todos los audios.")
+    return JSONResponse({"ok": True, "audio_lessons_cleared": deleted_lessons,
+                         "overrides_cleared": True}, headers={"Cache-Control": "no-store"})
+
 async def _store_pipeline_audio(request: Request, m: int, l: int, step: int, phrase: int | None):
     if not _audio_pipeline_authorized(request): raise HTTPException(404)
     data = lesson_data(m, l)
@@ -2181,7 +2206,7 @@ def admin_content(request: Request):
             key = f"{m['n']}-{i}"
             ov = ovs.get(key)
             has_file = (BASE / "content" / f"m{m['n']:02d}" / f"l{i:02d}.json").exists()
-            published = ov["published"] if ov else 1
+            published = ov["published"] if ov else int(has_file)
             lessons.append({"i": i, "title": m["lessons"][i - 1] if i <= len(m["lessons"]) else f"Clase {i}",
                             "has_file": has_file, "has_override": bool(ov and ov["data_json"]),
                             "published": published})

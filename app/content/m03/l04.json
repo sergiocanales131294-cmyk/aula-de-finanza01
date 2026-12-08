@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Qué es un índice",
-   "say": "¡Bienvenido a la clase 4 del módulo 3! Hoy veremos «Fondos indexados y ETF». Partimos de una situación concreta: Un fondo de 10,000 dólares cobra 0.20 por ciento anual: el costo ilustrativo es 20 dólares antes de otros cargos y variaciones. Al terminar, podrás entender índices, fondos que los siguen, ETF, diversificación interna, método de réplica, custodia y riesgos que permanecen. Un índice aplica reglas para seleccionar y ponderar activos. Revisa quién lo mantiene, qué contiene y con qué frecuencia cambia. Una cartera indexada intenta seguir una regla o índice; no elimina caídas ni garantiza que el índice sea adecuado. Lee metodología, concentración, moneda, domicilio, custodio y costo total. El nombre ETF describe un formato de negociación, no una garantía de seguridad.",
-   "board": "<div class='big'>Fondos indexados y ETF</div><div class='formula' data-at='4'>Índice = reglas de selección y ponderación</div>"
+   "say": "¡Bienvenido a la clase 4 del módulo 3! Hoy veremos «Fondos indexados y ETF».  Esta clase continúa lo que trabajamos en «Clases de activos». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Un fondo de 10,000 dólares cobra 0.20 por ciento anual: el costo ilustrativo es 20 dólares antes de otros cargos y variaciones. Al terminar, podrás entender índices, fondos que los siguen, ETF, diversificación interna, método de réplica, custodia y riesgos que permanecen. Un índice aplica reglas para seleccionar y ponderar activos. Revisa quién lo mantiene, qué contiene y con qué frecuencia cambia. Una cartera indexada intenta seguir una regla o índice; no elimina caídas ni garantiza que el índice sea adecuado. Lee metodología, concentración, moneda, domicilio, custodio y costo total. El nombre ETF describe un formato de negociación, no una garantía de seguridad.",
+   "board": "<div class='big' data-at='0'>Fondos indexados y ETF</div><div class='formula' data-at='4'>Índice = reglas de selección y ponderación</div>"
   },
   {
    "title": "Fondo indexado",
    "say": "Empecemos por el concepto. Un fondo intenta seguir un índice antes o después de costos, según su método. Puede desviarse y sufrir las mismas caídas del mercado.",
-   "board": "<div class='big'>Fondo indexado</div><div class='insight'>Seguir un índice no elimina pérdidas</div>"
+   "board": "<div class='big' data-at='0'>Fondo indexado</div><div class='insight' data-at='1'>Seguir un índice no elimina pérdidas</div>"
   },
   {
    "title": "ETF como formato",
    "say": "Con esa base, observemos una distinción importante. Un ETF se negocia en bolsa durante el día; el precio puede diferir del valor de sus activos y hay costos de operación. El horizonte debe corresponder al momento real en que usarás el dinero, no solo a una edad o etiqueta. Si la fecha es rígida, deja margen para retrasos y caídas. Evita depender de vender un activo volátil justo cuando vence la meta.",
-   "board": "<div class='big'>ETF como formato</div><div class='concepts'><span data-at='4'>ETF describe negociación</span><span data-at='4'>no garantía</span></div>"
+   "board": "<div class='big' data-at='0'>ETF como formato</div><div class='concepts'><span data-at='4'>ETF describe negociación</span><span data-at='4'>no garantía</span></div>"
   },
   {
    "title": "Composición",
    "say": "Ahora veamos cómo se calcula. Lee principales posiciones, sectores, países y moneda. Un fondo con cientos de títulos puede estar muy concentrado en unas pocas empresas.",
-   "board": "<div class='big'>Composición</div><div class='insight'>Número de títulos no mide concentración</div>"
+   "board": "<div class='big' data-at='0'>Composición</div><div class='insight' data-at='2'>Número de títulos no mide concentración</div>"
   },
   {
    "title": "Método de réplica",
    "say": "Sigamos el proceso con los datos del caso. La réplica puede ser física o usar derivados; la estructura altera contraparte, seguimiento y riesgos. Revisa el folleto oficial. El costo total incluye administración, transacción, custodia, cambio de moneda, impuestos y tiempo. Compara cifras netas y consulta obligaciones locales. Un cargo pequeño que se repite durante muchos años puede reducir el capital, aunque no aparezca destacado en la publicidad.",
-   "board": "<div class='big'>Método de réplica</div><div class='insight'>Comprueba cómo sigue el índice</div>"
+   "board": "<div class='big' data-at='0'>Método de réplica</div><div class='insight' data-at='5'>Comprueba cómo sigue el índice</div>"
   },
   {
    "title": "Costo total",
    "say": "El resultado por sí solo no cuenta toda la historia. Suma comisión anual, operación, diferencial, custodia y cambio de moneda. Compara el mismo monto y plazo.",
-   "board": "<div class='big'>Costo total</div><div class='insight'>Incluye costos visibles e implícitos</div>"
+   "board": "<div class='big' data-at='0'>Costo total</div><div class='insight' data-at='2'>Incluye costos visibles e implícitos</div>"
   },
   {
    "title": "Ejemplo de comisión",
    "say": "Comparemos las opciones con el mismo criterio. Sobre 10,000 dólares, 0.20 por ciento anual equivale a 20 dólares antes de otras tarifas y variaciones. Al sustituir los datos, el cálculo queda así: $10,000 × 0.20% = $20/año. Una política escrita ayuda a seguir un proceso durante subidas y caídas. Define propósito, horizonte, liquidez, límites de riesgo, diversificación y frecuencia de revisión. No hace falta predecir cada noticia: establece con anticipación qué cambios justificarían una decisión.",
-   "board": "<div class='big'>Ejemplo de comisión</div><div class='formula' data-at='2'>$10,000 × 0.20% = $20/año</div>"
+   "board": "<div class='big' data-at='0'>Ejemplo de comisión</div><div class='formula' data-at='2'>$10,000 × 0.20% = $20/año</div>"
   },
   {
    "title": "Seguimiento",
    "say": "Cambiemos un supuesto y observemos qué se modifica. La diferencia entre el resultado del fondo y el índice puede surgir de costos, efectivo, muestreo e impuestos. No esperes una réplica perfecta.",
-   "board": "<div class='big'>Seguimiento</div><div class='insight'>Revisa error de seguimiento</div>"
+   "board": "<div class='big' data-at='0'>Seguimiento</div><div class='insight' data-at='2'>Revisa error de seguimiento</div>"
   },
   {
    "title": "Riesgos de mercado",
    "say": "Pongamos este razonamiento a prueba con un caso. Un ETF puede caer aunque sea diversificado; además existen riesgos de liquidez, horario, precio y moneda. La inversión es una decisión dentro de un plan financiero, no un sustituto de presupuesto o reserva. Protege necesidades y obligaciones cercanas primero. Tu resultado real depende de aportes, costos, impuestos, mercados, conducta y tiempo; ninguna clase elimina esa incertidumbre.",
-   "board": "<div class='big'>Riesgos de mercado</div><div class='insight'>Diversificación no evita caída general</div>"
+   "board": "<div class='big' data-at='0'>Riesgos de mercado</div><div class='insight' data-at='4'>Diversificación no evita caída general</div>"
   },
   {
    "title": "Selección responsable",
    "say": "Hay una confusión frecuente que conviene despejar. Verifica símbolo, bolsa, moneda, clase de participación, domicilio y documentos. Dos fondos con nombres parecidos pueden tener condiciones distintas.",
-   "board": "<div class='big'>Selección responsable</div><div class='insight'>Confirma el instrumento exacto</div>"
+   "board": "<div class='big' data-at='0'>Selección responsable</div><div class='insight' data-at='2'>Confirma el instrumento exacto</div>"
   },
   {
    "title": "Costo anual de un fondo",
    "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, sofía compara dos fondos para una meta de diez años y ya mantiene por separado el dinero que podría necesitar este año. Sobre cinco mil córdobas, una comisión anual de cero coma veinte por ciento equivale a diez córdobas; una de uno por ciento equivale a cincuenta córdobas. La diferencia no predice rendimiento: revisa réplica, diferencial, custodia, liquidez y tratamiento tributario aplicable. El fondo más barato no elimina el riesgo del mercado ni vuelve segura una inversión de corto plazo.",
-   "board": "<div class='big'>Costo anual de un fondo</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$5,000 × 0.20% = C$10/año</div><div class='concepts'><span data-at='2'>Comparar también 1% = C$50</span><span data-at='2'>Réplica y diferencial</span><span data-at='2'>Plazo y liquidez</span></div><div class='insight' data-at='3'>Costos reducen retorno; el mercado puede caer</div>"
+   "board": "<div class='big' data-at='0'>Costo anual de un fondo</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$5,000 × 0.20% = C$10/año</div><div class='concepts'><span data-at='2'>Comparar también 1% = C$50</span><span data-at='2'>Réplica y diferencial</span><span data-at='2'>Plazo y liquidez</span></div><div class='insight' data-at='3'>Costos reducen retorno; el mercado puede caer</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Un fondo indexado puede facilitar diversificación y un ETF puede facilitar negociación; ninguno garantiza ganancia. Lee documentos y encaja el producto con la meta.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='2'>Comprende estructura</span><span data-at='2'>riesgos y costos</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Un fondo indexado puede facilitar diversificación y un ETF puede facilitar negociación; ninguno garantiza ganancia. Lee documentos y encaja el producto con la meta. En la siguiente clase conectaremos esta base con «Diversificación y correlación». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='concepts'><span data-at='2'>Comprende estructura</span><span data-at='2'>riesgos y costos</span></div><div class='insight' data-at='4'>Siguiente: Diversificación y correlación</div>"
   }
  ],
  "questions": [

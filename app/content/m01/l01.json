@@ -1,223 +1,223 @@
 {
  "title": "Cómo funciona tu dinero",
- "objective": "Entender el flujo del dinero, clasificar ingresos y gastos, y aplicar el principio de pagarte primero.",
+ "objective": "Comprender cómo se mueve el dinero en la vida personal, identificar qué decisiones afectan el flujo de caja y construir una primera estrategia práctica para administrar ingresos, gastos y ahorro.",
  "video_url": "",
  "steps": [
   {
-   "title": "Bienvenida y objetivos",
-   "say": "¡Bienvenido a la clase 1 del módulo 1! Hoy veremos «Cómo funciona tu dinero». Partiremos de lo esencial y lo llevaremos a un caso sencillo. En esta primera clase vamos a construir la base sobre la que se apoya todo el curso. Más adelante hablaremos de inversiones, de negocios digitales, de sociedades y de impuestos, pero nada de eso funciona si no entiendes cómo se mueve tu dinero todos los días. Mucha gente quiere saltar directamente a invertir o a montar una empresa, y fracasa porque su flujo personal es un desorden. Aquí lo vamos a ordenar. Durante los próximos quince minutos aprenderás a ver tu dinero como un flujo. La fórmula que lo resume es sencilla: ingresos menos gastos es igual al ahorro. También aprenderás a clasificar tus ingresos y tus gastos, detectar fugas que casi nadie nota, usar una regla simple de reparto y, sobre todo, pagarte a ti primero. Al final tendrás un ejercicio práctico para hacer esta misma semana, y luego un examen. Necesitas ochenta por ciento para avanzar a la siguiente clase. Si no lo logras, no pasa nada: repites la clase y vuelves a intentarlo con preguntas nuevas.",
-   "board": "<div class='big'>Cómo funciona tu dinero</div><div class='formula' data-at='8'>Ingresos − gastos = ahorro</div>"
+   "title": "Bienvenida: empieza a entender tu dinero",
+   "say": "¡Bienvenido al capítulo 1 del módulo 1 de Aula de Finanzas! Me alegra que estés aquí, porque hoy vamos a comenzar por una pregunta que parece muy sencilla: ¿cómo funciona realmente tu dinero? \n\nQuizá has tenido la sensación de que trabajas, recibes tu pago, cubres algunas obligaciones y, cuando quieres darte cuenta, queda mucho menos de lo que esperabas. \n\nY lo curioso es que esa experiencia no depende exclusivamente de cuánto ganas. Hay personas con ingresos modestos que consiguen organizarse y avanzar, mientras otras, aun recibiendo cantidades mayores, viven constantemente presionadas por sus compromisos. \n\n¿Dónde está la diferencia? En buena medida, en lo que sucede con el dinero después de recibirlo. Durante esta clase vamos a seguir ese recorrido. No quiero que memorices una colección de reglas; quiero que entiendas qué ocurre, que puedas reconocerlo en tu propia vida y que empieces a mirar tus decisiones financieras de otra manera. Vamos a utilizar ejemplos sencillos, con cantidades ilustrativas en dólares que puedes adaptar a tu moneda. Y mientras avanzamos, piensa en tus propias experiencias: ¿sabes con claridad cuánto dinero entra, cuánto sale y qué parte permanece contigo? Esa respuesta será nuestro punto de partida.",
+   "board": "<div class='big' data-at='0'>Cómo funciona tu dinero</div><div class='concepts'><span data-at='10'><b>IDEA CENTRAL</b><br/>Comprender el recorrido del dinero</span><span data-at='2'><b>LO QUE VAS A ENTENDER</b><br/>De dónde viene, a dónde va y qué queda</span></div><div class='insight' data-at='10'>No se trata solamente de cuánto recibes, sino de las decisiones que tomas con ese dinero.</div>"
   },
   {
-   "title": "El tanque de agua",
-   "say": "Empecemos con una imagen. Piensa en tu dinero como el agua de un tanque. Por un tubo entra agua, que son tus ingresos. Por otros tubos sale agua, que son tus gastos. Lo que se queda dentro del tanque es tu ahorro. Si entra más de lo que sale, el nivel sube y tienes reservas. Si entra lo mismo que sale, el nivel no cambia y vives al límite, sin colchón ante cualquier imprevisto. Y si sale más de lo que entra, el tanque se vacía y, cuando se acaba, empiezas a pedir agua prestada, es decir, a endeudarte. Esta imagen es poderosa porque te muestra que solo hay tres palancas: aumentar lo que entra, reducir lo que sale, o hacer ambas cosas. Muchas personas se obsesionan con una sola, normalmente con recortar gastos, y olvidan que existen las otras. También te muestra algo importante: el tamaño del tanque, es decir, tu patrimonio, no depende de cuánto ganas en un mes, sino de cuánto se queda dentro, mes tras mes, durante años.",
-   "board": "<div class='big'>El tanque de agua</div><div class='flow'><span data-at='2'>Ingresos</span><span data-at='9'>Gastos</span><span data-at='10'>Tanque / saldo</span></div>"
+   "title": "El recorrido del dinero: entradas, salidas y saldo",
+   "say": "Para comprender cómo funciona tu dinero, imagina que tu cuenta bancaria es como una bandeja en la que colocas todo lo que recibes durante el mes. Cada vez que te pagan, la cantidad disponible aumenta. Y cada vez que pagas el alquiler, compras alimentos, usas transporte o haces una compra, una parte sale de esa bandeja.\n\nPensemos en un ejemplo sencillo. Si durante el mes recibes mil dólares, esa es la cantidad que entra. Si utilizas setecientos cincuenta para cubrir tus gastos, al terminar quedan doscientos cincuenta. Ese dinero que permanece disponible no apareció por casualidad: es el resultado de comparar todo lo que entró con todo lo que salió.\n\nAhora imagina que tus gastos suman mil cien dólares. Aunque hayas recibido mil, tuviste que conseguir cien adicionales, quizá usando ahorros o endeudándote. Por eso no basta con saber cuánto ganas. También necesitas comprender cuánto sale y qué cantidad queda después de cada decisión.\n\nA ese movimiento lo llamamos flujo de dinero. Las entradas son tus ingresos; las salidas son tus gastos; y la diferencia entre ambas nos muestra si existe un margen, si el dinero apenas alcanza o si estás gastando más de lo que recibes. Esta idea será la base de todo lo que estudiaremos en el capítulo.",
+   "board": "<div class='big' data-at='0'>El recorrido del dinero</div><div class='concepts'><span data-at='4'><b>ENTRADA</b><br/>Ingresos recibidos</span><span data-at='2'><b>SALIDA</b><br/>Pagos y gastos</span><span data-at='6'><b>RESULTADO</b><br/>Dinero que queda</span></div><div class='formula' data-at='12'>Ingresos − gastos = saldo del periodo</div><div class='insight' data-at='5'><b>Ejemplo:</b> recibes $1,000 y gastas $750. Quedan $250.</div>"
   },
   {
-   "title": "Ingresos menos gastos",
-   "say": "Ahora pongamos la imagen en una ecuación. Ingresos menos gastos es igual a ahorro. Hay tres escenarios posibles. En el primero, el resultado es positivo: por ejemplo, ganas mil y gastas ochocientos, y te quedan doscientos. Estás construyendo margen. En el segundo, el resultado es cero: ganas mil y gastas mil. No hay progreso, y cualquier emergencia te obliga a endeudarte. En el tercero, el resultado es negativo: ganas mil y gastas mil cien. Los cien de diferencia salen de una tarjeta, de un préstamo o de tus reservas, y eso significa que tu futuro está pagando tu presente. Lo más importante aquí es que esta ecuación no se trata del tamaño de tu sueldo. Una persona que gana tres mil y gasta tres mil quinientos está peor que otra que gana mil y gasta ochocientos. Los ingresos altos no eliminan los problemas de dinero, solo los hacen más caros. Lo que determina tu situación es la distancia entre lo que entra y lo que sale.",
-   "board": "<div class='big'>Ingresos menos gastos</div><div class='flow'><span data-at='1'>Gastos</span><span data-at='11'>Ingresos</span><span data-at='12'>Flujo neto</span></div>"
+   "title": "Conoce tus fuentes de ingreso",
+   "say": "Ahora que entendemos el recorrido, detengámonos en el punto por donde comienza: los ingresos. No todo el dinero que llega a nuestras manos tiene necesariamente el mismo origen. \n\nPensemos en alguien que trabaja en una empresa y recibe un salario. Ese dinero llega a cambio de su tiempo, conocimientos y esfuerzo. Es un ingreso activo. \n\nAhora imaginemos a una persona que tiene un pequeño negocio: vende alimentos, ofrece servicios o comercializa productos. Sus ingresos proceden de una actividad comercial, pero para saber cuánto ganó realmente tendrá que descontar lo que le costó operar. \n\nY pensemos también en alguien que ha acumulado un capital y recibe intereses, dividendos o alquileres. En ese caso, el dinero procede de recursos que posee, aunque eso no significa que esté libre de riesgos, gastos o responsabilidades. ¿Por qué nos interesa distinguirlos? Porque cada fuente se comporta de manera diferente. Un salario puede ser relativamente estable; las ventas de un negocio pueden variar; y los rendimientos de una inversión pueden subir o bajar. Si tus ingresos cambian de un mes a otro, no sería prudente comprometerte con gastos permanentes basándote en el mejor mes que hayas tenido. Es mucho más sensato entender cuánto recibes normalmente y prepararte para los meses menos favorables. La estabilidad financiera comienza cuando tus decisiones se basan en ingresos reales y no en expectativas.",
+   "board": "<div class='big' data-at='0'>¿De dónde viene tu ingreso?</div><div class='concepts'><span data-at='11'><b>TRABAJO</b><br/>Salario o servicios</span><span data-at='11'><b>NEGOCIO</b><br/>Ventas y actividad comercial</span><span data-at='11'><b>CAPITAL</b><br/>Rendimientos de activos</span></div><div class='insight' data-at='14'>Distingue origen, costos y estabilidad del ingreso.</div>"
   },
   {
-   "title": "Tipos de ingreso",
-   "say": "Veamos primero el lado de los ingresos, porque no todos son iguales. Existen los ingresos activos, que recibes a cambio de tu tiempo, como un salario o un servicio que prestas. Existen los ingresos de negocio, que vienen de vender productos o servicios a través de un sistema, y que pueden crecer más allá de tus horas de trabajo. Y existen los ingresos de capital, que provienen de lo que ya has acumulado, como intereses, dividendos o alquileres. Al empezar, casi todos dependemos de ingresos activos, y eso está bien. El objetivo a largo plazo es que con el tiempo una parte creciente de tus ingresos no dependa de que estés trabajando hora por hora. Otro punto clave es la estabilidad. Un sueldo fijo llega siempre igual, mientras que los ingresos de un freelancer o de un negocio varían de un mes a otro. Si tus ingresos son variables, tu presupuesto debe construirse con el mes más bajo típico, no con el mejor, y los meses buenos deben ir a reservas.",
-   "board": "<div class='big'>Tipos de ingreso</div><div class='concepts'><span data-at='3'>Capital</span><span data-at='7'>Negocio</span><span data-at='8'>Trabajo</span></div>"
+   "title": "Identifica y clasifica tus gastos",
+   "say": "Ya vimos cómo llega el dinero. Ahora observemos cómo se va, porque aquí suele aparecer una de las mayores sorpresas: muchas personas conocen aproximadamente cuánto ganan, pero no podrían explicar con la misma precisión en qué gastan. Para entenderlo, pensemos en tres situaciones. \n\nCada mes pagas el alquiler o una cuota que tiene una fecha y un importe relativamente estable. Ese es un gasto fijo. \n\nDespués compras alimentos, utilizas transporte y consumes electricidad; son gastos necesarios, pero su importe puede cambiar según el mes. Son gastos variables. \n\nFinalmente, decides salir a cenar, comprar algo que te gusta o mantener una suscripción de entretenimiento. Son gastos discrecionales: decisiones que pueden ajustarse sin dejar de cubrir una necesidad esencial. \n\nEsta clasificación no pretende juzgar tus decisiones. No hay nada malo en disfrutar de tu dinero. El problema aparece cuando no distingues entre lo que necesitas cubrir, lo que cambia con el consumo y lo que eliges hacer. Si todo se mezcla, cualquier reducción parece imposible. Pero cuando separas los gastos, empiezas a ver dónde tienes margen para negociar, planificar o cambiar un hábito. También hay pagos que no llegan todos los meses, como un seguro anual o el mantenimiento de un vehículo. Aunque aparezcan una sola vez, forman parte de tu realidad económica. Si sabes que llegarán, puedes prepararlos poco a poco en lugar de permitir que desordenen todo tu presupuesto.",
+   "board": "<div class='big' data-at='0'>Identifica y clasifica tus gastos</div><div class='concepts'><span data-at='16'><b>FIJOS</b><br/>Se repiten y suelen ser estables</span><span data-at='6'><b>VARIABLES</b><br/>Cambian de importe</span><span data-at='8'><b>DISCRECIONALES</b><br/>Dependen de una elección</span></div><div class='insight' data-at='7'><b>Ejemplos:</b> alquiler · alimentos y electricidad · una cena o suscripción de entretenimiento.</div>"
   },
   {
-   "title": "Gastos fijos, variables y discrecionales",
-   "say": "Pasemos a los gastos, que se clasifican en tres grupos. Los gastos fijos se repiten con el mismo monto cada mes: el alquiler, la cuota de un préstamo, el internet. Los gastos variables cambian pero son necesarios: la comida, el transporte, la electricidad. Y los gastos discrecionales son los que decides tú, que podrías eliminar sin que tu vida corra peligro: salidas, ropa, suscripciones de entretenimiento, compras impulsivas. Esta clasificación importa porque cada grupo se maneja distinto. Los fijos se pueden renegociar o reducir, pero cambiarlos cuesta esfuerzo, como mudarte o cambiar de plan, y cuando lo logras el ahorro dura mucho tiempo. Los variables se controlan con planificación, por ejemplo comprando con lista. Los discrecionales se controlan con decisiones conscientes. Un ejemplo con números: si ganas mil, tus fijos suman cuatrocientos, tus variables doscientos cincuenta y tus discrecionales trescientos, entonces te quedan cincuenta. Con esta foto ya sabes dónde puedes actuar, en lugar de sentir que el dinero simplemente desaparece.",
-   "board": "<div class='big'>Gastos fijos, variables y discrecionales</div><div class='concepts'><span data-at='8'>Fijos</span><span data-at='8'>Variables</span><span data-at='8'>Discrecionales</span></div>"
+   "title": "Tu flujo de caja: descubre si tienes margen",
+   "say": "Vamos a unir ahora las dos partes: lo que recibes y lo que gastas. \n\nSupongamos que una persona recibe mil doscientos dólares netos durante el mes. Después de pagar sus obligaciones y cubrir sus gastos, ha utilizado novecientos cincuenta. ¿Qué ocurrió? No desaparecieron los mil doscientos: novecientos cincuenta tuvieron un destino y doscientos cincuenta permanecen disponibles. Esa diferencia es su flujo neto positivo. \n\nAhora cambiemos el ejemplo. Si recibió mil doscientos, pero gastó exactamente mil doscientos, llegó al final del mes sin margen. \n\nY si gastó mil trescientos, tuvo un déficit de cien. Ese dinero adicional tuvo que salir de algún lugar: quizá de sus ahorros, quizá de una tarjeta o de un préstamo. Observa algo importante: el déficit no desaparece porque dejemos de mirarlo. En algún momento se convierte en una obligación o reduce los recursos que habíamos acumulado. Por eso el flujo neto nos cuenta una historia mucho más completa que el salario por sí solo. Dos personas pueden recibir la misma cantidad y terminar el mes en lugares muy distintos. Una puede conservar una parte de sus ingresos; la otra puede haber comprometido incluso dinero que todavía no tiene. La pregunta que debemos aprender a hacernos no es solamente «¿cuánto gano?», sino «después de vivir y cumplir mis obligaciones, ¿qué queda realmente?».",
+   "board": "<div class='big' data-at='0'>Tu flujo neto</div><div class='formula' data-at='14'>Ingresos − gastos = resultado</div><div class='concepts'><span data-at='16'><b>POSITIVO</b><br/>Queda dinero</span><span data-at='16'><b>CERO</b><br/>No queda margen</span><span data-at='17'><b>NEGATIVO</b><br/>Gastaste más de lo recibido</span></div><div class='insight' data-at='17'>El resultado muestra si tus ingresos alcanzan y cuánto margen tienes.</div>"
   },
   {
-   "title": "Subir ingresos o bajar gastos",
-   "say": "Hablemos ahora de la estrategia. ¿Conviene más subir ingresos o bajar gastos? Las dos sirven, pero tienen límites distintos. Los gastos solo pueden bajar hasta cero, y mucho antes de llegar a cero empiezas a sacrificar salud, tiempo o relaciones. Los ingresos, en cambio, no tienen un techo natural. Esto no significa que debas ignorar tus gastos. Significa que el orden inteligente es primero eliminar las fugas obvias, que es rápido y gratis, y después enfocar tu energía en aumentar ingresos, por ejemplo mejorando tus habilidades, negociando tu sueldo, ofreciendo servicios o, más adelante en este curso, creando productos digitales. Cuidado con un error típico: la persona que recorta tanto que se agota, abandona el plan a las tres semanas y vuelve a gastar más que antes. Un plan sostenible es mejor que un plan perfecto. Un buen objetivo es reducir un diez por ciento de gastos que no te duelan y, en paralelo, trabajar en una mejora de ingresos de medio y largo plazo.",
-   "board": "<div class='big'>Subir ingresos o bajar gastos</div><div class='flow'><span data-at='9'>Ingresos</span><span data-at='9'>Gastos</span><span data-at='9'>Flujo neto</span></div>"
+   "title": "Gastar también es elegir: costo de oportunidad",
+   "say": "Quiero que pensemos ahora en algo que ocurre cada vez que utilizamos dinero: elegir una cosa significa que, al menos por el momento, dejamos otra posibilidad de lado. A eso lo llamamos costo de oportunidad. \n\nImagina que tienes cincuenta dólares disponibles y decides utilizarlos en una compra que no habías planeado. No estamos diciendo que comprar sea malo. Pero esos mismos cincuenta dólares ya no podrán destinarse a reparar algo que necesitas, reducir una deuda o acercarte a una meta. El costo de oportunidad es precisamente el valor de esa alternativa que dejas pasar. \n\nHay otra manera interesante de observar una compra: convertir su precio en tiempo de trabajo. Si el ingreso que obtienes equivale a cinco dólares por hora, una compra de cincuenta dólares representa diez horas de ese ingreso. De pronto, el precio deja de ser solamente una cifra y adquiere una dimensión personal. Tal vez descubras que vale la pena dedicar esas horas a algo que realmente disfrutas. O quizá te des cuenta de que estabas a punto de gastar una parte importante de tu esfuerzo en algo que apenas recordarás mañana. La intención no es que sientas culpa cada vez que compras. Es que puedas distinguir entre gastar porque algo tiene valor para ti y gastar simplemente porque apareció una oportunidad, una oferta o un impulso.",
+   "board": "<div class='big' data-at='0'>El costo de oportunidad</div><div class='insight' data-at='0'>Cada decisión con dinero deja otras alternativas sin elegir.</div><div class='concepts'><span data-at='12'><b>OPCIÓN A</b><br/>Comprar algo hoy</span><span data-at='4'><b>OPCIÓN B</b><br/>Guardar ese dinero para una meta</span></div><div class='formula' data-at='0'>Elegir también significa renunciar</div>"
   },
   {
-   "title": "Tu dinero en horas de vida",
-   "say": "Un concepto que cambia la forma de decidir es el costo en tiempo de vida. Todo lo que compras lo pagas con horas de tu trabajo. Si ganas cinco dólares por hora después de impuestos, un objeto de cincuenta dólares te costó diez horas de tu vida. Entonces la pregunta ya no es si puedes pagarlo, sino si vale diez horas de tu trabajo. Muchas compras impulsivas no sobreviven a esta pregunta. Relacionado con esto está el costo de oportunidad: cada dólar que gastas es un dólar que ya no puedes ahorrar ni invertir. Más adelante veremos el interés compuesto y entenderás que un dinero ahorrado hoy puede convertirse en mucho más en el futuro. No se trata de vivir sin disfrutar. Se trata de gastar con intención, en lo que de verdad te da valor, y de evitar los gastos que no te aportan nada. Una buena regla personal es esperar veinticuatro horas antes de cualquier compra no planificada. Si al día siguiente todavía la quieres y entra en tu presupuesto, adelante.",
-   "board": "<div class='big'>Tu dinero en horas de vida</div><div class='formula' data-at='2'>Horas de trabajo = precio ÷ pago por hora</div>"
+   "title": "Detecta las fugas invisibles",
+   "say": "Hay una razón por la que algunas personas sienten que el dinero se les escapa sin poder identificar un gasto grande. Muchas veces no existe una sola salida enorme; existen pequeñas salidas que se repiten. \n\nPensemos en una aplicación que cobra cada mes, una suscripción que dejamos de utilizar, una comisión que no revisamos o un recargo que pagamos por olvidar una fecha. \n\nCada cargo, por separado, puede parecer insignificante. Pero cuando se repite durante meses, su efecto cambia. \n\nTres servicios de ocho dólares representan veinticuatro dólares al mes. En un año son doscientos ochenta y ocho dólares. Y eso solamente con tres cargos. \n\nLa cuestión no es cancelar todo lo que cuesta dinero. Quizá una suscripción te aporta entretenimiento, aprendizaje o una herramienta que necesitas; en ese caso puede merecer la pena. Lo importante es que la mantengas porque la eliges, no porque olvidaste que existía. Una revisión de tus movimientos puede revelar hábitos que ya no recuerdas haber decidido. Y cuando recuperas ese dinero, aunque sea poco, recuperas también la posibilidad de dirigirlo hacia algo que sí te importa. A veces, mejorar las finanzas no comienza ganando más, sino dejando de pagar por cosas que ya no forman parte de tu vida.",
+   "board": "<div class='big' data-at='0'>Detecta las fugas invisibles</div><div class='concepts'><span data-at='7'><b>CARGOS REPETIDOS</b><br/>Suscripciones olvidadas</span><span data-at='13'><b>COSTOS ADICIONALES</b><br/>Comisiones y recargos</span><span data-at='1'><b>PEQUEÑAS COMPRAS</b><br/>Gastos impulsivos</span></div><div class='formula' data-at='3'>Cargo pequeño × repetición = costo acumulado</div><div class='insight' data-at='13'>Un importe reducido puede convertirse en una cantidad importante cuando se repite.</div>"
   },
   {
-   "title": "Fugas invisibles",
-   "say": "Ahora hablemos de las fugas invisibles. Son gastos pequeños y repetidos que, sumados, pesan más de lo que imaginas. Las suscripciones que ya no usas, como plataformas de video, aplicaciones y membresías, que se renuevan solas cada mes. Las comisiones bancarias por retirar dinero o por mantener cuentas, que parecen minúsculas pero se acumulan. Los intereses por pagar tarde o por pagar solo el mínimo de una tarjeta. Las compras por comodidad, como pedir comida a domicilio con recargos o comprar en la tienda más cercana en lugar de planificar. Un ejemplo: tres suscripciones de ocho dólares son veinticuatro dólares al mes, casi trescientos al año, por servicios que quizá apenas usas. El ejercicio es revisar tus últimos tres meses de movimientos bancarios y marcar todo lo que se repite. Seguramente encontrarás dinero que sale sin que lo hayas decidido de verdad. Cancelar esas fugas es la forma más rápida de aumentar tu ahorro sin cambiar tu estilo de vida.",
-   "board": "<div class='big'>Fugas invisibles</div><div class='concepts'><span data-at='0'>invisibles</span><span data-at='9'>Fugas</span></div>"
+   "title": "Construye un presupuesto realista",
+   "say": "Llegados a este punto, quizá te estés preguntando cómo se consigue que todo ese conocimiento no se quede solamente en teoría. Aquí aparece el presupuesto. Pero quiero que lo veas de una manera distinta: un presupuesto no es una lista de prohibiciones ni una herramienta para castigarte por disfrutar. Es una representación de tus prioridades. Es decidir, antes de que el dinero se vaya, qué función tendrá. \n\nImagina que recibes tu ingreso y ya sabes cuánto necesitas para vivienda, alimentación, transporte y obligaciones. También has reservado una parte para gastos que pueden variar y has pensado cuánto quieres destinar a tus metas. \n\nEso te permite tomar decisiones con una visión completa. Si aparece un gasto inesperado, puedes evaluar qué ajustar sin perder de vista el conjunto. Si tus ingresos son variables, el presupuesto debe ser todavía más cuidadoso: no conviene construir compromisos permanentes sobre dinero que quizá no llegue el próximo mes. Y si hay pagos anuales que conoces de antemano, puedes distribuirlos entre los meses para que no te sorprendan. \n\nUn presupuesto útil no tiene que ser complicado. Tiene que parecerse a tu vida real. Si el plan solo funciona sobre el papel, no es un buen plan; necesita revisarse hasta que puedas sostenerlo.",
+   "board": "<div class='big' data-at='0'>Construye un presupuesto realista</div><div class='flow'><span data-at='9'>INGRESOS REALES</span><b>→</b><span data-at='3'>PRIORIDADES</span><b>→</b><span data-at='13'>REVISIÓN</span></div><div class='concepts'><span data-at='13'><b>PLAN</b><br/>Lo que esperas distribuir</span><span data-at='13'><b>REALIDAD</b><br/>Lo que efectivamente ocurrió</span></div><div class='insight' data-at='2'>Un presupuesto sirve para decidir y corregir, no para castigarte.</div>"
   },
   {
-   "title": "La regla 50/30/20",
-   "say": "Con todo esto, necesitamos una forma sencilla de repartir el dinero. Una guía muy conocida es la regla cincuenta, treinta, veinte. Cincuenta por ciento de tu ingreso neto para necesidades: vivienda, comida, transporte, servicios y pagos mínimos de deudas. Treinta por ciento para deseos: ocio, salidas, compras personales. Y veinte por ciento para ahorro, inversión y pago adicional de deudas. Si ganas mil, son quinientos, trescientos y doscientos. Recuerda que es una guía, no una ley. Si vives en un lugar donde la vivienda consume mucho, quizá tus necesidades lleguen a sesenta por ciento, y entonces ajustas con cincuenta, treinta, veinte hacia sesenta, veinticinco, quince. Si tus ingresos son muy bajos, quizá empieces con un cinco o un diez por ciento de ahorro. Lo importante no es el porcentaje exacto, sino el hábito y la dirección: con el tiempo, a medida que tus ingresos crezcan, la parte de ahorro debe crecer, no tus gastos.",
-   "board": "<div class='big'>La regla 50/30/20</div><div class='allocation'><span data-at='7'>50% · necesidades</span><span data-at='3'>30% · deseos</span><span data-at='9'>20% · ahorro y deuda</span></div>"
+   "title": "La regla 50/30/20: una guía, no una obligación",
+   "say": "Existe una referencia muy conocida para distribuir el ingreso: la regla 50/30/20. Propone dedicar aproximadamente la mitad del ingreso neto a necesidades, un treinta por ciento a deseos y un veinte por ciento a ahorro y objetivos financieros. \n\nSi una persona recibe mil dólares netos, la referencia sería quinientos para necesidades, trescientos para deseos y doscientos para ahorro y metas. Es una forma sencilla de visualizar cómo podría organizarse el dinero. \n\nSin embargo, quiero que entiendas algo antes de convertirla en una regla personal: no todas las familias tienen las mismas condiciones. En algunos lugares, la vivienda y el transporte absorben una parte mucho mayor del ingreso. Una persona que sostiene a varios familiares puede tener obligaciones distintas a las de alguien que vive solo. Por eso, si tus necesidades superan el cincuenta por ciento, no significa automáticamente que estés fracasando. Significa que debes mirar tus números, comprender qué está presionando tu presupuesto y decidir qué cambios son posibles. Tal vez hoy puedas ahorrar un cinco por ciento y más adelante aumentar esa cantidad. Lo importante es que exista una dirección y que la distribución responda a tu realidad. Una fórmula puede ayudarte a pensar; nunca debe sustituir tu criterio ni obligarte a descuidar necesidades esenciales.",
+   "board": "<div class='big' data-at='0'>La regla 50 / 30 / 20</div><div class='allocation'><span data-at='11'><b>50%</b><br/>Necesidades</span><span data-at='2'><b>30%</b><br/>Deseos</span><span data-at='2'><b>20%</b><br/>Ahorro y metas</span></div><div class='insight' data-at='2'><b>Ejemplo:</b> con $1,000 netos serían $500, $300 y $200. Es una referencia adaptable, no una obligación.</div>"
   },
   {
-   "title": "Págate a ti primero",
-   "say": "Llegamos al principio más importante de la clase: págate a ti primero. La mayoría de la gente hace lo contrario: cobra, paga cuentas, gasta, y ahorra lo que sobre. El problema es que casi nunca sobra, porque el gasto se expande hasta ocupar todo el dinero disponible. El principio de pagarte primero invierte el orden: apenas recibes tu ingreso, transfieres el porcentaje de ahorro a una cuenta separada, y recién después administras el resto. Lo que queda es tu dinero para gastar, y ya no tienes que usar fuerza de voluntad cada día. Lo ideal es automatizarlo: una transferencia programada para el mismo día en que cobras. Si puedes, mantén ese ahorro en una cuenta distinta a la que usas para el día a día, así no lo ves ni lo tocas por impulso. Piensa en el ahorro como una cuenta más que debes pagar, y la acreedora eres tú. Este simple cambio de orden produce más resultados que cualquier truco complicado.",
-   "board": "<div class='big'>Págate a ti primero</div><div class='flow'><span data-at='2'>Gasto disponible</span><span data-at='7'>Ahorro automático</span><span data-at='8'>Cobro recibido</span></div>"
+   "title": "Págate primero y crea una reserva",
+   "say": "Ahora quiero explicarte un hábito que parece pequeño, pero cambia el orden en que administras el dinero: pagarte primero. \n\nHabitualmente, una persona recibe su ingreso, comienza a pagar obligaciones, realiza compras y espera que al final quede algo para ahorrar. El inconveniente es que el gasto tiende a ocupar todo el espacio que encuentra. Si no existe una decisión previa, el ahorro termina dependiendo de la suerte. \n\nPagarte primero consiste en asignar una cantidad a tus metas desde el momento en que recibes el ingreso, siempre considerando antes las obligaciones esenciales y tu situación financiera. \n\nNo tiene que ser una cantidad enorme. Si hoy puedes separar poco, comienza con poco y construye el hábito. Una de las primeras metas puede ser un fondo de emergencia. Imagina que se daña un equipo que necesitas para trabajar o que aparece un gasto médico inesperado. Sin una reserva, quizá tengas que endeudarte o dejar de cubrir otra obligación. Un fondo de emergencia está pensado para afrontar situaciones necesarias e imprevistas; no es lo mismo que ahorrar para unas vacaciones o para comprar algo que ya tienes planeado. La cantidad que necesitas dependerá de tu realidad, tus responsabilidades y la estabilidad de tus ingresos. Lo esencial es comprender que una reserva te da tiempo para responder ante un problema sin que toda tu economía se derrumbe por un solo acontecimiento.",
+   "board": "<div class='big' data-at='0'>Págate primero y crea una reserva</div><div class='flow'><span data-at='4'>RECIBES</span><b>→</b><span data-at='12'>SEPARAS</span><b>→</b><span data-at='12'>ORGANIZAS</span></div><div class='concepts'><span data-at='12'><b>RESERVA</b><br/>Emergencias</span><span data-at='7'><b>OBJETIVOS</b><br/>Metas planificadas</span><span data-at='4'><b>OBLIGACIONES</b><br/>Gastos esenciales</span></div><div class='insight' data-at='3'>El ahorro deja de depender de lo que sobre al final.</div>"
   },
   {
-   "title": "Del sueldo al saldo",
-   "say": "Marta recibe dieciocho mil córdobas netos al mes; ese es el dinero que realmente puede planificar. Entre vivienda, comida, transporte, servicios, deuda y gastos personales paga catorce mil quinientos córdobas, de modo que el flujo del mes es tres mil quinientos córdobas. Aparta mil córdobas para completar su fondo de emergencia, mil córdobas para una meta y deja mil quinientos córdobas sin comprometer mientras revisa el próximo vencimiento. El saldo disponible no es todo el salario: primero se descuentan las obligaciones y los apartados con propósito.",
-   "board": "<div class='big'>Del sueldo al saldo</div><div class='case-value' data-at='0'>C$18,000 netos · presupuesto del estudiante</div><div class='formula' data-at='1'>C$18,000 − C$14,500 = C$3,500</div><div class='concepts'><span data-at='2'>C$1,000 · emergencia</span><span data-at='2'>C$1,000 · meta</span><span data-at='2'>C$1,500 · margen libre</span></div><div class='insight' data-at='3'>Salario neto − gastos reales = flujo disponible</div>"
+   "title": "Caso práctico: del ingreso a un plan",
+   "say": "Vamos a comprobar cómo se conectan estas ideas con una situación concreta. \n\nImagina a Alex, que recibe mil doscientos dólares netos durante el mes. Sus gastos habituales suman novecientos. \n\nAntes de decidir qué hacer con el dinero restante, calcula la diferencia: tiene trescientos dólares de margen. \n\nAlex podría pensar que esos trescientos son dinero libre para gastar. Pero ahora sabe que una cantidad disponible también puede convertirse en una oportunidad. Decide reservar ciento cincuenta dólares para construir su fondo de emergencia, destinar cien a una meta personal y mantener cincuenta como margen para ajustes. \n\nSi sumamos esas cantidades, llegamos a los trescientos dólares. No hay dinero asignado dos veces ni una cifra que aparezca de la nada. ¿Es esta la distribución que debe seguir todo el mundo? Por supuesto que no. Si Alex tuviera una deuda con intereses elevados o una obligación urgente, quizá tendría que modificar sus prioridades. Lo importante es el razonamiento: primero identifica cuánto recibió, después cuánto necesitó para cubrir sus gastos y finalmente decide qué propósito dará al excedente. Así deja de tratar el dinero que queda como una invitación automática a consumir y comienza a verlo como una herramienta para construir estabilidad y alcanzar objetivos.",
+   "board": "<div class='big' data-at='0'>Caso práctico: el dinero en acción</div><div class='formula' data-at='3'>$1,200 ingresos − $900 gastos = $300 disponibles</div><div class='concepts'><span data-at='6'><b>$150</b><br/>Reserva</span><span data-at='6'><b>$100</b><br/>Meta personal</span><span data-at='6'><b>$50</b><br/>Margen</span></div><div class='insight' data-at='7'>El excedente se distribuye con intención: las tres asignaciones suman $300.</div>"
   },
   {
-   "title": "Resumen y ejercicio",
-   "say": "Para cerrar, hagamos un resumen y un ejercicio. Resumen: tu dinero es un flujo; ingresos menos gastos es igual a ahorro; hay ingresos activos, de negocio y de capital; los gastos se dividen en fijos, variables y discrecionales; cada compra cuesta horas de tu vida; las fugas invisibles se detectan revisando movimientos; la regla cincuenta, treinta, veinte es una guía flexible; y el ahorro se aparta primero. Ahora el ejercicio de esta semana. Uno: anota tus ingresos mensuales netos. Dos: lista tus gastos de los últimos tres meses y clasifícalos en fijos, variables y discrecionales. Tres: marca las fugas invisibles y cancela al menos una. Cuatro: define un porcentaje de ahorro realista y programa la transferencia automática el día que cobras. Cinco: anota para qué estás ahorrando. En la próxima clase profundizaremos en ingresos, gastos y flujo de caja con ejemplos más detallados. Ahora responde el examen. Mucho éxito.",
-   "board": "<div class='big'>Resumen y ejercicio</div><div class='concepts'><span data-at='2'>ejercicio</span></div>"
+   "title": "Cierre: toma el control del recorrido de tu dinero",
+   "say": "Y con esto llegamos al final del capítulo 1 del módulo 1: «Cómo funciona tu dinero». Quiero que recuerdes la idea que ha acompañado toda esta clase: el dinero no se entiende únicamente por la cantidad que recibes, sino por el recorrido que realiza y por las decisiones que tomas mientras está en tus manos. \n\nHoy vimos cómo se forman los ingresos, por qué es importante reconocer los gastos, qué nos revela el flujo de caja y cómo un presupuesto permite anticipar decisiones. \n\nTambién comprendiste que cada compra tiene un costo de oportunidad, que los pequeños cargos repetidos pueden acumularse y que separar una parte de tus recursos para tus metas puede cambiar tu relación con el dinero. No espero que salgas de esta clase con todas tus finanzas resueltas. Espero algo más importante: que ahora tengas una forma más clara de observarlas. Cuando sabes qué entra, qué sale y qué queda, dejas de depender de las suposiciones y empiezas a decidir con información. Esa es la base sobre la que construiremos todo lo demás. \n\nEn el siguiente capítulo vamos a profundizar en cómo reconocer, organizar y analizar tus ingresos y gastos para que puedas interpretar tus propios números con mayor precisión. Has terminado el contenido de la lección. Ahora realiza el examen de la plataforma y demuestra lo que has aprendido. Cuando lo apruebes, podrás avanzar al siguiente capítulo. ¡Nos vemos en la próxima clase!",
+   "board": "<div class='big' data-at='0'>Tu dinero. Tus decisiones.</div><div class='flow'><span data-at='12'>COMPRENDER</span><b>→</b><span data-at='12'>PLANIFICAR</span><b>→</b><span data-at='12'>ACTUAR</span><b>→</b><span data-at='12'>REVISAR</span></div><div class='insight' data-at='11'>La evaluación viene después; el siguiente capítulo continúa este recorrido.</div><div class='insight' data-at='12'>Siguiente: Ingresos, gastos y flujo de caja</div>"
   }
  ],
  "questions": [
   {
    "id": "1",
-   "q": "Al cerrar el mes, una persona recibió 1,200 dólares y pagó 1,100. ¿Qué muestra la diferencia antes de asignar ese dinero?",
+   "q": "¿Qué describe mejor el flujo de caja personal de un periodo?",
    "options": [
-    "Un margen de 100 dólares",
-    "Una deuda de 1,100 dólares",
-    "Un ingreso de 2,300 dólares"
+    "El dinero que entra y sale durante ese periodo",
+    "El valor total de todas las propiedades que posees",
+    "El salario que esperas recibir el próximo año"
    ],
-   "answer": "Un margen de 100 dólares",
-   "explanation": "El flujo del mes es ingreso recibido menos gastos pagados: 1,200 menos 1,100."
+   "answer": "El dinero que entra y sale durante ese periodo",
+   "explanation": "El flujo de caja registra entradas y salidas efectivas de dinero durante un periodo definido."
   },
   {
    "id": "2",
-   "q": "Una trabajadora independiente ganó 500, 900 y 600 dólares en los últimos tres meses. ¿Qué base le da más prudencia al presupuesto?",
+   "q": "Una persona recibe $1,200 y paga $950 durante el mes. ¿Cuál es su flujo neto antes de asignar el excedente?",
    "options": [
-    "Un ingreso bajo habitual y reservar parte de los meses mejores",
-    "Comprometer gastos usando el mes de 900",
-    "Asumir que recibirá 2,000 dólares cada mes"
+    "$250 positivos",
+    "$150 negativos",
+    "$2,150 positivos"
    ],
-   "answer": "Un ingreso bajo habitual y reservar parte de los meses mejores",
-   "explanation": "Con ingresos variables, presupuestar desde un nivel prudente reduce el riesgo de compromisos que no se puedan cubrir."
+   "answer": "$250 positivos",
+   "explanation": "$1,200 − $950 = $250. Las entradas superaron las salidas por esa cantidad."
   },
   {
    "id": "3",
-   "q": "Una persona recibe 1,000 dólares y sus gastos del mes suman 1,200. ¿Qué describe mejor la situación?",
+   "q": "Una persona independiente tiene ingresos variables. ¿Qué enfoque ayuda a evitar compromisos difíciles de cubrir?",
    "options": [
-    "Hay un déficit de 200 que debe cubrirse con reservas o financiación",
-    "Hay un ahorro de 200",
-    "El presupuesto está equilibrado"
+    "Planificar con una base prudente y reservar parte de los meses favorables",
+    "Fijar sus gastos usando siempre el mes de mayores ingresos",
+    "Contar facturas pendientes como dinero ya recibido"
    ],
-   "answer": "Hay un déficit de 200 que debe cubrirse con reservas o financiación",
-   "explanation": "Cuando las salidas superan las entradas, la diferencia debe financiarse y conviene identificar su causa."
+   "answer": "Planificar con una base prudente y reservar parte de los meses favorables",
+   "explanation": "Una base prudente reduce el riesgo de asumir gastos recurrentes que no se podrán sostener en meses bajos."
   },
   {
    "id": "4",
-   "q": "El pago del alquiler tiene el mismo monto y vence cada mes. ¿Cómo se clasifica para el registro?",
+   "q": "¿Cuál es un ejemplo de ingreso activo?",
    "options": [
-    "Como gasto fijo y periódico",
-    "Como gasto discrecional",
-    "Como ingreso variable"
+    "El pago recibido por prestar un servicio profesional",
+    "Un cargo mensual por una suscripción",
+    "El pago de una factura de electricidad"
    ],
-   "answer": "Como gasto fijo y periódico",
-   "explanation": "Se repite con regularidad y normalmente mantiene un monto similar, por eso se planifica como gasto fijo."
+   "answer": "El pago recibido por prestar un servicio profesional",
+   "explanation": "El ingreso activo se obtiene a cambio de trabajo o tiempo dedicado a una actividad."
   },
   {
    "id": "5",
-   "q": "Un freelancer tuvo un mes excepcionalmente alto. ¿Qué decisión evita depender de que se repita?",
+   "q": "El alquiler de vivienda tiene un importe relativamente estable y se paga cada mes. ¿Cómo suele clasificarse?",
    "options": [
-    "Mantener gastos fijos dentro de una base prudente y asignar el excedente a reservas o metas",
-    "Aumentar de inmediato todos sus gastos mensuales",
-    "Contar el ingreso pendiente como si ya estuviera cobrado"
+    "Gasto fijo",
+    "Gasto discrecional",
+    "Ingreso de capital"
    ],
-   "answer": "Mantener gastos fijos dentro de una base prudente y asignar el excedente a reservas o metas",
-   "explanation": "Un ingreso excepcional no debe convertirse automáticamente en un compromiso mensual recurrente."
+   "answer": "Gasto fijo",
+   "explanation": "Es una obligación periódica que normalmente mantiene un importe relativamente estable."
   },
   {
    "id": "6",
-   "q": "Una aplicación que ya no se usa cobra 8 dólares al mes. ¿Qué revisión ayuda a detectar el costo?",
+   "q": "Una factura anual previsible de $360 vence dentro de doce meses. ¿Qué reserva mensual permitiría prepararla gradualmente?",
    "options": [
-    "Multiplicar el cargo mensual por los meses y decidir si el servicio aporta valor",
-    "Ignorar el cargo porque es pequeño",
-    "Contarlo como ingreso de inversión"
+    "$30 al mes",
+    "$12 al mes",
+    "$60 al mes"
    ],
-   "answer": "Multiplicar el cargo mensual por los meses y decidir si el servicio aporta valor",
-   "explanation": "Los cargos pequeños y repetidos se vuelven relevantes al observar su costo acumulado."
+   "answer": "$30 al mes",
+   "explanation": "$360 dividido entre 12 meses equivale a reservar $30 cada mes."
   },
   {
    "id": "7",
-   "q": "Una persona gana 1,200 dólares netos y ensaya la guía 50/30/20. ¿Qué distribución de referencia corresponde?",
+   "q": "¿Qué significa costo de oportunidad al tomar una decisión de compra?",
    "options": [
-    "600 para necesidades, 360 para deseos y 240 para metas",
-    "500 para necesidades, 300 para deseos y 400 para metas",
-    "720 para necesidades, 240 para deseos y 240 para metas"
+    "El valor de la mejor alternativa a la que renuncias al elegir",
+    "El impuesto que siempre se añade a cualquier compra",
+    "El precio original antes de aplicar un descuento"
    ],
-   "answer": "600 para necesidades, 360 para deseos y 240 para metas",
-   "explanation": "La guía aplica 50, 30 y 20 por ciento al ingreso neto, pero puede adaptarse a la realidad del hogar."
+   "answer": "El valor de la mejor alternativa a la que renuncias al elegir",
+   "explanation": "El costo de oportunidad representa aquello que dejas de obtener al elegir una opción en lugar de otra."
   },
   {
    "id": "8",
-   "q": "Si alguien gana 5 dólares por hora y considera una compra de 50 dólares, ¿qué cálculo ilustra el costo en tiempo?",
+   "q": "Una persona paga tres suscripciones de $8 cada mes y no utiliza dos de ellas. ¿Cuánto representan las tres suscripciones en un año?",
    "options": [
-    "Equivale a 10 horas de trabajo",
-    "Equivale a 5 horas de trabajo",
-    "Equivale a 50 horas de trabajo"
+    "$288",
+    "$96",
+    "$24"
    ],
-   "answer": "Equivale a 10 horas de trabajo",
-   "explanation": "Dividir el precio entre el ingreso por hora da 50 dividido entre 5, es decir, 10 horas."
+   "answer": "$288",
+   "explanation": "Tres suscripciones suman $24 al mes; $24 multiplicados por 12 meses son $288 al año."
   },
   {
    "id": "9",
-   "q": "¿Qué acción representa mejor “pagarte a ti primero”?",
+   "q": "¿Cuál es la función principal de un presupuesto personal?",
    "options": [
-    "Apartar una cantidad para ahorro cuando recibes el ingreso y luego organizar el resto",
-    "Esperar al final del mes y ahorrar solo si sobra",
-    "Pedir prestado para aparentar que aumentó el ahorro"
+    "Asignar un propósito al dinero y comparar el plan con los resultados reales",
+    "Garantizar que los ingresos aumenten cada mes",
+    "Eliminar todos los gastos variables de una familia"
    ],
-   "answer": "Apartar una cantidad para ahorro cuando recibes el ingreso y luego organizar el resto",
-   "explanation": "El método cambia el orden: asigna el ahorro al recibir el ingreso, antes de que el gasto absorba todo."
+   "answer": "Asignar un propósito al dinero y comparar el plan con los resultados reales",
+   "explanation": "El presupuesto permite planificar, controlar y ajustar el uso del dinero; no garantiza ingresos ni elimina necesidades."
   },
   {
    "id": "10",
-   "q": "El seguro del vehículo cuesta 360 dólares al año. ¿Cómo se puede planificar sin tratarlo como sorpresa?",
+   "q": "Con un ingreso neto ilustrativo de $1,000, ¿qué cantidades corresponden a una guía 50/30/20?",
    "options": [
-    "Reservar 30 dólares al mes en una categoría para ese gasto previsto",
-    "Usar siempre el fondo de emergencia cuando venza",
-    "Registrar 360 dólares como gasto cada semana"
+    "$500 para necesidades, $300 para deseos y $200 para ahorro y metas",
+    "$300 para necesidades, $500 para deseos y $200 para ahorro y metas",
+    "$500 para necesidades, $200 para deseos y $300 para ahorro y metas"
    ],
-   "answer": "Reservar 30 dólares al mes en una categoría para ese gasto previsto",
-   "explanation": "Dividir 360 entre 12 prepara el pago gradualmente; es un gasto previsible, no necesariamente una emergencia."
+   "answer": "$500 para necesidades, $300 para deseos y $200 para ahorro y metas",
+   "explanation": "El 50%, 30% y 20% de $1,000 equivalen a $500, $300 y $200, respectivamente."
   },
   {
    "id": "11",
-   "q": "¿Cuál situación es un ejemplo de fuga de dinero que conviene investigar?",
+   "q": "¿Qué describe mejor el principio de pagarte primero?",
    "options": [
-    "Varias comisiones o suscripciones pequeñas que se repiten y no aportan valor",
-    "Una reparación única e inesperada",
-    "Un ingreso cobrado por un servicio"
+    "Separar una cantidad para una meta al recibir el ingreso y organizar el resto después",
+    "Esperar hasta el último día del mes para ahorrar solo si sobra dinero",
+    "Usar crédito para aparentar que se ha ahorrado más"
    ],
-   "answer": "Varias comisiones o suscripciones pequeñas que se repiten y no aportan valor",
-   "explanation": "Revisar movimientos ayuda a detectar pagos repetidos que pasan inadvertidos."
+   "answer": "Separar una cantidad para una meta al recibir el ingreso y organizar el resto después",
+   "explanation": "El ahorro se incorpora al plan desde el inicio, en lugar de depender únicamente de lo que quede al final."
   },
   {
    "id": "12",
-   "q": "En el ejemplo de la clase, los gastos suman 400, 250 y 300 dólares sobre un ingreso de 1,000. ¿Cuánto queda?",
+   "q": "¿Cuál es el propósito principal de un fondo de emergencia?",
    "options": [
-    "50 dólares",
-    "150 dólares",
-    "950 dólares"
+    "Cubrir imprevistos necesarios o una interrupción temporal de ingresos",
+    "Financiar compras recreativas planificadas",
+    "Pagar automáticamente todos los gastos de entretenimiento"
    ],
-   "answer": "50 dólares",
-   "explanation": "Los gastos suman 950; restarlos de 1,000 deja un margen de 50 dólares."
+   "answer": "Cubrir imprevistos necesarios o una interrupción temporal de ingresos",
+   "explanation": "La reserva de emergencia está destinada a situaciones inesperadas y necesarias, no a gastos recreativos previstos."
   },
   {
    "id": "13",
-   "q": "¿Por qué no basta con comparar el sueldo de dos personas para saber cuál tiene más margen?",
+   "q": "Alex recibe $1,200 y sus gastos suman $900. Decide reservar $150, destinar $100 a una meta y mantener $50 como margen. ¿Está asignado todo el excedente?",
    "options": [
-    "También importa cuánto gasta cada una y qué obligaciones tiene",
-    "Porque el sueldo no es un ingreso",
-    "Porque quien gana más siempre ahorra más"
+    "Sí, porque las tres asignaciones suman $300",
+    "No, porque las asignaciones suman $250",
+    "No, porque el excedente real es $200"
    ],
-   "answer": "También importa cuánto gasta cada una y qué obligaciones tiene",
-   "explanation": "El margen depende de la diferencia entre entradas y salidas, no solo del ingreso bruto."
+   "answer": "Sí, porque las tres asignaciones suman $300",
+   "explanation": "El excedente es $300 y las asignaciones suman $150 + $100 + $50 = $300."
   },
   {
    "id": "14",
-   "q": "Si las necesidades de un hogar superan el 50 por ciento de su ingreso, ¿qué uso es más sensato de la guía 50/30/20?",
+   "q": "Si las necesidades de un hogar superan el 50% de sus ingresos, ¿qué decisión refleja mejor el uso responsable de la regla 50/30/20?",
    "options": [
-    "Adaptar las proporciones a sus costos reales y revisar opciones sostenibles",
-    "Recortar una necesidad esencial para forzar el porcentaje",
-    "Abandonar todo registro de gastos"
+    "Adaptar la distribución a la realidad del hogar y buscar ajustes sostenibles",
+    "Dejar de cubrir una necesidad esencial para cumplir el porcentaje exacto",
+    "Abandonar el presupuesto porque la regla no se puede aplicar literalmente"
    ],
-   "answer": "Adaptar las proporciones a sus costos reales y revisar opciones sostenibles",
-   "explanation": "Es una guía flexible; cumplirla exactamente no debe poner en riesgo necesidades esenciales."
+   "answer": "Adaptar la distribución a la realidad del hogar y buscar ajustes sostenibles",
+   "explanation": "La regla es una referencia flexible; el presupuesto debe proteger las necesidades reales y ajustarse a cada situación."
   }
  ]
 }

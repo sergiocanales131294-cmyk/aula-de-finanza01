@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Del sueldo al mercado P2P",
-   "say": "¡Bienvenido a la clase 6 del módulo 2! Hoy veremos «Comerciante P2P: cómo funciona el mercado». Partimos de un sueldo neto ilustrativo de dieciocho mil córdobas: primero van vivienda, comida, cuotas y reserva; solo después se evalúa capital disponible. P2P conecta a personas que compran y venden divisas mediante una plataforma con reglas, tarifas y un mecanismo de disputa. La plataforma facilita el encuentro, pero no garantiza un precio favorable, una ganancia ni la legalidad de cada operación.",
-   "board": "<div class='big'>Comerciante P2P: cómo funciona el mercado</div><div class='concepts'><span data-at='2'>Sueldo → obligaciones → excedente</span><span data-at='3'>Comprador ↔ reglas ↔ vendedor</span><span data-at='4'>Intermediación ≠ rendimiento</span></div>"
+   "say": "¡Bienvenido a la clase 6 del módulo 2! Hoy veremos «Comerciante P2P: cómo funciona el mercado».  Esta clase continúa lo que trabajamos en «Inflación: el enemigo silencioso». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de un sueldo neto ilustrativo de dieciocho mil córdobas: primero van vivienda, comida, cuotas y reserva; solo después se evalúa capital disponible. P2P conecta a personas que compran y venden divisas mediante una plataforma con reglas, tarifas y un mecanismo de disputa. La plataforma facilita el encuentro, pero no garantiza un precio favorable, una ganancia ni la legalidad de cada operación.",
+   "board": "<div class='big' data-at='0'>Comerciante P2P: cómo funciona el mercado</div><div class='concepts'><span data-at='2'>Sueldo → obligaciones → excedente</span><span data-at='3'>Comprador ↔ reglas ↔ vendedor</span><span data-at='4'>Intermediación ≠ rendimiento</span></div>"
   },
   {
    "title": "Qué intercambian las personas",
    "say": "Una persona ofrece vender una moneda y otra acepta comprarla; el anuncio muestra monto, precio, método de pago y límites. Si recibes córdobas y quieres comparar una meta en dólares, calcula primero cuántos córdobas salen y cuántos dólares llegarían. No confundas el tipo de cambio anunciado con el efectivo final: diferencial, cargos bancarios, límites y demora cambian el costo. Compara el resultado neto con una alternativa segura para tu objetivo, sin tratar una cotización como promesa.",
-   "board": "<div class='big'>Qué intercambian las personas</div><div class='concepts'><span data-at='0'>Oferta · monto · método</span><span data-at='1'>Precio de compra ≠ precio de venta</span><span data-at='2'>Comparar costo final</span></div>"
+   "board": "<div class='big' data-at='0'>Qué intercambian las personas</div><div class='concepts'><span data-at='0'>Oferta · monto · método</span><span data-at='1'>Precio de compra ≠ precio de venta</span><span data-at='2'>Comparar costo final</span></div>"
   },
   {
    "title": "Leer precio y diferencial",
    "say": "Una cotización ficticia puede comprar dólares a treinta y seis córdobas con setenta centavos y venderlos a treinta y seis córdobas con noventa y cinco centavos; no representa el precio vigente. Con mil córdobas se obtienen cerca de veintisiete dólares con veinticinco centavos al precio de compra; al revender, el diferencial puede ser menor que las tarifas. Pide o calcula el precio de salida antes de ordenar y confirma si el banco aplica una conversión distinta. Si el margen neto no supera costos y riesgos de forma justificable, no hay razón para operar.",
-   "board": "<div class='big'>Leer precio y diferencial</div><div class='concepts'><span data-at='1'>C$1,000 ÷ 36.70 ≈ US$27.25</span><span data-at='2'>Compra 36.70 · venta 36.95</span><span data-at='3'>Cotización ficticia</span></div>"
+   "board": "<div class='big' data-at='0'>Leer precio y diferencial</div><div class='concepts'><span data-at='1'>C$1,000 ÷ 36.70 ≈ US$27.25</span><span data-at='2'>Compra 36.70 · venta 36.95</span><span data-at='3'>Cotización ficticia</span></div>"
   },
   {
    "title": "Qué sí hace la plataforma",
    "say": "Una plataforma puede publicar ofertas, validar identidad, mostrar límites y retener temporalmente un activo mientras se confirma el pago. La custodia reduce ciertos engaños, pero no evita errores del banco, cuentas revisadas, disputas ni cambios del mercado. Antes de registrarte, revisa quién opera el servicio, en qué países funciona, cómo cobra y qué reglas de retiro aplica. No uses un servicio que no puedas verificar o que te pida salir a mensajería o pagos externos.",
-   "board": "<div class='big'>Qué sí hace la plataforma</div><div class='concepts'><span data-at='0'>Identidad y reglas</span><span data-at='1'>Custodia temporal</span><span data-at='3'>Disputa y retiro</span></div>"
+   "board": "<div class='big' data-at='0'>Qué sí hace la plataforma</div><div class='concepts'><span data-at='0'>Identidad y reglas</span><span data-at='1'>Custodia temporal</span><span data-at='3'>Disputa y retiro</span></div>"
   },
   {
    "title": "Elegir una oferta compatible",
    "say": "Una oferta con mejor precio puede tener límites incompatibles con tu capital, método bancario o horario de cobro. Con un excedente personal de mil córdobas, descarta órdenes mínimas mayores y revisa si la contraparte acepta tu vía de pago a tu nombre. Lee el historial con cautela: opiniones ayudan a filtrar, pero no sustituyen verificar cada abono en tu propia cuenta. No aumentes el monto solo porque una oferta se ve atractiva o porque alguien anuncia urgencia.",
-   "board": "<div class='big'>Elegir una oferta compatible</div><div class='concepts'><span data-at='0'>Monto compatible</span><span data-at='1'>Cuenta propia</span><span data-at='3'>Sin presión</span></div>"
+   "board": "<div class='big' data-at='0'>Elegir una oferta compatible</div><div class='concepts'><span data-at='0'>Monto compatible</span><span data-at='1'>Cuenta propia</span><span data-at='3'>Sin presión</span></div>"
   },
   {
    "title": "Secuencia segura de una orden",
    "say": "Primero compara oferta y términos; luego abre la orden dentro de la plataforma y confirma el monto reservado. Envía el pago únicamente al titular indicado en el flujo permitido y guarda el comprobante sin publicar datos sensibles. Confirma el abono en la cuenta bancaria, no en una captura; solo entonces sigue el botón de liberación de la propia plataforma. Si un paso difiere de las instrucciones, detén la operación y solicita ayuda por el canal oficial.",
-   "board": "<div class='big'>Secuencia segura de una orden</div><div class='concepts'><span data-at='0'>Abrir orden</span><span data-at='1'>Pagar según términos</span><span data-at='2'>Verificar abono → liberar</span></div>"
+   "board": "<div class='big' data-at='0'>Secuencia segura de una orden</div><div class='concepts'><span data-at='0'>Abrir orden</span><span data-at='1'>Pagar según términos</span><span data-at='2'>Verificar abono → liberar</span></div>"
   },
   {
    "title": "Calcular margen antes de operar",
    "say": "Javier separa mil córdobas que no necesita para gastos y compara compra a treinta y seis córdobas con setenta centavos con venta a treinta y seis córdobas con noventa y cinco centavos. La diferencia bruta sería seis córdobas con ochenta y uno centavos; si transferencias y retiro cuestan cuatro córdobas, quedarían dos córdobas con ochenta y uno centavos antes de impuestos y tiempo. Un cargo inesperado de cinco córdobas convertiría ese margen en pérdida, así que anota costos de entrada, salida y espera. No midas éxito por el volumen movido: el dato útil es resultado neto conciliado.",
-   "board": "<div class='big'>Calcular margen antes de operar</div><div class='concepts'><span data-at='0'>Bruto C$6.81</span><span data-at='1'>Cargos C$4</span><span data-at='2'>Neto C$2.81 antes de otros costos</span></div>"
+   "board": "<div class='big' data-at='0'>Calcular margen antes de operar</div><div class='concepts'><span data-at='0'>Bruto C$6.81</span><span data-at='1'>Cargos C$4</span><span data-at='2'>Neto C$2.81 antes de otros costos</span></div>"
   },
   {
    "title": "Proteger tu sueldo y tus datos",
    "say": "Separa la cuenta de pago del dinero de renta, comida y emergencia; una orden abierta puede inmovilizar saldo durante horas o días. Activa autenticación fuerte, revisa el dominio y nunca compartas contraseñas, códigos de un solo uso o acceso remoto. No recibas ni envíes fondos para terceros: podrías quedar implicado en una disputa aunque no conozcas su origen. Si el proceso requiere saltarte controles o usar una cuenta prestada, cancela y consulta las reglas.",
-   "board": "<div class='big'>Proteger tu sueldo y tus datos</div><div class='concepts'><span data-at='0'>Necesidades protegidas</span><span data-at='1'>Acceso propio</span><span data-at='3'>Sin fondos de terceros</span></div>"
+   "board": "<div class='big' data-at='0'>Proteger tu sueldo y tus datos</div><div class='concepts'><span data-at='0'>Necesidades protegidas</span><span data-at='1'>Acceso propio</span><span data-at='3'>Sin fondos de terceros</span></div>"
   },
   {
    "title": "La presión no mejora el precio",
    "say": "Un comprador te escribe que la oferta vence en cinco minutos y ofrece un pago extra si sales del canal. Esa urgencia no aumenta el margen calculado y sí elimina el registro de la plataforma y su proceso de disputa. Conserva la conversación, no abras enlaces y reporta la solicitud desde la orden oficial. Una oportunidad legítima permite verificar términos y fondos sin pedir secretos ni cambiar de canal.",
-   "board": "<div class='big'>La presión no mejora el precio</div><div class='concepts'><span data-at='0'>Urgencia</span><span data-at='1'>Canal externo</span><span data-at='3'>Pausa y reporta</span></div>"
+   "board": "<div class='big' data-at='0'>La presión no mejora el precio</div><div class='concepts'><span data-at='0'>Urgencia</span><span data-at='1'>Canal externo</span><span data-at='3'>Pausa y reporta</span></div>"
   },
   {
    "title": "Reglas locales y bancarias",
    "say": "Antes de operar, confirma que el servicio, la actividad y el método de pago sean permitidos donde resides. Las entidades pueden pedir origen de fondos, revisar movimientos o limitar una cuenta; no intentes evitarlo con datos falsos o cuentas ajenas. Guarda registros de precio, contraparte, cargos y comprobantes, y pregunta a un profesional sobre obligaciones tributarias locales. Si no entiendes la regla o el origen del dinero, no completes la operación.",
-   "board": "<div class='big'>Reglas locales y bancarias</div><div class='concepts'><span data-at='0'>Servicio permitido</span><span data-at='1'>Origen documentado</span><span data-at='3'>Impuestos por verificar</span></div>"
+   "board": "<div class='big' data-at='0'>Reglas locales y bancarias</div><div class='concepts'><span data-at='0'>Servicio permitido</span><span data-at='1'>Origen documentado</span><span data-at='3'>Impuestos por verificar</span></div>"
   },
   {
    "title": "Caso: sueldo y primera orden",
    "say": "Javier cobra dieciocho mil córdobas, paga sus gastos y aparta la reserva; solo considera mil córdobas de excedente como prueba que puede perder. Compra a la cotización ficticia de treinta y seis córdobas con setenta centavos y calcula unos veintisiete dólares con veinticinco centavos, sin confundir el activo en custodia con saldo disponible. Antes de aceptar la venta, calcula diferencial y cargos; si el neto es dos córdobas con ochenta y uno centavos, decide si compensa tiempo, riesgo y reglas. Si el pago llega de un tercero o no aparece en su banco, Javier no libera y abre disputa oficial.",
-   "board": "<div class='big'>Caso: sueldo y primera orden</div><div class='concepts'><span data-at='0'>Excedente C$1,000</span><span data-at='1'>Cotización ficticia</span><span data-at='2'>Neto C$2.81</span><span data-at='3'>Pago ausente → no liberar</span></div>"
+   "board": "<div class='big' data-at='0'>Caso: sueldo y primera orden</div><div class='concepts'><span data-at='0'>Excedente C$1,000</span><span data-at='1'>Cotización ficticia</span><span data-at='2'>Neto C$2.81</span><span data-at='3'>Pago ausente → no liberar</span></div>"
   },
   {
    "title": "Decidir si participar",
    "say": "Escribe cuánto puedes perder sin atrasarte, qué divisa cambiarías, cuánto cobran y cuál sería tu condición de pausa. Verifica identidad, titular de pago, canal, custodia, límites, plazo de retiro y procedimiento para disputar. Haz primero una prueba pequeña solo si la actividad está permitida y puedes documentarla; una prueba exitosa no asegura la siguiente. También puedes decidir no participar y dirigir el excedente a reserva, deuda o una inversión regulada acorde con tu horizonte.",
-   "board": "<div class='big'>Decidir si participar</div><div class='concepts'><span data-at='0'>Límite de pérdida</span><span data-at='1'>Proceso verificable</span><span data-at='3'>No participar también es decidir</span></div>"
+   "board": "<div class='big' data-at='0'>Decidir si participar</div><div class='concepts'><span data-at='0'>Límite de pérdida</span><span data-at='1'>Proceso verificable</span><span data-at='3'>No participar también es decidir</span></div><div class='insight' data-at='3'>Siguiente: Plataformas P2P y rotación de capital</div>"
   }
  ],
  "questions": [

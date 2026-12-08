@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Hipótesis",
-   "say": "¡Bienvenido a la clase 3 del módulo 4! Hoy veremos «Validar antes de construir». Partimos de una situación concreta: De 20 personas que visitan una página, cuatro dejan su correo y una paga una reserva reembolsable. Registra cada acción sin llamarla garantía de ventas. Al terminar, podrás formular hipótesis y probar demanda con entrevistas, prototipos, preventa ética o una página clara antes de invertir en desarrollo. Escribe quién tiene el problema, qué resultado busca y qué conducta demostraría interés real. Una entrevista sirve para aprender de experiencias reales, no para presionar a alguien a elogiar tu idea. Pregunta por la última vez que ocurrió el problema, el costo de la solución actual y qué intentó la persona. Registra frases y patrones, protegiendo sus datos.",
-   "board": "<div class='big'>Validar antes de construir</div><div class='insight'>Hipótesis que se puede probar</div>"
+   "say": "¡Bienvenido a la clase 3 del módulo 4! Hoy veremos «Validar antes de construir».  Esta clase continúa lo que trabajamos en «Encontrar un problema global». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: De 20 personas que visitan una página, cuatro dejan su correo y una paga una reserva reembolsable. Registra cada acción sin llamarla garantía de ventas. Al terminar, podrás formular hipótesis y probar demanda con entrevistas, prototipos, preventa ética o una página clara antes de invertir en desarrollo. Escribe quién tiene el problema, qué resultado busca y qué conducta demostraría interés real. Una entrevista sirve para aprender de experiencias reales, no para presionar a alguien a elogiar tu idea. Pregunta por la última vez que ocurrió el problema, el costo de la solución actual y qué intentó la persona. Registra frases y patrones, protegiendo sus datos.",
+   "board": "<div class='big' data-at='0'>Validar antes de construir</div><div class='insight' data-at='4'>Hipótesis que se puede probar</div>"
   },
   {
    "title": "Entrevistas éticas",
    "say": "Empecemos por el concepto. Pide permiso, explica propósito y evita recolectar datos innecesarios. No conviertas la conversación en una venta encubierta.",
-   "board": "<div class='big'>Entrevistas éticas</div><div class='insight'>Consentimiento y preguntas abiertas</div>"
+   "board": "<div class='big' data-at='0'>Entrevistas éticas</div><div class='insight' data-at='2'>Consentimiento y preguntas abiertas</div>"
   },
   {
    "title": "Prototipo",
    "say": "Con esa base, observemos una distinción importante. Una maqueta o demostración permite observar comprensión antes de construir todo. Aclara qué es funcional y qué es simulación. El producto mínimo viable es la versión más pequeña que permite comprobar una hipótesis importante. No significa entregar algo inseguro o incompleto sin advertirlo. Retira funciones que no ayudan a resolver el problema y conserva las necesarias para una experiencia útil.",
-   "board": "<div class='big'>Prototipo</div><div class='insight'>Prueba el flujo antes del desarrollo</div>"
+   "board": "<div class='big' data-at='0'>Prototipo</div><div class='insight' data-at='5'>Prueba el flujo antes del desarrollo</div>"
   },
   {
    "title": "Página de prueba",
    "say": "Ahora veamos cómo se calcula. Describe alcance, precio y condiciones reales. Mide una acción que corresponda a la hipótesis, no solo visitas.",
-   "board": "<div class='big'>Página de prueba</div><div class='insight'>Señal de interés definida previamente</div>"
+   "board": "<div class='big' data-at='0'>Página de prueba</div><div class='insight' data-at='2'>Señal de interés definida previamente</div>"
   },
   {
    "title": "Prueba de reserva",
    "say": "Sigamos el proceso con los datos del caso. Una reserva debe informar monto, fecha, cancelación y reembolso. No cobres como venta completa si aún no puedes entregar. Automatiza tareas repetidas después de entender el proceso manual. Un flujo de pago, acceso, bienvenida y soporte debe tener confirmaciones y una salida para excepciones. Si una integración falla, la persona necesita una manera clara de pedir ayuda y recuperar acceso.",
-   "board": "<div class='big'>Prueba de reserva</div><div class='insight'>Reserva transparente y reembolsable</div>"
+   "board": "<div class='big' data-at='0'>Prueba de reserva</div><div class='insight' data-at='1'>Reserva transparente y reembolsable</div>"
   },
   {
    "title": "Métricas",
    "say": "El resultado por sí solo no cuenta toda la historia. Cuenta respuestas, registros, pagos y abandonos con denominador y periodo. Una tasa sin contexto puede engañar.",
-   "board": "<div class='big'>Métricas</div><div class='insight'>Define fórmula y periodo</div>"
+   "board": "<div class='big' data-at='0'>Métricas</div><div class='insight' data-at='1'>Define fórmula y periodo</div>"
   },
   {
    "title": "Caso de validación",
    "say": "Comparemos las opciones con el mismo criterio. 20 visitas producen 4 registros y una reserva reembolsable; interpreta cada paso por separado y no extrapoles ventas automáticamente. El soporte y las devoluciones son parte del producto. Define plazos de respuesta realistas, una forma de reportar problemas y un proceso de reembolso acorde con la ley local. Usa las dudas repetidas para mejorar instrucciones, pero no publiques datos de clientes.",
-   "board": "<div class='big'>Caso de validación</div><div class='flow'><span data-at='1'>20</span><span data-at='1'>4 registros</span><span data-at='1'>1 reserva</span></div>"
+   "board": "<div class='big' data-at='0'>Caso de validación</div><div class='flow'><span data-at='1'>20</span><span data-at='1'>4 registros</span><span data-at='1'>1 reserva</span></div>"
   },
   {
    "title": "Costos de prueba",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Limita tiempo y presupuesto. La validación debe reducir incertidumbre sin crear una obligación que no puedes cumplir.",
-   "board": "<div class='big'>Costos de prueba</div><div class='insight'>Límite de gasto y plazo</div>"
+   "board": "<div class='big' data-at='0'>Costos de prueba</div><div class='insight' data-at='2'>Límite de gasto y plazo</div>"
   },
   {
    "title": "Criterios de éxito",
    "say": "Pongamos este razonamiento a prueba con un caso. Fija de antemano qué resultado apoya, contradice o deja incierta la hipótesis. No cambies el criterio después de ver números. Mide pocos indicadores conectados con la hipótesis: activación, uso, pago, reembolso y recomendación voluntaria. Define su fórmula y periodo. Si una métrica sube pero también suben quejas o devoluciones, investiga antes de llamarlo éxito.",
-   "board": "<div class='big'>Criterios de éxito</div><div class='insight'>Umbral antes del experimento</div>"
+   "board": "<div class='big' data-at='0'>Criterios de éxito</div><div class='insight' data-at='5'>Umbral antes del experimento</div>"
   },
   {
    "title": "Aprendizaje negativo",
    "say": "Hay una confusión frecuente que conviene despejar. Si nadie completa la acción, revisa problema, público, confianza, precio y canal. No ocultes el resultado para justificar construir.",
-   "board": "<div class='big'>Aprendizaje negativo</div><div class='insight'>Una prueba fallida también informa</div>"
+   "board": "<div class='big' data-at='0'>Aprendizaje negativo</div><div class='insight' data-at='2'>Una prueba fallida también informa</div>"
   },
   {
    "title": "Validar antes de invertir salario",
    "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, elena separa cuatrocientos córdobas de su flujo libre para probar una oferta de tutoría en línea que puede prestar fuera de su horario laboral. Publica una descripción clara y ofrece cinco plazas piloto con precio y condiciones transparentes. Si nadie reserva, pregunta qué no encaja antes de gastar tres mil córdobas en diseño o anuncios; si reservan, entrega y mide satisfacción. Una prueba no debe prometer resultados educativos que no puede respaldar ni ocultar reglas de reembolso.",
-   "board": "<div class='big'>Validar antes de invertir salario</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$400 prueba → reservas → decisión</div><div class='concepts'><span data-at='2'>Tope de gasto</span><span data-at='2'>Reservas verificables</span><span data-at='2'>Entregar antes de escalar</span></div><div class='insight' data-at='3'>Interés expresado ≠ venta confirmada</div>"
+   "board": "<div class='big' data-at='0'>Validar antes de invertir salario</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$400 prueba → reservas → decisión</div><div class='concepts'><span data-at='2'>Tope de gasto</span><span data-at='2'>Reservas verificables</span><span data-at='2'>Entregar antes de escalar</span></div><div class='insight' data-at='3'>Interés expresado ≠ venta confirmada</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Valida antes de ampliar inversión: conversa, prueba una señal concreta y comunica límites. El interés inicial no garantiza ajuste de mercado.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='2'>Evidencia primero</span><span data-at='2'>desarrollo después</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Valida antes de ampliar inversión: conversa, prueba una señal concreta y comunica límites. El interés inicial no garantiza ajuste de mercado. En la siguiente clase conectaremos esta base con «Tipos de productos digitales». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='concepts'><span data-at='2'>Evidencia primero</span><span data-at='2'>desarrollo después</span></div><div class='insight' data-at='4'>Siguiente: Tipos de productos digitales</div>"
   }
  ],
  "questions": [

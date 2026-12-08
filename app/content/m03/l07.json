@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Sesgos comunes",
-   "say": "¡Bienvenido a la clase 7 del módulo 3! Hoy veremos «Psicología del inversionista». Partimos de una situación concreta: Una cartera de 1,000 dólares cae 10 por ciento y luego recupera parte. Vender por pánico convierte una variación en una decisión irreversible. Al terminar, podrás reconocer miedo, euforia, aversión a pérdidas, exceso de confianza y presión social; construir reglas para decidir con calma. El miedo, la euforia y el exceso de confianza pueden distorsionar decisiones. Reconocerlos ayuda a crear pausas y límites. Una caída temporal puede sentirse como una pérdida definitiva y una subida reciente puede parecer permanente. Antes de actuar, vuelve a tu objetivo y a las razones registradas. No tomes decisiones por presión, publicaciones virales o temor a quedarte fuera.",
-   "board": "<div class='big'>Psicología del inversionista</div><div class='insight'>Nombra la emoción antes de actuar</div>"
+   "say": "¡Bienvenido a la clase 7 del módulo 3! Hoy veremos «Psicología del inversionista».  Esta clase continúa lo que trabajamos en «Horizonte temporal y objetivos». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Una cartera de 1,000 dólares cae 10 por ciento y luego recupera parte. Vender por pánico convierte una variación en una decisión irreversible. Al terminar, podrás reconocer miedo, euforia, aversión a pérdidas, exceso de confianza y presión social; construir reglas para decidir con calma. El miedo, la euforia y el exceso de confianza pueden distorsionar decisiones. Reconocerlos ayuda a crear pausas y límites. Una caída temporal puede sentirse como una pérdida definitiva y una subida reciente puede parecer permanente. Antes de actuar, vuelve a tu objetivo y a las razones registradas. No tomes decisiones por presión, publicaciones virales o temor a quedarte fuera.",
+   "board": "<div class='big' data-at='0'>Psicología del inversionista</div><div class='insight' data-at='8'>Nombra la emoción antes de actuar</div>"
   },
   {
    "title": "Aversión a pérdidas",
    "say": "Empecemos por el concepto. Una caída suele sentirse más intensa que una ganancia equivalente. No confundas malestar con prueba de que la estrategia dejó de servir.",
-   "board": "<div class='big'>Aversión a pérdidas</div><div class='insight'>Emoción no sustituye análisis</div>"
+   "board": "<div class='big' data-at='0'>Aversión a pérdidas</div><div class='insight' data-at='2'>Emoción no sustituye análisis</div>"
   },
   {
    "title": "Perseguir rendimiento",
    "say": "Con esa base, observemos una distinción importante. Comprar después de una subida porque temes perderte algo puede llevar a entrar tarde y asumir riesgo no evaluado. La promesa de retorno alto, fijo y sin riesgo no es evidencia. Verifica la licencia en el registro oficial, la identidad legal, la custodia y las reglas de retiro. No envíes fondos a una billetera indicada por un desconocido ni pagues para desbloquear una supuesta ganancia.",
-   "board": "<div class='big'>Perseguir rendimiento</div><div class='insight'>No persigas la subida reciente</div>"
+   "board": "<div class='big' data-at='0'>Perseguir rendimiento</div><div class='insight' data-at='1'>No persigas la subida reciente</div>"
   },
   {
    "title": "Caso de caída",
    "say": "Ahora veamos cómo se calcula. Una cartera de 1,000 dólares cae 10 por ciento hasta 900. Decide con objetivo, plazo y política, no solo con la pantalla roja.",
-   "board": "<div class='big'>Caso de caída</div><div class='flow'><span data-at='1'>$1,000</span><span data-at='2'>$900; revisa el plan</span></div>"
+   "board": "<div class='big' data-at='0'>Caso de caída</div><div class='flow'><span data-at='1'>$1,000</span><span data-at='2'>$900; revisa el plan</span></div>"
   },
   {
    "title": "Exceso de confianza",
    "say": "Sigamos el proceso con los datos del caso. Una operación exitosa no demuestra habilidad repetible. Registra decisiones y resultados, incluida la suerte y el riesgo asumido. Cuando compares una alternativa, conserva el cálculo, la fuente y la fecha. Separa dato observado de hipótesis y vuelve a comprobar los cargos antes de ejecutar. Si no puedes responder una pregunta importante, deja la decisión pendiente en vez de improvisar.",
-   "board": "<div class='big'>Exceso de confianza</div><div class='insight'>Resultado pasado no valida método</div>"
+   "board": "<div class='big' data-at='0'>Exceso de confianza</div><div class='insight' data-at='5'>Resultado pasado no valida método</div>"
   },
   {
    "title": "Comparación social",
    "say": "El resultado por sí solo no cuenta toda la historia. Las capturas de ganancias omiten pérdidas, costos y horizonte. Compara tu decisión con tu propia meta, no con una historia incompleta.",
-   "board": "<div class='big'>Comparación social</div><div class='insight'>No copies carteras de redes</div>"
+   "board": "<div class='big' data-at='0'>Comparación social</div><div class='insight' data-at='2'>No copies carteras de redes</div>"
   },
   {
    "title": "Pausa deliberada",
    "say": "Comparemos las opciones con el mismo criterio. Antes de comprar o vender, espera un intervalo definido y revisa tres datos: razón, costo y efecto sobre la meta. No llames inversión a cualquier compra que esperas revender. Pregunta qué activo o flujo puede producir valor, quién lo respalda y qué condiciones podrían impedir recuperar el capital. Si no puedes explicarlo con palabras sencillas, pausa y estudia antes de comprometer dinero.",
-   "board": "<div class='big'>Pausa deliberada</div><div class='concepts'><span data-at='4'>Pausa</span><span data-at='4'>verifica</span><span data-at='4'>decide</span></div>"
+   "board": "<div class='big' data-at='0'>Pausa deliberada</div><div class='concepts'><span data-at='4'>Pausa</span><span data-at='4'>verifica</span><span data-at='4'>decide</span></div>"
   },
   {
    "title": "Reglas previas",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Define cuándo revisar y qué evento justifica cambiar la asignación. Evita modificarla por cada titular o movimiento diario.",
-   "board": "<div class='big'>Reglas previas</div><div class='insight'>Criterios antes de la volatilidad</div>"
+   "board": "<div class='big' data-at='0'>Reglas previas</div><div class='insight' data-at='2'>Criterios antes de la volatilidad</div>"
   },
   {
    "title": "Automatizar con cuidado",
    "say": "Pongamos este razonamiento a prueba con un caso. Aportes regulares reducen algunas decisiones emocionales, pero revisa monto y liquidez para no automatizar una estrategia inadecuada. Los nombres de los activos no describen por sí solos su riesgo. Mira qué derechos recibes, quién custodia, cómo se valora y qué mercado permite vender. La liquidez mostrada en una pantalla puede desaparecer, especialmente durante tensión o baja negociación.",
-   "board": "<div class='big'>Automatizar con cuidado</div><div class='insight'>Automatización con supervisión</div>"
+   "board": "<div class='big' data-at='0'>Automatizar con cuidado</div><div class='insight' data-at='4'>Automatización con supervisión</div>"
   },
   {
    "title": "Diario de decisiones",
    "say": "Hay una confusión frecuente que conviene despejar. Anota qué sabías, qué suponías y qué podía salir mal. Luego compara la decisión con el proceso, no solo con el resultado final.",
-   "board": "<div class='big'>Diario de decisiones</div><div class='insight'>Registra razones y supuestos</div>"
+   "board": "<div class='big' data-at='0'>Diario de decisiones</div><div class='insight' data-at='2'>Registra razones y supuestos</div>"
   },
   {
    "title": "No vender por miedo sin revisar",
    "say": "El sueldo de Roberto cubre sus gastos y tiene una reserva; su inversión de largo plazo de dos mil córdobas cae diez por ciento. El saldo pasa a mil ochocientos córdobas, pero la caída por sí sola no indica si cambió el objetivo, el activo o la capacidad de asumir riesgo. Revisa la razón original, costos y horizonte; si necesita ese dinero pronto, el problema puede ser que se invirtió con un plazo incorrecto. Evita comprar o vender por pánico y evita también aferrarte a una tesis que ya no tiene evidencia.",
-   "board": "<div class='big'>No vender por miedo sin revisar</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$2,000 × 90% = C$1,800</div><div class='concepts'><span data-at='2'>Caída observada C$200</span><span data-at='2'>Revisar objetivo y plazo</span><span data-at='2'>No decidir por impulso</span></div><div class='insight' data-at='3'>Una pantalla roja no sustituye el análisis</div>"
+   "board": "<div class='big' data-at='0'>No vender por miedo sin revisar</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$2,000 × 90% = C$1,800</div><div class='concepts'><span data-at='2'>Caída observada C$200</span><span data-at='2'>Revisar objetivo y plazo</span><span data-at='2'>No decidir por impulso</span></div><div class='insight' data-at='3'>Una pantalla roja no sustituye el análisis</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. La psicología no se corrige con fuerza de voluntad solamente. Reglas sencillas, datos y pausas ayudan a sostener un proceso prudente.",
-   "board": "<div class='big'>Cierre</div><div class='insight'>Diseña el proceso para días difíciles</div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. La psicología no se corrige con fuerza de voluntad solamente. Reglas sencillas, datos y pausas ayudan a sostener un proceso prudente. En la siguiente clase conectaremos esta base con «Costos, comisiones e impuestos al invertir». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='insight' data-at='2'>Diseña el proceso para días difíciles</div><div class='insight' data-at='4'>Siguiente: Costos, comisiones e impuestos al invertir</div>"
   }
  ],
  "questions": [

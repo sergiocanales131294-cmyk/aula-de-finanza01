@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Etapas del recorrido",
-   "say": "¡Bienvenido a la clase 2 del módulo 5! Hoy veremos «El embudo de ventas». Partimos de una situación concreta: De 500 visitas pertinentes, 50 personas solicitan información, 20 inician el pago y 10 lo completan. Cada tasa describe una etapa, no una promesa futura. Al terminar, podrás mapear descubrimiento, interés, evaluación, compra y atención posterior; medir conversiones por etapa sin confundir actividad con ventas. Un embudo ordena el camino desde que una persona descubre una oferta hasta que compra y recibe el producto.",
-   "board": "<div class='big'>El embudo de ventas</div><div class='flow'><span data-at='5'>Descubre</span><span data-at='5'>evalúa</span><span data-at='5'>compra</span><span data-at='5'>usa</span></div>"
+   "say": "¡Bienvenido a la clase 2 del módulo 5! Hoy veremos «El embudo de ventas».  Esta clase continúa lo que trabajamos en «Modelo de negocio y flujo de caja». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: De 500 visitas pertinentes, 50 personas solicitan información, 20 inician el pago y 10 lo completan. Cada tasa describe una etapa, no una promesa futura. Al terminar, podrás mapear descubrimiento, interés, evaluación, compra y atención posterior; medir conversiones por etapa sin confundir actividad con ventas. Un embudo ordena el camino desde que una persona descubre una oferta hasta que compra y recibe el producto.",
+   "board": "<div class='big' data-at='0'>El embudo de ventas</div><div class='flow'><span data-at='5'>Descubre</span><span data-at='5'>evalúa</span><span data-at='5'>compra</span><span data-at='5'>usa</span></div>"
   },
   {
    "title": "Denominador correcto",
    "say": "Empecemos por el concepto. Cada tasa usa como base a las personas que llegaron a esa etapa; cambiar el denominador distorsiona la comparación.",
-   "board": "<div class='big'>Denominador correcto</div><div class='formula' data-at='1'>Tasa = siguiente etapa ÷ etapa actual</div>"
+   "board": "<div class='big' data-at='0'>Denominador correcto</div><div class='formula' data-at='1'>Tasa = siguiente etapa ÷ etapa actual</div>"
   },
   {
    "title": "Conversión inicial",
    "say": "Con esa base, observemos una distinción importante. De 500 visitas pertinentes, 50 solicitan información; eso equivale a 10 por ciento de conversión a interés. Al sustituir los datos, el cálculo queda así: 50 ÷ 500 = 10%. Una tasa siempre necesita una base estable. Cincuenta solicitudes entre quinientas visitas no es la misma conversión que diez compras entre veinte pagos iniciados. Anota los conteos originales junto al porcentaje para que el equipo pueda detectar cambios reales.",
-   "board": "<div class='big'>Conversión inicial</div><div class='formula' data-at='2'>50 ÷ 500 = 10%</div>"
+   "board": "<div class='big' data-at='0'>Conversión inicial</div><div class='formula' data-at='2'>50 ÷ 500 = 10%</div>"
   },
   {
    "title": "Conversión a compra",
    "say": "Ahora veamos cómo se calcula. Si 20 inician el pago y 10 lo completan, la conversión de pago es 50 por ciento; el total de visitas a compra es 2 por ciento. Al sustituir los datos, el cálculo queda así: 10 ÷ 20 = 50%; 10 ÷ 500 = 2%.",
-   "board": "<div class='big'>Conversión a compra</div><div class='formula' data-at='2'>10 ÷ 20 = 50%; 10 ÷ 500 = 2%</div>"
+   "board": "<div class='big' data-at='0'>Conversión a compra</div><div class='formula' data-at='2'>10 ÷ 20 = 50%; 10 ÷ 500 = 2%</div>"
   },
   {
    "title": "Detectar el cuello",
    "say": "Sigamos el proceso con los datos del caso. Compara cada etapa con su periodo anterior para localizar dónde se pierde más gente, sin asumir de inmediato por qué ocurre. Con quinientas visitas, cincuenta solicitudes de información equivalen al diez por ciento; veinte inicios de pago son el cuarenta por ciento de esas solicitudes, y diez compras son la mitad de quienes iniciaron el pago. El embudo completo convierte dos por ciento de visitas en compras.",
-   "board": "<div class='big'>Detectar el cuello</div><div class='flow'><span data-at='2'>pago</span><span data-at='3'>Visitas</span><span data-at='3'>interés</span></div>"
+   "board": "<div class='big' data-at='0'>Detectar el cuello</div><div class='flow'><span data-at='2'>pago</span><span data-at='3'>Visitas</span><span data-at='3'>interés</span></div>"
   },
   {
    "title": "Investigar la causa",
    "say": "El resultado por sí solo no cuenta toda la historia. Revisa mensajes, precio, errores móviles, métodos de pago y dudas de soporte; conversa con usuarios para comprobar la causa antes de cambiar todo.",
-   "board": "<div class='big'>Investigar la causa</div><div class='flow'><span data-at='1'>Dato de caída</span><span data-at='1'>causa comprobable</span></div>"
+   "board": "<div class='big' data-at='0'>Investigar la causa</div><div class='flow'><span data-at='1'>Dato de caída</span><span data-at='1'>causa comprobable</span></div>"
   },
   {
    "title": "Prueba de mejora",
    "say": "Comparemos las opciones con el mismo criterio. Cambia un elemento por vez, como claridad del precio, y conserva una versión de comparación para interpretar el resultado.",
-   "board": "<div class='big'>Prueba de mejora</div><div class='formula' data-at='1'>Una prueba = una variable principal</div>"
+   "board": "<div class='big' data-at='0'>Prueba de mejora</div><div class='formula' data-at='1'>Una prueba = una variable principal</div>"
   },
   {
    "title": "Calidad de las ventas",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Una conversión mayor no basta si también aumentan cancelaciones, devoluciones o reclamos; mide qué ocurre después de pagar.",
-   "board": "<div class='big'>Calidad de las ventas</div><div class='flow'><span data-at='1'>Compra</span><span data-at='1'>uso</span><span data-at='1'>reembolso</span></div>"
+   "board": "<div class='big' data-at='0'>Calidad de las ventas</div><div class='flow'><span data-at='1'>Compra</span><span data-at='1'>uso</span><span data-at='1'>reembolso</span></div>"
   },
   {
    "title": "Seguimiento respetuoso",
    "say": "Pongamos este razonamiento a prueba con un caso. Envía información útil solo con base legal y consentimiento apropiado; facilita detener mensajes y evita presión artificial. Estas tasas localizan dónde investigar, pero no revelan por sí solas la causa ni prueban que una campaña produjo la venta. Conserva periodo, canal y denominador; cambia un elemento y revisa también cancelaciones, reembolsos y calidad de clientes.",
-   "board": "<div class='big'>Seguimiento respetuoso</div><div class='flow'><span data-at='1'>Consentimiento</span><span data-at='3'>utilidad</span><span data-at='3'>salida</span></div>"
+   "board": "<div class='big' data-at='0'>Seguimiento respetuoso</div><div class='flow'><span data-at='1'>Consentimiento</span><span data-at='3'>utilidad</span><span data-at='3'>salida</span></div>"
   },
   {
    "title": "Tamaño y periodo",
    "say": "Hay una confusión frecuente que conviene despejar. Registra fechas, cantidad de visitas y fuente; una muestra pequeña cambia mucho con unas pocas compras.",
-   "board": "<div class='big'>Tamaño y periodo</div><div class='flow'><span data-at='1'>Muestra</span><span data-at='1'>periodo</span><span data-at='1'>fuente</span></div>"
+   "board": "<div class='big' data-at='0'>Tamaño y periodo</div><div class='flow'><span data-at='1'>Muestra</span><span data-at='1'>periodo</span><span data-at='1'>fuente</span></div>"
   },
   {
    "title": "Embudo y tiempo del estudiante",
    "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, con su empleo, Joel dedica una hora diaria a promocionar un servicio de fin de semana. Cien personas ven la oferta, diez preguntan y tres pagan cuatrocientos córdobas; son mil doscientos córdobas brutos y una conversión de tres ventas por cien visitas. Si responder los mensajes consume seis horas, mide también tiempo y margen antes de comprar más anuncios. Mejora el paso donde se pierden clientes sin presionar ni enviar mensajes a quien no dio permiso.",
-   "board": "<div class='big'>Embudo y tiempo del estudiante</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>100 visitas → 10 consultas → 3 ventas</div><div class='concepts'><span data-at='2'>3% visita a venta</span><span data-at='2'>Ingreso bruto C$1,200</span><span data-at='2'>Medir horas y costos</span></div><div class='insight' data-at='3'>No confundir consultas con cobros</div>"
+   "board": "<div class='big' data-at='0'>Embudo y tiempo del estudiante</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>100 visitas → 10 consultas → 3 ventas</div><div class='concepts'><span data-at='2'>3% visita a venta</span><span data-at='2'>Ingreso bruto C$1,200</span><span data-at='2'>Medir horas y costos</span></div><div class='insight' data-at='3'>No confundir consultas con cobros</div>"
   },
   {
    "title": "Práctica de la semana",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Calcula las tasas con datos reales o simulados, anota denominadores y explica qué investigarías antes de aumentar publicidad.",
-   "board": "<div class='big'>Práctica de la semana</div><div class='concepts'><span data-at='1'>Tasa por etapa</span><span data-at='1'>no visitas totales</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Calcula las tasas con datos reales o simulados, anota denominadores y explica qué investigarías antes de aumentar publicidad. En la siguiente clase conectaremos esta base con «Cobros internacionales y pasarelas de pago». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Práctica de la semana</div><div class='concepts'><span data-at='1'>Tasa por etapa</span><span data-at='1'>no visitas totales</span></div><div class='insight' data-at='3'>Siguiente: Cobros internacionales y pasarelas de pago</div>"
   }
  ],
  "questions": [

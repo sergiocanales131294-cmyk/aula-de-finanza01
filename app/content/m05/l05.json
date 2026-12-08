@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Cuentas separadas",
-   "say": "¡Bienvenido a la clase 5 del módulo 5! Hoy veremos «Separar finanzas personales y del negocio». Partimos de una situación concreta: La dueña transfiere 200 dólares personales a la cuenta del negocio para cubrir una factura; registra el origen y la naturaleza de la operación, no la clasifica automáticamente como venta. Al terminar, podrás mantener cuentas, medios de pago y registros diferenciados; documentar aportes y retiros según la forma legal y las reglas aplicables. Usa cuentas y medios de pago distintos para que los movimientos personales no se mezclen con ventas y costos del negocio.",
-   "board": "<div class='big'>Separar finanzas personales y del negocio</div><div class='insight'>Una cuenta por propósito</div>"
+   "say": "¡Bienvenido a la clase 5 del módulo 5! Hoy veremos «Separar finanzas personales y del negocio».  Esta clase continúa lo que trabajamos en «Contabilidad básica de tu negocio». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: La dueña transfiere 200 dólares personales a la cuenta del negocio para cubrir una factura; registra el origen y la naturaleza de la operación, no la clasifica automáticamente como venta. Al terminar, podrás mantener cuentas, medios de pago y registros diferenciados; documentar aportes y retiros según la forma legal y las reglas aplicables. Usa cuentas y medios de pago distintos para que los movimientos personales no se mezclen con ventas y costos del negocio.",
+   "board": "<div class='big' data-at='0'>Separar finanzas personales y del negocio</div><div class='insight' data-at='2'>Una cuenta por propósito</div>"
   },
   {
    "title": "Aporte del propietario",
    "say": "Empecemos por el concepto. Los 200 dólares transferidos por la dueña son un aporte o préstamo según su acuerdo, no una venta a un cliente.",
-   "board": "<div class='big'>Aporte del propietario</div><div class='insight'>Aporte ≠ ingreso por venta</div>"
+   "board": "<div class='big' data-at='0'>Aporte del propietario</div><div class='insight' data-at='1'>Aporte ≠ ingreso por venta</div>"
   },
   {
    "title": "Retiros y pagos",
    "say": "Con esa base, observemos una distinción importante. Registra retiros del dueño por separado de gastos operativos y conserva el motivo y aprobación correspondiente. Registrar una transferencia no basta: identifica quién aporta, quién recibe y para qué se usa. El origen personal de los fondos debe quedar visible incluso cuando ambos saldos pertenecen a la misma persona; la forma legal define el tratamiento formal.",
-   "board": "<div class='big'>Retiros y pagos</div><div class='insight'>Retiro ≠ costo del negocio</div>"
+   "board": "<div class='big' data-at='0'>Retiros y pagos</div><div class='insight' data-at='3'>Retiro ≠ costo del negocio</div>"
   },
   {
    "title": "Compras con fondos",
    "say": "Ahora veamos cómo se calcula. Antes de pagar una compra, identifica quién la usa, a qué actividad pertenece y qué comprobante la respalda.",
-   "board": "<div class='big'>Compras con fondos</div><div class='flow'><span data-at='1'>Uso</span><span data-at='1'>titular</span><span data-at='1'>comprobante</span></div>"
+   "board": "<div class='big' data-at='0'>Compras con fondos</div><div class='flow'><span data-at='1'>Uso</span><span data-at='1'>titular</span><span data-at='1'>comprobante</span></div>"
   },
   {
    "title": "Registro de transferencias",
    "say": "Sigamos el proceso con los datos del caso. Documenta fecha, cuenta de origen, destino, moneda y clasificación para cada movimiento entre persona y negocio. Si la dueña transfiere doscientos dólares a la cuenta comercial para pagar una factura, el movimiento no proviene de un cliente. El registro debe mostrar origen, propósito y contrapartida; su clasificación final depende de la entidad y las reglas aplicables.",
-   "board": "<div class='big'>Registro de transferencias</div><div class='flow'><span data-at='1'>destino</span><span data-at='3'>Origen</span><span data-at='3'>motivo</span></div>"
+   "board": "<div class='big' data-at='0'>Registro de transferencias</div><div class='flow'><span data-at='1'>destino</span><span data-at='3'>Origen</span><span data-at='3'>motivo</span></div>"
   },
   {
    "title": "Conciliar ambos lados",
    "say": "El resultado por sí solo no cuenta toda la historia. Compara el registro personal y el de la entidad para confirmar que una transferencia no aparezca duplicada ni como ingreso.",
-   "board": "<div class='big'>Conciliar ambos lados</div><div class='concepts'><span data-at='1'>Una transferencia</span><span data-at='1'>dos registros</span></div>"
+   "board": "<div class='big' data-at='0'>Conciliar ambos lados</div><div class='concepts'><span data-at='1'>Una transferencia</span><span data-at='1'>dos registros</span></div>"
   },
   {
    "title": "Gobierno y autorización",
    "say": "Comparemos las opciones con el mismo criterio. Define quién puede mover fondos, aprobar pagos y consultar saldos; limita accesos al personal que los necesita.",
-   "board": "<div class='big'>Gobierno y autorización</div><div class='flow'><span data-at='1'>Permiso mínimo</span><span data-at='1'>evidencia</span></div>"
+   "board": "<div class='big' data-at='0'>Gobierno y autorización</div><div class='flow'><span data-at='1'>Permiso mínimo</span><span data-at='1'>evidencia</span></div>"
   },
   {
    "title": "Impuestos y forma legal",
    "say": "Cambiemos un supuesto y observemos qué se modifica. La clasificación fiscal depende de entidad y jurisdicción; consulta el tratamiento de aportes, préstamos y distribuciones.",
-   "board": "<div class='big'>Impuestos y forma legal</div><div class='insight'>Clasificación según forma y ley</div>"
+   "board": "<div class='big' data-at='0'>Impuestos y forma legal</div><div class='insight' data-at='1'>Clasificación según forma y ley</div>"
   },
   {
    "title": "Caso de 200 dólares",
    "say": "Pongamos este razonamiento a prueba con un caso. La transferencia cubre una factura: registra el movimiento y la factura por separado, y luego concilia el pago. La separación facilita saber si la operación produce margen y evita mezclar gastos personales con costos del negocio. Usa cuentas y medios de pago distintos, conserva recibos y concilia transferencias en ambos lados antes de preparar el reporte mensual.",
-   "board": "<div class='big'>Caso de 200 dólares</div><div class='flow'><span data-at='1'>pago de factura</span><span data-at='3'>$200 aporte</span></div>"
+   "board": "<div class='big' data-at='0'>Caso de 200 dólares</div><div class='flow'><span data-at='1'>pago de factura</span><span data-at='3'>$200 aporte</span></div>"
   },
   {
    "title": "Control de gastos",
    "say": "Hay una confusión frecuente que conviene despejar. Establece límites de compra y autorización para que gastos personales no pasen desapercibidos dentro de la operación.",
-   "board": "<div class='big'>Control de gastos</div><div class='flow'><span data-at='1'>Límite</span><span data-at='1'>autorización</span><span data-at='1'>recibo</span></div>"
+   "board": "<div class='big' data-at='0'>Control de gastos</div><div class='flow'><span data-at='1'>Límite</span><span data-at='1'>autorización</span><span data-at='1'>recibo</span></div>"
   },
   {
    "title": "No mezclar sueldo y negocio",
    "say": "Daniel cobra dieciocho mil córdobas por su empleo y además recibe dos mil córdobas de ventas del pequeño servicio. Deposita cada flujo en registros separados y define un retiro personal fijo solo después de cubrir costos y obligaciones del negocio. Si usa quinientos córdobas del negocio para una cuenta doméstica, lo registra como retiro del dueño, no como gasto operativo. La separación muestra si el negocio genera valor o si solo está consumiendo el sueldo.",
-   "board": "<div class='big'>No mezclar sueldo y negocio</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='concepts'><span data-at='1'>Cuenta separada</span><span data-at='1'>Retiro del dueño identificado</span></div><div class='formula' data-at='2'>Salario C$18,000 | ventas C$2,000 | retiro C$500</div><div class='concepts'><span data-at='2'>Dos cuentas o registros</span><span data-at='2'>Retiro identificado</span><span data-at='2'>Reserva de negocio</span></div><div class='insight' data-at='3'>No usar fondos de clientes para gastos personales</div>"
+   "board": "<div class='big' data-at='0'>No mezclar sueldo y negocio</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='concepts'><span data-at='1'>Cuenta separada</span><span data-at='1'>Retiro del dueño identificado</span></div><div class='formula' data-at='2'>Salario C$18,000 | ventas C$2,000 | retiro C$500</div><div class='concepts'><span data-at='2'>Dos cuentas o registros</span><span data-at='2'>Retiro identificado</span><span data-at='2'>Reserva de negocio</span></div><div class='insight' data-at='3'>No usar fondos de clientes para gastos personales</div>"
   },
   {
    "title": "Hábito financiero",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Al cerrar la semana, clasifica movimientos y separa cualquier uso personal antes de preparar el cierre del negocio.",
-   "board": "<div class='big'>Hábito financiero</div><div class='concepts'><span data-at='1'>Separar primero</span><span data-at='1'>conciliar después</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Al cerrar la semana, clasifica movimientos y separa cualquier uso personal antes de preparar el cierre del negocio. En la siguiente clase conectaremos esta base con «Herramientas y automatización». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Hábito financiero</div><div class='concepts'><span data-at='1'>Separar primero</span><span data-at='1'>conciliar después</span></div><div class='insight' data-at='3'>Siguiente: Herramientas y automatización</div>"
   }
  ],
  "questions": [

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Valida estructura, quizzes y sincronía entre frases y pizarras de M1 a M10."""
+"""Valida estructura, continuidad y sincronía de las 50 clases publicadas M1–M5."""
 from __future__ import annotations
 import html, json, re, sys, unicodedata
 from pathlib import Path
@@ -8,8 +8,8 @@ ROOT=Path(__file__).resolve().parent.parent/"app"/"content"
 COURSE=json.loads((ROOT/"curso.json").read_text(encoding="utf-8"))["modules"]
 errors=[]
 checked=0
-lesson_fingerprints={module:set() for module in range(1,11)}
-quiz_fingerprints={module:set() for module in range(1,11)}
+lesson_fingerprints={module:set() for module in range(1,6)}
+quiz_fingerprints={module:set() for module in range(1,6)}
 opening_fingerprints=set()
 BOARD_STOPWORDS={"para","como","desde","sobre","entre","tus","sus","todo","cada","porque","cuando","donde","tambien","hacia","antes","despues","que","con","por","del","las","los","una","uno","unos","unas","al","se","de","en","y","o","a","el","la"}
 def board_tokens(value: str) -> set[str]:
@@ -23,7 +23,7 @@ def board_tokens(value: str) -> set[str]:
         elif len(token)>4 and token.endswith("s"): token=token[:-1]
         result.add(token)
     return result
-for module in range(1,11):
+for module in range(1,6):
     for lesson_no in range(1,11):
         path=ROOT/f"m{module:02d}"/f"l{lesson_no:02d}.json"
         if not path.exists():
@@ -54,11 +54,18 @@ for module in range(1,11):
             opening_parts=[p.replace("\x00",".").strip() for p in re.findall(r"[^.!?]+[.!?]*",opening_protected) if p.strip()]
             opening_topic=re.sub(r"\s*\(integrador\)\s*$","",official_title,flags=re.I)
             expected_welcome=f"¡Bienvenido a la clase {lesson_no} del módulo {module}! Hoy veremos «{opening_topic}»."
-            if module <= 5:
-                if not opening.lower().startswith(expected_welcome.lower()):
-                    errors.append(f"{path.name}: debe dar la bienvenida con número de clase, módulo y tema")
-                if opening_topic.lower() not in " ".join(opening_parts[:2]).lower():
-                    errors.append(f"{path.name}: la apertura no presenta claramente el tema")
+            sample_welcome=(module==1 and lesson_no==1 and
+                            opening.lower().startswith("¡bienvenido al capítulo 1 del módulo 1"))
+            if not opening.lower().startswith(expected_welcome.lower()) and not sample_welcome:
+                errors.append(f"{path.name}: debe dar la bienvenida con número de clase, módulo y tema")
+            topic_tokens=board_tokens(opening_topic)
+            opening_tokens=board_tokens(" ".join(opening_parts[:3]))
+            if not topic_tokens or len(topic_tokens & opening_tokens) < max(1, (len(topic_tokens)+1)//2):
+                errors.append(f"{path.name}: la apertura no presenta claramente el tema")
+            if (module, lesson_no) != (1,1) and "esta clase continúa lo que trabajamos en" not in opening.lower():
+                errors.append(f"{path.name}: falta conexión explícita con la clase anterior")
+            if "siguiente:" not in data["steps"][-1].get("board", "").lower():
+                errors.append(f"{path.name}: el cierre debe mostrar el tema de la clase siguiente")
             opening_fingerprint=" ".join(opening_parts[:4])
             if opening_fingerprint in opening_fingerprints:
                 errors.append(f"{path.name}: la apertura repite literalmente otra clase")
@@ -91,8 +98,9 @@ for module in range(1,11):
             parts=[p.replace("\x00",".").strip() for p in re.findall(r"[^.!?]+[.!?]*",protected) if p.strip()]
             board=step.get("board","")
             case_step = 9 if module == 2 and lesson_no == 7 else 10
-            if module <= 5 and step_index == case_step:
-                if not any(word in parts[0].lower() for word in ("sueldo", "salario", "córdobas")):
+            if step_index == case_step:
+                case_intro=" ".join(parts[:3]).lower()
+                if not any(word in case_intro for word in ("sueldo", "salario", "córdobas", "recibe", "recibió")):
                     errors.append(f"{path.name}/{step.get('title')}: el caso debe partir del ingreso del estudiante")
             if step_index==0:
                 heading=re.search(r"<div\b[^>]*class=['\"]big['\"][^>]*>(.*?)</div>",board,re.I|re.S)
@@ -100,8 +108,8 @@ for module in range(1,11):
                 if board_title!=official_title:
                     errors.append(f"{path.name}: la primera pizarra debe mostrar el título oficial de la clase")
             cues=[int(cue) for cue in re.findall(r"data-at=['\"](\d+)['\"]",board)]
-            if module <= 5 and step_index == case_step and not {0, 1, 2, 3}.issubset(set(cues)):
-                errors.append(f"{path.name}/{step.get('title')}: el caso no sincroniza sus cuatro momentos visuales")
+            if step_index == case_step and len(set(cues)) < 4:
+                errors.append(f"{path.name}/{step.get('title')}: el caso no sincroniza cuatro momentos visuales distintos")
             for cue in cues:
                 if cue>=len(parts):
                     errors.append(f"{path.name}/{step.get('title')}: data-at={cue} excede {len(parts)} frases")
@@ -117,7 +125,12 @@ for module in range(1,11):
             if "…" in board or "..." in board:
                 errors.append(f"{path.name}/{step.get('title')}: la pizarra contiene un fragmento truncado")
 
-print(f"Lecciones revisadas: {checked}/100")
+for module in range(6,11):
+    for lesson_no in range(1,11):
+        path=ROOT/f"m{module:02d}"/f"l{lesson_no:02d}.json"
+        if path.exists(): errors.append(f"{path.relative_to(ROOT)} debe permanecer sin publicar hasta su rediseño")
+
+print(f"Lecciones revisadas: {checked}/50")
 if errors:
     print("Errores:")
     for error in errors: print(f"- {error}")

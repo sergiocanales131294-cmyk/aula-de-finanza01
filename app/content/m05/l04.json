@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Separar movimientos",
-   "say": "¡Bienvenido a la clase 4 del módulo 5! Hoy veremos «Contabilidad básica de tu negocio». Partimos de una situación concreta: Una computadora de 900 dólares se paga hoy y se utilizará varios años; el tratamiento contable y fiscal depende de reglas locales que deben confirmarse. Al terminar, podrás organizar comprobantes y clasificar ingresos, costos, gastos, activos, pasivos y movimientos de efectivo para producir registros útiles y comprobables. Ordena las operaciones por ventas, costos, gastos, activos, deudas y movimientos de propietarios.",
-   "board": "<div class='big'>Contabilidad básica de tu negocio</div><div class='insight'>Operación ≠ aporte del dueño</div>"
+   "say": "¡Bienvenido a la clase 4 del módulo 5! Hoy veremos «Contabilidad básica de tu negocio».  Esta clase continúa lo que trabajamos en «Cobros internacionales y pasarelas de pago». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Una computadora de 900 dólares se paga hoy y se utilizará varios años; el tratamiento contable y fiscal depende de reglas locales que deben confirmarse. Al terminar, podrás organizar comprobantes y clasificar ingresos, costos, gastos, activos, pasivos y movimientos de efectivo para producir registros útiles y comprobables. Ordena las operaciones por ventas, costos, gastos, activos, deudas y movimientos de propietarios.",
+   "board": "<div class='big' data-at='0'>Contabilidad básica de tu negocio</div><div class='insight' data-at='4'>Operación ≠ aporte del dueño</div>"
   },
   {
    "title": "Ingresos y cobros",
    "say": "Empecemos por el concepto. Registra qué venta corresponde a cada factura y si ya se cobró; una cuenta por cobrar no es efectivo recibido.",
-   "board": "<div class='big'>Ingresos y cobros</div><div class='flow'><span data-at='1'>Venta</span><span data-at='1'>factura</span><span data-at='1'>cobro</span></div>"
+   "board": "<div class='big' data-at='0'>Ingresos y cobros</div><div class='flow'><span data-at='1'>Venta</span><span data-at='1'>factura</span><span data-at='1'>cobro</span></div>"
   },
   {
    "title": "Costos y gastos",
    "say": "Con esa base, observemos una distinción importante. Relaciona cada costo con su comprobante, propósito y periodo; revisa reglas locales antes de clasificarlo fiscalmente. Una factura fechada, un pago bancario y una compra no son el mismo dato contable. Cada comprobante respalda una parte del registro; conserva fecha, proveedor, propósito y categoría. Así puedes rastrear el número del reporte hasta la operación original.",
-   "board": "<div class='big'>Costos y gastos</div><div class='flow'><span data-at='3'>fecha</span><span data-at='3'>comprobante</span><span data-at='4'>Monto</span></div>"
+   "board": "<div class='big' data-at='0'>Costos y gastos</div><div class='flow'><span data-at='3'>fecha</span><span data-at='3'>comprobante</span><span data-at='4'>Monto</span></div>"
   },
   {
    "title": "Activo o gasto",
    "say": "Ahora veamos cómo se calcula. Una computadora de 900 dólares puede usarse varios años; el pago sale hoy, pero su tratamiento contable depende de política y norma aplicable.",
-   "board": "<div class='big'>Activo o gasto</div><div class='insight'>Pago hoy ≠ gasto completo hoy</div>"
+   "board": "<div class='big' data-at='0'>Activo o gasto</div><div class='insight' data-at='1'>Pago hoy ≠ gasto completo hoy</div>"
   },
   {
    "title": "Cuentas por pagar",
    "say": "Sigamos el proceso con los datos del caso. Registra obligaciones, proveedor y vencimiento aunque todavía no se hayan pagado; así proyectas caja y evitas omisiones. Una computadora de novecientos dólares puede utilizarse varios años; pagarla completa hoy no responde por sí solo cómo se reconoce contablemente. Separa movimiento de efectivo, activo, gasto y regla fiscal, y confirma el tratamiento local antes de presentar cifras.",
-   "board": "<div class='big'>Cuentas por pagar</div><div class='flow'><span data-at='3'>Factura pendiente</span><span data-at='3'>fecha de pago</span></div>"
+   "board": "<div class='big' data-at='0'>Cuentas por pagar</div><div class='flow'><span data-at='3'>Factura pendiente</span><span data-at='3'>fecha de pago</span></div>"
   },
   {
    "title": "Conciliación bancaria",
    "say": "El resultado por sí solo no cuenta toda la historia. Compara libro y banco, identifica tarifas, depósitos en tránsito y cargos duplicados, y explica cada diferencia.",
-   "board": "<div class='big'>Conciliación bancaria</div><div class='formula' data-at='1'>Saldo libro − diferencias = saldo conciliado</div>"
+   "board": "<div class='big' data-at='0'>Conciliación bancaria</div><div class='formula' data-at='1'>Saldo libro − diferencias = saldo conciliado</div>"
   },
   {
    "title": "Resultado del periodo",
    "say": "Comparemos las opciones con el mismo criterio. Compara ingresos y costos del periodo bajo la base contable utilizada; no confundas utilidad con dinero disponible.",
-   "board": "<div class='big'>Resultado del periodo</div><div class='insight'>Ingresos − costos del periodo</div>"
+   "board": "<div class='big' data-at='0'>Resultado del periodo</div><div class='insight' data-at='1'>Ingresos − costos del periodo</div>"
   },
   {
    "title": "Documentos de respaldo",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Conecta cada importe con factura, recibo, contrato o nota de ajuste y conserva una secuencia que otra persona pueda revisar.",
-   "board": "<div class='big'>Documentos de respaldo</div><div class='insight'>Cifra ↔ documento ↔ propósito</div>"
+   "board": "<div class='big' data-at='0'>Documentos de respaldo</div><div class='insight' data-at='1'>Cifra ↔ documento ↔ propósito</div>"
   },
   {
    "title": "Cierre mensual",
    "say": "Pongamos este razonamiento a prueba con un caso. Define una fecha de corte, registra movimientos pendientes y compara el periodo con el anterior usando las mismas categorías. Al cierre, concilia cada registro con banco, facturas y comprobantes. Si un saldo no coincide, busca la transacción, fecha, moneda o comisión que lo explica. Ajusta con una referencia trazable; no cambies el número para que el reporte simplemente cuadre.",
-   "board": "<div class='big'>Cierre mensual</div><div class='flow'><span data-at='1'>Corte</span><span data-at='4'>clasificación</span><span data-at='4'>revisión</span></div>"
+   "board": "<div class='big' data-at='0'>Cierre mensual</div><div class='flow'><span data-at='1'>Corte</span><span data-at='4'>clasificación</span><span data-at='4'>revisión</span></div>"
   },
   {
    "title": "Detectar variaciones",
    "say": "Hay una confusión frecuente que conviene despejar. Si sube un gasto, busca el comprobante y la causa: más volumen, precio mayor, error o pago excepcional.",
-   "board": "<div class='big'>Detectar variaciones</div><div class='formula' data-at='1'>Variación = actual − anterior</div>"
+   "board": "<div class='big' data-at='0'>Detectar variaciones</div><div class='formula' data-at='1'>Variación = actual − anterior</div>"
   },
   {
    "title": "Registro que muestra la ganancia",
    "say": "El salario personal de Elena es dieciocho mil córdobas; su servicio registra cuatro mil córdobas cobrados y mil seiscientos córdobas en costos directos. Anota fecha, comprobante, categoría y cuenta; separa ventas, costo, comisión, impuesto estimado y retiro de la dueña. Los dos mil cuatrocientos córdobas restantes no son automáticamente utilidad distribuible: faltan obligaciones, devoluciones y valoración del trabajo. Conciliar el banco al cierre evita gastar dos veces dinero que está comprometido.",
-   "board": "<div class='big'>Registro que muestra la ganancia</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$4,000 − C$1,600 = C$2,400 antes de obligaciones</div><div class='concepts'><span data-at='2'>Cobrado</span><span data-at='2'>Costo y comisión</span><span data-at='2'>Reserva antes de retiro</span></div><div class='insight' data-at='3'>Registro completo antes de reinvertir</div>"
+   "board": "<div class='big' data-at='0'>Registro que muestra la ganancia</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$4,000 − C$1,600 = C$2,400 antes de obligaciones</div><div class='concepts'><span data-at='2'>Cobrado</span><span data-at='2'>Costo y comisión</span><span data-at='2'>Reserva antes de retiro</span></div><div class='insight' data-at='3'>Registro completo antes de reinvertir</div>"
   },
   {
    "title": "Práctica de cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Elige una cuenta, concíliala y documenta dos diferencias o confirma que no hay ninguna.",
-   "board": "<div class='big'>Práctica de cierre</div><div class='concepts'><span data-at='1'>Conciliar</span><span data-at='1'>explicar y archivar</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Elige una cuenta, concíliala y documenta dos diferencias o confirma que no hay ninguna. En la siguiente clase conectaremos esta base con «Separar finanzas personales y del negocio». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Práctica de cierre</div><div class='concepts'><span data-at='1'>Conciliar</span><span data-at='1'>explicar y archivar</span></div><div class='insight' data-at='3'>Siguiente: Separar finanzas personales y del negocio</div>"
   }
  ],
  "questions": [
