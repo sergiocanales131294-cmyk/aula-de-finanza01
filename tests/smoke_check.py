@@ -93,7 +93,7 @@ with tempfile.TemporaryDirectory() as td:
     investment_case = main_module.lesson_data(3, 1)["steps"][6]["board"]
     assert '<div class="case-branches">' in investment_case and "$300" in investment_case
     debt_case = main_module.lesson_data(1, 4)["steps"][10]["board"]
-    assert all(label in debt_case for label in ("Avalancha", "Nieve", "$80"))
+    assert all(label in debt_case for label in ("C$6,000", "24%", "C$10,000", "C$1,500", "Avalancha"))
     funnel_board = main_module.lesson_data(5, 2)["steps"][0]["board"]
     assert '<div class="flow">' in funnel_board and "compra" in funnel_board
     # Un override persistido antiguo no debe volver a mostrar un subtítulo como encabezado.
