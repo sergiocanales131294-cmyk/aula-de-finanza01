@@ -6,62 +6,62 @@
   {
    "title": "La bola empieza pequeña",
    "say": "¡Bienvenido a la clase 3 del módulo 2! Hoy veremos «El ahorro como bola de nieve». Lo veremos sin prisa y cerraremos con un ejemplo práctico. La imagen de una bola de nieve describe un hábito: comenzar con una cantidad manejable, repetir aportes y dejar que el saldo se acumule. El motor principal al principio suele ser el dinero que tú apartas, no un rendimiento extraordinario. Si ahorras veinte dólares por semana durante diez semanas, reúnes doscientos dólares antes de intereses. Esta cuenta simple hace visible el progreso. No necesitas esperar a tener una suma grande para empezar; sí necesitas que el aporte sea compatible con tus gastos esenciales y obligaciones.",
-   "board": "<div class='big'>El ahorro como bola de nieve</div><div class='concepts'><span>ahorro</span><span>bola</span><span>nieve</span></div>"
+   "board": "<div class='big'>El ahorro como bola de nieve</div><div class='concepts'><span data-at='1'>ahorro</span><span data-at='3'>bola</span><span data-at='3'>nieve</span></div>"
   },
   {
    "title": "Define para qué ahorras",
    "say": "Un ahorro funciona mejor cuando tiene propósito, monto y fecha aproximada. Puedes separar una reserva para emergencias, una factura anual, estudios o una compra planeada. No todos los objetivos requieren el mismo producto: una reparación posible pronto exige acceso rápido; una meta lejana puede tolerar otras condiciones si comprendes los riesgos. Escribe cuánto necesitas y cuándo. Un propósito concreto ayuda a decidir si el aporte semanal o mensual es realista y reduce la tentación de usar ese dinero para cualquier gasto no previsto.",
-   "board": "<div class='big'>Define para qué ahorras</div><div class='concepts'><span>ahorras</span></div>"
+   "board": "<div class='big'>Define para qué ahorras</div><div class='concepts'><span data-at='4'>ahorras</span></div>"
   },
   {
    "title": "Calcula el aporte",
    "say": "Divide la meta por el número de periodos disponibles para hallar una primera referencia. Si necesitas seiscientos dólares en doce meses y empiezas desde cero, el cálculo básico es cincuenta dólares al mes, antes de rendimientos. Si no puedes apartar esa cantidad, cambia la fecha, reduce el costo de la meta o busca una combinación prudente de acciones; no recurras automáticamente a crédito caro. Si ya tienes una suma inicial, réstala del objetivo antes de dividir. Revisa el cálculo cada vez que cambie el precio o tu ingreso.",
-   "board": "<div class='big'>Calcula el aporte</div><div class='flow'><span>Meta</span><span>Aporte</span><span>Plazo</span></div>"
+   "board": "<div class='big'>Calcula el aporte</div><div class='flow'><span data-at='2'>Meta</span><span data-at='4'>Aporte</span><span data-at='4'>Plazo</span></div>"
   },
   {
    "title": "Automatizar sin perder control",
    "say": "Una transferencia programada poco después del día de cobro puede hacer constante el hábito, siempre que la cuenta tenga fondos y no genere cargos por descubierto. Comienza con una cifra que puedas sostener, incluso si es pequeña. Revisa la transferencia durante los primeros meses y cuando cambie tu ingreso. Automatizar no significa dejar de mirar: confirma que el dinero llega a la cuenta correcta, que las comisiones son claras y que puedes detener o modificar el movimiento. Conserva suficiente efectivo para pagos esenciales.",
-   "board": "<div class='big'>Automatizar sin perder control</div><div class='concepts'><span>Automatizar</span><span>perder</span><span>control</span></div>"
+   "board": "<div class='big'>Automatizar sin perder control</div><div class='concepts'><span data-at='3'>Automatizar</span><span data-at='4'>perder</span><span data-at='4'>control</span></div>"
   },
   {
    "title": "Aportes y rendimiento",
    "say": "Separa dos fuentes de crecimiento: tus aportes y el rendimiento del producto. Si depositas cincuenta dólares cada mes durante un año, aportas seiscientos dólares, aunque el saldo final puede variar por fecha de depósito, tasa, costos e impuestos. No llames ganancia a todo el saldo. Una tabla con fecha, aporte, retiro, rendimiento y saldo ayuda a explicar el resultado. Si una plataforma solo muestra un total creciente y no permite verificar movimientos o comisiones, busca documentación y confirma quién custodia el dinero.",
-   "board": "<div class='big'>Aportes y rendimiento</div><div class='flow'><span>Meta</span><span>Aporte</span><span>Plazo</span></div>"
+   "board": "<div class='big'>Aportes y rendimiento</div><div class='flow'><span data-at='3'>Aporte</span><span data-at='4'>Meta</span><span data-at='4'>Plazo</span></div>"
   },
   {
    "title": "Primero, una base segura",
    "say": "Antes de comprometer todos tus ahorros en un objetivo de largo plazo, revisa necesidades inmediatas, pagos mínimos y un fondo de emergencia adecuado a tu situación. La cantidad necesaria depende de la estabilidad laboral, las personas a tu cargo, los seguros, el acceso a apoyo y el costo de vida. No existe una cifra única para todos. El ahorro destinado a emergencias debe priorizar acceso y preservación, no la búsqueda de la tasa más alta. Si una deuda tiene costo elevado, compara con cuidado el beneficio de reducirla.",
-   "board": "<div class='big'>Primero, una base segura</div><div class='concepts'><span>base</span><span>segura</span></div>"
+   "board": "<div class='big'>Primero, una base segura</div><div class='concepts'><span data-at='4'>base</span><span data-at='4'>segura</span></div>"
   },
   {
    "title": "Separar metas",
    "say": "Usa etiquetas o subcuentas para distinguir metas, pero revisa si existen cargos por cada cuenta. Un fondo para el alquiler anual no debe confundirse con dinero disponible para ocio. Si mantienes todo en un solo saldo, registra cuánto está asignado a cada propósito. Por ejemplo, de un saldo de cuatrocientos dólares, ciento cincuenta pueden estar reservados para una factura y cien para una reparación; el dinero libre no son cuatrocientos. Una separación visible reduce errores sin exigir una aplicación específica.",
-   "board": "<div class='big'>Separar metas</div><div class='flow'><span>Meta</span><span>Aporte</span><span>Plazo</span></div>"
+   "board": "<div class='big'>Separar metas</div><div class='flow'><span data-at='4'>Meta</span><span data-at='4'>Aporte</span><span data-at='4'>Plazo</span></div>"
   },
   {
    "title": "Cuando el ingreso cambia",
    "say": "Si tus ingresos son irregulares, programa un aporte base pequeño y añade una parte de los meses mejores solo después de cubrir necesidades y obligaciones próximas. No fijes una transferencia alta basada en el mejor mes del año. Puedes usar un porcentaje de cada cobro y revisar al cierre del mes si la cantidad sigue siendo segura. En un mes flojo, quizá pauses aportes no esenciales; eso no borra el hábito. Protege primero vivienda, alimentación, servicios y pagos acordados, y evita penalidades previsibles.",
-   "board": "<div class='big'>Cuando el ingreso cambia</div><div class='concepts'><span>ingreso</span></div>"
+   "board": "<div class='big'>Cuando el ingreso cambia</div><div class='concepts'><span data-at='4'>ingreso</span></div>"
   },
   {
    "title": "Evita comparar tu progreso",
    "say": "Una meta realista depende de tu punto de partida, no de lo que otra persona publica. Compara tu saldo con tu propio plan y con los cambios de tus gastos. Si el avance se detiene, identifica la causa: el objetivo subió de precio, hubo una emergencia o el aporte no cabía en el presupuesto. Ajusta una variable a la vez. No tomes prestado para aparentar ahorro ni compres un producto de riesgo porque alguien presume resultados. Un progreso lento y verificable puede ser más útil que uno rápido e insostenible.",
-   "board": "<div class='big'>Evita comparar tu progreso</div><div class='concepts'><span>progreso</span></div>"
+   "board": "<div class='big'>Evita comparar tu progreso</div><div class='concepts'><span data-at='5'>progreso</span></div>"
   },
   {
    "title": "Caso práctico",
    "say": "María quiere reunir trescientos dólares en seis meses para una reparación preventiva. Desde cero, necesita apartar cincuenta al mes. Su ingreso cambia, así que fija treinta como aporte mínimo y añade veinte cuando un mes lo permite, después de revisar facturas próximas. Mantiene el dinero en una opción accesible y verifica sus cargos. Si al tercer mes reúne ciento veinte, calcula que faltan ciento ochenta para tres meses; puede aportar sesenta mensuales o extender el plazo. El ejemplo muestra cómo recalibrar sin recurrir a promesas de rendimiento.",
-   "board": "<div class='big'>Caso práctico</div><div class='case-value'>Meta $300 · 6 meses</div><div class='concepts'><span>Aporte base · $50/mes</span><span>Mes 3 · saldo $120</span><span>Faltan $180 · nuevo aporte $60/mes</span></div>"
+   "board": "<div class='big'>Caso práctico</div><div class='case-value' data-at='5'>Meta $300 · 6 meses</div><div class='concepts'><span data-at='2'>Aporte base · $50/mes</span><span data-at='5'>Mes 3 · saldo $120</span><span data-at='5'>Faltan $180 · nuevo aporte $60/mes</span></div>"
   },
   {
-   "title": "Revisión mensual",
-   "say": "Una vez al mes, revisa meta, saldo asignado, aportes y fecha objetivo. Si te retrasaste, pregunta si el monto todavía es razonable. Si adelantaste, considera conservar el calendario en vez de elevar automáticamente la meta. Comprueba también que el producto siga disponible y que no haya cambiado su tasa o comisión. Guarda comprobantes en un lugar seguro y evita compartir claves. Una revisión breve mantiene el plan conectado con la realidad y permite detectar errores antes de que se acumulen.",
-   "board": "<div class='big'>Revisión mensual</div><div class='concepts'><span>Revisión</span><span>mensual</span></div>"
+   "title": "Ahorro periódico con interés",
+   "say": "Pedro destina quinientos córdobas de su sueldo al mes a una meta de un año y mantiene el dinero en un producto cuya tasa y disponibilidad revisó. A cero coma cuatro por ciento mensual hipotético, doce aportes al final de cada mes sumarían aproximadamente seis mil cien treinta y cinco córdobas antes de cargos. De esa cifra, seis mil córdobas son sus depósitos; el resto es una estimación condicionada a la tasa, el calendario y la reinversión. Si necesita el dinero antes, la liquidez y las penalidades pueden pesar más que unos puntos de rendimiento.",
+   "board": "<div class='big'>Ahorro periódico con interés</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$500 × ((1.004^12 − 1) ÷ 0.004) ≈ C$6,135</div><div class='concepts'><span data-at='2'>Depósitos C$6,000</span><span data-at='2'>Tasa ilustrativa 0.4%/mes</span><span data-at='2'>Saldo sujeto a condiciones</span></div><div class='insight' data-at='3'>Primero empata el plazo con la meta</div>"
   },
   {
    "title": "Tu plan de siete días",
    "say": "Elige una meta, escribe monto y fecha, calcula un aporte inicial y anótalo en tu presupuesto. Durante siete días registra gastos que podrían afectar ese aporte; no hace falta eliminar todo, solo observar. Al final, decide si la cifra es sostenible y dónde guardarías el dinero según el plazo y la necesidad de acceso. Si aún no puedes ahorrar, identifica primero una acción pequeña, como renegociar un cargo o revisar una suscripción. La bola de nieve empieza con una decisión repetible, no con una cifra perfecta.",
-   "board": "<div class='big'>Tu plan de siete días</div><div class='concepts'><span>plan</span><span>siete</span><span>días</span></div>"
+   "board": "<div class='big'>Tu plan de siete días</div><div class='concepts'><span data-at='1'>siete</span><span data-at='1'>días</span><span data-at='4'>plan</span></div>"
   }
  ],
  "questions": [

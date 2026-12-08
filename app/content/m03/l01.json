@@ -6,37 +6,37 @@
   {
    "title": "Capital y propósito",
    "say": "¡Bienvenido a la clase 1 del módulo 3! Hoy veremos «Qué es invertir y qué no es». Partimos de una situación concreta: Lucía compara gastar 300 dólares en un curso recreativo, guardar 300 para una factura y comprar una participación productiva. El propósito y el plazo cambian la decisión. Al terminar, podrás distinguir inversión de consumo, especulación y ahorro de corto plazo; reconocer capital, horizonte, posible retorno y riesgo. Invertir significa asignar recursos hoy con la expectativa de obtener un beneficio futuro, aceptando que el resultado puede ser menor o negativo. No llames inversión a cualquier compra que esperas revender. Pregunta qué activo o flujo puede producir valor, quién lo respalda y qué condiciones podrían impedir recuperar el capital. Si no puedes explicarlo con palabras sencillas, pausa y estudia antes de comprometer dinero.",
-   "board": "<div class='big'>Qué es invertir y qué no es</div><div class='flow'><span>Capital hoy</span><span>beneficio posible, no garantizado</span></div>"
+   "board": "<div class='big'>Qué es invertir y qué no es</div><div class='flow'><span data-at='7'>Capital hoy</span><span data-at='8'>beneficio posible, no garantizado</span></div>"
   },
   {
    "title": "Ahorro, inversión y especulación",
    "say": "Empecemos por el concepto. El ahorro prioriza disponibilidad y estabilidad; invertir acepta fluctuaciones por un objetivo más lejano; especular busca aprovechar cambios de precio y puede perder capital.",
-   "board": "<div class='big'>Ahorro, inversión y especulación</div><div class='concepts'><span>Ahorro · liquidez</span><span>Inversión · horizonte</span><span>Especulación · precio</span></div>"
+   "board": "<div class='big'>Ahorro, inversión y especulación</div><div class='concepts'><span data-at='1'>Ahorro · liquidez</span><span data-at='1'>Inversión · horizonte</span><span data-at='1'>Especulación · precio</span></div>"
   },
   {
    "title": "Consumo frente a inversión",
    "say": "Con esa base, observemos una distinción importante. Una compra es inversión solo si existe una vía razonable para producir valor económico o capacidad futura; llamarla inversión no cambia su naturaleza. Los nombres de los activos no describen por sí solos su riesgo. Mira qué derechos recibes, quién custodia, cómo se valora y qué mercado permite vender. La liquidez mostrada en una pantalla puede desaparecer, especialmente durante tensión o baja negociación.",
-   "board": "<div class='big'>Consumo frente a inversión</div><div class='concepts'><span>Consumo · uso actual</span><span>Inversión · valor productivo</span></div>"
+   "board": "<div class='big'>Consumo frente a inversión</div><div class='concepts'><span data-at='1'>Inversión · valor productivo</span><span data-at='4'>Consumo · uso actual</span></div>"
   },
   {
    "title": "Retorno esperado",
    "say": "Ahora veamos cómo se calcula. El retorno puede venir de intereses, dividendos o cambios de valor; cada fuente depende de condiciones y puede no materializarse.",
-   "board": "<div class='big'>Retorno esperado</div><div class='flow'><span>Intereses</span><span>Dividendos</span><span>Cambio de valor</span></div>"
+   "board": "<div class='big'>Retorno esperado</div><div class='flow'><span data-at='1'>Intereses</span><span data-at='1'>Dividendos</span><span data-at='1'>Cambio de valor</span></div>"
   },
   {
    "title": "Riesgo de pérdida",
    "say": "Sigamos el proceso con los datos del caso. Antes de invertir, estima cuánto podrías perder y si seguirías cubriendo necesidades. Nunca uses dinero esencial para probar una idea incierta. La diversificación reduce el peso de un evento específico, pero no impide que varios activos caigan al mismo tiempo. No cuentes posiciones parecidas como diversificación suficiente. Revisa fuentes de riesgo, sectores, países y monedas con una medida coherente.",
-   "board": "<div class='big'>Riesgo de pérdida</div><div class='flow'><span>Pérdida posible</span><span>Capital expuesto</span><span>Necesidades protegidas</span></div>"
+   "board": "<div class='big'>Riesgo de pérdida</div><div class='flow'><span data-at='1'>Necesidades protegidas</span><span data-at='5'>Pérdida posible</span><span data-at='5'>Capital expuesto</span></div>"
   },
   {
    "title": "Liquidez",
    "say": "El resultado por sí solo no cuenta toda la historia. Comprueba cuándo podrías convertir el activo en dinero, a qué costo y con qué restricciones; una cotización visible no asegura comprador.",
-   "board": "<div class='big'>Liquidez</div><div class='flow'><span>Acceso al dinero</span><span>Precio de salida</span><span>Plazo de retiro</span></div>"
+   "board": "<div class='big'>Liquidez</div><div class='flow'><span data-at='1'>Acceso al dinero</span><span data-at='1'>Precio de salida</span><span data-at='1'>Plazo de retiro</span></div>"
   },
   {
    "title": "Caso: tres usos de 300 dólares",
    "say": "Comparemos las opciones con el mismo criterio. Lucía compara un gasto recreativo de 300 dólares, una reserva para una factura y una participación productiva. El plazo y propósito son distintos. Una caída temporal puede sentirse como una pérdida definitiva y una subida reciente puede parecer permanente. Antes de actuar, vuelve a tu objetivo y a las razones registradas. No tomes decisiones por presión, publicaciones virales o temor a quedarte fuera.",
-   "board": "<div class='big'>Caso: tres usos de 300 dólares</div><div class='case-value' >$300</div><div class='case-branches'><span>consumo</span><span>reserva</span><span>inversión</span></div><div class='case-rule' >propósito</div>"
+   "board": "<div class='big'>Caso: tres usos de 300 dólares</div><div class='case-value' >$300</div><div class='case-branches'><span data-at='5'>consumo</span><span data-at='1'>reserva</span><span data-at='5'>inversión</span></div><div class='case-rule' >propósito</div>"
   },
   {
    "title": "Tiempo y capital",
@@ -46,7 +46,7 @@
   {
    "title": "Costos y obligaciones",
    "say": "Pongamos este razonamiento a prueba con un caso. Comisiones e impuestos reducen el resultado. Considera el tratamiento local y guarda documentos; una cifra bruta no es ganancia neta. La promesa de retorno alto, fijo y sin riesgo no es evidencia. Verifica la licencia en el registro oficial, la identidad legal, la custodia y las reglas de retiro. No envíes fondos a una billetera indicada por un desconocido ni pagues para desbloquear una supuesta ganancia.",
-   "board": "<div class='big'>Costos y obligaciones</div><div class='formula'>Rendimiento neto = resultado − costos aplicables</div>"
+   "board": "<div class='big'>Costos y obligaciones</div><div class='formula' data-at='5'>Rendimiento neto = resultado − costos aplicables</div>"
   },
   {
    "title": "Mitos frecuentes",
@@ -54,14 +54,14 @@
    "board": "<div class='big'>Mitos frecuentes</div><div class='insight'>Promesa no es evidencia</div>"
   },
   {
-   "title": "Lista de decisión",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Resume propósito, fuente de retorno, plazo, liquidez, pérdida posible, costos y entidad. Si falta un dato clave, espera y verifica. Cuando compares una alternativa, conserva el cálculo, la fuente y la fecha. Separa dato observado de hipótesis y vuelve a comprobar los cargos antes de ejecutar. Si no puedes responder una pregunta importante, deja la decisión pendiente en vez de improvisar.",
-   "board": "<div class='big'>Lista de decisión</div><div class='insight'>Verifica antes de comprometer capital</div>"
+   "title": "Distinguir invertir de gastar",
+   "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, después de gastos y reserva, a Marta le quedan mil córdobas que no necesitará durante cinco años; ese horizonte permite comparar inversión, no la garantiza. Una compra de mil córdobas para uso inmediato es consumo; una inversión asigna el dinero a un activo con posible retorno y riesgo de pérdida. Si la meta vence el próximo mes, el capital debe mantenerse disponible; no se fuerza una inversión para cumplir una cuota. Antes de transferir, explica de dónde vendría el retorno, qué lo puede reducir y cómo recuperarías el dinero.",
+   "board": "<div class='big'>Distinguir invertir de gastar</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='insight' data-at='1'>C$1,000 · meta a 5 años ≠ gasto del mes</div><div class='concepts'><span data-at='2'>Objetivo</span><span data-at='2'>Horizonte</span><span data-at='2'>Pérdida que puedes soportar</span></div><div class='insight' data-at='3'>No inviertas dinero de comida, renta o emergencia</div>"
   },
   {
    "title": "Cierre",
    "say": "Para cerrar, resumamos qué cambia en la práctica. Invertir es una elección de capital, plazo y riesgo. Separa consumo, ahorro e inversión y usa dinero compatible con la meta.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Decide por objetivo</span><span>datos y capacidad de pérdida</span></div>"
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='2'>Decide por objetivo</span><span data-at='2'>datos y capacidad de pérdida</span></div>"
   }
  ],
  "questions": [

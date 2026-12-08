@@ -6,7 +6,7 @@
   {
    "title": "Riesgo y variabilidad",
    "say": "¡Bienvenido a la clase 2 del módulo 3! Hoy veremos «Riesgo y rendimiento». Partimos de una situación concreta: Dos opciones hipotéticas: una cuenta de 1,000 dólares con rendimiento estable bajo y un activo que puede subir o bajar 20 por ciento. La diferencia no es solo la tasa. Al terminar, podrás relacionar rendimiento esperado con incertidumbre, pérdida posible, variabilidad, liquidez y capacidad personal para soportar una caída. El riesgo incluye la posibilidad de perder capital, no alcanzar la meta o no poder retirar a tiempo. La variación diaria no representa todo el riesgo. Todo rendimiento esperado debe leerse junto al riesgo de pérdida, el plazo y la posibilidad de retirar. Compara alternativas con la misma moneda y horizonte; una tasa mayor no significa automáticamente una decisión mejor ni apropiada para cada persona.",
-   "board": "<div class='big'>Riesgo y rendimiento</div><div class='formula'>Riesgo = posibilidad de resultado distinto al esperado</div>"
+   "board": "<div class='big'>Riesgo y rendimiento</div><div class='formula' data-at='7'>Riesgo = posibilidad de resultado distinto al esperado</div>"
   },
   {
    "title": "Rendimiento esperado",
@@ -16,7 +16,7 @@
   {
    "title": "Relación riesgo y retorno",
    "say": "Con esa base, observemos una distinción importante. Una oferta de rendimiento mayor suele requerir asumir algún riesgo adicional o verificar una explicación distinta. No existe una compensación fija y segura para todos. Una cartera indexada intenta seguir una regla o índice; no elimina caídas ni garantiza que el índice sea adecuado. Lee metodología, concentración, moneda, domicilio, custodio y costo total. El nombre ETF describe un formato de negociación, no una garantía de seguridad.",
-   "board": "<div class='big'>Relación riesgo y retorno</div><div class='concepts'><span>Rendimiento esperado</span><span>Pérdida posible</span><span>Liquidez y plazo</span></div>"
+   "board": "<div class='big'>Relación riesgo y retorno</div><div class='concepts'><span data-at='1'>Rendimiento esperado</span><span data-at='5'>Pérdida posible</span><span data-at='5'>Liquidez y plazo</span></div>"
   },
   {
    "title": "Caso: $1,000 en dos opciones",
@@ -36,7 +36,7 @@
   {
    "title": "Escenarios",
    "say": "Comparemos las opciones con el mismo criterio. Modela resultados adversos, intermedios y favorables con supuestos explícitos. No uses solo el escenario más atractivo para justificar una compra. El costo total incluye administración, transacción, custodia, cambio de moneda, impuestos y tiempo. Compara cifras netas y consulta obligaciones locales. Un cargo pequeño que se repite durante muchos años puede reducir el capital, aunque no aparezca destacado en la publicidad.",
-   "board": "<div class='big'>Escenarios</div><div class='concepts'><span>Prueba escenario bajo</span><span>central y alto</span></div>"
+   "board": "<div class='big'>Escenarios</div><div class='concepts'><span data-at='5'>Prueba escenario bajo</span><span data-at='5'>central y alto</span></div>"
   },
   {
    "title": "Riesgo de liquidez",
@@ -54,14 +54,14 @@
    "board": "<div class='big'>Caso de caída</div><div class='formula' data-at='3'>$1,000 − 10% = $900</div>"
   },
   {
-   "title": "Señales para pausar",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Pausa ante datos contradictorios, costos ocultos, urgencia o una pérdida que comprometa necesidades. Pide documentación y una segunda opinión independiente. La inversión es una decisión dentro de un plan financiero, no un sustituto de presupuesto o reserva. Protege necesidades y obligaciones cercanas primero. Tu resultado real depende de aportes, costos, impuestos, mercados, conducta y tiempo; ninguna clase elimina esa incertidumbre.",
-   "board": "<div class='big'>Señales para pausar</div><div class='insight'>Pausa cuando no entiendes el riesgo</div>"
+   "title": "Riesgo que cabe en el presupuesto",
+   "say": "El salario neto de Isabel es dieciocho mil córdobas; mantiene su reserva aparte y evalúa invertir dos mil córdobas de una meta lejana. Si el activo cae quince por ciento, el saldo bajaría trescientos córdobas y quedarían mil setecientos córdobas antes de otros costos. Pregunta si podría mantener el plan sin endeudarse ni vender por necesidad, no solo si tolera ver una cifra roja. Rendimiento esperado no compensa un riesgo que el flujo personal no puede sostener.",
+   "board": "<div class='big'>Riesgo que cabe en el presupuesto</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$2,000 × 15% = C$300 de caída</div><div class='concepts'><span data-at='2'>Saldo tras caída C$1,700</span><span data-at='2'>Plazo largo</span><span data-at='2'>Capacidad de soportar pérdida</span></div><div class='insight' data-at='3'>Escenario ilustrativo, no probabilidad ni pronóstico</div>"
   },
   {
    "title": "Cierre",
    "say": "Para cerrar, resumamos qué cambia en la práctica. Compara rendimiento con pérdida posible, plazo, acceso y capacidad personal. El riesgo no se elimina: se entiende, limita y asume conscientemente.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Riesgo</span><span>plazo</span><span>liquidez y capacidad en conjunto</span></div>"
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='1'>plazo</span><span data-at='2'>Riesgo</span><span data-at='2'>liquidez y capacidad en conjunto</span></div>"
   }
  ],
  "questions": [

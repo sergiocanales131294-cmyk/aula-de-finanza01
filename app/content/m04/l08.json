@@ -54,14 +54,14 @@
    "board": "<div class='big'>Atribución</div><div class='insight'>Atribución es estimación</div>"
   },
   {
-   "title": "Fraude y promesas",
-   "say": "Con estas piezas, ya podemos decidir con criterio. No compres seguidores ni pagues por resultados garantizados. Comprueba agencia, contrato, acceso a cuentas y propiedad de materiales. El precio debe reflejar el valor percibido, los costos, el soporte, el mercado y la capacidad de pago del público. Una cifra baja no corrige una propuesta débil. Prueba una hipótesis transparente y explica qué incluye, qué no incluye y cómo se cancela.",
-   "board": "<div class='big'>Fraude y promesas</div><div class='insight'>Controla cuentas y credenciales</div>"
+   "title": "Anuncios con costo máximo",
+   "say": "Del sueldo, Camila aparta quinientos córdobas para una prueba de anuncios y no aumenta ese monto hasta ver ventas cobradas. Si gasta quinientos córdobas y obtiene cinco clientes, el costo de adquisición observado es cien córdobas por cliente. Si cada venta deja solo ochenta córdobas antes de soporte, la campaña pierde veinte córdobas por cliente; más tráfico aumentaría la pérdida. Detén el anuncio, mejora la oferta o el canal orgánico y vuelve a medir con datos comparables.",
+   "board": "<div class='big'>Anuncios con costo máximo</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$500 ÷ 5 clientes = C$100 por cliente</div><div class='concepts'><span data-at='2'>Margen por venta C$80</span><span data-at='2'>Adquisición C$100</span><span data-at='2'>Pausar antes de escalar</span></div><div class='insight' data-at='3'>Visitas no son ventas ni ganancia</div>"
   },
   {
    "title": "Cierre",
    "say": "Para cerrar, resumamos qué cambia en la práctica. Atraer tráfico requiere valor, confianza y medición. Mantén consentimiento y costos dentro del límite del negocio.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Tráfico útil</span><span>ético y medible</span></div>"
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='1'>Tráfico útil</span><span data-at='2'>ético y medible</span></div>"
   }
  ],
  "questions": [

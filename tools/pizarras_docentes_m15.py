@@ -39,7 +39,10 @@ def cue_for(text: str, say: str) -> int:
         words = set(re.findall(r"[a-z0-9]+", norm(part))) - STOP
         score = len(target & words) / max(1, len(target))
         scored.append((score, i))
-    return max(scored)[1]
+    # Si una nota toca varias frases, elige la de mayor coincidencia; los empates
+    # van a la última para no adelantar una fórmula que se explica después.
+    score, index = max(scored)
+    return index if score >= 0.35 else len(parts) - 1
 
 def tags(text: str, max_items=4):
     text = re.sub(r"\([^)]*\)", " ", text)
@@ -59,26 +62,38 @@ def tags(text: str, max_items=4):
 def esc(s):
     return html.escape(str(s), quote=False)
 
+def resolved_cue(label, cue):
+    if isinstance(cue, int):
+        return cue
+    if isinstance(cue, str) and cue.strip():
+        return cue_for(label, cue)
+    return None
+
 def node(label, cue, kind=""):
-    # The player distributes unmarked diagram nodes through the narration in order.
-    # Reserve explicit data-at marks for formulas whose spoken cue is unambiguous.
+    # Every diagram element is pinned to the phrase that explains it.
     cls = f" class='{kind}'" if kind else ""
-    return f"<span{cls}>{esc(label)}</span>"
+    at = resolved_cue(label, cue)
+    mark = f" data-at='{at}'" if at is not None else ""
+    return f"<span{cls}{mark}>{esc(label)}</span>"
+
+def ordered_labels(labels, cue):
+    clean = [x.strip() for x in labels if x and x.strip()]
+    if not isinstance(cue, str) or not cue.strip():
+        return clean
+    return [x for _, x in sorted(enumerate(clean), key=lambda row: (resolved_cue(row[1], cue), row[0]))]
 
 def flow(labels, cue):
-    labels = [x.strip() for x in labels if x and x.strip()]
+    labels = ordered_labels(labels, cue)
     return "<div class='flow'>" + "".join(node(x, cue) for x in labels) + "</div>" if labels else ""
 
 def cards(labels, cue):
-    labels = [x.strip() for x in labels if x and x.strip()]
+    labels = ordered_labels(labels, cue)
     return "<div class='concepts'>" + "".join(node(x, cue) for x in labels) + "</div>" if labels else ""
 
 def formula(value, cue):
     if cue is None:
         return f"<div class='formula'>{esc(value)}</div>"
     if isinstance(cue, str):
-        if norm(value) not in norm(cue):
-            return f"<div class='formula'>{esc(value)}</div>"
         cue = cue_for(value, cue)
     return f"<div class='formula' data-at='{cue}'>{esc(value)}</div>"
 
@@ -198,10 +213,11 @@ M12_EXAMPLES = {
     (2, 10, 11): ("Plan revisable", ["Meta + fecha", "Aporte sostenible", "Cuenta y condiciones", "Revisión + límite de pausa"]),
 }
 
-def manual_case_board(title, details):
+def manual_case_board(title, details, say):
     value, labels = details
-    header = f"<div class='case-value'>{esc(value)}</div>"
-    return header + cards(labels, "")
+    cue = cue_for(value, say)
+    header = f"<div class='case-value' data-at='{cue}'>{esc(value)}</div>"
+    return header + cards(labels, say)
 
 def m12_board(module, lesson, index, step, official_title):
     title = official_title if index == 0 else step.get("title", f"Paso {index+1}")
@@ -212,7 +228,7 @@ def m12_board(module, lesson, index, step, official_title):
     is_real_formula = bool(clean_formula and len(clean_formula) <= 90 and re.search(r"(?:=|→|[−+×÷/]\s*\d|\d\s*[−+×÷/]|%)", clean_formula))
     manual = M12_EXAMPLES.get((module, lesson, index))
     if manual:
-        return f"<div class='big'>{esc(title)}</div>" + manual_case_board(title, manual)
+        return f"<div class='big'>{esc(title)}</div>" + manual_case_board(title, manual, say)
     step_title = step.get("title", title)
     normalized_title = norm(step_title)
     visual = ""
@@ -220,7 +236,7 @@ def m12_board(module, lesson, index, step, official_title):
         if "→" in clean_formula and not re.search(r"=|[−+×÷/]", clean_formula):
             visual = flow([part.strip() for part in clean_formula.split("→")], say)
         else:
-            visual = formula(clean_formula, None)
+            visual = formula(clean_formula, say)
     elif re.search(r"\b50\s*/\s*30\s*/\s*20\b", title + " " + say):
         visual = "<div class='allocation'>" + "".join(node(x, say) for x in ("50% · necesidades", "30% · deseos", "20% · ahorro y deuda")) + "</div>"
     else:

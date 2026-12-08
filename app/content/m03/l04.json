@@ -6,7 +6,7 @@
   {
    "title": "Qué es un índice",
    "say": "¡Bienvenido a la clase 4 del módulo 3! Hoy veremos «Fondos indexados y ETF». Partimos de una situación concreta: Un fondo de 10,000 dólares cobra 0.20 por ciento anual: el costo ilustrativo es 20 dólares antes de otros cargos y variaciones. Al terminar, podrás entender índices, fondos que los siguen, ETF, diversificación interna, método de réplica, custodia y riesgos que permanecen. Un índice aplica reglas para seleccionar y ponderar activos. Revisa quién lo mantiene, qué contiene y con qué frecuencia cambia. Una cartera indexada intenta seguir una regla o índice; no elimina caídas ni garantiza que el índice sea adecuado. Lee metodología, concentración, moneda, domicilio, custodio y costo total. El nombre ETF describe un formato de negociación, no una garantía de seguridad.",
-   "board": "<div class='big'>Fondos indexados y ETF</div><div class='formula'>Índice = reglas de selección y ponderación</div>"
+   "board": "<div class='big'>Fondos indexados y ETF</div><div class='formula' data-at='4'>Índice = reglas de selección y ponderación</div>"
   },
   {
    "title": "Fondo indexado",
@@ -16,7 +16,7 @@
   {
    "title": "ETF como formato",
    "say": "Con esa base, observemos una distinción importante. Un ETF se negocia en bolsa durante el día; el precio puede diferir del valor de sus activos y hay costos de operación. El horizonte debe corresponder al momento real en que usarás el dinero, no solo a una edad o etiqueta. Si la fecha es rígida, deja margen para retrasos y caídas. Evita depender de vender un activo volátil justo cuando vence la meta.",
-   "board": "<div class='big'>ETF como formato</div><div class='concepts'><span>ETF describe negociación</span><span>no garantía</span></div>"
+   "board": "<div class='big'>ETF como formato</div><div class='concepts'><span data-at='4'>ETF describe negociación</span><span data-at='4'>no garantía</span></div>"
   },
   {
    "title": "Composición",
@@ -54,14 +54,14 @@
    "board": "<div class='big'>Selección responsable</div><div class='insight'>Confirma el instrumento exacto</div>"
   },
   {
-   "title": "Caso de análisis",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Compara dos fondos del mismo índice observando costo anual, diferencial, seguimiento y custodia; la tasa más baja no decide todo por sí sola. Todo rendimiento esperado debe leerse junto al riesgo de pérdida, el plazo y la posibilidad de retirar. Compara alternativas con la misma moneda y horizonte; una tasa mayor no significa automáticamente una decisión mejor ni apropiada para cada persona.",
-   "board": "<div class='big'>Caso de análisis</div><div class='concepts'><span>Comisión</span><span>Método de réplica</span><span>Liquidez y condiciones</span></div>"
+   "title": "Costo anual de un fondo",
+   "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, sofía compara dos fondos para una meta de diez años y ya mantiene por separado el dinero que podría necesitar este año. Sobre cinco mil córdobas, una comisión anual de cero coma veinte por ciento equivale a diez córdobas; una de uno por ciento equivale a cincuenta córdobas. La diferencia no predice rendimiento: revisa réplica, diferencial, custodia, liquidez y tratamiento tributario aplicable. El fondo más barato no elimina el riesgo del mercado ni vuelve segura una inversión de corto plazo.",
+   "board": "<div class='big'>Costo anual de un fondo</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$5,000 × 0.20% = C$10/año</div><div class='concepts'><span data-at='2'>Comparar también 1% = C$50</span><span data-at='2'>Réplica y diferencial</span><span data-at='2'>Plazo y liquidez</span></div><div class='insight' data-at='3'>Costos reducen retorno; el mercado puede caer</div>"
   },
   {
    "title": "Cierre",
    "say": "Para cerrar, resumamos qué cambia en la práctica. Un fondo indexado puede facilitar diversificación y un ETF puede facilitar negociación; ninguno garantiza ganancia. Lee documentos y encaja el producto con la meta.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Comprende estructura</span><span>riesgos y costos</span></div>"
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='2'>Comprende estructura</span><span data-at='2'>riesgos y costos</span></div>"
   }
  ],
  "questions": [

@@ -6,12 +6,12 @@
   {
    "title": "Etapas del recorrido",
    "say": "¡Bienvenido a la clase 2 del módulo 5! Hoy veremos «El embudo de ventas». Partimos de una situación concreta: De 500 visitas pertinentes, 50 personas solicitan información, 20 inician el pago y 10 lo completan. Cada tasa describe una etapa, no una promesa futura. Al terminar, podrás mapear descubrimiento, interés, evaluación, compra y atención posterior; medir conversiones por etapa sin confundir actividad con ventas. Un embudo ordena el camino desde que una persona descubre una oferta hasta que compra y recibe el producto.",
-   "board": "<div class='big'>El embudo de ventas</div><div class='flow'><span>Descubre</span><span>evalúa</span><span>compra</span><span>usa</span></div>"
+   "board": "<div class='big'>El embudo de ventas</div><div class='flow'><span data-at='5'>Descubre</span><span data-at='5'>evalúa</span><span data-at='5'>compra</span><span data-at='5'>usa</span></div>"
   },
   {
    "title": "Denominador correcto",
    "say": "Empecemos por el concepto. Cada tasa usa como base a las personas que llegaron a esa etapa; cambiar el denominador distorsiona la comparación.",
-   "board": "<div class='big'>Denominador correcto</div><div class='formula'>Tasa = siguiente etapa ÷ etapa actual</div>"
+   "board": "<div class='big'>Denominador correcto</div><div class='formula' data-at='1'>Tasa = siguiente etapa ÷ etapa actual</div>"
   },
   {
    "title": "Conversión inicial",
@@ -26,42 +26,42 @@
   {
    "title": "Detectar el cuello",
    "say": "Sigamos el proceso con los datos del caso. Compara cada etapa con su periodo anterior para localizar dónde se pierde más gente, sin asumir de inmediato por qué ocurre. Con quinientas visitas, cincuenta solicitudes de información equivalen al diez por ciento; veinte inicios de pago son el cuarenta por ciento de esas solicitudes, y diez compras son la mitad de quienes iniciaron el pago. El embudo completo convierte dos por ciento de visitas en compras.",
-   "board": "<div class='big'>Detectar el cuello</div><div class='flow'><span>Visitas</span><span>interés</span><span>pago</span></div>"
+   "board": "<div class='big'>Detectar el cuello</div><div class='flow'><span data-at='2'>pago</span><span data-at='3'>Visitas</span><span data-at='3'>interés</span></div>"
   },
   {
    "title": "Investigar la causa",
    "say": "El resultado por sí solo no cuenta toda la historia. Revisa mensajes, precio, errores móviles, métodos de pago y dudas de soporte; conversa con usuarios para comprobar la causa antes de cambiar todo.",
-   "board": "<div class='big'>Investigar la causa</div><div class='flow'><span>Dato de caída</span><span>causa comprobable</span></div>"
+   "board": "<div class='big'>Investigar la causa</div><div class='flow'><span data-at='1'>Dato de caída</span><span data-at='1'>causa comprobable</span></div>"
   },
   {
    "title": "Prueba de mejora",
    "say": "Comparemos las opciones con el mismo criterio. Cambia un elemento por vez, como claridad del precio, y conserva una versión de comparación para interpretar el resultado.",
-   "board": "<div class='big'>Prueba de mejora</div><div class='formula'>Una prueba = una variable principal</div>"
+   "board": "<div class='big'>Prueba de mejora</div><div class='formula' data-at='1'>Una prueba = una variable principal</div>"
   },
   {
    "title": "Calidad de las ventas",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Una conversión mayor no basta si también aumentan cancelaciones, devoluciones o reclamos; mide qué ocurre después de pagar.",
-   "board": "<div class='big'>Calidad de las ventas</div><div class='flow'><span>Compra</span><span>uso</span><span>reembolso</span></div>"
+   "board": "<div class='big'>Calidad de las ventas</div><div class='flow'><span data-at='1'>Compra</span><span data-at='1'>uso</span><span data-at='1'>reembolso</span></div>"
   },
   {
    "title": "Seguimiento respetuoso",
    "say": "Pongamos este razonamiento a prueba con un caso. Envía información útil solo con base legal y consentimiento apropiado; facilita detener mensajes y evita presión artificial. Estas tasas localizan dónde investigar, pero no revelan por sí solas la causa ni prueban que una campaña produjo la venta. Conserva periodo, canal y denominador; cambia un elemento y revisa también cancelaciones, reembolsos y calidad de clientes.",
-   "board": "<div class='big'>Seguimiento respetuoso</div><div class='flow'><span>Consentimiento</span><span>utilidad</span><span>salida</span></div>"
+   "board": "<div class='big'>Seguimiento respetuoso</div><div class='flow'><span data-at='1'>Consentimiento</span><span data-at='3'>utilidad</span><span data-at='3'>salida</span></div>"
   },
   {
    "title": "Tamaño y periodo",
    "say": "Hay una confusión frecuente que conviene despejar. Registra fechas, cantidad de visitas y fuente; una muestra pequeña cambia mucho con unas pocas compras.",
-   "board": "<div class='big'>Tamaño y periodo</div><div class='flow'><span>Muestra</span><span>periodo</span><span>fuente</span></div>"
+   "board": "<div class='big'>Tamaño y periodo</div><div class='flow'><span data-at='1'>Muestra</span><span data-at='1'>periodo</span><span data-at='1'>fuente</span></div>"
   },
   {
-   "title": "Decisión del embudo",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Elige la etapa con mayor fricción comprobada y define qué cambio esperarías ver, junto con una señal para revertirlo. Una mejora se valida con el mismo canal, audiencia y periodo, y con un volumen suficiente para interpretar variaciones. No cambies precio, página y forma de pago a la vez; si mejora la compra pero empeoran devoluciones, aún no es un resultado saludable.",
-   "board": "<div class='big'>Decisión del embudo</div><div class='flow'><span>Problema medido</span><span>prueba</span><span>revisión</span></div>"
+   "title": "Embudo y tiempo del estudiante",
+   "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, con su empleo, Joel dedica una hora diaria a promocionar un servicio de fin de semana. Cien personas ven la oferta, diez preguntan y tres pagan cuatrocientos córdobas; son mil doscientos córdobas brutos y una conversión de tres ventas por cien visitas. Si responder los mensajes consume seis horas, mide también tiempo y margen antes de comprar más anuncios. Mejora el paso donde se pierden clientes sin presionar ni enviar mensajes a quien no dio permiso.",
+   "board": "<div class='big'>Embudo y tiempo del estudiante</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>100 visitas → 10 consultas → 3 ventas</div><div class='concepts'><span data-at='2'>3% visita a venta</span><span data-at='2'>Ingreso bruto C$1,200</span><span data-at='2'>Medir horas y costos</span></div><div class='insight' data-at='3'>No confundir consultas con cobros</div>"
   },
   {
    "title": "Práctica de la semana",
    "say": "Para cerrar, resumamos qué cambia en la práctica. Calcula las tasas con datos reales o simulados, anota denominadores y explica qué investigarías antes de aumentar publicidad.",
-   "board": "<div class='big'>Práctica de la semana</div><div class='concepts'><span>Tasa por etapa</span><span>no visitas totales</span></div>"
+   "board": "<div class='big'>Práctica de la semana</div><div class='concepts'><span data-at='1'>Tasa por etapa</span><span data-at='1'>no visitas totales</span></div>"
   }
  ],
  "questions": [

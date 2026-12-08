@@ -16,7 +16,7 @@
   {
    "title": "Caso: dos plazos",
    "say": "Con esa base, observemos una distinción importante. Una matrícula de 2,000 dólares en un año y una meta de retiro a veinte años necesitan análisis distinto de liquidez y riesgo. El costo total incluye administración, transacción, custodia, cambio de moneda, impuestos y tiempo. Compara cifras netas y consulta obligaciones locales. Un cargo pequeño que se repite durante muchos años puede reducir el capital, aunque no aparezca destacado en la publicidad.",
-   "board": "<div class='big'>Caso: dos plazos</div><div class='concepts'><span>$2,000 · uso en 1 año</span><span>$2,000 · uso en 20 años</span><span>Plazo distinto · riesgo distinto</span></div>"
+   "board": "<div class='big'>Caso: dos plazos</div><div class='concepts'><span data-at='1'>$2,000 · uso en 1 año</span><span data-at='1'>$2,000 · uso en 20 años</span><span data-at='1'>Plazo distinto · riesgo distinto</span></div>"
   },
   {
    "title": "Capacidad de pérdida",
@@ -31,7 +31,7 @@
   {
    "title": "Ajuste al acercarse",
    "say": "El resultado por sí solo no cuenta toda la historia. A medida que la fecha se acerca, revisa liquidez y exposición. No cambies todo por una noticia; ajusta bajo reglas previstas.",
-   "board": "<div class='big'>Ajuste al acercarse</div><div class='concepts'><span>Revisión gradual</span><span>no reacción impulsiva</span></div>"
+   "board": "<div class='big'>Ajuste al acercarse</div><div class='concepts'><span data-at='2'>Revisión gradual</span><span data-at='2'>no reacción impulsiva</span></div>"
   },
   {
    "title": "Metas flexibles y rígidas",
@@ -46,7 +46,7 @@
   {
    "title": "Caso de transición",
    "say": "Pongamos este razonamiento a prueba con un caso. Si una meta de 2,000 dólares vence en doce meses, evita depender de una venta incierta justo antes; verifica alternativas de acceso. Todo rendimiento esperado debe leerse junto al riesgo de pérdida, el plazo y la posibilidad de retirar. Compara alternativas con la misma moneda y horizonte; una tasa mayor no significa automáticamente una decisión mejor ni apropiada para cada persona.",
-   "board": "<div class='big'>Caso de transición</div><div class='flow'><span>Meta con fecha fija</span><span>$2,000 disponibles al vencimiento</span><span>No depender de vender tras una caída</span></div>"
+   "board": "<div class='big'>Caso de transición</div><div class='flow'><span data-at='1'>$2,000 disponibles al vencimiento</span><span data-at='3'>Meta con fecha fija</span><span data-at='3'>No depender de vender tras una caída</span></div>"
   },
   {
    "title": "Riesgos cambiantes",
@@ -54,9 +54,9 @@
    "board": "<div class='big'>Riesgos cambiantes</div><div class='insight'>Actualiza cuando cambie tu situación</div>"
   },
   {
-   "title": "Escenarios de tiempo",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Ensaya retraso, pérdida o aumento del costo de la meta. Define una alternativa sin asumir que el mercado resolverá la diferencia. Una cartera indexada intenta seguir una regla o índice; no elimina caídas ni garantiza que el índice sea adecuado. Lee metodología, concentración, moneda, domicilio, custodio y costo total. El nombre ETF describe un formato de negociación, no una garantía de seguridad.",
-   "board": "<div class='big'>Escenarios de tiempo</div><div class='insight'>Plan A y alternativa realista</div>"
+   "title": "Plazo ligado a la fecha de uso",
+   "say": "Laura gana dieciocho mil córdobas y ahorra dos mil córdobas para estudios que pagará dentro de un año; esa parte no debe depender de vender acciones tras una caída. El dinero que no necesitará por quince años admite comparar alternativas distintas, según su capacidad de pérdida. Si la meta cercana cae quince por ciento, dos mil córdobas se convierten en mil setecientos córdobas justo antes del pago; el calendario importa tanto como la tasa. Separa los dos objetivos y revisa el plan si cambia la fecha, el ingreso o el costo de estudios.",
+   "board": "<div class='big'>Plazo ligado a la fecha de uso</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>Meta 1 año → liquidez | Meta 15 años → evaluar riesgo</div><div class='concepts'><span data-at='2'>C$2,000 − 15% = C$1,700</span><span data-at='2'>Fecha fija protegida</span><span data-at='2'>Horizonte largo separado</span></div><div class='insight' data-at='3'>No financies una fecha cercana con venta incierta</div>"
   },
   {
    "title": "Cierre",

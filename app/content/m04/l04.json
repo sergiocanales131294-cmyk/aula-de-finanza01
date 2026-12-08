@@ -31,12 +31,12 @@
   {
    "title": "Servicio productizado",
    "say": "El resultado por sí solo no cuenta toda la historia. Un servicio acotado estandariza alcance y precio sin eliminar trabajo humano. Define entregables, tiempos y exclusiones.",
-   "board": "<div class='big'>Servicio productizado</div><div class='concepts'><span>Estandariza el alcance</span><span>no ocultes esfuerzo</span></div>"
+   "board": "<div class='big'>Servicio productizado</div><div class='concepts'><span data-at='1'>Estandariza el alcance</span><span data-at='2'>no ocultes esfuerzo</span></div>"
   },
   {
    "title": "Comparación de costos",
    "say": "Comparemos las opciones con el mismo criterio. Una plantilla de 15 dólares y software de 15 al mes no son equivalentes: cambian soporte, actualización y permanencia. Un lanzamiento responsable tiene alcance, fecha, presupuesto, responsable y criterio de pausa. Explica a quién sirve, qué problema resuelve y qué evidencia respalda la propuesta. No uses testimonios inventados, escasez falsa ni contadores que presionen a comprar.",
-   "board": "<div class='big'>Comparación de costos</div><div class='concepts'><span>Plantilla · $15 una vez</span><span>Software · $15 cada mes</span><span>Soporte y actualización</span></div>"
+   "board": "<div class='big'>Comparación de costos</div><div class='concepts'><span data-at='1'>Plantilla · $15 una vez</span><span data-at='1'>Software · $15 cada mes</span><span data-at='1'>Soporte y actualización</span></div>"
   },
   {
    "title": "Accesibilidad",
@@ -51,12 +51,12 @@
   {
    "title": "Prueba de formato",
    "say": "Hay una confusión frecuente que conviene despejar. Muestra una versión pequeña y observa si la persona completa su tarea. Pregunta qué falta y qué sobra.",
-   "board": "<div class='big'>Prueba de formato</div><div class='concepts'><span>Prueba uso</span><span>no solo opinión</span></div>"
+   "board": "<div class='big'>Prueba de formato</div><div class='concepts'><span data-at='2'>Prueba uso</span><span data-at='2'>no solo opinión</span></div>"
   },
   {
-   "title": "Evolución",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Un formato puede cambiar con la evidencia; revisa reseñas y costos antes de convertir una guía en software o suscripción. Empieza con personas y tareas, no con una idea que parece atractiva al creador. Observa quién tiene el problema, cuándo aparece, qué consecuencia produce y cómo lo resuelve hoy. No confundas una audiencia grande con compradores que necesitan tu propuesta.",
-   "board": "<div class='big'>Evolución</div><div class='insight'>Cambia de formato con evidencia</div>"
+   "title": "Elegir formato por costo y capacidad",
+   "say": "Con dieciocho mil córdobas de sueldo, Marcos puede probar un servicio de asesoría o una guía descargable, pero dispone de dos horas semanales. El servicio exige tiempo por cliente; el archivo digital cuesta menos por entrega, aunque necesita soporte y actualizaciones. Compara margen, horas, devoluciones y privacidad antes de elegir; no endeudes el hogar para automatizar algo sin ventas. El formato debe servir al problema y a tu capacidad real, no a una imagen de ingreso pasivo.",
+   "board": "<div class='big'>Elegir formato por costo y capacidad</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>Servicio: horas por cliente | Digital: soporte y mantenimiento</div><div class='concepts'><span data-at='2'>Tiempo disponible</span><span data-at='2'>Costo de entrega</span><span data-at='2'>Calidad y reembolso</span></div><div class='insight' data-at='3'>Digital no significa costo cero</div>"
   },
   {
    "title": "Cierre",

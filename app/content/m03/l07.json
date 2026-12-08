@@ -21,7 +21,7 @@
   {
    "title": "Caso de caída",
    "say": "Ahora veamos cómo se calcula. Una cartera de 1,000 dólares cae 10 por ciento hasta 900. Decide con objetivo, plazo y política, no solo con la pantalla roja.",
-   "board": "<div class='big'>Caso de caída</div><div class='flow'><span>$1,000</span><span>$900; revisa el plan</span></div>"
+   "board": "<div class='big'>Caso de caída</div><div class='flow'><span data-at='1'>$1,000</span><span data-at='2'>$900; revisa el plan</span></div>"
   },
   {
    "title": "Exceso de confianza",
@@ -36,7 +36,7 @@
   {
    "title": "Pausa deliberada",
    "say": "Comparemos las opciones con el mismo criterio. Antes de comprar o vender, espera un intervalo definido y revisa tres datos: razón, costo y efecto sobre la meta. No llames inversión a cualquier compra que esperas revender. Pregunta qué activo o flujo puede producir valor, quién lo respalda y qué condiciones podrían impedir recuperar el capital. Si no puedes explicarlo con palabras sencillas, pausa y estudia antes de comprometer dinero.",
-   "board": "<div class='big'>Pausa deliberada</div><div class='concepts'><span>Pausa</span><span>verifica</span><span>decide</span></div>"
+   "board": "<div class='big'>Pausa deliberada</div><div class='concepts'><span data-at='4'>Pausa</span><span data-at='4'>verifica</span><span data-at='4'>decide</span></div>"
   },
   {
    "title": "Reglas previas",
@@ -54,9 +54,9 @@
    "board": "<div class='big'>Diario de decisiones</div><div class='insight'>Registra razones y supuestos</div>"
   },
   {
-   "title": "Ayuda independiente",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Una persona asesora debe explicar credenciales, honorarios y conflictos. No entregues control o credenciales a quien te presiona. La diversificación reduce el peso de un evento específico, pero no impide que varios activos caigan al mismo tiempo. No cuentes posiciones parecidas como diversificación suficiente. Revisa fuentes de riesgo, sectores, países y monedas con una medida coherente.",
-   "board": "<div class='big'>Ayuda independiente</div><div class='insight'>Comprueba incentivos y credenciales</div>"
+   "title": "No vender por miedo sin revisar",
+   "say": "El sueldo de Roberto cubre sus gastos y tiene una reserva; su inversión de largo plazo de dos mil córdobas cae diez por ciento. El saldo pasa a mil ochocientos córdobas, pero la caída por sí sola no indica si cambió el objetivo, el activo o la capacidad de asumir riesgo. Revisa la razón original, costos y horizonte; si necesita ese dinero pronto, el problema puede ser que se invirtió con un plazo incorrecto. Evita comprar o vender por pánico y evita también aferrarte a una tesis que ya no tiene evidencia.",
+   "board": "<div class='big'>No vender por miedo sin revisar</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$2,000 × 90% = C$1,800</div><div class='concepts'><span data-at='2'>Caída observada C$200</span><span data-at='2'>Revisar objetivo y plazo</span><span data-at='2'>No decidir por impulso</span></div><div class='insight' data-at='3'>Una pantalla roja no sustituye el análisis</div>"
   },
   {
    "title": "Cierre",
