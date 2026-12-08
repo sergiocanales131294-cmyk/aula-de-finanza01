@@ -6,7 +6,7 @@
   {
    "title": "Resultado esperado",
    "say": "¡Bienvenido a la clase 7 del módulo 5! Hoy veremos «Contratar y delegar». Partimos de una situación concreta: Una persona externa entrega cinco diseños por 250 dólares, con alcance, fechas, licencia de uso y aceptación acordados por escrito. Al terminar, podrás definir resultados, autoridad, presupuesto, comunicación y controles al asignar trabajo; distinguir empleo y contratación conforme a la ley aplicable. Describe el entregable verificable, no solo una lista de horas o actividades.",
-   "board": "<div class='big'>Contratar y delegar</div><div class='flow'><span>Resultado</span><span>criterio de aceptación</span></div>"
+   "board": "<div class='big'>Contratar y delegar</div><div class='flow'><span data-at='2'>criterio de aceptación</span><span data-at='4'>Resultado</span></div>"
   },
   {
    "title": "Alcance y límites",
@@ -21,17 +21,17 @@
   {
    "title": "Hitos de entrega",
    "say": "Ahora veamos cómo se calcula. Divide el trabajo en fechas y entregas parciales para detectar retrasos antes del vencimiento final.",
-   "board": "<div class='big'>Hitos de entrega</div><div class='flow'><span>Borrador</span><span>revisión</span><span>entrega</span></div>"
+   "board": "<div class='big'>Hitos de entrega</div><div class='flow'><span data-at='1'>Borrador</span><span data-at='1'>revisión</span><span data-at='1'>entrega</span></div>"
   },
   {
    "title": "Responsabilidades",
    "say": "Sigamos el proceso con los datos del caso. Define qué información proporciona cada parte, quién responde y quién aprueba el resultado. Doscientos cincuenta dólares por cinco diseños equivalen a cincuenta por pieza solo si alcance, dificultad y derechos son comparables. Define entregables, fechas, revisiones, aprobación y licencia por escrito; el precio total no explica qué recibe cada parte.",
-   "board": "<div class='big'>Responsabilidades</div><div class='flow'><span>Responsable</span><span>fecha</span><span>aprobación</span></div>"
+   "board": "<div class='big'>Responsabilidades</div><div class='flow'><span data-at='3'>Responsable</span><span data-at='3'>fecha</span><span data-at='3'>aprobación</span></div>"
   },
   {
    "title": "Derechos y licencias",
    "say": "El resultado por sí solo no cuenta toda la historia. Acuerda quién conserva derechos, qué licencia se concede y cuándo ocurre la transferencia, según ley aplicable.",
-   "board": "<div class='big'>Derechos y licencias</div><div class='flow'><span>Autoría</span><span>licencia</span><span>uso</span></div>"
+   "board": "<div class='big'>Derechos y licencias</div><div class='flow'><span data-at='1'>Autoría</span><span data-at='1'>licencia</span><span data-at='1'>uso</span></div>"
   },
   {
    "title": "Clasificación laboral",
@@ -41,7 +41,7 @@
   {
    "title": "Calidad y aceptación",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Prueba el entregable con criterios acordados y registra correcciones concretas en vez de comentarios vagos.",
-   "board": "<div class='big'>Calidad y aceptación</div><div class='flow'><span>Criterio</span><span>prueba</span><span>aceptación</span></div>"
+   "board": "<div class='big'>Calidad y aceptación</div><div class='flow'><span data-at='1'>Criterio</span><span data-at='1'>prueba</span><span data-at='1'>aceptación</span></div>"
   },
   {
    "title": "Pago y evidencia",
@@ -51,12 +51,12 @@
   {
    "title": "Delegar sin perder control",
    "say": "Hay una confusión frecuente que conviene despejar. Entrega autoridad suficiente para el trabajo y conserva acceso a documentos, resultados y decisiones críticas.",
-   "board": "<div class='big'>Delegar sin perder control</div><div class='flow'><span>Autonomía</span><span>límites claros</span></div>"
+   "board": "<div class='big'>Delegar sin perder control</div><div class='flow'><span data-at='1'>Autonomía</span><span data-at='1'>límites claros</span></div>"
   },
   {
-   "title": "Retroalimentación",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Compara plazo, calidad, costo y comunicación con lo acordado; define mejoras para la próxima colaboración. Al aprobar, vincula cada pago con una entrega verificable y conserva evidencia de aceptación. Confirma quién posee archivos y derechos de uso, y revisa confidencialidad y clasificación laboral según la ley aplicable antes de renovar.",
-   "board": "<div class='big'>Retroalimentación</div><div class='concepts'><span>Acuerdo</span><span>resultado</span></div>"
+   "title": "Contratar sin ahogar la caja",
+   "say": "Con dieciocho mil córdobas de salario, Jorge evalúa contratar diez horas de apoyo a cien veinte córdobas por hora para su negocio. El costo mensual sería mil doscientos córdobas más cargos aplicables; solo puede comprometerlo si las ventas cobradas y la reserva lo sostienen. Define tarea, horario, calidad, confidencialidad, pago y obligaciones laborales locales antes de delegar. No cuentes una venta esperada como caja disponible para pagar a alguien.",
+   "board": "<div class='big'>Contratar sin ahogar la caja</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>10 horas × C$120 = C$1,200 + obligaciones</div><div class='concepts'><span data-at='2'>Tarea y alcance</span><span data-at='2'>Caja confirmada</span><span data-at='2'>Acuerdo y cumplimiento</span></div><div class='insight' data-at='3'>Primero mide el cuello de botella</div>"
   },
   {
    "title": "Decisión de continuidad",

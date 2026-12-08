@@ -21,22 +21,22 @@
   {
    "title": "Compras con fondos",
    "say": "Ahora veamos cómo se calcula. Antes de pagar una compra, identifica quién la usa, a qué actividad pertenece y qué comprobante la respalda.",
-   "board": "<div class='big'>Compras con fondos</div><div class='flow'><span>Uso</span><span>titular</span><span>comprobante</span></div>"
+   "board": "<div class='big'>Compras con fondos</div><div class='flow'><span data-at='1'>Uso</span><span data-at='1'>titular</span><span data-at='1'>comprobante</span></div>"
   },
   {
    "title": "Registro de transferencias",
    "say": "Sigamos el proceso con los datos del caso. Documenta fecha, cuenta de origen, destino, moneda y clasificación para cada movimiento entre persona y negocio. Si la dueña transfiere doscientos dólares a la cuenta comercial para pagar una factura, el movimiento no proviene de un cliente. El registro debe mostrar origen, propósito y contrapartida; su clasificación final depende de la entidad y las reglas aplicables.",
-   "board": "<div class='big'>Registro de transferencias</div><div class='flow'><span>Origen</span><span>destino</span><span>motivo</span></div>"
+   "board": "<div class='big'>Registro de transferencias</div><div class='flow'><span data-at='1'>destino</span><span data-at='3'>Origen</span><span data-at='3'>motivo</span></div>"
   },
   {
    "title": "Conciliar ambos lados",
    "say": "El resultado por sí solo no cuenta toda la historia. Compara el registro personal y el de la entidad para confirmar que una transferencia no aparezca duplicada ni como ingreso.",
-   "board": "<div class='big'>Conciliar ambos lados</div><div class='concepts'><span>Una transferencia</span><span>dos registros</span></div>"
+   "board": "<div class='big'>Conciliar ambos lados</div><div class='concepts'><span data-at='1'>Una transferencia</span><span data-at='1'>dos registros</span></div>"
   },
   {
    "title": "Gobierno y autorización",
    "say": "Comparemos las opciones con el mismo criterio. Define quién puede mover fondos, aprobar pagos y consultar saldos; limita accesos al personal que los necesita.",
-   "board": "<div class='big'>Gobierno y autorización</div><div class='flow'><span>Permiso mínimo</span><span>evidencia</span></div>"
+   "board": "<div class='big'>Gobierno y autorización</div><div class='flow'><span data-at='1'>Permiso mínimo</span><span data-at='1'>evidencia</span></div>"
   },
   {
    "title": "Impuestos y forma legal",
@@ -46,22 +46,22 @@
   {
    "title": "Caso de 200 dólares",
    "say": "Pongamos este razonamiento a prueba con un caso. La transferencia cubre una factura: registra el movimiento y la factura por separado, y luego concilia el pago. La separación facilita saber si la operación produce margen y evita mezclar gastos personales con costos del negocio. Usa cuentas y medios de pago distintos, conserva recibos y concilia transferencias en ambos lados antes de preparar el reporte mensual.",
-   "board": "<div class='big'>Caso de 200 dólares</div><div class='flow'><span>$200 aporte</span><span>pago de factura</span></div>"
+   "board": "<div class='big'>Caso de 200 dólares</div><div class='flow'><span data-at='1'>pago de factura</span><span data-at='3'>$200 aporte</span></div>"
   },
   {
    "title": "Control de gastos",
    "say": "Hay una confusión frecuente que conviene despejar. Establece límites de compra y autorización para que gastos personales no pasen desapercibidos dentro de la operación.",
-   "board": "<div class='big'>Control de gastos</div><div class='flow'><span>Límite</span><span>autorización</span><span>recibo</span></div>"
+   "board": "<div class='big'>Control de gastos</div><div class='flow'><span data-at='1'>Límite</span><span data-at='1'>autorización</span><span data-at='1'>recibo</span></div>"
   },
   {
-   "title": "Revisión mensual",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Busca pagos cruzados, cargos personales, transferencias sin concepto y comprobantes faltantes; corrige con una nota trazable. Un control simple asigna autorización, pago y conciliación a pasos revisables. Si una sola persona realiza todo, añade evidencia y revisión periódica. Eso reduce errores, pagos duplicados y dudas al preparar estados o responder preguntas de socios y autoridades.",
-   "board": "<div class='big'>Revisión mensual</div><div class='flow'><span>Excepción</span><span>explicación</span><span>ajuste</span></div>"
+   "title": "No mezclar sueldo y negocio",
+   "say": "Daniel cobra dieciocho mil córdobas por su empleo y además recibe dos mil córdobas de ventas del pequeño servicio. Deposita cada flujo en registros separados y define un retiro personal fijo solo después de cubrir costos y obligaciones del negocio. Si usa quinientos córdobas del negocio para una cuenta doméstica, lo registra como retiro del dueño, no como gasto operativo. La separación muestra si el negocio genera valor o si solo está consumiendo el sueldo.",
+   "board": "<div class='big'>No mezclar sueldo y negocio</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='concepts'><span data-at='1'>Cuenta separada</span><span data-at='1'>Retiro del dueño identificado</span></div><div class='formula' data-at='2'>Salario C$18,000 | ventas C$2,000 | retiro C$500</div><div class='concepts'><span data-at='2'>Dos cuentas o registros</span><span data-at='2'>Retiro identificado</span><span data-at='2'>Reserva de negocio</span></div><div class='insight' data-at='3'>No usar fondos de clientes para gastos personales</div>"
   },
   {
    "title": "Hábito financiero",
    "say": "Para cerrar, resumamos qué cambia en la práctica. Al cerrar la semana, clasifica movimientos y separa cualquier uso personal antes de preparar el cierre del negocio.",
-   "board": "<div class='big'>Hábito financiero</div><div class='concepts'><span>Separar primero</span><span>conciliar después</span></div>"
+   "board": "<div class='big'>Hábito financiero</div><div class='concepts'><span data-at='1'>Separar primero</span><span data-at='1'>conciliar después</span></div>"
   }
  ],
  "questions": [

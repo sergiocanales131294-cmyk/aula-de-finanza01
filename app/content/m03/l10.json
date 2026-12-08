@@ -51,17 +51,17 @@
   {
    "title": "Caso: cartera de $5,000",
    "say": "Hay una confusión frecuente que conviene despejar. Con 5,000 dólares y una meta a ocho años, la persona define una reserva separada y un rango de riesgo que pueda sostener.",
-   "board": "<div class='big'>Caso: cartera de $5,000</div><div class='flow'><span>Meta</span><span>Reserva</span><span>Capital invertible</span></div>"
+   "board": "<div class='big'>Caso: cartera de $5,000</div><div class='flow'><span data-at='1'>Meta</span><span data-at='1'>Reserva</span><span data-at='1'>Capital invertible</span></div>"
   },
   {
-   "title": "Frecuencia y disciplina",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Programa revisiones trimestrales o ante cambios relevantes, no reacciones a cada movimiento diario. El costo total incluye administración, transacción, custodia, cambio de moneda, impuestos y tiempo. Compara cifras netas y consulta obligaciones locales. Un cargo pequeño que se repite durante muchos años puede reducir el capital, aunque no aparezca destacado en la publicidad.",
-   "board": "<div class='big'>Frecuencia y disciplina</div><div class='insight'>Calendario de revisión</div>"
+   "title": "Política de inversión con sueldo real",
+   "say": "Con dieciocho mil córdobas netos, Natalia cubre compromisos, conserva la reserva y aporta mil córdobas mensuales a una meta de largo plazo. Su política define objetivo, fecha, productos permitidos, límite de concentración, costos aceptables y una frecuencia trimestral de revisión. Si pierde ingreso o surge una necesidad, pausa aportes nuevos antes de tocar el fondo de emergencia o tomar deuda para invertir. El documento reduce decisiones impulsivas, pero no predice el mercado ni garantiza que se alcance la meta.",
+   "board": "<div class='big'>Política de inversión con sueldo real</div><div class='case-value' data-at='0'>C$18,000 netos · presupuesto del estudiante</div><div class='formula' data-at='1'>Sueldo → gastos → reserva → aporte C$1,000</div><div class='concepts'><span data-at='2'>Objetivo y fecha</span><span data-at='2'>Límite de riesgo</span><span data-at='2'>Revisión trimestral</span></div><div class='insight' data-at='3'>Pausar es una decisión válida</div>"
   },
   {
    "title": "Cierre",
    "say": "Para cerrar, resumamos qué cambia en la práctica. Firma una política simple, guarda fecha y versión y consulta a un profesional regulado si necesitas orientación personalizada. En la semana siguiente, revisa el criterio con datos nuevos y registra qué cambió en tu decisión.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Política clara</span><span>escrita y revisable</span></div>"
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='1'>Política clara</span><span data-at='2'>escrita y revisable</span></div>"
   }
  ],
  "questions": [

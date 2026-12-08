@@ -6,7 +6,7 @@
   {
    "title": "Definir la métrica",
    "say": "¡Bienvenido a la clase 8 del módulo 5! Hoy veremos «Métricas clave». Partimos de una situación concreta: En un mes se gastan 300 dólares para adquirir 15 clientes nuevos; el costo observado es 20 dólares por cliente antes de otros costos. Al terminar, podrás seleccionar métricas con fórmula, periodo y fuente claros; relacionar adquisición, conversión, margen, caja, retención y calidad de servicio. Elige una medida conectada con una decisión: costo por cliente, conversión, margen o retención.",
-   "board": "<div class='big'>Métricas clave</div><div class='formula'>Métrica = pregunta que ayuda a decidir</div>"
+   "board": "<div class='big'>Métricas clave</div><div class='formula' data-at='4'>Métrica = pregunta que ayuda a decidir</div>"
   },
   {
    "title": "Costo de adquisición",
@@ -16,32 +16,32 @@
   {
    "title": "Tasa de conversión",
    "say": "Con esa base, observemos una distinción importante. Divide compras completadas por visitas pertinentes del mismo periodo y fuente. El costo de adquisición no responde si un cliente es rentable. Calcula margen después de costos variables, reembolsos y tarifas, y compara cuánto tarda en recuperarse el gasto de captación. No mezcles clientes existentes con nuevos al dividir la campaña.",
-   "board": "<div class='big'>Tasa de conversión</div><div class='formula'>Conversión = compras ÷ visitas</div>"
+   "board": "<div class='big'>Tasa de conversión</div><div class='formula' data-at='1'>Conversión = compras ÷ visitas</div>"
   },
   {
    "title": "Margen por cliente",
    "say": "Ahora veamos cómo se calcula. Resta costos variables y tarifas del ingreso cobrado antes de calcular cuánto aporta a costos fijos.",
-   "board": "<div class='big'>Margen por cliente</div><div class='formula'>Margen = ingreso − costo variable</div>"
+   "board": "<div class='big'>Margen por cliente</div><div class='formula' data-at='1'>Margen = ingreso − costo variable</div>"
   },
   {
    "title": "Recuperar adquisición",
    "say": "Sigamos el proceso con los datos del caso. Compara el margen generado por el cliente con el costo de adquirirlo y el tiempo de recuperación. Si una campaña cuesta trescientos dólares y atrae quince clientes nuevos, el costo observado es veinte dólares por cliente. Para saber si funciona, compáralo con el margen neto y el tiempo de recuperación, no únicamente con el precio de venta.",
-   "board": "<div class='big'>Recuperar adquisición</div><div class='formula'>Recuperación = CAC ÷ margen periódico</div>"
+   "board": "<div class='big'>Recuperar adquisición</div><div class='formula' data-at='3'>Recuperación = CAC ÷ margen periódico</div>"
   },
   {
    "title": "Retención y cancelación",
    "say": "El resultado por sí solo no cuenta toda la historia. Mide cuántos clientes siguen usando o renovando en un periodo comparable, con una definición estable.",
-   "board": "<div class='big'>Retención y cancelación</div><div class='formula'>Retención = activos al cierre ÷ base inicial</div>"
+   "board": "<div class='big'>Retención y cancelación</div><div class='formula' data-at='1'>Retención = activos al cierre ÷ base inicial</div>"
   },
   {
    "title": "Reembolsos y calidad",
    "say": "Comparemos las opciones con el mismo criterio. Una venta que luego se devuelve no debe contarse como ingreso neto sin explicar el ajuste.",
-   "board": "<div class='big'>Reembolsos y calidad</div><div class='formula'>Ventas netas = cobros − devoluciones</div>"
+   "board": "<div class='big'>Reembolsos y calidad</div><div class='formula' data-at='1'>Ventas netas = cobros − devoluciones</div>"
   },
   {
    "title": "Periodo y denominador",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Toda tasa necesita una base, una fuente y un intervalo; anótalos junto a la cifra.",
-   "board": "<div class='big'>Periodo y denominador</div><div class='flow'><span>Número</span><span>denominador</span><span>fechas</span></div>"
+   "board": "<div class='big'>Periodo y denominador</div><div class='flow'><span data-at='1'>Número</span><span data-at='1'>denominador</span><span data-at='1'>fechas</span></div>"
   },
   {
    "title": "Lectura de tendencias",
@@ -51,17 +51,17 @@
   {
    "title": "Tablero mínimo",
    "say": "Hay una confusión frecuente que conviene despejar. Limita el panel a métricas que provocan una acción y asigna una persona responsable de cada dato.",
-   "board": "<div class='big'>Tablero mínimo</div><div class='flow'><span>Métrica</span><span>responsable</span><span>acción</span></div>"
+   "board": "<div class='big'>Tablero mínimo</div><div class='flow'><span data-at='1'>Métrica</span><span data-at='1'>responsable</span><span data-at='1'>acción</span></div>"
   },
   {
-   "title": "Límites de uso",
-   "say": "Con estas piezas, ya podemos decidir con criterio. No optimices una cifra si deteriora soporte, margen, privacidad o experiencia del comprador. Un tablero útil une adquisición, conversión, margen y calidad bajo periodos definidos. Si el CAC baja porque se dejó de atender a compradores adecuados, la cifra aislada engaña. Registra fuente y decisión para saber qué cambio produjo el resultado.",
-   "board": "<div class='big'>Límites de uso</div><div class='flow'><span>Resultado</span><span>calidad</span><span>costo</span></div>"
+   "title": "Métricas que hablan del dinero real",
+   "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, el servicio de Sofía factura cinco mil córdobas en un mes, pero cobra cuatro mil quinientos córdobas y gasta dos mil córdobas en costos directos. Su margen preliminar sobre lo cobrado es dos mil quinientos córdobas antes de gastos fijos, impuestos, devoluciones y pago por su tiempo. Registra ventas cobradas, margen por unidad, costo de adquisición, recompra y días de cobro, no solo seguidores. Cada métrica debe cambiar una decisión concreta; si no, deja de recopilarla.",
+   "board": "<div class='big'>Métricas que hablan del dinero real</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$4,500 cobrados − C$2,000 costos = C$2,500</div><div class='concepts'><span data-at='2'>Cobrado ≠ facturado</span><span data-at='2'>Margen preliminar</span><span data-at='2'>Tiempo de cobro</span></div><div class='insight' data-at='3'>Resultado después de todas las obligaciones</div>"
   },
   {
    "title": "Ritual semanal",
    "say": "Para cerrar, resumamos qué cambia en la práctica. Revisa el tablero cada semana, anota una decisión y el dato que comprobará si funcionó.",
-   "board": "<div class='big'>Ritual semanal</div><div class='flow'><span>Medir</span><span>decidir</span><span>comprobar</span></div>"
+   "board": "<div class='big'>Ritual semanal</div><div class='flow'><span data-at='1'>Medir</span><span data-at='1'>decidir</span><span data-at='1'>comprobar</span></div>"
   }
  ],
  "questions": [

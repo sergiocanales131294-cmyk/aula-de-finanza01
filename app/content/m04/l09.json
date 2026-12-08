@@ -54,9 +54,9 @@
    "board": "<div class='big'>Retención</div><div class='insight'>Fidelidad voluntaria</div>"
   },
   {
-   "title": "Aprendizaje",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Convierte cada comentario en hipótesis y prueba una mejora. No asumas que una opinión aislada representa a todo el mercado. Automatiza tareas repetidas después de entender el proceso manual. Un flujo de pago, acceso, bienvenida y soporte debe tener confirmaciones y una salida para excepciones. Si una integración falla, la persona necesita una manera clara de pedir ayuda y recuperar acceso.",
-   "board": "<div class='big'>Aprendizaje</div><div class='flow'><span>Comentario</span><span>hipótesis</span><span>prueba</span></div>"
+   "title": "Soporte que protege el ingreso",
+   "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, luis vende una guía por doscientos cincuenta córdobas; reserva tiempo para responder y separa una parte para devoluciones válidas. De diez compradores, dos reportan una instrucción confusa; corregirla cuesta menos que ocultar la queja o culpar al usuario. Registra tipo de problema, tiempo de respuesta y reembolso, sin guardar datos de pago innecesarios. La reputación se construye con entrega clara y solución honesta, no con reseñas compradas.",
+   "board": "<div class='big'>Soporte que protege el ingreso</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>10 ventas → 2 incidencias → corregir causa</div><div class='concepts'><span data-at='2'>Respuesta</span><span data-at='2'>Reembolso</span><span data-at='2'>Mejora y privacidad</span></div><div class='insight' data-at='3'>El soporte también tiene costo</div>"
   },
   {
    "title": "Cierre",

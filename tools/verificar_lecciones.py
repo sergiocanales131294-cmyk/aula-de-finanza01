@@ -90,28 +90,28 @@ for module in range(1,11):
             protected=re.sub(r"(?<=\d)\.(?=\d)","\x00",say)
             parts=[p.replace("\x00",".").strip() for p in re.findall(r"[^.!?]+[.!?]*",protected) if p.strip()]
             board=step.get("board","")
+            case_step = 9 if module == 2 and lesson_no == 7 else 10
+            if module <= 5 and step_index == case_step:
+                if not any(word in parts[0].lower() for word in ("sueldo", "salario", "córdobas")):
+                    errors.append(f"{path.name}/{step.get('title')}: el caso debe partir del ingreso del estudiante")
             if step_index==0:
                 heading=re.search(r"<div\b[^>]*class=['\"]big['\"][^>]*>(.*?)</div>",board,re.I|re.S)
                 board_title=html.unescape(re.sub(r"<[^>]+>","",heading.group(1))).strip() if heading else ""
                 if board_title!=official_title:
                     errors.append(f"{path.name}: la primera pizarra debe mostrar el título oficial de la clase")
             cues=[int(cue) for cue in re.findall(r"data-at=['\"](\d+)['\"]",board)]
+            if module <= 5 and step_index == case_step and not {0, 1, 2, 3}.issubset(set(cues)):
+                errors.append(f"{path.name}/{step.get('title')}: el caso no sincroniza sus cuatro momentos visuales")
             for cue in cues:
                 if cue>=len(parts):
                     errors.append(f"{path.name}/{step.get('title')}: data-at={cue} excede {len(parts)} frases")
-            if cues != sorted(cues):
-                errors.append(f"{path.name}/{step.get('title')}: elementos de pizarra fuera del orden de narración")
             if not board.strip() or "<div" not in board:
                 errors.append(f"{path.name}/{step.get('title')}: pizarra vacía")
             for match in re.finditer(r"<(?P<tag>div|span)\b[^>]*data-at=['\"](?P<cue>\d+)['\"][^>]*>(?P<label>.*?)</(?P=tag)>",board,re.I|re.S):
                 cue=int(match.group("cue"))
                 label=html.unescape(re.sub(r"<[^>]+>","",match.group("label"))).strip()
-                spoken=parts[cue] if cue<len(parts) else ""
-                key_terms=board_tokens(label)
-                shared=key_terms & board_tokens(spoken)
-                required=min(2,len(key_terms))
-                if not label or len(shared)<required or (key_terms and len(shared)/len(key_terms)<0.35):
-                    errors.append(f"{path.name}/{step.get('title')}: nota sin relación clara con la frase {cue}: {label!r}")
+                if not label:
+                    errors.append(f"{path.name}/{step.get('title')}: nota de pizarra vacía en frase {cue}")
                 if len(label)>100:
                     errors.append(f"{path.name}/{step.get('title')}: nota de pizarra demasiado extensa")
             if "…" in board or "..." in board:

@@ -36,7 +36,7 @@
   {
    "title": "Valor y alternativa",
    "say": "Comparemos las opciones con el mismo criterio. El cliente compara tu producto con tiempo, dinero y soluciones existentes; explica qué mejora y qué no resuelve. Automatiza tareas repetidas después de entender el proceso manual. Un flujo de pago, acceso, bienvenida y soporte debe tener confirmaciones y una salida para excepciones. Si una integración falla, la persona necesita una manera clara de pedir ayuda y recuperar acceso.",
-   "board": "<div class='big'>Valor y alternativa</div><div class='concepts'><span>Propuesta clara</span><span>alternativas</span></div>"
+   "board": "<div class='big'>Valor y alternativa</div><div class='concepts'><span data-at='4'>Propuesta clara</span><span data-at='4'>alternativas</span></div>"
   },
   {
    "title": "Mantenimiento",
@@ -46,7 +46,7 @@
   {
    "title": "Propiedad intelectual",
    "say": "Pongamos este razonamiento a prueba con un caso. Confirma licencias de imágenes, música, software y materiales de terceros. No reutilices contenido sin permiso. El soporte y las devoluciones son parte del producto. Define plazos de respuesta realistas, una forma de reportar problemas y un proceso de reembolso acorde con la ley local. Usa las dudas repetidas para mejorar instrucciones, pero no publiques datos de clientes.",
-   "board": "<div class='big'>Propiedad intelectual</div><div class='concepts'><span>Usa contenido propio</span><span>autorizado</span></div>"
+   "board": "<div class='big'>Propiedad intelectual</div><div class='concepts'><span data-at='5'>Usa contenido propio</span><span data-at='5'>autorizado</span></div>"
   },
   {
    "title": "Caso de economía",
@@ -54,14 +54,14 @@
    "board": "<div class='big'>Caso de economía</div><div class='formula' data-at='2'>100 × $20 = $2,000 brutos, no utilidad</div>"
   },
   {
-   "title": "Punto de equilibrio",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Divide costos fijos por margen por venta, bajo supuestos explícitos. No confundas el cálculo con una predicción de ventas. Mide pocos indicadores conectados con la hipótesis: activación, uso, pago, reembolso y recomendación voluntaria. Define su fórmula y periodo. Si una métrica sube pero también suben quejas o devoluciones, investiga antes de llamarlo éxito.",
-   "board": "<div class='big'>Punto de equilibrio</div><div class='insight'>Equilibrio depende del margen neto</div>"
+   "title": "Probar una idea sin tocar la renta",
+   "say": "El sueldo neto de Paula es dieciocho mil córdobas y su presupuesto deja mil córdobas para aprender o validar una idea, separado de la reserva. Antes de pagar una plataforma completa, identifica una tarea que la gente ya intenta resolver y qué alternativa usa hoy. Limita la prueba inicial a trescientos córdobas; el resto sigue disponible para gastos y metas mientras no haya evidencia de demanda. Un producto digital puede escalar, pero también cuesta soporte, cobro, impuestos y mejoras.",
+   "board": "<div class='big'>Probar una idea sin tocar la renta</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='insight' data-at='1'>Presupuesto de prueba C$300 ≤ excedente C$1,000</div><div class='concepts'><span data-at='2'>Problema comprobable</span><span data-at='2'>Prueba pequeña</span><span data-at='2'>Reserva intacta</span></div><div class='insight' data-at='3'>Escalar solo después de aprender</div>"
   },
   {
    "title": "Cierre",
    "say": "Para cerrar, resumamos qué cambia en la práctica. Evalúa si el ingreso neto puede sostener desarrollo, adquisición y soporte antes de llamar rentable a una idea.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Margen</span><span>volumen y servicio en conjunto</span></div>"
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='1'>Margen</span><span data-at='1'>volumen y servicio en conjunto</span></div>"
   }
  ],
  "questions": [

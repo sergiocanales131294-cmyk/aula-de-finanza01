@@ -6,12 +6,12 @@
   {
    "title": "Cliente y necesidad",
    "say": "¡Bienvenido a la clase 1 del módulo 5! Hoy veremos «Modelo de negocio y flujo de caja». Partimos de una situación concreta: Un negocio cobra 1,000 dólares en marzo, pero paga 700 en costos durante marzo y 500 de una factura previa. El saldo y la ganancia del mes no son la misma medida. Al terminar, podrás describir cliente, propuesta, ingresos, costos, margen y calendario de efectivo antes de concluir que una actividad es viable. Antes de proyectar ventas, precisa quién compra, qué tarea necesita resolver y cómo la resuelve hoy.",
-   "board": "<div class='big'>Modelo de negocio y flujo de caja</div><div class='flow'><span>Persona</span><span>tarea</span><span>problema observado</span></div>"
+   "board": "<div class='big'>Modelo de negocio y flujo de caja</div><div class='flow'><span data-at='5'>Persona</span><span data-at='5'>tarea</span><span data-at='5'>problema observado</span></div>"
   },
   {
    "title": "Propuesta entregable",
    "say": "Empecemos por el concepto. Describe el resultado que sí puedes entregar y separa ese resultado de lo que depende de factores externos.",
-   "board": "<div class='big'>Propuesta entregable</div><div class='formula'>Promesa = resultado que puedes cumplir</div>"
+   "board": "<div class='big'>Propuesta entregable</div><div class='formula' data-at='1'>Promesa = resultado que puedes cumplir</div>"
   },
   {
    "title": "Ingresos cobrados",
@@ -21,7 +21,7 @@
   {
    "title": "Costos por venta",
    "say": "Ahora veamos cómo se calcula. Agrupa comisiones, devoluciones, materiales y soporte por unidad para saber cuánto cuesta servir una venta.",
-   "board": "<div class='big'>Costos por venta</div><div class='formula'>Margen = precio − costo variable</div>"
+   "board": "<div class='big'>Costos por venta</div><div class='formula' data-at='1'>Margen = precio − costo variable</div>"
   },
   {
    "title": "Flujo del mes",
@@ -36,12 +36,12 @@
   {
    "title": "Calendario de pagos",
    "say": "Comparemos las opciones con el mismo criterio. Anota cuándo cobras, cuándo se liquida el procesador y cuándo vencen proveedores; el desfase determina el capital de trabajo.",
-   "board": "<div class='big'>Calendario de pagos</div><div class='flow'><span>Cobro</span><span>liquidación</span><span>pago</span></div>"
+   "board": "<div class='big'>Calendario de pagos</div><div class='flow'><span data-at='1'>Cobro</span><span data-at='1'>liquidación</span><span data-at='1'>pago</span></div>"
   },
   {
    "title": "Punto de equilibrio",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Divide gastos fijos entre margen por unidad para estimar cuántas ventas cubren esos gastos, sin asumir que el mercado comprará ese volumen.",
-   "board": "<div class='big'>Punto de equilibrio</div><div class='formula'>Unidades de equilibrio = costos fijos ÷ margen</div>"
+   "board": "<div class='big'>Punto de equilibrio</div><div class='formula' data-at='1'>Unidades de equilibrio = costos fijos ÷ margen</div>"
   },
   {
    "title": "Prueba de sensibilidad",
@@ -54,9 +54,9 @@
    "board": "<div class='big'>Registro de operaciones</div><div class='insight'>Venta ↔ procesador ↔ banco</div>"
   },
   {
-   "title": "Lectura para decidir",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Un negocio puede mostrar margen positivo y aun así quedarse sin efectivo por fechas mal coordinadas o pagos acumulados. El flujo de caja no se juzga por un solo mes. Compara fechas de cobro y pago, separa partidas excepcionales y calcula el saldo mínimo. Si la operación exige financiar déficits repetidos, revisa precio, costos y calendario antes de crecer.",
-   "board": "<div class='big'>Lectura para decidir</div><div class='flow'><span>Margen</span><span>calendario</span><span>reserva</span></div>"
+   "title": "Flujo antes de repartir",
+   "say": "El salario de Ana es dieciocho mil córdobas y su servicio de fin de semana vende ocho trabajos a quinientos córdobas cada uno. Entran cuatro mil córdobas brutos; materiales cuestan mil cuatrocientos córdobas y cobros doscientos córdobas, por lo que quedan dos mil cuatrocientos córdobas antes de impuestos y de valorar su tiempo. No transfiere todo a su bolsillo: registra costos, reserva obligaciones del negocio y acuerda una parte de reinversión. La venta no es ganancia hasta descontar costos, devoluciones, tiempo y compromisos.",
+   "board": "<div class='big'>Flujo antes de repartir</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>8 × C$500 − C$1,400 − C$200 = C$2,400</div><div class='concepts'><span data-at='2'>Ventas brutas C$4,000</span><span data-at='2'>Costos directos C$1,600</span><span data-at='2'>Pendiente impuestos y trabajo</span></div><div class='insight' data-at='3'>Caja del negocio separada del salario</div>"
   },
   {
    "title": "Rutina de revisión",

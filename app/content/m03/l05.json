@@ -6,7 +6,7 @@
   {
    "title": "Qué significa diversificar",
    "say": "¡Bienvenido a la clase 5 del módulo 3! Hoy veremos «Diversificación y correlación». Partimos de una situación concreta: Una cartera de 1,000 dólares en una sola acción concentra el riesgo; cuatro posiciones de 250 reducen concentración, pero no eliminan caídas compartidas. Al terminar, podrás distribuir exposición entre fuentes de riesgo y explicar por qué activos que se mueven juntos no diversifican mucho. Repartir capital entre fuentes de riesgo distintas reduce dependencia de un solo resultado, pero no elimina el riesgo de mercado. La diversificación reduce el peso de un evento específico, pero no impide que varios activos caigan al mismo tiempo. No cuentes posiciones parecidas como diversificación suficiente. Revisa fuentes de riesgo, sectores, países y monedas con una medida coherente.",
-   "board": "<div class='big'>Diversificación y correlación</div><div class='concepts'><span>Diversificar reduce concentración</span><span>no todo riesgo</span></div>"
+   "board": "<div class='big'>Diversificación y correlación</div><div class='concepts'><span data-at='7'>Diversificar reduce concentración</span><span data-at='7'>no todo riesgo</span></div>"
   },
   {
    "title": "Concentración",
@@ -54,9 +54,9 @@
    "board": "<div class='big'>Escenario adverso</div><div class='insight'>Prueba una caída conjunta</div>"
   },
   {
-   "title": "Revisión de exposición",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Usa una vista consolidada de cuentas, fondos y activos. Revisa concentración por emisor, sector, geografía y moneda. Los nombres de los activos no describen por sí solos su riesgo. Mira qué derechos recibes, quién custodia, cómo se valora y qué mercado permite vender. La liquidez mostrada en una pantalla puede desaparecer, especialmente durante tensión o baja negociación.",
-   "board": "<div class='big'>Revisión de exposición</div><div class='insight'>Observa la cartera total</div>"
+   "title": "No depender de una sola apuesta",
+   "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, del excedente mensual de mil córdobas, David decide no concentrarlo todo en una empresa que conoce por redes sociales. Compara exposición por sector, región, moneda y tipo de activo, incluyendo el ingreso que ya depende de su empleo local. Una pérdida de doscientos córdobas en una posición concentrada pesa más que si cada exposición tiene un límite razonable, aunque varias inversiones puedan caer juntas. Diversificar ayuda a manejar concentraciones; no garantiza ganancias ni sustituye estudiar cada producto.",
+   "board": "<div class='big'>No depender de una sola apuesta</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$1,000 → sectores | regiones | monedas</div><div class='concepts'><span data-at='2'>Limitar concentración</span><span data-at='2'>Revisar correlación</span><span data-at='2'>Aceptar riesgo residual</span></div><div class='insight' data-at='3'>Diversificación no elimina caídas generales</div>"
   },
   {
    "title": "Cierre",

@@ -16,7 +16,7 @@
   {
    "title": "Bonos",
    "say": "Con esa base, observemos una distinción importante. Un bono representa una obligación de deuda con condiciones de pago. Precio, tasa, plazo, solvencia del emisor y moneda afectan su riesgo. La diversificación reduce el peso de un evento específico, pero no impide que varios activos caigan al mismo tiempo. No cuentes posiciones parecidas como diversificación suficiente. Revisa fuentes de riesgo, sectores, países y monedas con una medida coherente.",
-   "board": "<div class='big'>Bonos</div><div class='concepts'><span>Revisa emisor</span><span>vencimiento y tasa</span></div>"
+   "board": "<div class='big'>Bonos</div><div class='concepts'><span data-at='2'>vencimiento y tasa</span><span data-at='5'>Revisa emisor</span></div>"
   },
   {
    "title": "Acciones",
@@ -26,17 +26,17 @@
   {
    "title": "Bienes raíces",
    "say": "Sigamos el proceso con los datos del caso. Una propiedad puede producir renta, pero requiere mantenimiento, seguros, impuestos, gestión y tiempo para vender. Valora costos y concentración. Una caída temporal puede sentirse como una pérdida definitiva y una subida reciente puede parecer permanente. Antes de actuar, vuelve a tu objetivo y a las razones registradas. No tomes decisiones por presión, publicaciones virales o temor a quedarte fuera.",
-   "board": "<div class='big'>Bienes raíces</div><div class='formula'>Renta bruta − costos = flujo más realista</div>"
+   "board": "<div class='big'>Bienes raíces</div><div class='formula' data-at='5'>Renta bruta − costos = flujo más realista</div>"
   },
   {
    "title": "Activos alternativos",
    "say": "El resultado por sí solo no cuenta toda la historia. Materias primas, criptoactivos y otros instrumentos tienen reglas, custodia y riesgos propios. No los agrupes como una categoría uniforme.",
-   "board": "<div class='big'>Activos alternativos</div><div class='concepts'><span>Entiende custodia</span><span>mercado y contraparte</span></div>"
+   "board": "<div class='big'>Activos alternativos</div><div class='concepts'><span data-at='1'>Entiende custodia</span><span data-at='2'>mercado y contraparte</span></div>"
   },
   {
    "title": "Caso de comparación",
    "say": "Comparemos las opciones con el mismo criterio. Con 1,000 dólares en efectivo, un bono y una acción compras derechos y riesgos distintos. No son equivalentes por estar expresados en la misma moneda. La promesa de retorno alto, fijo y sin riesgo no es evidencia. Verifica la licencia en el registro oficial, la identidad legal, la custodia y las reglas de retiro. No envíes fondos a una billetera indicada por un desconocido ni pagues para desbloquear una supuesta ganancia.",
-   "board": "<div class='big'>Caso de comparación</div><div class='concepts'><span>Efectivo · disponibilidad</span><span>Bono · deuda del emisor</span><span>Acción · participación</span></div>"
+   "board": "<div class='big'>Caso de comparación</div><div class='concepts'><span data-at='1'>Efectivo · disponibilidad</span><span data-at='1'>Acción · participación</span><span data-at='5'>Bono · deuda del emisor</span></div>"
   },
   {
    "title": "Moneda",
@@ -54,9 +54,9 @@
    "board": "<div class='big'>Comparar fuentes de retorno</div><div class='insight'>Identifica el origen y la condición del retorno</div>"
   },
   {
-   "title": "Diversificación por clase",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Combinar activos puede repartir exposición, pero solo después de entender correlación, costos y horizonte. La etiqueta no sustituye el análisis. No llames inversión a cualquier compra que esperas revender. Pregunta qué activo o flujo puede producir valor, quién lo respalda y qué condiciones podrían impedir recuperar el capital. Si no puedes explicarlo con palabras sencillas, pausa y estudia antes de comprometer dinero.",
-   "board": "<div class='big'>Diversificación por clase</div><div class='insight'>Combina fuentes de riesgo diferentes</div>"
+   "title": "Activos con funciones distintas",
+   "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, a Luis le sobran dos mil córdobas después de separar la renta; no todos los activos cumplen el mismo propósito. Efectivo ofrece acceso, un bono depende del emisor y una acción representa participación cuyo precio puede fluctuar. Combina cada instrumento con el plazo y la pérdida que podría asumir, en lugar de elegir solo por el nombre o una rentabilidad anunciada. La primera pregunta es qué necesidad financiera cubriría ese activo dentro de su plan.",
+   "board": "<div class='big'>Activos con funciones distintas</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$2,000 → acceso | deuda | participación</div><div class='concepts'><span data-at='2'>Liquidez</span><span data-at='2'>Crédito del emisor</span><span data-at='2'>Propiedad y volatilidad</span></div><div class='insight' data-at='3'>Función distinta, riesgo distinto</div>"
   },
   {
    "title": "Cierre",

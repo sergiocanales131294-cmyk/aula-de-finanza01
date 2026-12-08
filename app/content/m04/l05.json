@@ -26,7 +26,7 @@
   {
    "title": "Caso de reducción",
    "say": "Sigamos el proceso con los datos del caso. En vez de 20 funciones, prueba una tarea principal en tres pasos con un grupo pequeño y mide finalización. El soporte y las devoluciones son parte del producto. Define plazos de respuesta realistas, una forma de reportar problemas y un proceso de reembolso acorde con la ley local. Usa las dudas repetidas para mejorar instrucciones, pero no publiques datos de clientes.",
-   "board": "<div class='big'>Caso de reducción</div><div class='flow'><span>20 funciones</span><span>1 tarea central</span></div>"
+   "board": "<div class='big'>Caso de reducción</div><div class='flow'><span data-at='1'>20 funciones</span><span data-at='4'>1 tarea central</span></div>"
   },
   {
    "title": "Pruebas",
@@ -54,14 +54,14 @@
    "board": "<div class='big'>Privacidad</div><div class='insight'>Minimiza datos desde el inicio</div>"
   },
   {
-   "title": "Cuándo ampliar",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Amplía cuando la tarea se completa con consistencia y la evidencia justifica inversión adicional; define una métrica umbral. Una entrevista sirve para aprender de experiencias reales, no para presionar a alguien a elogiar tu idea. Pregunta por la última vez que ocurrió el problema, el costo de la solución actual y qué intentó la persona. Registra frases y patrones, protegiendo sus datos.",
-   "board": "<div class='big'>Cuándo ampliar</div><div class='insight'>Criterio de ampliación previo</div>"
+   "title": "Producto mínimo con límite",
+   "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, rosa reserva seiscientos córdobas de su excedente, no de la renta, para crear una versión simple de un material de estudio. La primera versión resuelve una sola tarea y se prueba con diez usuarios antes de pagar funciones adicionales. Si tres usuarios pagan cien cincuenta córdobas, entran cuatrocientos cincuenta córdobas brutos; resta costos de cobro, tiempo y devoluciones antes de juzgar la prueba. El objetivo inicial es aprender qué funciona; no convertir una venta pequeña en promesa de escala.",
+   "board": "<div class='big'>Producto mínimo con límite</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='concepts'><span data-at='1'>Diez usuarios</span><span data-at='1'>Una tarea principal</span></div><div class='formula' data-at='2'>3 × C$150 = C$450 brutos</div><div class='concepts'><span data-at='2'>Tope inicial C$600</span><span data-at='2'>Una tarea central</span><span data-at='2'>Medir costo y reembolso</span></div><div class='insight' data-at='3'>No sumar ventas brutas como ganancia</div>"
   },
   {
    "title": "Cierre",
    "say": "Para cerrar, resumamos qué cambia en la práctica. Un MVP reduce incertidumbre con un producto pequeño, seguro y medible. No es excusa para incumplir una promesa o abandonar soporte.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Pequeño</span><span>útil</span><span>seguro y medible</span></div>"
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='1'>Pequeño</span><span data-at='1'>seguro y medible</span><span data-at='2'>útil</span></div>"
   }
  ],
  "questions": [

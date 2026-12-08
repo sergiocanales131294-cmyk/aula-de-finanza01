@@ -21,7 +21,7 @@
   {
    "title": "Patrones",
    "say": "Ahora veamos cómo se calcula. Ocho de doce trabajadores reportan perder tiempo reuniendo recibos: patrón inicial para investigar, no prueba universal.",
-   "board": "<div class='big'>Patrones</div><div class='concepts'><span>pista cualitativa</span><span>no mercado probado</span></div>"
+   "board": "<div class='big'>Patrones</div><div class='concepts'><span data-at='1'>pista cualitativa</span><span data-at='1'>no mercado probado</span></div>"
   },
   {
    "title": "Alternativas actuales",
@@ -36,7 +36,7 @@
   {
    "title": "Prioridad del problema",
    "say": "Comparemos las opciones con el mismo criterio. Valora frecuencia, urgencia, consecuencia y disposición a cambiar. No confundas molestia ocasional con prioridad de compra. El tráfico es la llegada de personas; no es por sí mismo demanda ni ingreso. Mide fuentes, visitas relevantes, acciones y compras autorizadas. Respeta consentimiento, privacidad y reglas de cada canal. No compres listas ni prometas resultados que el producto no controla.",
-   "board": "<div class='big'>Prioridad del problema</div><div class='concepts'><span>Frecuencia</span><span>impacto y prioridad</span></div>"
+   "board": "<div class='big'>Prioridad del problema</div><div class='concepts'><span data-at='1'>Frecuencia</span><span data-at='2'>impacto y prioridad</span></div>"
   },
   {
    "title": "Segmentación",
@@ -51,17 +51,17 @@
   {
    "title": "Caso de búsqueda",
    "say": "Hay una confusión frecuente que conviene despejar. El equipo entrevista a 12 personas y 8 describen la misma tarea costosa; ahora verifica alternativas y frecuencia antes de ofrecer producto.",
-   "board": "<div class='big'>Caso de búsqueda</div><div class='flow'><span>12 entrevistas</span><span>hipótesis por verificar</span></div>"
+   "board": "<div class='big'>Caso de búsqueda</div><div class='flow'><span data-at='1'>12 entrevistas</span><span data-at='1'>hipótesis por verificar</span></div>"
   },
   {
-   "title": "Decisión",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Continúa si evidencia y acceso al segmento son suficientes; cambia el enfoque si el problema no aparece o no importa. Un negocio digital debe poder sostener costos, soporte, seguridad y obligaciones fiscales y legales. El lanzamiento no termina al publicar una página. Revisa resultados reales, escucha a clientes y decide si mejorar, cambiar el enfoque o detener una propuesta que no resuelve el problema.",
-   "board": "<div class='big'>Decisión</div><div class='concepts'><span>Avanza</span><span>ajusta</span><span>descarta con evidencia</span></div>"
+   "title": "Problema que alguien pagaría por resolver",
+   "say": "Mateo recibe dieciocho mil córdobas y ofrece organizar horarios de estudio para trabajadores con turnos cambiantes. Entrevista a ocho personas y descubre que seis ya usan hojas dispersas y dos pagarían cien córdobas por una plantilla sencilla. No construye una aplicación todavía: prueba una plantilla con tres usuarios y registra tiempo ahorrado y errores. Una queja frecuente es una pista; solo el uso y la disposición de pago validan una oportunidad.",
+   "board": "<div class='big'>Problema que alguien pagaría por resolver</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>8 entrevistas → 3 pruebas → medir uso</div><div class='concepts'><span data-at='2'>Costo inicial bajo</span><span data-at='2'>Señal de pago</span><span data-at='2'>No asumir demanda</span></div><div class='insight' data-at='3'>La evidencia llega antes que el gasto grande</div>"
   },
   {
    "title": "Cierre",
    "say": "Para cerrar, resumamos qué cambia en la práctica. Formula el problema en una frase con usuario, contexto y consecuencia. Busca comprobarlo en más de un entorno antes de llamarlo global.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Problema específico</span><span>evidencia repetida</span></div>"
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='1'>Problema específico</span><span data-at='2'>evidencia repetida</span></div>"
   }
  ],
  "questions": [

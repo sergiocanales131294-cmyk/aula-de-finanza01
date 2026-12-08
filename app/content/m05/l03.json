@@ -16,27 +16,27 @@
   {
    "title": "Tipo de cambio",
    "say": "Con esa base, observemos una distinción importante. Si el proveedor convierte moneda, identifica tasa, fecha, margen cambiario y momento en que fija el valor. El procesador puede mostrar una operación autorizada antes de que el banco reciba el dinero. Registra por separado cobro, comisión, conversión, retención y depósito; conciliar esos momentos evita inflar ventas disponibles y permite explicar cada diferencia.",
-   "board": "<div class='big'>Tipo de cambio</div><div class='formula'>Monto local = neto × tipo de cambio</div>"
+   "board": "<div class='big'>Tipo de cambio</div><div class='formula' data-at='3'>Monto local = neto × tipo de cambio</div>"
   },
   {
    "title": "Tiempo de liquidación",
    "say": "Ahora veamos cómo se calcula. La autorización confirma una operación, pero la liquidación puede ocurrir días después y afectar el efectivo disponible.",
-   "board": "<div class='big'>Tiempo de liquidación</div><div class='flow'><span>Autorizado</span><span>pendiente</span><span>liquidado</span></div>"
+   "board": "<div class='big'>Tiempo de liquidación</div><div class='flow'><span data-at='1'>Autorizado</span><span data-at='1'>pendiente</span><span data-at='1'>liquidado</span></div>"
   },
   {
    "title": "Reembolsos y contracargos",
    "say": "Sigamos el proceso con los datos del caso. Reserva el costo de devoluciones y revisa quién retiene fondos cuando existe una disputa. En una venta de cien dólares, una tarifa de tres deja noventa y siete antes del cambio de moneda, retenciones o retiro. El importe autorizado todavía puede estar pendiente; la fecha de liquidación determina cuándo el negocio puede utilizar los fondos.",
-   "board": "<div class='big'>Reembolsos y contracargos</div><div class='formula'>Venta neta = cobro − devolución − cargos</div>"
+   "board": "<div class='big'>Reembolsos y contracargos</div><div class='formula' data-at='3'>Venta neta = cobro − devolución − cargos</div>"
   },
   {
    "title": "Disponibilidad por país",
    "say": "El resultado por sí solo no cuenta toda la historia. Confirma que el proveedor permita abrir cuenta, recibir pagos y retirar fondos desde el país del negocio.",
-   "board": "<div class='big'>Disponibilidad por país</div><div class='flow'><span>País</span><span>moneda</span><span>método de retiro</span></div>"
+   "board": "<div class='big'>Disponibilidad por país</div><div class='flow'><span data-at='1'>País</span><span data-at='1'>moneda</span><span data-at='1'>método de retiro</span></div>"
   },
   {
    "title": "Verificación y documentos",
    "say": "Comparemos las opciones con el mismo criterio. Prepara identidad, domicilio, beneficiarios y evidencia comercial coherente con la actividad declarada.",
-   "board": "<div class='big'>Verificación y documentos</div><div class='flow'><span>Identidad</span><span>actividad</span><span>origen</span></div>"
+   "board": "<div class='big'>Verificación y documentos</div><div class='flow'><span data-at='1'>Identidad</span><span data-at='1'>actividad</span><span data-at='1'>origen</span></div>"
   },
   {
    "title": "Conciliar cada cobro",
@@ -51,12 +51,12 @@
   {
    "title": "Prueba antes de lanzar",
    "say": "Hay una confusión frecuente que conviene despejar. Haz una transacción de prueba de bajo monto y sigue el recorrido hasta el banco, incluido un reembolso controlado.",
-   "board": "<div class='big'>Prueba antes de lanzar</div><div class='flow'><span>Prueba</span><span>liquidación</span><span>conciliación</span></div>"
+   "board": "<div class='big'>Prueba antes de lanzar</div><div class='flow'><span data-at='1'>Prueba</span><span data-at='1'>liquidación</span><span data-at='1'>conciliación</span></div>"
   },
   {
-   "title": "Explicar la opción",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Elige el proveedor que cubra el mercado y flujo de cobros con costos y tiempos comprendidos, no solo el anuncio de tarifa. Antes de habilitar un método, prueba el recorrido de compra y reembolso con un monto pequeño y confirma cómo se registra en la cuenta. Revisa límites por país y documentos exigidos; un proveedor disponible hoy puede cambiar condiciones después.",
-   "board": "<div class='big'>Explicar la opción</div><div class='flow'><span>Cobertura</span><span>costo</span><span>acceso</span></div>"
+   "title": "Cobro internacional neto",
+   "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, el producto de Marta genera una venta equivalente a mil córdobas, pero el proveedor de pagos y la conversión aplican cargos. Con una comisión hipotética de cinco por ciento y veinte córdobas de conversión, recibe novecientos treinta córdobas antes de impuestos y devoluciones. Compara liquidación, moneda, contracargo, plazo y documentos; una cifra anunciada no es el dinero final en la cuenta. Usa el canal permitido en tu país y comunica al cliente el precio total y la política de reembolso.",
+   "board": "<div class='big'>Cobro internacional neto</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$1,000 − C$50 − C$20 = C$930</div><div class='concepts'><span data-at='2'>Tarifa hipotética 5%</span><span data-at='2'>Conversión C$20</span><span data-at='2'>Confirmar fecha de abono</span></div><div class='insight' data-at='3'>Tarifas varían por proveedor y país</div>"
   },
   {
    "title": "Lista operativa",

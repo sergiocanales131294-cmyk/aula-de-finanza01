@@ -16,7 +16,7 @@
   {
    "title": "Plan de cuatro semanas",
    "say": "Con esa base, observemos una distinción importante. Cinco entrevistas, una prueba, una página y tope de 200 dólares: organiza tareas semanales y mide cada etapa. Un negocio digital debe poder sostener costos, soporte, seguridad y obligaciones fiscales y legales. El lanzamiento no termina al publicar una página. Revisa resultados reales, escucha a clientes y decide si mejorar, cambiar el enfoque o detener una propuesta que no resuelve el problema.",
-   "board": "<div class='big'>Plan de cuatro semanas</div><div class='flow'><span>Semana 1 · entrevistas</span><span>Semana 2 · prueba</span><span>Semana 3 · página</span><span>Semana 4 · revisión · tope $200</span></div>"
+   "board": "<div class='big'>Plan de cuatro semanas</div><div class='flow'><span data-at='1'>Semana 4 · revisión · tope $200</span><span data-at='4'>Semana 1 · entrevistas</span><span data-at='4'>Semana 2 · prueba</span><span data-at='4'>Semana 3 · página</span></div>"
   },
   {
    "title": "Página y mensaje",
@@ -41,7 +41,7 @@
   {
    "title": "Métricas",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Define objetivo mínimo, periodo, denominador, reembolso y señal de pausa antes de abrir ventas.",
-   "board": "<div class='big'>Métricas</div><div class='concepts'><span>Criterio previo</span><span>no después</span></div>"
+   "board": "<div class='big'>Métricas</div><div class='concepts'><span data-at='1'>Criterio previo</span><span data-at='1'>no después</span></div>"
   },
   {
    "title": "Lanzamiento",
@@ -54,9 +54,9 @@
    "board": "<div class='big'>Revisión</div><div class='insight'>Aprender también puede ser cerrar</div>"
   },
   {
-   "title": "Obligaciones",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Revisa impuestos, privacidad, propiedad intelectual, términos y reglas de venta digital aplicables a tu país. Si el umbral no se cumple, el plan debe decir qué pausar, cuánto proteger para reembolsos y qué aprender antes de repetir. El tráfico es la llegada de personas; no es por sí mismo demanda ni ingreso. Mide fuentes, visitas relevantes, acciones y compras autorizadas. Respeta consentimiento, privacidad y reglas de cada canal. No compres listas ni prometas resultados que el producto no controla.",
-   "board": "<div class='big'>Obligaciones</div><div class='insight'>Cumple reglas locales</div>"
+   "title": "Lanzamiento en pequeño",
+   "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, con mil córdobas de excedente máximo, Sara planifica entrevistas, una prueba pagada y una página sencilla en cuatro semanas. Gasta doscientos córdobas en la prueba y reserva trescientos córdobas para reembolsos, dejando quinientos córdobas sin comprometer hasta ver ventas cobradas. Si el costo por cliente supera el margen o aparecen fallas, pausa; si el servicio funciona, reinvierte una parte de la ganancia neta. El sueldo sostiene el hogar mientras el producto demuestra si puede sostenerse por sí mismo.",
+   "board": "<div class='big'>Lanzamiento en pequeño</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='insight' data-at='1'>C$1,000 = C$200 prueba + C$300 reserva + C$500 sin comprometer</div><div class='concepts'><span data-at='2'>Semana 1 · escuchar</span><span data-at='2'>Semana 2 · probar</span><span data-at='2'>Semana 3–4 · medir</span></div><div class='insight' data-at='3'>Reinvertir solo después de costos y devoluciones</div>"
   },
   {
    "title": "Cierre",

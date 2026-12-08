@@ -6,57 +6,57 @@
   {
    "title": "Una idea que se acumula",
    "say": "¡Bienvenido a la clase 1 del módulo 2! Hoy veremos «Qué es el interés compuesto». Empezamos por una explicación breve y luego la ponemos a prueba. El interés compuesto aparece cuando los rendimientos que ya obtuviste permanecen en el ahorro y también pueden generar rendimientos futuros. No es magia ni dinero gratis: el crecimiento depende del capital, la tasa, el tiempo, los costos y las condiciones del producto. Si depositas cien dólares y recibes cinco, el siguiente periodo puede calcularse sobre ciento cinco, no solo sobre los cien iniciales. Primero entenderemos el mecanismo; después haremos una proyección y veremos cuándo no conviene confiar en ella.",
-   "board": "<div class='big'>Qué es el interés compuesto</div><div class='concepts'><span>interés</span><span>compuesto</span></div>"
+   "board": "<div class='big'>Qué es el interés compuesto</div><div class='concepts'><span data-at='3'>interés</span><span data-at='3'>compuesto</span></div>"
   },
   {
    "title": "Interés simple",
    "say": "Con interés simple, el rendimiento se calcula siempre sobre el capital inicial. Si colocas mil dólares a una tasa anual hipotética de cinco por ciento durante tres años, cada año genera cincuenta dólares antes de costos e impuestos. El total de intereses sería ciento cincuenta y el saldo mil ciento cincuenta. Esta cuenta sirve para reconocer la base de cálculo, no para asumir que un producto real pagará esa tasa ni que mantendrá las mismas condiciones durante todo el plazo.",
-   "board": "<div class='big'>Interés simple</div><div class='flow'><span>Capital inicial</span><span>Tasa por periodo</span><span>Tiempo</span></div>"
+   "board": "<div class='big'>Interés simple</div><div class='flow'><span data-at='0'>Capital inicial</span><span data-at='3'>Tasa por periodo</span><span data-at='3'>Tiempo</span></div>"
   },
   {
    "title": "Interés compuesto",
    "say": "Con capitalización anual, esos mismos mil dólares al cinco por ciento hipotético pasan a mil cincuenta al cierre del primer año. En el segundo, el cinco por ciento se calcula sobre mil cincuenta: son cincuenta y dos dólares con cincuenta centavos. Al tercero, el saldo proyectado es mil ciento cincuenta y siete dólares con sesenta y tres centavos. La diferencia frente al interés simple parece pequeña al principio, pero aumenta con el tiempo. Es una ilustración matemática, no una tasa garantizada ni una oferta.",
-   "board": "<div class='big'>Interés compuesto</div><div class='flow'><span>Capital inicial</span><span>Tasa por periodo</span><span>Tiempo</span></div>"
+   "board": "<div class='big'>Interés compuesto</div><div class='flow'><span data-at='3'>Tiempo</span><span data-at='4'>Capital inicial</span><span data-at='4'>Tasa por periodo</span></div>"
   },
   {
    "title": "La fórmula paso a paso",
    "say": "Una forma de escribir la proyección es capital final igual a capital inicial multiplicado por uno más la tasa por periodo, elevado al número de periodos. Si empiezas con mil, la tasa es cinco por ciento y capitaliza una vez al año durante tres años, calculas mil por uno coma cero cinco elevado a tres. El resultado aproximado es mil ciento cincuenta y siete con sesenta y tres. Comprueba que tasa y periodos usan la misma unidad: una tasa anual no se combina sin ajuste con meses.",
-   "board": "<div class='big'>La fórmula paso a paso</div><div class='flow'><span>Capital inicial</span><span>Tasa por periodo</span><span>Número de periodos</span></div>"
+   "board": "<div class='big'>La fórmula paso a paso</div><div class='flow'><span data-at='0'>Capital inicial</span><span data-at='0'>Tasa por periodo</span><span data-at='3'>Número de periodos</span></div>"
   },
   {
    "title": "Aportaciones periódicas",
    "say": "También puedes hacer aportaciones. Ahorrar cincuenta dólares al final de cada mes durante un año suma seiscientos dólares de aportes, antes de cualquier rendimiento. El resultado real depende de cuándo se deposita cada aporte, la frecuencia de capitalización, la tasa efectiva, las comisiones y los impuestos aplicables. No sumes una ganancia proyectada al total como si fuera segura. En una hoja de cálculo, separa las columnas de aportes, rendimientos y saldo para poder revisar qué parte proviene de tu esfuerzo y qué parte de la hipótesis.",
-   "board": "<div class='big'>Aportaciones periódicas</div><div class='concepts'><span>Aportaciones</span><span>periódicas</span></div>"
+   "board": "<div class='big'>Aportaciones periódicas</div><div class='concepts'><span data-at='0'>Aportaciones</span><span data-at='4'>periódicas</span></div>"
   },
   {
    "title": "Tiempo y constancia",
    "say": "El tiempo da más periodos para que un rendimiento reinvertido forme parte de la base futura, pero no elimina el riesgo. Aportar temprano puede dar más oportunidades de acumulación que empezar más tarde con los mismos depósitos, siempre que el producto sea adecuado y las condiciones se mantengan. Si tienes deudas de alto costo, necesidades inmediatas o un fondo insuficiente, perseguir una tasa no es automáticamente la prioridad. Compara el costo cierto de la deuda con un rendimiento incierto, considerando impuestos, liquidez y riesgo.",
-   "board": "<div class='big'>Tiempo y constancia</div><div class='concepts'><span>Tiempo</span><span>constancia</span></div>"
+   "board": "<div class='big'>Tiempo y constancia</div><div class='concepts'><span data-at='0'>Tiempo</span><span data-at='3'>constancia</span></div>"
   },
   {
    "title": "Tasa nominal y tasa efectiva",
    "say": "La tasa nominal suele expresar una referencia anual; la tasa efectiva refleja el resultado de capitalizar durante el periodo indicado. Por ejemplo, cinco por ciento nominal con capitalización mensual no produce exactamente lo mismo que cinco por ciento efectivo anual. Antes de comparar, confirma qué tasa anuncia el contrato, cada cuánto se acredita el rendimiento y si la cifra ya descuenta comisiones. Una comparación justa usa el mismo plazo, la misma moneda y supuestos compatibles. Pregunta también si la tasa es fija, variable o promocional.",
-   "board": "<div class='big'>Tasa nominal y tasa efectiva</div><div class='flow'><span>Capital inicial</span><span>Tasa por periodo</span><span>Tiempo</span></div>"
+   "board": "<div class='big'>Tasa nominal y tasa efectiva</div><div class='flow'><span data-at='0'>Tasa por periodo</span><span data-at='4'>Capital inicial</span><span data-at='4'>Tiempo</span></div>"
   },
   {
    "title": "Costos, inflación e impuestos",
    "say": "Una cifra de saldo mayor no siempre significa que aumentó tu poder de compra. Las comisiones pueden reducir el rendimiento y la inflación encarece los bienes con el paso del tiempo. Si el saldo crece cinco por ciento y los precios suben tres por ciento, el crecimiento real aproximado es cercano a dos por ciento antes de otros efectos. El cálculo exacto usa tasas compuestas, pero esta aproximación ayuda a no confundir dólares nominales con capacidad de compra. Revisa además el tratamiento fiscal vigente en tu país.",
-   "board": "<div class='big'>Costos, inflación e impuestos</div><div class='flow'><span>Capital</span><span>Tasa</span><span>Tiempo</span></div>"
+   "board": "<div class='big'>Costos, inflación e impuestos</div><div class='flow'><span data-at='1'>Tiempo</span><span data-at='4'>Capital</span><span data-at='4'>Tasa</span></div>"
   },
   {
    "title": "Liquidez y riesgo",
    "say": "El interés compuesto no hace que todos los productos sean seguros o líquidos. Una cuenta puede permitir retiros inmediatos; un depósito a plazo puede imponer condiciones; una inversión puede perder valor. Lee cómo se retira el dinero, qué penalidades existen y si el saldo está protegido por un esquema oficial en tu jurisdicción. No transfieras dinero solo porque una plataforma muestra una curva ascendente. Verifica la entidad por canales independientes, confirma quién custodia los fondos y desconfía de rendimientos altos presentados como garantizados.",
-   "board": "<div class='big'>Liquidez y riesgo</div><div class='flow'><span>Riesgo</span><span>Impacto</span><span>Cobertura</span></div>"
+   "board": "<div class='big'>Liquidez y riesgo</div><div class='flow'><span data-at='4'>Riesgo</span><span data-at='4'>Impacto</span><span data-at='4'>Cobertura</span></div>"
   },
   {
    "title": "Caso comparativo",
    "say": "Compara dos proyecciones hipotéticas de mil dólares a cinco por ciento anual durante tres años. Con interés simple, el saldo final sería mil ciento cincuenta. Con capitalización anual, sería aproximadamente mil ciento cincuenta y siete con sesenta y tres. La brecha de siete dólares con sesenta y tres ilustra el efecto de reinvertir, no una ventaja universal entre dos productos. Si el segundo cobra una comisión mayor o bloquea el dinero, el resultado neto puede cambiar. Anota tasa, frecuencia, costos, plazo y acceso antes de decidir.",
-   "board": "<div class='big'>Caso comparativo</div><div class='case-value'>Capital $1,000 · 5% · 3 años</div><div class='concepts'><span>Simple · $1,150</span><span>Compuesto · $1,157.63</span><span>Diferencia · $7.63 antes de costos</span></div>"
+   "board": "<div class='big'>Caso comparativo</div><div class='case-value' data-at='5'>Capital $1,000 · 5% · 3 años</div><div class='concepts'><span data-at='5'>Simple · $1,150</span><span data-at='5'>Compuesto · $1,157.63</span><span data-at='5'>Diferencia · $7.63 antes de costos</span></div>"
   },
   {
-   "title": "Una proyección honesta",
-   "say": "Para planificar, crea tres escenarios: uno prudente, uno central y uno favorable. Cambia la tasa y las aportaciones, y observa cuánto varía el resultado. No presentes el escenario favorable como pronóstico. Incluye meses sin aportes y costos previsibles; evita asumir que el rendimiento pasado se repetirá. Si el objetivo tiene fecha fija, como matrícula o reparación, prioriza que el dinero esté disponible cuando se necesite. Una hoja útil muestra sus supuestos de manera visible y permite corregirlos cuando cambian tu ingreso o las condiciones del producto.",
-   "board": "<div class='big'>Una proyección honesta</div><div class='concepts'><span>proyección</span><span>honesta</span></div>"
+   "title": "Aportes y crecimiento compuesto",
+   "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, después de cubrir sus pagos y mantener una reserva, Julia aporta mil córdobas al final de cada mes durante un año. Con una tasa hipotética de cero coma cinco por ciento mensual, la fórmula de aportes periódicos estima cerca de doce mil trescientos treinta y seis córdobas antes de cargos e impuestos. Sin rendimiento habría aportado doce mil córdobas; la diferencia ilustrativa depende de que la tasa se mantenga y de que cada abono pueda capitalizarse. La tasa es un supuesto matemático, no una oferta ni una ganancia garantizada; las pérdidas y comisiones también cambian el resultado.",
+   "board": "<div class='big'>Aportes y crecimiento compuesto</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$1,000 × ((1.005^12 − 1) ÷ 0.005) ≈ C$12,336</div><div class='concepts'><span data-at='2'>Aportes propios C$12,000</span><span data-at='2'>Rendimiento supuesto</span><span data-at='2'>Revisar cargos y riesgo</span></div><div class='insight' data-at='3'>Reinvertir solo ganancias efectivamente realizadas</div>"
   },
   {
    "title": "Resumen y práctica",

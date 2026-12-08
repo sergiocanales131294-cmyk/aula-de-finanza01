@@ -21,7 +21,7 @@
   {
    "title": "Caso de retorno",
    "say": "Ahora veamos cómo se calcula. Una oferta promete 5 por ciento mensual fijo y pide hoy una transferencia a billetera personal. Pausa y verifica entidad, contrato y custodia.",
-   "board": "<div class='big'>Caso de retorno</div><div class='formula'>5% mensual fijo no es garantía legítima</div>"
+   "board": "<div class='big'>Caso de retorno</div><div class='formula' data-at='1'>5% mensual fijo no es garantía legítima</div>"
   },
   {
    "title": "Esquemas piramidales",
@@ -31,7 +31,7 @@
   {
    "title": "Custodia opaca",
    "say": "El resultado por sí solo no cuenta toda la historia. Averigua dónde están los activos, quién controla claves y qué sucede si el servicio cierra. No entregues frases semilla.",
-   "board": "<div class='big'>Custodia opaca</div><div class='concepts'><span>Sin custodia clara</span><span>no transfieras</span></div>"
+   "board": "<div class='big'>Custodia opaca</div><div class='concepts'><span data-at='2'>Sin custodia clara</span><span data-at='2'>no transfieras</span></div>"
   },
   {
    "title": "Rendimientos simulados",
@@ -54,9 +54,9 @@
    "board": "<div class='big'>Proteger pruebas</div><div class='insight'>Documenta y reporta pronto</div>"
   },
   {
-   "title": "Asesoría independiente",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Busca orientación sin conflicto de interés y no tomes como prueba el testimonio de quien gana comisión por captar fondos. Una caída temporal puede sentirse como una pérdida definitiva y una subida reciente puede parecer permanente. Antes de actuar, vuelve a tu objetivo y a las razones registradas. No tomes decisiones por presión, publicaciones virales o temor a quedarte fuera.",
-   "board": "<div class='big'>Asesoría independiente</div><div class='insight'>Confirma incentivos y credenciales</div>"
+   "title": "Una promesa debe pasar la prueba",
+   "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, a Pedro le ofrecen cinco por ciento mensual fijo sobre dos mil córdobas, aunque ese dinero corresponde a varios meses de ahorro. La proyección compuesta daría casi tres mil quinientos noventa y dos córdobas al cabo de doce meses si la tasa se repitiera, una promesa extraordinaria que exige verificación independiente. Pide registro legal, custodia, riesgos, estados auditables y reglas de retiro; testimonios, urgencia o pago para liberar fondos no son evidencia. No envíes dinero mientras no puedas verificar quién lo recibe, qué compras y qué pérdida podrías afrontar.",
+   "board": "<div class='big'>Una promesa debe pasar la prueba</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='concepts'><span data-at='1'>Promesa fija 5% mensual</span><span data-at='1'>Verificar antes de enviar</span></div><div class='formula' data-at='2'>C$2,000 × 1.05^12 ≈ C$3,592</div><div class='concepts'><span data-at='2'>Proyección condicional</span><span data-at='2'>Verificar licencia y custodia</span><span data-at='2'>Nunca pagar por desbloquear</span></div><div class='insight' data-at='3'>Una cifra alta no prueba que sea real</div>"
   },
   {
    "title": "Cierre",

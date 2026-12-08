@@ -21,7 +21,7 @@
   {
    "title": "Caso de fallo",
    "say": "Ahora veamos cómo se calcula. Si falla el correo de acceso, registra el pago, confirma identidad de forma prudente y ofrece una solución humana.",
-   "board": "<div class='big'>Caso de fallo</div><div class='flow'><span>Error</span><span>aviso</span><span>recuperación</span></div>"
+   "board": "<div class='big'>Caso de fallo</div><div class='flow'><span data-at='1'>Error</span><span data-at='1'>aviso</span><span data-at='1'>recuperación</span></div>"
   },
   {
    "title": "Pagos",
@@ -31,7 +31,7 @@
   {
    "title": "Privacidad",
    "say": "El resultado por sí solo no cuenta toda la historia. Informa qué datos recoges, para qué y por cuánto tiempo. Limita acceso de equipo y proveedores.",
-   "board": "<div class='big'>Privacidad</div><div class='concepts'><span>Finalidad</span><span>acceso y retención</span></div>"
+   "board": "<div class='big'>Privacidad</div><div class='concepts'><span data-at='2'>Finalidad</span><span data-at='2'>acceso y retención</span></div>"
   },
   {
    "title": "Soporte humano",
@@ -54,14 +54,14 @@
    "board": "<div class='big'>Métricas operativas</div><div class='insight'>Calidad además de velocidad</div>"
   },
   {
-   "title": "Dependencias",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Identifica proveedores, costos y plan de contingencia si plataforma o correo dejan de funcionar. El producto mínimo viable es la versión más pequeña que permite comprobar una hipótesis importante. No significa entregar algo inseguro o incompleto sin advertirlo. Retira funciones que no ayudan a resolver el problema y conserva las necesarias para una experiencia útil.",
-   "board": "<div class='big'>Dependencias</div><div class='insight'>Plan alternativo para proveedor</div>"
+   "title": "Automatizar después de comprobar",
+   "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, con ventas pequeñas, Diego dedica cuatro horas semanales a enviar archivos y responder dudas. Una herramienta de trescientos córdobas mensuales solo conviene si reduce tareas medibles sin crear fallas que dañen al cliente. Prueba con una orden y una devolución ficticias; conserva un canal humano y una copia de los registros. Si el ahorro de tiempo no compensa el costo o la herramienta expone datos, cancela y vuelve al proceso simple.",
+   "board": "<div class='big'>Automatizar después de comprobar</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='insight' data-at='1'>Costo C$300/mes ↔ horas realmente ahorradas</div><div class='concepts'><span data-at='2'>Probar</span><span data-at='2'>Auditar entrega</span><span data-at='2'>Mantener salida manual</span></div><div class='insight' data-at='3'>Automatización con reversa y control</div>"
   },
   {
    "title": "Cierre",
    "say": "Para cerrar, resumamos qué cambia en la práctica. Una buena automatización ahorra pasos sin dejar sola a la persona. Revisa fallos y conserva un canal de ayuda.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Automatiza tareas</span><span>conserva atención</span></div>"
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='2'>Automatiza tareas</span><span data-at='2'>conserva atención</span></div>"
   }
  ],
  "questions": [

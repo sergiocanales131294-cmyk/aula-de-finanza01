@@ -36,7 +36,7 @@
   {
    "title": "Caso de validación",
    "say": "Comparemos las opciones con el mismo criterio. 20 visitas producen 4 registros y una reserva reembolsable; interpreta cada paso por separado y no extrapoles ventas automáticamente. El soporte y las devoluciones son parte del producto. Define plazos de respuesta realistas, una forma de reportar problemas y un proceso de reembolso acorde con la ley local. Usa las dudas repetidas para mejorar instrucciones, pero no publiques datos de clientes.",
-   "board": "<div class='big'>Caso de validación</div><div class='flow'><span>20</span><span>4 registros</span><span>1 reserva</span></div>"
+   "board": "<div class='big'>Caso de validación</div><div class='flow'><span data-at='1'>20</span><span data-at='1'>4 registros</span><span data-at='1'>1 reserva</span></div>"
   },
   {
    "title": "Costos de prueba",
@@ -54,14 +54,14 @@
    "board": "<div class='big'>Aprendizaje negativo</div><div class='insight'>Una prueba fallida también informa</div>"
   },
   {
-   "title": "Siguiente experimento",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Cambia una variable por prueba para aprender qué causó el resultado. Conserva notas y evita presentar datos pequeños como certeza. Un producto digital entrega información, herramientas o acceso mediante tecnología; no significa que sea fácil de vender ni que no tenga costos. El valor surge cuando resuelve un problema concreto para personas identificables y puede entregarse de forma confiable.",
-   "board": "<div class='big'>Siguiente experimento</div><div class='insight'>Una hipótesis por experimento</div>"
+   "title": "Validar antes de invertir salario",
+   "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, elena separa cuatrocientos córdobas de su flujo libre para probar una oferta de tutoría en línea que puede prestar fuera de su horario laboral. Publica una descripción clara y ofrece cinco plazas piloto con precio y condiciones transparentes. Si nadie reserva, pregunta qué no encaja antes de gastar tres mil córdobas en diseño o anuncios; si reservan, entrega y mide satisfacción. Una prueba no debe prometer resultados educativos que no puede respaldar ni ocultar reglas de reembolso.",
+   "board": "<div class='big'>Validar antes de invertir salario</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$400 prueba → reservas → decisión</div><div class='concepts'><span data-at='2'>Tope de gasto</span><span data-at='2'>Reservas verificables</span><span data-at='2'>Entregar antes de escalar</span></div><div class='insight' data-at='3'>Interés expresado ≠ venta confirmada</div>"
   },
   {
    "title": "Cierre",
    "say": "Para cerrar, resumamos qué cambia en la práctica. Valida antes de ampliar inversión: conversa, prueba una señal concreta y comunica límites. El interés inicial no garantiza ajuste de mercado.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span>Evidencia primero</span><span>desarrollo después</span></div>"
+   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='2'>Evidencia primero</span><span data-at='2'>desarrollo después</span></div>"
   }
  ],
  "questions": [

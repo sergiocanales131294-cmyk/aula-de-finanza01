@@ -6,17 +6,17 @@
   {
    "title": "Tarea antes de herramienta",
    "say": "¡Bienvenido a la clase 6 del módulo 5! Hoy veremos «Herramientas y automatización». Partimos de una situación concreta: Una tienda automatiza confirmaciones de pago, pero debe revisar pedidos duplicados y disponer de una forma de corregir un acceso que no se entregó. Al terminar, podrás elegir herramientas por una tarea y un volumen reales, evaluar seguridad, costo total, exportación de datos, respaldo y ruta manual ante fallos. Describe el proceso manual, quién lo realiza, cuánto tarda y en qué punto ocurren errores antes de buscar software.",
-   "board": "<div class='big'>Herramientas y automatización</div><div class='flow'><span>Problema medido</span><span>herramienta</span></div>"
+   "board": "<div class='big'>Herramientas y automatización</div><div class='flow'><span data-at='4'>Problema medido</span><span data-at='4'>herramienta</span></div>"
   },
   {
    "title": "Requisitos reales",
    "say": "Empecemos por el concepto. Prioriza funciones necesarias y define qué información debe entrar, quién puede verla y qué resultado debe salir.",
-   "board": "<div class='big'>Requisitos reales</div><div class='flow'><span>Entrada</span><span>regla</span><span>salida</span></div>"
+   "board": "<div class='big'>Requisitos reales</div><div class='flow'><span data-at='1'>Entrada</span><span data-at='1'>regla</span><span data-at='1'>salida</span></div>"
   },
   {
    "title": "Costo total",
    "say": "Con esa base, observemos una distinción importante. Suma suscripción, configuración, capacitación, integración, comisiones y tiempo de mantenimiento. Escribe requisitos antes de elegir software: tarea, usuarios, permisos, datos, costo y resultado esperado. Una lista corta permite comparar alternativas sin dejarse guiar por funciones vistosas que no resuelven el cuello de botella medido.",
-   "board": "<div class='big'>Costo total</div><div class='formula'>Costo total = licencia + operación</div>"
+   "board": "<div class='big'>Costo total</div><div class='formula' data-at='3'>Costo total = licencia + operación</div>"
   },
   {
    "title": "Seguridad y acceso",
@@ -26,17 +26,17 @@
   {
    "title": "Prueba pequeña",
    "say": "Sigamos el proceso con los datos del caso. Conecta primero un flujo de bajo riesgo y compara resultados automáticos con una revisión manual. Una tienda puede confirmar el pago y entregar acceso, pero también puede duplicar un pedido o fallar al enviar el correo. Diseña esos estados antes de automatizar: quién detecta el error, cómo se corrige y cómo recibe ayuda el cliente.",
-   "board": "<div class='big'>Prueba pequeña</div><div class='flow'><span>Piloto</span><span>comparación manual</span></div>"
+   "board": "<div class='big'>Prueba pequeña</div><div class='flow'><span data-at='1'>comparación manual</span><span data-at='3'>Piloto</span></div>"
   },
   {
    "title": "Errores y excepciones",
    "say": "El resultado por sí solo no cuenta toda la historia. Ensaya pagos duplicados, correo fallido y pérdida de conexión; registra quién detecta y corrige cada caso.",
-   "board": "<div class='big'>Errores y excepciones</div><div class='flow'><span>Error detectado</span><span>responsable</span><span>arreglo</span></div>"
+   "board": "<div class='big'>Errores y excepciones</div><div class='flow'><span data-at='1'>Error detectado</span><span data-at='1'>responsable</span><span data-at='1'>arreglo</span></div>"
   },
   {
    "title": "Datos y exportación",
    "say": "Comparemos las opciones con el mismo criterio. Comprueba si puedes exportar registros en un formato utilizable y cuánto tiempo conserva la plataforma la información.",
-   "board": "<div class='big'>Datos y exportación</div><div class='flow'><span>Datos portables</span><span>respaldo</span></div>"
+   "board": "<div class='big'>Datos y exportación</div><div class='flow'><span data-at='1'>Datos portables</span><span data-at='1'>respaldo</span></div>"
   },
   {
    "title": "Ruta manual",
@@ -46,22 +46,22 @@
   {
    "title": "Tiempo recuperado",
    "say": "Pongamos este razonamiento a prueba con un caso. Compara tiempo de gestión antes y después, incluyendo corrección de fallos y atención al cliente. El costo real incluye configuración, capacitación, integración, mantenimiento, tiempo de corregir fallos y posibilidad de exportar datos. Comienza con un flujo de bajo riesgo y compara la salida automática con una revisión manual antes de delegar operaciones críticas.",
-   "board": "<div class='big'>Tiempo recuperado</div><div class='formula'>Ahorro neto = tiempo útil − soporte</div>"
+   "board": "<div class='big'>Tiempo recuperado</div><div class='formula' data-at='3'>Ahorro neto = tiempo útil − soporte</div>"
   },
   {
    "title": "Rentabilidad de automatizar",
    "say": "Hay una confusión frecuente que conviene despejar. Contrasta el valor del tiempo recuperado con suscripción, implementación y errores durante el mismo periodo.",
-   "board": "<div class='big'>Rentabilidad de automatizar</div><div class='formula'>Beneficio neto = ahorro − costo</div>"
+   "board": "<div class='big'>Rentabilidad de automatizar</div><div class='formula' data-at='1'>Beneficio neto = ahorro − costo</div>"
   },
   {
-   "title": "Elegir y documentar",
-   "say": "Con estas piezas, ya podemos decidir con criterio. Selecciona la opción que resuelve el cuello medido, con contrato, responsable y salida clara si deja de convenir. El piloto debe tener un límite, una alternativa manual y una manera de recuperar datos. Si el sistema falla, documenta quién toma pedidos y cómo evita duplicados. La automatización se amplía solo después de verificar precisión y atención al cliente.",
-   "board": "<div class='big'>Elegir y documentar</div><div class='flow'><span>Necesidad</span><span>costo</span><span>salida</span></div>"
+   "title": "Automatizar con ahorro verificable",
+   "say": "Marta gasta cuatro horas semanales en enviar confirmaciones manuales y gana dieciocho mil córdobas en su trabajo principal. Una herramienta cuesta trescientos córdobas al mes; solo tiene sentido si ahorra más valor que ese costo y no empeora el servicio. Durante dos semanas mide horas, errores y consultas antes y después, y prueba cómo cancelar o exportar los datos. Si el ahorro no aparece, cancela; el sueldo no debe subsidiar para siempre una herramienta que no aporta.",
+   "board": "<div class='big'>Automatizar con ahorro verificable</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='insight' data-at='1'>C$300/mes ↔ horas y errores evitados</div><div class='concepts'><span data-at='2'>Medición previa</span><span data-at='2'>Prueba reversible</span><span data-at='2'>Cancelar si no conviene</span></div><div class='insight' data-at='3'>Automatizar no es sinónimo de ahorrar</div>"
   },
   {
    "title": "Revisión trimestral",
    "say": "Para cerrar, resumamos qué cambia en la práctica. Cada trimestre confirma que la herramienta siga siendo útil, segura, accesible y compatible con el volumen actual.",
-   "board": "<div class='big'>Revisión trimestral</div><div class='concepts'><span>Medir</span><span>revisar</span><span>ajustar</span></div>"
+   "board": "<div class='big'>Revisión trimestral</div><div class='concepts'><span data-at='1'>Medir</span><span data-at='1'>revisar</span><span data-at='1'>ajustar</span></div>"
   }
  ],
  "questions": [
