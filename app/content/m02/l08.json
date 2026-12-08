@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "El riesgo sale del presupuesto",
-   "say": "¡Bienvenido a la clase 8 del módulo 2! Hoy veremos «Riesgos del comercio P2P y cómo protegerte». El sueldo cubre primero comida, vivienda, cuotas y reserva; el capital P2P nunca sale de un pago que vence pronto. Una transferencia puede demorarse, un tipo de cambio moverse, una cuenta entrar en revisión o una contraparte intentar engañarte. Vamos a reconocer señales de pausa y proteger el patrimonio antes, durante y después de cada orden.",
-   "board": "<div class='big'>Riesgos del comercio P2P y cómo protegerte</div><div class='concepts'><span data-at='2'>Necesidades protegidas</span><span data-at='3'>Excedente limitado</span><span data-at='4'>Riesgo por etapa</span></div>"
+   "say": "¡Bienvenido a la clase 8 del módulo 2! Hoy veremos «Riesgos del comercio P2P y cómo protegerte».  Esta clase continúa lo que trabajamos en «Plataformas P2P y rotación de capital». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.El sueldo cubre primero comida, vivienda, cuotas y reserva; el capital P2P nunca sale de un pago que vence pronto. Una transferencia puede demorarse, un tipo de cambio moverse, una cuenta entrar en revisión o una contraparte intentar engañarte. Vamos a reconocer señales de pausa y proteger el patrimonio antes, durante y después de cada orden.",
+   "board": "<div class='big' data-at='0'>Riesgos del comercio P2P y cómo protegerte</div><div class='concepts'><span data-at='2'>Necesidades protegidas</span><span data-at='3'>Excedente limitado</span><span data-at='4'>Riesgo por etapa</span></div>"
   },
   {
    "title": "Contraparte y titular del pago",
    "say": "La orden indica quién compra, quién vende y qué cuenta debe enviar o recibir el pago. Si una persona pide pagar desde una cuenta distinta o cambiar el beneficiario, no aceptes una excepción informal. Un tercero puede reclamar el movimiento y dejar tu saldo bloqueado aunque la orden pareciera terminada. Comprueba titular y método con las reglas de la plataforma; cancela o disputa dentro del canal oficial.",
-   "board": "<div class='big'>Contraparte y titular del pago</div><div class='concepts'><span data-at='0'>Titular verificado</span><span data-at='1'>Cuenta ajena → detener</span><span data-at='3'>Conservar la orden</span></div>"
+   "board": "<div class='big' data-at='0'>Contraparte y titular del pago</div><div class='concepts'><span data-at='0'>Titular verificado</span><span data-at='1'>Cuenta ajena → detener</span><span data-at='3'>Conservar la orden</span></div>"
   },
   {
    "title": "Una captura no es dinero recibido",
    "say": "El comprador envía una imagen de transferencia por ochocientos córdobas y pide liberar el activo de inmediato. En la cuenta bancaria no aparece ningún abono, así que la captura no demuestra liquidación. No pulses liberar; revisa el saldo directamente, espera el plazo indicado y abre una disputa si corresponde. Nunca compartas claves para que la contraparte supuestamente acelere el depósito.",
-   "board": "<div class='big'>Una captura no es dinero recibido</div><div class='concepts'><span data-at='0'>Captura ≠ abono</span><span data-at='1'>Cuenta propia</span><span data-at='3'>No liberar</span></div>"
+   "board": "<div class='big' data-at='0'>Una captura no es dinero recibido</div><div class='concepts'><span data-at='0'>Captura ≠ abono</span><span data-at='1'>Cuenta propia</span><span data-at='3'>No liberar</span></div>"
   },
   {
    "title": "Custodia y disputa tienen límites",
    "say": "El mecanismo de custodia puede retener el activo durante una orden y ayudar a resolver evidencia presentada por ambas partes. No sustituye al banco ni revierte automáticamente una transferencia externa, un error de cuenta o una obligación legal. Lee qué pruebas acepta, cuánto tarda la revisión y qué fondos quedan bloqueados mientras se decide. Si el soporte oficial no responde o la regla es confusa, no abras nuevas órdenes para recuperar lo perdido.",
-   "board": "<div class='big'>Custodia y disputa tienen límites</div><div class='concepts'><span data-at='0'>Activo retenido</span><span data-at='1'>Revisión de pruebas</span><span data-at='3'>Sin garantía de reembolso</span></div>"
+   "board": "<div class='big' data-at='0'>Custodia y disputa tienen límites</div><div class='concepts'><span data-at='0'>Activo retenido</span><span data-at='1'>Revisión de pruebas</span><span data-at='3'>Sin garantía de reembolso</span></div>"
   },
   {
    "title": "Pérdida por cambio de precio",
    "say": "Una prueba de mil córdobas puede perder valor durante la espera aunque el cálculo inicial mostrara un margen positivo. Una caída de uno por ciento equivale a diez córdobas; sumando cuatro córdobas de cargos, el escenario pierde catorce córdobas. Eso supera varios ciclos hipotéticos de dos córdobas con ochenta y uno centavos y puede consumir el dinero reservado para otras metas si se usó salario comprometido. Define la pérdida máxima antes de operar y cierra el experimento al alcanzarla.",
-   "board": "<div class='big'>Pérdida por cambio de precio</div><div class='concepts'><span data-at='0'>C$1,000 × −1% = −C$10</span><span data-at='1'>−C$4 cargos = −C$14</span><span data-at='3'>Pérdida límite previa</span></div>"
+   "board": "<div class='big' data-at='0'>Pérdida por cambio de precio</div><div class='concepts'><span data-at='0'>C$1,000 × −1% = −C$10</span><span data-at='1'>−C$4 cargos = −C$14</span><span data-at='3'>Pérdida límite previa</span></div>"
   },
   {
    "title": "Revisión bancaria o bloqueo",
    "say": "Una entidad puede retrasar un depósito, solicitar comprobantes o limitar temporalmente una cuenta. No envíes pagos adicionales a quien prometa desbloquear fondos ni uses cuentas alternas para eludir una revisión. Guarda número de caso y habla con el banco y la plataforma mediante sus canales verificados. Mantén el dinero de gastos mensuales fuera de la actividad para poder cubrir obligaciones durante una demora.",
-   "board": "<div class='big'>Revisión bancaria o bloqueo</div><div class='concepts'><span data-at='0'>Revisión</span><span data-at='1'>Canal verificado</span><span data-at='3'>Gastos esenciales separados</span></div>"
+   "board": "<div class='big' data-at='0'>Revisión bancaria o bloqueo</div><div class='concepts'><span data-at='0'>Revisión</span><span data-at='1'>Canal verificado</span><span data-at='3'>Gastos esenciales separados</span></div>"
   },
   {
    "title": "Proteger identidad y acceso",
    "say": "Usa una contraseña única, autenticación de dos factores y un equipo que controles para operar. Un supuesto soporte no necesita tu código de acceso, frase de recuperación o control remoto del teléfono. Verifica el dominio antes de iniciar sesión y evita enlaces enviados por una contraparte. Si compartiste un dato, cambia credenciales, cierra sesiones y contacta soporte y banco cuanto antes.",
-   "board": "<div class='big'>Proteger identidad y acceso</div><div class='concepts'><span data-at='0'>Clave única</span><span data-at='1'>Código privado</span><span data-at='3'>Dominio verificado</span></div>"
+   "board": "<div class='big' data-at='0'>Proteger identidad y acceso</div><div class='concepts'><span data-at='0'>Clave única</span><span data-at='1'>Código privado</span><span data-at='3'>Dominio verificado</span></div>"
   },
   {
    "title": "Documentar y resolver una disputa",
    "say": "Conserva ID de orden, cotización, hora, método de pago y mensajes dentro de la plataforma. No edites capturas ni publiques datos personales; presenta evidencia original por el formulario oficial. Describe hechos y monto con claridad, y evita negociar una devolución por fuera mientras el caso está abierto. Registra el desenlace y pausa hasta entender qué falló y si el proceso se permite.",
-   "board": "<div class='big'>Documentar y resolver una disputa</div><div class='concepts'><span data-at='0'>Orden y hora</span><span data-at='1'>Evidencia original</span><span data-at='3'>Disputa dentro del canal</span></div>"
+   "board": "<div class='big' data-at='0'>Documentar y resolver una disputa</div><div class='concepts'><span data-at='0'>Orden y hora</span><span data-at='1'>Evidencia original</span><span data-at='3'>Disputa dentro del canal</span></div>"
   },
   {
    "title": "Reglas, origen de fondos e impuestos",
    "say": "Verifica que la actividad y los proveedores de pago estén permitidos en tu país y bajo tus condiciones de cuenta. No uses dinero de otra persona ni fragmentes transferencias para ocultar origen o evitar límites. Mantén un registro de compras, ventas, tarifas y comprobantes para consultar obligaciones fiscales locales. Si no puedes demostrar procedencia o explicar el tratamiento, detente y busca orientación profesional.",
-   "board": "<div class='big'>Reglas, origen de fondos e impuestos</div><div class='concepts'><span data-at='0'>Actividad permitida</span><span data-at='1'>Origen verificable</span><span data-at='3'>Registro y consulta</span></div>"
+   "board": "<div class='big' data-at='0'>Reglas, origen de fondos e impuestos</div><div class='concepts'><span data-at='0'>Actividad permitida</span><span data-at='1'>Origen verificable</span><span data-at='3'>Registro y consulta</span></div>"
   },
   {
    "title": "Protocolo ante una anomalía",
    "say": "Si el monto, el titular, el banco o la instrucción no coincide, pausa sin liberar ni enviar otro pago. Captura el estado de la orden sin exponer claves y verifica la cuenta directamente. Contacta soporte oficial; si hay un movimiento no autorizado, avisa al banco por su canal verificado. No aceptes una solución que dependa de enviar fondos extra o abandonar la disputa.",
-   "board": "<div class='big'>Protocolo ante una anomalía</div><div class='concepts'><span data-at='0'>Pausar</span><span data-at='1'>Verificar</span><span data-at='3'>Reportar</span></div>"
+   "board": "<div class='big' data-at='0'>Protocolo ante una anomalía</div><div class='concepts'><span data-at='0'>Pausar</span><span data-at='1'>Verificar</span><span data-at='3'>Reportar</span></div>"
   },
   {
    "title": "Caso: el pago no aparece",
    "say": "Con un sueldo neto de dieciocho mil córdobas, Paula reserva primero sus obligaciones y prueba solo con ochocientos córdobas de excedente asumible. La contraparte manda una captura, pero el banco de Paula no muestra el abono y el titular no coincide con la orden. Paula no libera, guarda el ID y la evidencia y abre disputa oficial; el costo de perder la venta es menor que liberar sin fondos. La reserva del hogar queda intacta y ninguna urgencia convierte la captura en dinero confirmado.",
-   "board": "<div class='big'>Caso: el pago no aparece</div><div class='concepts'><span data-at='0'>Excedente C$800</span><span data-at='1'>Titular distinto</span><span data-at='2'>Disputa por canal oficial</span><span data-at='3'>Reserva intacta</span></div>"
+   "board": "<div class='big' data-at='0'>Caso: el pago no aparece</div><div class='concepts'><span data-at='0'>Excedente C$800</span><span data-at='1'>Titular distinto</span><span data-at='2'>Disputa por canal oficial</span><span data-at='3'>Reserva intacta</span></div>"
   },
   {
    "title": "Lista de seguridad antes de repetir",
-   "say": "Confirma origen del capital, reglas locales, contraparte, precio, tarifas y tiempo de retiro. Verifica que el pago esté liquidado en tu cuenta y que el nombre coincida con la orden. Define un monto máximo, una pérdida máxima y un evento que te obliga a parar. Si un control falla, no repitas por recuperar; protege salario, reserva y acceso a tus cuentas.",
-   "board": "<div class='big'>Lista de seguridad antes de repetir</div><div class='concepts'><span data-at='0'>Capital asumible</span><span data-at='1'>Fondos confirmados</span><span data-at='3'>Límite y pausa</span></div>"
+   "say": "Confirma origen del capital, reglas locales, contraparte, precio, tarifas y tiempo de retiro. Verifica que el pago esté liquidado en tu cuenta y que el nombre coincida con la orden. Define un monto máximo, una pérdida máxima y un evento que te obliga a parar. Si un control falla, no repitas por recuperar; protege salario, reserva y acceso a tus cuentas. En la siguiente clase conectaremos esta base con «Diversificar y automatizar tu ahorro». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Lista de seguridad antes de repetir</div><div class='concepts'><span data-at='0'>Capital asumible</span><span data-at='1'>Fondos confirmados</span><span data-at='3'>Límite y pausa</span></div><div class='insight' data-at='5'>Siguiente: Diversificar y automatizar tu ahorro</div>"
   }
  ],
  "questions": [

@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Qué significa diversificar",
-   "say": "¡Bienvenido a la clase 5 del módulo 3! Hoy veremos «Diversificación y correlación». Partimos de una situación concreta: Una cartera de 1,000 dólares en una sola acción concentra el riesgo; cuatro posiciones de 250 reducen concentración, pero no eliminan caídas compartidas. Al terminar, podrás distribuir exposición entre fuentes de riesgo y explicar por qué activos que se mueven juntos no diversifican mucho. Repartir capital entre fuentes de riesgo distintas reduce dependencia de un solo resultado, pero no elimina el riesgo de mercado. La diversificación reduce el peso de un evento específico, pero no impide que varios activos caigan al mismo tiempo. No cuentes posiciones parecidas como diversificación suficiente. Revisa fuentes de riesgo, sectores, países y monedas con una medida coherente.",
-   "board": "<div class='big'>Diversificación y correlación</div><div class='concepts'><span data-at='7'>Diversificar reduce concentración</span><span data-at='7'>no todo riesgo</span></div>"
+   "say": "¡Bienvenido a la clase 5 del módulo 3! Hoy veremos «Diversificación y correlación».  Esta clase continúa lo que trabajamos en «Fondos indexados y ETF». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Una cartera de 1,000 dólares en una sola acción concentra el riesgo; cuatro posiciones de 250 reducen concentración, pero no eliminan caídas compartidas. Al terminar, podrás distribuir exposición entre fuentes de riesgo y explicar por qué activos que se mueven juntos no diversifican mucho. Repartir capital entre fuentes de riesgo distintas reduce dependencia de un solo resultado, pero no elimina el riesgo de mercado. La diversificación reduce el peso de un evento específico, pero no impide que varios activos caigan al mismo tiempo. No cuentes posiciones parecidas como diversificación suficiente. Revisa fuentes de riesgo, sectores, países y monedas con una medida coherente.",
+   "board": "<div class='big' data-at='0'>Diversificación y correlación</div><div class='concepts'><span data-at='7'>Diversificar reduce concentración</span><span data-at='7'>no todo riesgo</span></div>"
   },
   {
    "title": "Concentración",
    "say": "Empecemos por el concepto. Una cartera muy dependiente de una empresa o sector puede caer por un evento específico, incluso si el mercado general se mantiene.",
-   "board": "<div class='big'>Concentración</div><div class='insight'>Mide qué parte depende de una fuente</div>"
+   "board": "<div class='big' data-at='0'>Concentración</div><div class='insight' data-at='1'>Mide qué parte depende de una fuente</div>"
   },
   {
    "title": "Correlación",
    "say": "Con esa base, observemos una distinción importante. La correlación describe cómo se mueven dos activos en un periodo; cambia y no garantiza protección futura. Una caída temporal puede sentirse como una pérdida definitiva y una subida reciente puede parecer permanente. Antes de actuar, vuelve a tu objetivo y a las razones registradas. No tomes decisiones por presión, publicaciones virales o temor a quedarte fuera.",
-   "board": "<div class='big'>Correlación</div><div class='insight'>Correlación histórica no es garantía</div>"
+   "board": "<div class='big' data-at='0'>Correlación</div><div class='insight' data-at='1'>Correlación histórica no es garantía</div>"
   },
   {
    "title": "Caso: cuatro posiciones",
    "say": "Ahora veamos cómo se calcula. Repartir 1,000 dólares en cuatro posiciones de 250 reduce la exposición a una sola, pero si todas dependen del mismo sector, siguen concentradas. Al sustituir los datos, el cálculo queda así: 4 × $250 = $1,000; mira riesgos compartidos.",
-   "board": "<div class='big'>Caso: cuatro posiciones</div><div class='formula' data-at='2'>4 × $250 = $1,000; mira riesgos compartidos</div>"
+   "board": "<div class='big' data-at='0'>Caso: cuatro posiciones</div><div class='formula' data-at='2'>4 × $250 = $1,000; mira riesgos compartidos</div>"
   },
   {
    "title": "Diversificar por región",
    "say": "Sigamos el proceso con los datos del caso. Países distintos pueden tener ciclos y monedas distintos, aunque crisis globales pueden afectar varios a la vez. La promesa de retorno alto, fijo y sin riesgo no es evidencia. Verifica la licencia en el registro oficial, la identidad legal, la custodia y las reglas de retiro. No envíes fondos a una billetera indicada por un desconocido ni pagues para desbloquear una supuesta ganancia.",
-   "board": "<div class='big'>Diversificar por región</div><div class='insight'>Región y moneda añaden exposiciones</div>"
+   "board": "<div class='big' data-at='0'>Diversificar por región</div><div class='insight' data-at='4'>Región y moneda añaden exposiciones</div>"
   },
   {
    "title": "Diversificar por clase",
    "say": "El resultado por sí solo no cuenta toda la historia. Acciones, bonos y efectivo reaccionan a factores distintos; su combinación depende de objetivo, plazo y capacidad de pérdida.",
-   "board": "<div class='big'>Diversificar por clase</div><div class='insight'>Combina solo lo que comprendes</div>"
+   "board": "<div class='big' data-at='0'>Diversificar por clase</div><div class='insight' data-at='0'>Combina solo lo que comprendes</div>"
   },
   {
    "title": "Falsas diversificaciones",
    "say": "Comparemos las opciones con el mismo criterio. Muchos fondos pueden poseer las mismas empresas. Revisa posiciones superpuestas y exposición total antes de contar cada producto como una fuente nueva. Cuando compares una alternativa, conserva el cálculo, la fuente y la fecha. Separa dato observado de hipótesis y vuelve a comprobar los cargos antes de ejecutar. Si no puedes responder una pregunta importante, deja la decisión pendiente en vez de improvisar.",
-   "board": "<div class='big'>Falsas diversificaciones</div><div class='insight'>Más productos no siempre son más diversificación</div>"
+   "board": "<div class='big' data-at='0'>Falsas diversificaciones</div><div class='insight' data-at='5'>Más productos no siempre son más diversificación</div>"
   },
   {
    "title": "Rebalanceo",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Rebalancear vuelve a una asignación objetivo, pero puede generar cargos, impuestos o ventas. Define frecuencia o umbrales antes de hacerlo.",
-   "board": "<div class='big'>Rebalanceo</div><div class='insight'>Regla de rebalanceo escrita y revisable</div>"
+   "board": "<div class='big' data-at='0'>Rebalanceo</div><div class='insight' data-at='2'>Regla de rebalanceo escrita y revisable</div>"
   },
   {
    "title": "Costo de complejidad",
    "say": "Pongamos este razonamiento a prueba con un caso. Más activos aumentan seguimiento y posibilidad de errores. Busca la diversificación necesaria, no una colección difícil de explicar. No llames inversión a cualquier compra que esperas revender. Pregunta qué activo o flujo puede producir valor, quién lo respalda y qué condiciones podrían impedir recuperar el capital. Si no puedes explicarlo con palabras sencillas, pausa y estudia antes de comprometer dinero.",
-   "board": "<div class='big'>Costo de complejidad</div><div class='insight'>Simplicidad también reduce errores</div>"
+   "board": "<div class='big' data-at='0'>Costo de complejidad</div><div class='insight' data-at='1'>Simplicidad también reduce errores</div>"
   },
   {
    "title": "Escenario adverso",
    "say": "Hay una confusión frecuente que conviene despejar. Comprueba qué ocurriría si varias posiciones caen al mismo tiempo. Si el plan falla, reduce concentración o reconsidera el riesgo.",
-   "board": "<div class='big'>Escenario adverso</div><div class='insight'>Prueba una caída conjunta</div>"
+   "board": "<div class='big' data-at='0'>Escenario adverso</div><div class='insight' data-at='2'>Prueba una caída conjunta</div>"
   },
   {
    "title": "No depender de una sola apuesta",
    "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, del excedente mensual de mil córdobas, David decide no concentrarlo todo en una empresa que conoce por redes sociales. Compara exposición por sector, región, moneda y tipo de activo, incluyendo el ingreso que ya depende de su empleo local. Una pérdida de doscientos córdobas en una posición concentrada pesa más que si cada exposición tiene un límite razonable, aunque varias inversiones puedan caer juntas. Diversificar ayuda a manejar concentraciones; no garantiza ganancias ni sustituye estudiar cada producto.",
-   "board": "<div class='big'>No depender de una sola apuesta</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$1,000 → sectores | regiones | monedas</div><div class='concepts'><span data-at='2'>Limitar concentración</span><span data-at='2'>Revisar correlación</span><span data-at='2'>Aceptar riesgo residual</span></div><div class='insight' data-at='3'>Diversificación no elimina caídas generales</div>"
+   "board": "<div class='big' data-at='0'>No depender de una sola apuesta</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$1,000 → sectores | regiones | monedas</div><div class='concepts'><span data-at='2'>Limitar concentración</span><span data-at='2'>Revisar correlación</span><span data-at='2'>Aceptar riesgo residual</span></div><div class='insight' data-at='3'>Diversificación no elimina caídas generales</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Diversifica por factores de riesgo y verifica superposiciones. La medida más útil se ajusta al objetivo y no promete evitar pérdidas.",
-   "board": "<div class='big'>Cierre</div><div class='insight'>Reparte riesgos de forma intencional</div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Diversifica por factores de riesgo y verifica superposiciones. La medida más útil se ajusta al objetivo y no promete evitar pérdidas. En la siguiente clase conectaremos esta base con «Horizonte temporal y objetivos». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='insight' data-at='2'>Reparte riesgos de forma intencional</div><div class='insight' data-at='4'>Siguiente: Horizonte temporal y objetivos</div>"
   }
  ],
  "questions": [

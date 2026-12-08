@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Mapa de entrega",
-   "say": "¡Bienvenido a la clase 7 del módulo 4! Hoy veremos «Entrega y automatización». Partimos de una situación concreta: Un flujo automatizado confirma pago, envía acceso y ofrece un contacto de soporte; si falla una integración, registra el incidente y permite resolverlo. Al terminar, podrás diseñar pagos, acceso, bienvenida, actualización, soporte, privacidad y recuperación para una entrega confiable y con intervención humana cuando se necesite. Dibuja pago, confirmación, acceso, bienvenida, uso, soporte y cancelación. Cada etapa debe tener responsable y respuesta ante fallo. Automatiza tareas repetidas después de entender el proceso manual. Un flujo de pago, acceso, bienvenida y soporte debe tener confirmaciones y una salida para excepciones. Si una integración falla, la persona necesita una manera clara de pedir ayuda y recuperar acceso.",
-   "board": "<div class='big'>Entrega y automatización</div><div class='insight'>De pago a resultado y soporte</div>"
+   "say": "¡Bienvenido a la clase 7 del módulo 4! Hoy veremos «Entrega y automatización».  Esta clase continúa lo que trabajamos en «Precio y propuesta de valor». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Un flujo automatizado confirma pago, envía acceso y ofrece un contacto de soporte; si falla una integración, registra el incidente y permite resolverlo. Al terminar, podrás diseñar pagos, acceso, bienvenida, actualización, soporte, privacidad y recuperación para una entrega confiable y con intervención humana cuando se necesite. Dibuja pago, confirmación, acceso, bienvenida, uso, soporte y cancelación. Cada etapa debe tener responsable y respuesta ante fallo. Automatiza tareas repetidas después de entender el proceso manual. Un flujo de pago, acceso, bienvenida y soporte debe tener confirmaciones y una salida para excepciones. Si una integración falla, la persona necesita una manera clara de pedir ayuda y recuperar acceso.",
+   "board": "<div class='big' data-at='0'>Entrega y automatización</div><div class='insight' data-at='7'>De pago a resultado y soporte</div>"
   },
   {
    "title": "Automatiza lo estable",
    "say": "Empecemos por el concepto. Automatiza tareas repetidas solo después de comprobarlas manualmente. Un error automatizado puede afectar a muchos clientes a la vez.",
-   "board": "<div class='big'>Automatiza lo estable</div><div class='insight'>Automatiza lo probado</div>"
+   "board": "<div class='big' data-at='0'>Automatiza lo estable</div><div class='insight' data-at='1'>Automatiza lo probado</div>"
   },
   {
    "title": "Acceso",
    "say": "Con esa base, observemos una distinción importante. Envía acceso a la cuenta correcta y permite recuperar contraseña sin exponer credenciales. Evita compartir enlaces privados públicamente. El soporte y las devoluciones son parte del producto. Define plazos de respuesta realistas, una forma de reportar problemas y un proceso de reembolso acorde con la ley local. Usa las dudas repetidas para mejorar instrucciones, pero no publiques datos de clientes.",
-   "board": "<div class='big'>Acceso</div><div class='insight'>Acceso seguro y recuperable</div>"
+   "board": "<div class='big' data-at='0'>Acceso</div><div class='insight' data-at='1'>Acceso seguro y recuperable</div>"
   },
   {
    "title": "Caso de fallo",
    "say": "Ahora veamos cómo se calcula. Si falla el correo de acceso, registra el pago, confirma identidad de forma prudente y ofrece una solución humana.",
-   "board": "<div class='big'>Caso de fallo</div><div class='flow'><span data-at='1'>Error</span><span data-at='1'>aviso</span><span data-at='1'>recuperación</span></div>"
+   "board": "<div class='big' data-at='0'>Caso de fallo</div><div class='flow'><span data-at='1'>Error</span><span data-at='1'>aviso</span><span data-at='1'>recuperación</span></div>"
   },
   {
    "title": "Pagos",
    "say": "Sigamos el proceso con los datos del caso. Usa proveedor confiable y confirma estados por integración oficial. No guardes datos de tarjetas si no es necesario ni permitido. Mide pocos indicadores conectados con la hipótesis: activación, uso, pago, reembolso y recomendación voluntaria. Define su fórmula y periodo. Si una métrica sube pero también suben quejas o devoluciones, investiga antes de llamarlo éxito.",
-   "board": "<div class='big'>Pagos</div><div class='insight'>No almacenes datos de pago innecesarios</div>"
+   "board": "<div class='big' data-at='0'>Pagos</div><div class='insight' data-at='3'>No almacenes datos de pago innecesarios</div>"
   },
   {
    "title": "Privacidad",
    "say": "El resultado por sí solo no cuenta toda la historia. Informa qué datos recoges, para qué y por cuánto tiempo. Limita acceso de equipo y proveedores.",
-   "board": "<div class='big'>Privacidad</div><div class='concepts'><span data-at='2'>Finalidad</span><span data-at='2'>acceso y retención</span></div>"
+   "board": "<div class='big' data-at='0'>Privacidad</div><div class='concepts'><span data-at='2'>Finalidad</span><span data-at='2'>acceso y retención</span></div>"
   },
   {
    "title": "Soporte humano",
    "say": "Comparemos las opciones con el mismo criterio. Define horario, tiempos de respuesta y casos que requieren revisión. No prometas disponibilidad permanente si no puedes cumplir. Un producto digital entrega información, herramientas o acceso mediante tecnología; no significa que sea fácil de vender ni que no tenga costos. El valor surge cuando resuelve un problema concreto para personas identificables y puede entregarse de forma confiable.",
-   "board": "<div class='big'>Soporte humano</div><div class='insight'>Expectativas de soporte realistas</div>"
+   "board": "<div class='big' data-at='0'>Soporte humano</div><div class='insight' data-at='4'>Expectativas de soporte realistas</div>"
   },
   {
    "title": "Pruebas del flujo",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Simula pago exitoso, rechazo, reembolso, duplicado y cancelación antes de lanzar.",
-   "board": "<div class='big'>Pruebas del flujo</div><div class='insight'>Prueba éxito y excepciones</div>"
+   "board": "<div class='big' data-at='0'>Pruebas del flujo</div><div class='insight' data-at='1'>Prueba éxito y excepciones</div>"
   },
   {
    "title": "Actualizaciones",
    "say": "Pongamos este razonamiento a prueba con un caso. Avisa cambios de acceso, archivos o funciones; conserva instrucciones actuales y una versión alternativa si el servicio falla. Una entrevista sirve para aprender de experiencias reales, no para presionar a alguien a elogiar tu idea. Pregunta por la última vez que ocurrió el problema, el costo de la solución actual y qué intentó la persona. Registra frases y patrones, protegiendo sus datos.",
-   "board": "<div class='big'>Actualizaciones</div><div class='insight'>Documentación mantenida</div>"
+   "board": "<div class='big' data-at='0'>Actualizaciones</div><div class='insight' data-at='4'>Documentación mantenida</div>"
   },
   {
    "title": "Métricas operativas",
    "say": "Hay una confusión frecuente que conviene despejar. Mide entregas completadas, errores, tiempo de respuesta y reembolsos. Define periodos y no ocultes incidencias.",
-   "board": "<div class='big'>Métricas operativas</div><div class='insight'>Calidad además de velocidad</div>"
+   "board": "<div class='big' data-at='0'>Métricas operativas</div><div class='insight' data-at='2'>Calidad además de velocidad</div>"
   },
   {
    "title": "Automatizar después de comprobar",
    "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, con ventas pequeñas, Diego dedica cuatro horas semanales a enviar archivos y responder dudas. Una herramienta de trescientos córdobas mensuales solo conviene si reduce tareas medibles sin crear fallas que dañen al cliente. Prueba con una orden y una devolución ficticias; conserva un canal humano y una copia de los registros. Si el ahorro de tiempo no compensa el costo o la herramienta expone datos, cancela y vuelve al proceso simple.",
-   "board": "<div class='big'>Automatizar después de comprobar</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='insight' data-at='1'>Costo C$300/mes ↔ horas realmente ahorradas</div><div class='concepts'><span data-at='2'>Probar</span><span data-at='2'>Auditar entrega</span><span data-at='2'>Mantener salida manual</span></div><div class='insight' data-at='3'>Automatización con reversa y control</div>"
+   "board": "<div class='big' data-at='0'>Automatizar después de comprobar</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='insight' data-at='1'>Costo C$300/mes ↔ horas realmente ahorradas</div><div class='concepts'><span data-at='2'>Probar</span><span data-at='2'>Auditar entrega</span><span data-at='2'>Mantener salida manual</span></div><div class='insight' data-at='3'>Automatización con reversa y control</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Una buena automatización ahorra pasos sin dejar sola a la persona. Revisa fallos y conserva un canal de ayuda.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='2'>Automatiza tareas</span><span data-at='2'>conserva atención</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Una buena automatización ahorra pasos sin dejar sola a la persona. Revisa fallos y conserva un canal de ayuda. En la siguiente clase conectaremos esta base con «Atraer tráfico». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='concepts'><span data-at='2'>Automatiza tareas</span><span data-at='2'>conserva atención</span></div><div class='insight' data-at='4'>Siguiente: Atraer tráfico</div>"
   }
  ],
  "questions": [

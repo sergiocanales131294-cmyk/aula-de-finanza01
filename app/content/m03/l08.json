@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Comisión porcentual",
-   "say": "¡Bienvenido a la clase 8 del módulo 3! Hoy veremos «Costos, comisiones e impuestos al invertir». Partimos de una situación concreta: En 10,000 dólares, una comisión anual de 1 por ciento equivale a 100 dólares por año antes de otros cargos y rendimientos. Al terminar, podrás comparar costos explícitos e implícitos, impuestos locales, cambio de moneda, rotación y resultado neto a distintos plazos. Una comisión anual porcentual se calcula sobre el saldo sujeto al cargo. Confirma si se cobra además de costos de transacción. El costo total incluye administración, transacción, custodia, cambio de moneda, impuestos y tiempo. Compara cifras netas y consulta obligaciones locales. Un cargo pequeño que se repite durante muchos años puede reducir el capital, aunque no aparezca destacado en la publicidad.",
-   "board": "<div class='big'>Costos, comisiones e impuestos al invertir</div><div class='insight'>Tasa aplicada al saldo y periodo</div>"
+   "say": "¡Bienvenido a la clase 8 del módulo 3! Hoy veremos «Costos, comisiones e impuestos al invertir».  Esta clase continúa lo que trabajamos en «Psicología del inversionista». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: En 10,000 dólares, una comisión anual de 1 por ciento equivale a 100 dólares por año antes de otros cargos y rendimientos. Al terminar, podrás comparar costos explícitos e implícitos, impuestos locales, cambio de moneda, rotación y resultado neto a distintos plazos. Una comisión anual porcentual se calcula sobre el saldo sujeto al cargo. Confirma si se cobra además de costos de transacción. El costo total incluye administración, transacción, custodia, cambio de moneda, impuestos y tiempo. Compara cifras netas y consulta obligaciones locales. Un cargo pequeño que se repite durante muchos años puede reducir el capital, aunque no aparezca destacado en la publicidad.",
+   "board": "<div class='big' data-at='0'>Costos, comisiones e impuestos al invertir</div><div class='insight' data-at='4'>Tasa aplicada al saldo y periodo</div>"
   },
   {
    "title": "Costos de compra y venta",
    "say": "Empecemos por el concepto. Diferenciales, corretaje y conversión reducen el capital invertido. Revisa monto mínimo y forma de cobro.",
-   "board": "<div class='big'>Costos de compra y venta</div><div class='insight'>Costo de entrada y salida</div>"
+   "board": "<div class='big' data-at='0'>Costos de compra y venta</div><div class='insight' data-at='2'>Costo de entrada y salida</div>"
   },
   {
    "title": "Caso de comisión",
    "say": "Con esa base, observemos una distinción importante. Una comisión de 1 por ciento sobre 10,000 dólares equivale a 100 al año antes de otras tarifas. Al sustituir los datos, el cálculo queda así: $10,000 × 1% = $100/año. Una política escrita ayuda a seguir un proceso durante subidas y caídas. Define propósito, horizonte, liquidez, límites de riesgo, diversificación y frecuencia de revisión. No hace falta predecir cada noticia: establece con anticipación qué cambios justificarían una decisión.",
-   "board": "<div class='big'>Caso de comisión</div><div class='formula' data-at='2'>$10,000 × 1% = $100/año</div>"
+   "board": "<div class='big' data-at='0'>Caso de comisión</div><div class='formula' data-at='2'>$10,000 × 1% = $100/año</div>"
   },
   {
    "title": "Efecto acumulado",
    "say": "Ahora veamos cómo se calcula. Un costo repetido reduce el capital que permanece invertido. Compara escenarios netos en el mismo horizonte.",
-   "board": "<div class='big'>Efecto acumulado</div><div class='insight'>Repite el cálculo durante el plazo</div>"
+   "board": "<div class='big' data-at='0'>Efecto acumulado</div><div class='insight' data-at='2'>Repite el cálculo durante el plazo</div>"
   },
   {
    "title": "Impuestos",
    "say": "Sigamos el proceso con los datos del caso. Ganancias, dividendos e intereses pueden tener tratamientos diferentes. Consulta fuentes oficiales y asesoría local; no existe una regla fiscal universal. La inversión es una decisión dentro de un plan financiero, no un sustituto de presupuesto o reserva. Protege necesidades y obligaciones cercanas primero. Tu resultado real depende de aportes, costos, impuestos, mercados, conducta y tiempo; ninguna clase elimina esa incertidumbre.",
-   "board": "<div class='big'>Impuestos</div><div class='insight'>Impuesto depende del ingreso y jurisdicción</div>"
+   "board": "<div class='big' data-at='0'>Impuestos</div><div class='insight' data-at='5'>Impuesto depende del ingreso y jurisdicción</div>"
   },
   {
    "title": "Rotación",
    "say": "El resultado por sí solo no cuenta toda la historia. Comprar y vender con frecuencia agrega cargos, impuestos potenciales y decisiones. Evalúa si cada operación responde a una regla documentada.",
-   "board": "<div class='big'>Rotación</div><div class='insight'>Más transacciones pueden elevar costos</div>"
+   "board": "<div class='big' data-at='0'>Rotación</div><div class='insight' data-at='2'>Más transacciones pueden elevar costos</div>"
   },
   {
    "title": "Cambio de moneda",
    "say": "Comparemos las opciones con el mismo criterio. La conversión puede añadir tarifas y exposición cambiaria. Incluye ambas al calcular el resultado en la moneda de tu meta. Todo rendimiento esperado debe leerse junto al riesgo de pérdida, el plazo y la posibilidad de retirar. Compara alternativas con la misma moneda y horizonte; una tasa mayor no significa automáticamente una decisión mejor ni apropiada para cada persona.",
-   "board": "<div class='big'>Cambio de moneda</div><div class='insight'>Comisión más variación de tipo de cambio</div>"
+   "board": "<div class='big' data-at='0'>Cambio de moneda</div><div class='insight' data-at='4'>Comisión más variación de tipo de cambio</div>"
   },
   {
    "title": "Conflictos de interés",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Pregunta si quien recomienda recibe comisiones, incentivos o pagos por dirigir tu inversión a un producto.",
-   "board": "<div class='big'>Conflictos de interés</div><div class='insight'>Pregunta quién cobra y por qué</div>"
+   "board": "<div class='big' data-at='0'>Conflictos de interés</div><div class='insight' data-at='1'>Pregunta quién cobra y por qué</div>"
   },
   {
    "title": "Comparar costo neto",
    "say": "Pongamos este razonamiento a prueba con un caso. Compara los documentos de costos, no solo una cifra publicitaria. Revisa gastos del fondo, custodia, negociación e impuestos. Una cartera indexada intenta seguir una regla o índice; no elimina caídas ni garantiza que el índice sea adecuado. Lee metodología, concentración, moneda, domicilio, custodio y costo total. El nombre ETF describe un formato de negociación, no una garantía de seguridad.",
-   "board": "<div class='big'>Comparar costo neto</div><div class='insight'>Compara mismo monto y periodo</div>"
+   "board": "<div class='big' data-at='0'>Comparar costo neto</div><div class='insight' data-at='1'>Compara mismo monto y periodo</div>"
   },
   {
    "title": "Caso de resultado neto",
    "say": "Hay una confusión frecuente que conviene despejar. Si un fondo produce 300 dólares antes de cargos y los costos suman 100, quedan 200 antes de impuestos y otras variaciones. Al sustituir los datos, el cálculo queda así: $300 − $100 = $200 antes de impuestos.",
-   "board": "<div class='big'>Caso de resultado neto</div><div class='formula' data-at='2'>$300 − $100 = $200 antes de impuestos</div>"
+   "board": "<div class='big' data-at='0'>Caso de resultado neto</div><div class='formula' data-at='2'>$300 − $100 = $200 antes de impuestos</div>"
   },
   {
    "title": "Comparar comisiones netas",
    "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, con diez mil córdobas de capital a largo plazo, Elena compara un costo anual de uno por ciento con otro de cero coma veinte por ciento. El primero cobra cien córdobas al año y el segundo veinte córdobas; la diferencia de ochenta córdobas se acumularía si se repitiera, antes de otros cargos. También mira impuestos locales, diferencial, custodia y el costo de retirar, sin asumir que la tasa más baja dará mejor resultado. Guarda la fuente y la fecha de cada tarifa: cambian entre intermediarios y productos.",
-   "board": "<div class='big'>Comparar comisiones netas</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$10,000 × (1.00% − 0.20%) = C$80/año</div><div class='concepts'><span data-at='2'>Comisión A C$100</span><span data-at='2'>Comisión B C$20</span><span data-at='2'>Comparar costo total</span></div><div class='insight' data-at='3'>La tarifa no es el rendimiento</div>"
+   "board": "<div class='big' data-at='0'>Comparar comisiones netas</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$10,000 × (1.00% − 0.20%) = C$80/año</div><div class='concepts'><span data-at='2'>Comisión A C$100</span><span data-at='2'>Comisión B C$20</span><span data-at='2'>Comparar costo total</span></div><div class='insight' data-at='3'>La tarifa no es el rendimiento</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. El rendimiento relevante es el que queda después de costos y obligaciones aplicables. Verifica las reglas locales antes de tomar decisiones.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='2'>Mira el resultado neto</span><span data-at='2'>no el anuncio</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. El rendimiento relevante es el que queda después de costos y obligaciones aplicables. Verifica las reglas locales antes de tomar decisiones. En la siguiente clase conectaremos esta base con «Estafas y falsas promesas de rentabilidad». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='concepts'><span data-at='2'>Mira el resultado neto</span><span data-at='2'>no el anuncio</span></div><div class='insight' data-at='4'>Siguiente: Estafas y falsas promesas de rentabilidad</div>"
   }
  ],
  "questions": [

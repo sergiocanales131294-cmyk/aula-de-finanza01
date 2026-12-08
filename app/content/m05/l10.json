@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Objetivo de 90 días",
-   "say": "¡Bienvenido a la clase 10 del módulo 5! Hoy veremos «Plan operativo». Partimos de una situación concreta: Un plan trimestral asigna responsable y presupuesto a una prueba de canal, reserva fondos para reembolsos y define una revisión semanal de caja y calidad. Al terminar, podrás convertir la estrategia en un plan de 90 días con responsables, presupuesto, procesos, métricas, cumplimiento y criterios para ajustar o detener. Convierte la estrategia en un resultado observable al final del trimestre y define la línea de partida.",
-   "board": "<div class='big'>Plan operativo (integrador)</div><div class='flow'><span data-at='4'>Meta</span><span data-at='4'>punto de partida</span></div>"
+   "say": "¡Bienvenido a la clase 10 del módulo 5! Hoy veremos «Plan operativo».  Esta clase continúa lo que trabajamos en «Escalar sin perder calidad». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Un plan trimestral asigna responsable y presupuesto a una prueba de canal, reserva fondos para reembolsos y define una revisión semanal de caja y calidad. Al terminar, podrás convertir la estrategia en un plan de 90 días con responsables, presupuesto, procesos, métricas, cumplimiento y criterios para ajustar o detener. Convierte la estrategia en un resultado observable al final del trimestre y define la línea de partida.",
+   "board": "<div class='big' data-at='0'>Plan operativo (integrador)</div><div class='flow'><span data-at='4'>Meta</span><span data-at='4'>punto de partida</span></div>"
   },
   {
    "title": "Tres hitos",
    "say": "Empecemos por el concepto. Divide el periodo en preparación, prueba y revisión para detectar desvíos antes del cierre.",
-   "board": "<div class='big'>Tres hitos</div><div class='flow'><span data-at='1'>Días 1–30</span><span data-at='1'>31–60</span><span data-at='1'>61–90</span></div>"
+   "board": "<div class='big' data-at='0'>Tres hitos</div><div class='flow'><span data-at='1'>Días 1–30</span><span data-at='1'>31–60</span><span data-at='1'>61–90</span></div>"
   },
   {
    "title": "Responsables",
    "say": "Con esa base, observemos una distinción importante. Cada tarea necesita una persona que la ejecute y otra forma de escalar una decisión bloqueada. Cada hito de noventa días debe convertirse en una tarea visible, una persona responsable y una evidencia fechada. El presupuesto incluye operación y contingencia; una campaña sin reserva para devoluciones puede consumir el dinero de obligaciones prioritarias.",
-   "board": "<div class='big'>Responsables</div><div class='flow'><span data-at='2'>Tarea</span><span data-at='2'>responsable</span><span data-at='3'>fecha</span></div>"
+   "board": "<div class='big' data-at='0'>Responsables</div><div class='flow'><span data-at='2'>Tarea</span><span data-at='2'>responsable</span><span data-at='3'>fecha</span></div>"
   },
   {
    "title": "Presupuesto",
    "say": "Ahora veamos cómo se calcula. Separa costos de lanzamiento, operación, cobros, soporte y reserva para reembolsos.",
-   "board": "<div class='big'>Presupuesto</div><div class='formula' data-at='1'>Presupuesto = costo + margen de contingencia</div>"
+   "board": "<div class='big' data-at='0'>Presupuesto</div><div class='formula' data-at='1'>Presupuesto = costo + margen de contingencia</div>"
   },
   {
    "title": "Proceso de venta",
    "say": "Sigamos el proceso con los datos del caso. Dibuja cómo una persona conoce, evalúa, paga y recibe el producto; prueba cada traspaso. En un plan trimestral, los días uno a treinta preparan la prueba; del treinta y uno al sesenta se observa su operación; del sesenta y uno al noventa se revisan resultados y obligaciones. Cada hito necesita responsable, fecha y evidencia.",
-   "board": "<div class='big'>Proceso de venta</div><div class='flow'><span data-at='1'>recibe</span><span data-at='3'>Descubre</span><span data-at='3'>compra</span></div>"
+   "board": "<div class='big' data-at='0'>Proceso de venta</div><div class='flow'><span data-at='1'>recibe</span><span data-at='3'>Descubre</span><span data-at='3'>compra</span></div>"
   },
   {
    "title": "Control de caja",
    "say": "El resultado por sí solo no cuenta toda la historia. Proyecta entradas y salidas semanales y conserva efectivo para obligaciones próximas.",
-   "board": "<div class='big'>Control de caja</div><div class='flow'><span data-at='1'>Saldo inicial</span><span data-at='1'>entradas − salidas</span></div>"
+   "board": "<div class='big' data-at='0'>Control de caja</div><div class='flow'><span data-at='1'>Saldo inicial</span><span data-at='1'>entradas − salidas</span></div>"
   },
   {
    "title": "Métrica de avance",
    "say": "Comparemos las opciones con el mismo criterio. Selecciona una medida por hito con denominador, fuente y fecha de corte.",
-   "board": "<div class='big'>Métrica de avance</div><div class='flow'><span data-at='1'>Indicador</span><span data-at='1'>fuente</span><span data-at='1'>periodo</span></div>"
+   "board": "<div class='big' data-at='0'>Métrica de avance</div><div class='flow'><span data-at='1'>Indicador</span><span data-at='1'>fuente</span><span data-at='1'>periodo</span></div>"
   },
   {
    "title": "Cumplimiento y permisos",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Lista requisitos de venta, privacidad, impuestos y propiedad intelectual que correspondan al producto y lugar.",
-   "board": "<div class='big'>Cumplimiento y permisos</div><div class='flow'><span data-at='1'>Requisito</span><span data-at='1'>autoridad</span><span data-at='1'>vencimiento</span></div>"
+   "board": "<div class='big' data-at='0'>Cumplimiento y permisos</div><div class='flow'><span data-at='1'>Requisito</span><span data-at='1'>autoridad</span><span data-at='1'>vencimiento</span></div>"
   },
   {
    "title": "Prueba de canal",
    "say": "Pongamos este razonamiento a prueba con un caso. Asigna tope de gasto y criterio de éxito antes de iniciar la campaña. El presupuesto debe reservar efectivo para costos, cobros tardíos y reembolsos. Define de antemano qué resultado justifica continuar y qué deterioro exige pausar. Así la decisión final responde a datos y calidad, no a la inversión ya gastada.",
-   "board": "<div class='big'>Prueba de canal</div><div class='insight'>Experimento: presupuesto y umbral</div>"
+   "board": "<div class='big' data-at='0'>Prueba de canal</div><div class='insight' data-at='2'>Experimento: presupuesto y umbral</div>"
   },
   {
    "title": "Riesgo operativo",
    "say": "Hay una confusión frecuente que conviene despejar. Define qué harás si falla el proveedor, se retrasa el cobro o aumenta el soporte.",
-   "board": "<div class='big'>Riesgo operativo</div><div class='flow'><span data-at='1'>Riesgo</span><span data-at='1'>respuesta</span><span data-at='1'>responsable</span></div>"
+   "board": "<div class='big' data-at='0'>Riesgo operativo</div><div class='flow'><span data-at='1'>Riesgo</span><span data-at='1'>respuesta</span><span data-at='1'>responsable</span></div>"
   },
   {
    "title": "De sueldo a patrimonio sin saltarse pasos",
    "say": "Con dieciocho mil córdobas netos, Elena cubre gastos, elimina atrasos y completa una reserva antes de ampliar su negocio o invertir. Si un mes el negocio deja dos mil córdobas netos después de costos y obligaciones, asigna quinientos córdobas a reserva del negocio, quinientos córdobas a formación y mil córdobas a una meta patrimonial de largo plazo. Los aportes y ganancias reinvertidas pueden crecer con el tiempo, pero también pueden bajar; no se compromete dinero de gastos próximos. Cada mes reconcilia, revisa el riesgo y decide si reinvierte, retira o pausa según resultados cobrados.",
-   "board": "<div class='big'>De sueldo a patrimonio sin saltarse pasos</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$2,000 netos → C$500 reserva + C$500 formación + C$1,000 meta</div><div class='concepts'><span data-at='2'>Primero caja y obligaciones</span><span data-at='2'>Después reinversión</span><span data-at='2'>Riesgo y fecha por escrito</span></div><div class='insight' data-at='3'>Patrimonio crece con excedente sostenible, no con promesas</div>"
+   "board": "<div class='big' data-at='0'>De sueldo a patrimonio sin saltarse pasos</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$2,000 netos → C$500 reserva + C$500 formación + C$1,000 meta</div><div class='concepts'><span data-at='2'>Primero caja y obligaciones</span><span data-at='2'>Después reinversión</span><span data-at='2'>Riesgo y fecha por escrito</span></div><div class='insight' data-at='3'>Patrimonio crece con excedente sostenible, no con promesas</div>"
   },
   {
    "title": "Primeros siete días",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Empieza con una tarea verificable, una fecha y una cifra base; reserva la revisión del primer viernes.",
-   "board": "<div class='big'>Primeros siete días</div><div class='flow'><span data-at='1'>Acción</span><span data-at='1'>fecha</span><span data-at='1'>evidencia</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Empieza con una tarea verificable, una fecha y una cifra base; reserva la revisión del primer viernes. En la siguiente clase conectaremos esta base con «Por qué existen las estructuras legales». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Primeros siete días</div><div class='flow'><span data-at='1'>Acción</span><span data-at='1'>fecha</span><span data-at='1'>evidencia</span></div><div class='insight' data-at='3'>Siguiente: Por qué existen las estructuras legales</div>"
   }
  ],
  "questions": [

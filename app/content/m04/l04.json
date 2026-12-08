@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Guía o plantilla",
-   "say": "¡Bienvenido a la clase 4 del módulo 4! Hoy veremos «Tipos de productos digitales». Partimos de una situación concreta: Una plantilla de 15 dólares puede servir para una tarea puntual; un software de 15 dólares al mes exige mantenimiento y soporte continuo. Al terminar, podrás comparar guías, cursos, plantillas, software, comunidades y servicios productizados según problema, uso, soporte y habilidades necesarias. Una guía sirve para instrucciones; una plantilla facilita ejecutar una tarea repetida. Considera actualización y accesibilidad. Validar reduce incertidumbre, pero una encuesta o una lista de espera no garantiza ventas. Define qué señal observarás antes de empezar: una reserva legítima, una prueba completada o un pago autorizado. Explica condiciones, precio y reembolso con claridad.",
-   "board": "<div class='big'>Tipos de productos digitales</div><div class='insight'>Formato depende de la tarea</div>"
+   "say": "¡Bienvenido a la clase 4 del módulo 4! Hoy veremos «Tipos de productos digitales».  Esta clase continúa lo que trabajamos en «Validar antes de construir». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Una plantilla de 15 dólares puede servir para una tarea puntual; un software de 15 dólares al mes exige mantenimiento y soporte continuo. Al terminar, podrás comparar guías, cursos, plantillas, software, comunidades y servicios productizados según problema, uso, soporte y habilidades necesarias. Una guía sirve para instrucciones; una plantilla facilita ejecutar una tarea repetida. Considera actualización y accesibilidad. Validar reduce incertidumbre, pero una encuesta o una lista de espera no garantiza ventas. Define qué señal observarás antes de empezar: una reserva legítima, una prueba completada o un pago autorizado. Explica condiciones, precio y reembolso con claridad.",
+   "board": "<div class='big' data-at='0'>Tipos de productos digitales</div><div class='insight' data-at='4'>Formato depende de la tarea</div>"
   },
   {
    "title": "Curso",
    "say": "Empecemos por el concepto. Un curso organiza enseñanza y práctica. Calcula producción, actualización, soporte, accesibilidad y expectativas de resultados. La práctica convierte información en aprendizaje observable.",
-   "board": "<div class='big'>Curso</div><div class='insight'>Contenido y apoyo son parte del producto</div>"
+   "board": "<div class='big' data-at='0'>Curso</div><div class='insight' data-at='3'>Contenido y apoyo son parte del producto</div>"
   },
   {
    "title": "Software",
    "say": "Con esa base, observemos una distinción importante. Software puede automatizar una tarea, pero implica seguridad, errores, compatibilidad, mantenimiento y soporte continuo. El precio debe reflejar el valor percibido, los costos, el soporte, el mercado y la capacidad de pago del público. Una cifra baja no corrige una propuesta débil. Prueba una hipótesis transparente y explica qué incluye, qué no incluye y cómo se cancela.",
-   "board": "<div class='big'>Software</div><div class='insight'>Software requiere mantenimiento</div>"
+   "board": "<div class='big' data-at='0'>Software</div><div class='insight' data-at='1'>Software requiere mantenimiento</div>"
   },
   {
    "title": "Suscripción",
    "say": "Ahora veamos cómo se calcula. Una suscripción promete acceso durante un periodo y exige valor continuo, cancelación clara y gestión de renovaciones.",
-   "board": "<div class='big'>Suscripción</div><div class='insight'>Recurrencia requiere valor recurrente</div>"
+   "board": "<div class='big' data-at='0'>Suscripción</div><div class='insight' data-at='1'>Recurrencia requiere valor recurrente</div>"
   },
   {
    "title": "Comunidad",
    "say": "Sigamos el proceso con los datos del caso. Una comunidad depende de moderación, seguridad, normas y actividad. No es ingreso pasivo ni funciona sin cuidado. Conserva el mismo periodo y segmento al comparar los resultados para que la diferencia sea interpretable. El tráfico es la llegada de personas; no es por sí mismo demanda ni ingreso. Mide fuentes, visitas relevantes, acciones y compras autorizadas. Respeta consentimiento, privacidad y reglas de cada canal. No compres listas ni prometas resultados que el producto no controla.",
-   "board": "<div class='big'>Comunidad</div><div class='insight'>Moderación y seguridad importan</div>"
+   "board": "<div class='big' data-at='0'>Comunidad</div><div class='insight' data-at='1'>Moderación y seguridad importan</div>"
   },
   {
    "title": "Servicio productizado",
    "say": "El resultado por sí solo no cuenta toda la historia. Un servicio acotado estandariza alcance y precio sin eliminar trabajo humano. Define entregables, tiempos y exclusiones.",
-   "board": "<div class='big'>Servicio productizado</div><div class='concepts'><span data-at='1'>Estandariza el alcance</span><span data-at='2'>no ocultes esfuerzo</span></div>"
+   "board": "<div class='big' data-at='0'>Servicio productizado</div><div class='concepts'><span data-at='1'>Estandariza el alcance</span><span data-at='2'>no ocultes esfuerzo</span></div>"
   },
   {
    "title": "Comparación de costos",
    "say": "Comparemos las opciones con el mismo criterio. Una plantilla de 15 dólares y software de 15 al mes no son equivalentes: cambian soporte, actualización y permanencia. Un lanzamiento responsable tiene alcance, fecha, presupuesto, responsable y criterio de pausa. Explica a quién sirve, qué problema resuelve y qué evidencia respalda la propuesta. No uses testimonios inventados, escasez falsa ni contadores que presionen a comprar.",
-   "board": "<div class='big'>Comparación de costos</div><div class='concepts'><span data-at='1'>Plantilla · $15 una vez</span><span data-at='1'>Software · $15 cada mes</span><span data-at='1'>Soporte y actualización</span></div>"
+   "board": "<div class='big' data-at='0'>Comparación de costos</div><div class='concepts'><span data-at='1'>Plantilla · $15 una vez</span><span data-at='1'>Software · $15 cada mes</span><span data-at='1'>Soporte y actualización</span></div>"
   },
   {
    "title": "Accesibilidad",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Considera subtítulos, navegación, contraste, idioma y dispositivos usados por el público; la accesibilidad amplía uso y reduce barreras.",
-   "board": "<div class='big'>Accesibilidad</div><div class='insight'>Diseña para distintos dispositivos y capacidades</div>"
+   "board": "<div class='big' data-at='0'>Accesibilidad</div><div class='insight' data-at='1'>Diseña para distintos dispositivos y capacidades</div>"
   },
   {
    "title": "Complejidad",
    "say": "Pongamos este razonamiento a prueba con un caso. Elige el formato más simple que resuelva la tarea. Añadir funciones aumenta pruebas, privacidad, costo y soporte. Un negocio digital debe poder sostener costos, soporte, seguridad y obligaciones fiscales y legales. El lanzamiento no termina al publicar una página. Revisa resultados reales, escucha a clientes y decide si mejorar, cambiar el enfoque o detener una propuesta que no resuelve el problema.",
-   "board": "<div class='big'>Complejidad</div><div class='insight'>Menos complejidad cuando basta</div>"
+   "board": "<div class='big' data-at='0'>Complejidad</div><div class='insight' data-at='5'>Menos complejidad cuando basta</div>"
   },
   {
    "title": "Prueba de formato",
    "say": "Hay una confusión frecuente que conviene despejar. Muestra una versión pequeña y observa si la persona completa su tarea. Pregunta qué falta y qué sobra.",
-   "board": "<div class='big'>Prueba de formato</div><div class='concepts'><span data-at='2'>Prueba uso</span><span data-at='2'>no solo opinión</span></div>"
+   "board": "<div class='big' data-at='0'>Prueba de formato</div><div class='concepts'><span data-at='2'>Prueba uso</span><span data-at='2'>no solo opinión</span></div>"
   },
   {
    "title": "Elegir formato por costo y capacidad",
    "say": "Con dieciocho mil córdobas de sueldo, Marcos puede probar un servicio de asesoría o una guía descargable, pero dispone de dos horas semanales. El servicio exige tiempo por cliente; el archivo digital cuesta menos por entrega, aunque necesita soporte y actualizaciones. Compara margen, horas, devoluciones y privacidad antes de elegir; no endeudes el hogar para automatizar algo sin ventas. El formato debe servir al problema y a tu capacidad real, no a una imagen de ingreso pasivo.",
-   "board": "<div class='big'>Elegir formato por costo y capacidad</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>Servicio: horas por cliente | Digital: soporte y mantenimiento</div><div class='concepts'><span data-at='2'>Tiempo disponible</span><span data-at='2'>Costo de entrega</span><span data-at='2'>Calidad y reembolso</span></div><div class='insight' data-at='3'>Digital no significa costo cero</div>"
+   "board": "<div class='big' data-at='0'>Elegir formato por costo y capacidad</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>Servicio: horas por cliente | Digital: soporte y mantenimiento</div><div class='concepts'><span data-at='2'>Tiempo disponible</span><span data-at='2'>Costo de entrega</span><span data-at='2'>Calidad y reembolso</span></div><div class='insight' data-at='3'>Digital no significa costo cero</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Escoge formato por problema, capacidades y mantenimiento. Explica requisitos, duración, cancelación y soporte antes de cobrar.",
-   "board": "<div class='big'>Cierre</div><div class='insight'>Formato sostenible y transparente</div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Escoge formato por problema, capacidades y mantenimiento. Explica requisitos, duración, cancelación y soporte antes de cobrar. En la siguiente clase conectaremos esta base con «Crear tu producto mínimo viable». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='insight' data-at='1'>Formato sostenible y transparente</div><div class='insight' data-at='4'>Siguiente: Crear tu producto mínimo viable</div>"
   }
  ],
  "questions": [

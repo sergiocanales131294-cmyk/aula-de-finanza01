@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Moneda de la venta",
-   "say": "¡Bienvenido a la clase 3 del módulo 5! Hoy veremos «Cobros internacionales y pasarelas de pago». Partimos de una situación concreta: Una venta de 100 dólares tiene 3 dólares de tarifa y un tipo de cambio que debe confirmarse antes de registrar cuánto recibe el negocio. Al terminar, podrás comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. Registra el precio mostrado, la moneda cobrada y la moneda que finalmente llega a la cuenta.",
-   "board": "<div class='big'>Cobros internacionales y pasarelas de pago</div><div class='insight'>Precio cobrado ≠ monto liquidado</div>"
+   "say": "¡Bienvenido a la clase 3 del módulo 5! Hoy veremos «Cobros internacionales y pasarelas de pago».  Esta clase continúa lo que trabajamos en «El embudo de ventas». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Una venta de 100 dólares tiene 3 dólares de tarifa y un tipo de cambio que debe confirmarse antes de registrar cuánto recibe el negocio. Al terminar, podrás comparar disponibilidad, monedas, tarifas, liquidación, contracargos, reembolsos y requisitos de verificación de proveedores de pago. Registra el precio mostrado, la moneda cobrada y la moneda que finalmente llega a la cuenta.",
+   "board": "<div class='big' data-at='0'>Cobros internacionales y pasarelas de pago</div><div class='insight' data-at='4'>Precio cobrado ≠ monto liquidado</div>"
   },
   {
    "title": "Tarifa del proveedor",
    "say": "Empecemos por el concepto. Una venta de 100 dólares con una tarifa de 3 deja 97 antes de conversión, retenciones o cargos adicionales. Al sustituir los datos, el cálculo queda así: 100 − 3 = 97 USD.",
-   "board": "<div class='big'>Tarifa del proveedor</div><div class='formula' data-at='2'>100 − 3 = 97 USD</div>"
+   "board": "<div class='big' data-at='0'>Tarifa del proveedor</div><div class='formula' data-at='2'>100 − 3 = 97 USD</div>"
   },
   {
    "title": "Tipo de cambio",
    "say": "Con esa base, observemos una distinción importante. Si el proveedor convierte moneda, identifica tasa, fecha, margen cambiario y momento en que fija el valor. El procesador puede mostrar una operación autorizada antes de que el banco reciba el dinero. Registra por separado cobro, comisión, conversión, retención y depósito; conciliar esos momentos evita inflar ventas disponibles y permite explicar cada diferencia.",
-   "board": "<div class='big'>Tipo de cambio</div><div class='formula' data-at='3'>Monto local = neto × tipo de cambio</div>"
+   "board": "<div class='big' data-at='0'>Tipo de cambio</div><div class='formula' data-at='3'>Monto local = neto × tipo de cambio</div>"
   },
   {
    "title": "Tiempo de liquidación",
    "say": "Ahora veamos cómo se calcula. La autorización confirma una operación, pero la liquidación puede ocurrir días después y afectar el efectivo disponible.",
-   "board": "<div class='big'>Tiempo de liquidación</div><div class='flow'><span data-at='1'>Autorizado</span><span data-at='1'>pendiente</span><span data-at='1'>liquidado</span></div>"
+   "board": "<div class='big' data-at='0'>Tiempo de liquidación</div><div class='flow'><span data-at='1'>Autorizado</span><span data-at='1'>pendiente</span><span data-at='1'>liquidado</span></div>"
   },
   {
    "title": "Reembolsos y contracargos",
    "say": "Sigamos el proceso con los datos del caso. Reserva el costo de devoluciones y revisa quién retiene fondos cuando existe una disputa. En una venta de cien dólares, una tarifa de tres deja noventa y siete antes del cambio de moneda, retenciones o retiro. El importe autorizado todavía puede estar pendiente; la fecha de liquidación determina cuándo el negocio puede utilizar los fondos.",
-   "board": "<div class='big'>Reembolsos y contracargos</div><div class='formula' data-at='3'>Venta neta = cobro − devolución − cargos</div>"
+   "board": "<div class='big' data-at='0'>Reembolsos y contracargos</div><div class='formula' data-at='3'>Venta neta = cobro − devolución − cargos</div>"
   },
   {
    "title": "Disponibilidad por país",
    "say": "El resultado por sí solo no cuenta toda la historia. Confirma que el proveedor permita abrir cuenta, recibir pagos y retirar fondos desde el país del negocio.",
-   "board": "<div class='big'>Disponibilidad por país</div><div class='flow'><span data-at='1'>País</span><span data-at='1'>moneda</span><span data-at='1'>método de retiro</span></div>"
+   "board": "<div class='big' data-at='0'>Disponibilidad por país</div><div class='flow'><span data-at='1'>País</span><span data-at='1'>moneda</span><span data-at='1'>método de retiro</span></div>"
   },
   {
    "title": "Verificación y documentos",
    "say": "Comparemos las opciones con el mismo criterio. Prepara identidad, domicilio, beneficiarios y evidencia comercial coherente con la actividad declarada.",
-   "board": "<div class='big'>Verificación y documentos</div><div class='flow'><span data-at='1'>Identidad</span><span data-at='1'>actividad</span><span data-at='1'>origen</span></div>"
+   "board": "<div class='big' data-at='0'>Verificación y documentos</div><div class='flow'><span data-at='1'>Identidad</span><span data-at='1'>actividad</span><span data-at='1'>origen</span></div>"
   },
   {
    "title": "Conciliar cada cobro",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Vincula pedido, tarifa, liquidación y depósito; registra fecha y moneda para no contar dos veces una venta.",
-   "board": "<div class='big'>Conciliar cada cobro</div><div class='insight'>Pedido ↔ pasarela ↔ banco</div>"
+   "board": "<div class='big' data-at='0'>Conciliar cada cobro</div><div class='insight' data-at='1'>Pedido ↔ pasarela ↔ banco</div>"
   },
   {
    "title": "Comparar costo total",
    "say": "Pongamos este razonamiento a prueba con un caso. Compara porcentaje, cargo fijo, conversión, tiempo de liquidación, reservas y soporte bajo el mismo monto de venta. Compara proveedores con la misma venta hipotética y registra tarifa porcentual, cargo fijo, tipo de cambio, plazo de liquidación, reserva y política de contracargos. Una tasa anunciada baja puede terminar costando más si añade conversión o dificulta recuperar el dinero.",
-   "board": "<div class='big'>Comparar costo total</div><div class='insight'>Costo total por venta</div>"
+   "board": "<div class='big' data-at='0'>Comparar costo total</div><div class='insight' data-at='2'>Costo total por venta</div>"
   },
   {
    "title": "Prueba antes de lanzar",
    "say": "Hay una confusión frecuente que conviene despejar. Haz una transacción de prueba de bajo monto y sigue el recorrido hasta el banco, incluido un reembolso controlado.",
-   "board": "<div class='big'>Prueba antes de lanzar</div><div class='flow'><span data-at='1'>Prueba</span><span data-at='1'>liquidación</span><span data-at='1'>conciliación</span></div>"
+   "board": "<div class='big' data-at='0'>Prueba antes de lanzar</div><div class='flow'><span data-at='1'>Prueba</span><span data-at='1'>liquidación</span><span data-at='1'>conciliación</span></div>"
   },
   {
    "title": "Cobro internacional neto",
    "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, el producto de Marta genera una venta equivalente a mil córdobas, pero el proveedor de pagos y la conversión aplican cargos. Con una comisión hipotética de cinco por ciento y veinte córdobas de conversión, recibe novecientos treinta córdobas antes de impuestos y devoluciones. Compara liquidación, moneda, contracargo, plazo y documentos; una cifra anunciada no es el dinero final en la cuenta. Usa el canal permitido en tu país y comunica al cliente el precio total y la política de reembolso.",
-   "board": "<div class='big'>Cobro internacional neto</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$1,000 − C$50 − C$20 = C$930</div><div class='concepts'><span data-at='2'>Tarifa hipotética 5%</span><span data-at='2'>Conversión C$20</span><span data-at='2'>Confirmar fecha de abono</span></div><div class='insight' data-at='3'>Tarifas varían por proveedor y país</div>"
+   "board": "<div class='big' data-at='0'>Cobro internacional neto</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$1,000 − C$50 − C$20 = C$930</div><div class='concepts'><span data-at='2'>Tarifa hipotética 5%</span><span data-at='2'>Conversión C$20</span><span data-at='2'>Confirmar fecha de abono</span></div><div class='insight' data-at='3'>Tarifas varían por proveedor y país</div>"
   },
   {
    "title": "Lista operativa",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Guarda condiciones, contactos de soporte y pasos para reconciliar, reembolsar y cambiar de proveedor.",
-   "board": "<div class='big'>Lista operativa</div><div class='insight'>Procedimiento documentado</div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Guarda condiciones, contactos de soporte y pasos para reconciliar, reembolsar y cambiar de proveedor. En la siguiente clase conectaremos esta base con «Contabilidad básica de tu negocio». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Lista operativa</div><div class='insight' data-at='1'>Procedimiento documentado</div><div class='insight' data-at='3'>Siguiente: Contabilidad básica de tu negocio</div>"
   }
  ],
  "questions": [

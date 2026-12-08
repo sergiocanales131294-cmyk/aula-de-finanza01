@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Resultado esperado",
-   "say": "¡Bienvenido a la clase 7 del módulo 5! Hoy veremos «Contratar y delegar». Partimos de una situación concreta: Una persona externa entrega cinco diseños por 250 dólares, con alcance, fechas, licencia de uso y aceptación acordados por escrito. Al terminar, podrás definir resultados, autoridad, presupuesto, comunicación y controles al asignar trabajo; distinguir empleo y contratación conforme a la ley aplicable. Describe el entregable verificable, no solo una lista de horas o actividades.",
-   "board": "<div class='big'>Contratar y delegar</div><div class='flow'><span data-at='2'>criterio de aceptación</span><span data-at='4'>Resultado</span></div>"
+   "say": "¡Bienvenido a la clase 7 del módulo 5! Hoy veremos «Contratar y delegar».  Esta clase continúa lo que trabajamos en «Herramientas y automatización». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Una persona externa entrega cinco diseños por 250 dólares, con alcance, fechas, licencia de uso y aceptación acordados por escrito. Al terminar, podrás definir resultados, autoridad, presupuesto, comunicación y controles al asignar trabajo; distinguir empleo y contratación conforme a la ley aplicable. Describe el entregable verificable, no solo una lista de horas o actividades.",
+   "board": "<div class='big' data-at='0'>Contratar y delegar</div><div class='flow'><span data-at='2'>criterio de aceptación</span><span data-at='4'>Resultado</span></div>"
   },
   {
    "title": "Alcance y límites",
    "say": "Empecemos por el concepto. Especifica qué incluye, qué no incluye, cuántas revisiones hay y qué cambios requieren nuevo acuerdo.",
-   "board": "<div class='big'>Alcance y límites</div><div class='insight'>Incluye / excluye / revisiones</div>"
+   "board": "<div class='big' data-at='0'>Alcance y límites</div><div class='insight' data-at='1'>Incluye / excluye / revisiones</div>"
   },
   {
    "title": "Precio y calendario",
    "say": "Con esa base, observemos una distinción importante. El acuerdo por cinco diseños a 250 dólares equivale a 50 por diseño si todos tienen el mismo alcance. Al sustituir los datos, el cálculo queda así: $250 ÷ 5 = $50 por diseño. El precio por pieza sirve solo si las piezas tienen esfuerzo y alcance comparables. Un cambio de alcance, más revisiones o uso comercial distinto puede requerir otro acuerdo; deja esos supuestos visibles antes de aceptar el calendario.",
-   "board": "<div class='big'>Precio y calendario</div><div class='formula' data-at='2'>$250 ÷ 5 = $50 por diseño</div>"
+   "board": "<div class='big' data-at='0'>Precio y calendario</div><div class='formula' data-at='2'>$250 ÷ 5 = $50 por diseño</div>"
   },
   {
    "title": "Hitos de entrega",
    "say": "Ahora veamos cómo se calcula. Divide el trabajo en fechas y entregas parciales para detectar retrasos antes del vencimiento final.",
-   "board": "<div class='big'>Hitos de entrega</div><div class='flow'><span data-at='1'>Borrador</span><span data-at='1'>revisión</span><span data-at='1'>entrega</span></div>"
+   "board": "<div class='big' data-at='0'>Hitos de entrega</div><div class='flow'><span data-at='1'>Borrador</span><span data-at='1'>revisión</span><span data-at='1'>entrega</span></div>"
   },
   {
    "title": "Responsabilidades",
    "say": "Sigamos el proceso con los datos del caso. Define qué información proporciona cada parte, quién responde y quién aprueba el resultado. Doscientos cincuenta dólares por cinco diseños equivalen a cincuenta por pieza solo si alcance, dificultad y derechos son comparables. Define entregables, fechas, revisiones, aprobación y licencia por escrito; el precio total no explica qué recibe cada parte.",
-   "board": "<div class='big'>Responsabilidades</div><div class='flow'><span data-at='3'>Responsable</span><span data-at='3'>fecha</span><span data-at='3'>aprobación</span></div>"
+   "board": "<div class='big' data-at='0'>Responsabilidades</div><div class='flow'><span data-at='3'>Responsable</span><span data-at='3'>fecha</span><span data-at='3'>aprobación</span></div>"
   },
   {
    "title": "Derechos y licencias",
    "say": "El resultado por sí solo no cuenta toda la historia. Acuerda quién conserva derechos, qué licencia se concede y cuándo ocurre la transferencia, según ley aplicable.",
-   "board": "<div class='big'>Derechos y licencias</div><div class='flow'><span data-at='1'>Autoría</span><span data-at='1'>licencia</span><span data-at='1'>uso</span></div>"
+   "board": "<div class='big' data-at='0'>Derechos y licencias</div><div class='flow'><span data-at='1'>Autoría</span><span data-at='1'>licencia</span><span data-at='1'>uso</span></div>"
   },
   {
    "title": "Clasificación laboral",
    "say": "Comparemos las opciones con el mismo criterio. La relación depende de hechos, control y normas locales; el nombre del contrato no decide por sí solo.",
-   "board": "<div class='big'>Clasificación laboral</div><div class='insight'>Hechos de trabajo antes de etiqueta</div>"
+   "board": "<div class='big' data-at='0'>Clasificación laboral</div><div class='insight' data-at='1'>Hechos de trabajo antes de etiqueta</div>"
   },
   {
    "title": "Calidad y aceptación",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Prueba el entregable con criterios acordados y registra correcciones concretas en vez de comentarios vagos.",
-   "board": "<div class='big'>Calidad y aceptación</div><div class='flow'><span data-at='1'>Criterio</span><span data-at='1'>prueba</span><span data-at='1'>aceptación</span></div>"
+   "board": "<div class='big' data-at='0'>Calidad y aceptación</div><div class='flow'><span data-at='1'>Criterio</span><span data-at='1'>prueba</span><span data-at='1'>aceptación</span></div>"
   },
   {
    "title": "Pago y evidencia",
    "say": "Pongamos este razonamiento a prueba con un caso. Relaciona cada pago con hito completado, factura o recibo y aprobación documentada. Acordar resultados no elimina obligaciones laborales o fiscales. La clasificación depende de hechos y legislación local, no solo del nombre del contrato. Si hay duda, confirma la norma con una fuente oficial o asesoría competente antes de iniciar la relación.",
-   "board": "<div class='big'>Pago y evidencia</div><div class='insight'>Pago ↔ hito ↔ comprobante</div>"
+   "board": "<div class='big' data-at='0'>Pago y evidencia</div><div class='insight' data-at='1'>Pago ↔ hito ↔ comprobante</div>"
   },
   {
    "title": "Delegar sin perder control",
    "say": "Hay una confusión frecuente que conviene despejar. Entrega autoridad suficiente para el trabajo y conserva acceso a documentos, resultados y decisiones críticas.",
-   "board": "<div class='big'>Delegar sin perder control</div><div class='flow'><span data-at='1'>Autonomía</span><span data-at='1'>límites claros</span></div>"
+   "board": "<div class='big' data-at='0'>Delegar sin perder control</div><div class='flow'><span data-at='1'>Autonomía</span><span data-at='1'>límites claros</span></div>"
   },
   {
    "title": "Contratar sin ahogar la caja",
    "say": "Con dieciocho mil córdobas de salario, Jorge evalúa contratar diez horas de apoyo a cien veinte córdobas por hora para su negocio. El costo mensual sería mil doscientos córdobas más cargos aplicables; solo puede comprometerlo si las ventas cobradas y la reserva lo sostienen. Define tarea, horario, calidad, confidencialidad, pago y obligaciones laborales locales antes de delegar. No cuentes una venta esperada como caja disponible para pagar a alguien.",
-   "board": "<div class='big'>Contratar sin ahogar la caja</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>10 horas × C$120 = C$1,200 + obligaciones</div><div class='concepts'><span data-at='2'>Tarea y alcance</span><span data-at='2'>Caja confirmada</span><span data-at='2'>Acuerdo y cumplimiento</span></div><div class='insight' data-at='3'>Primero mide el cuello de botella</div>"
+   "board": "<div class='big' data-at='0'>Contratar sin ahogar la caja</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>10 horas × C$120 = C$1,200 + obligaciones</div><div class='concepts'><span data-at='2'>Tarea y alcance</span><span data-at='2'>Caja confirmada</span><span data-at='2'>Acuerdo y cumplimiento</span></div><div class='insight' data-at='3'>Primero mide el cuello de botella</div>"
   },
   {
    "title": "Decisión de continuidad",
    "say": "Para cerrar, resumamos qué cambia en la práctica. Renueva, ajusta o finaliza según resultados, necesidades y obligaciones laborales aplicables. Si falta aprobar el alcance del siguiente hito, confirma condiciones y calendario antes de autorizar un nuevo pago.",
-   "board": "<div class='big'>Decisión de continuidad</div><div class='insight'>Evaluar antes de renovar</div>"
+   "board": "<div class='big' data-at='0'>Decisión de continuidad</div><div class='insight' data-at='2'>Evaluar antes de renovar</div><div class='insight' data-at='2'>Siguiente: Métricas clave</div>"
   }
  ],
  "questions": [

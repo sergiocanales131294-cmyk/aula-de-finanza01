@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "De idea a producto",
-   "say": "¡Bienvenido a la clase 1 del módulo 4! Hoy veremos «Economía de los productos digitales». Partimos de una situación concreta: Un curso cuesta 600 dólares producirlo y 2 dólares atender cada venta. Con 100 ventas hipotéticas, el costo antes de marketing sería 800 dólares. Al terminar, podrás comprender costos fijos y variables, costo marginal de entrega, distribución, soporte, margen y límites de la idea de escala. Un producto digital transforma conocimiento, contenido o software en una entrega remota; su economía incluye adquisición, soporte y mantenimiento. Un producto digital entrega información, herramientas o acceso mediante tecnología; no significa que sea fácil de vender ni que no tenga costos. El valor surge cuando resuelve un problema concreto para personas identificables y puede entregarse de forma confiable.",
-   "board": "<div class='big'>Economía de los productos digitales</div><div class='insight'>Entrega digital no significa costo cero</div>"
+   "say": "¡Bienvenido a la clase 1 del módulo 4! Hoy veremos «Economía de los productos digitales».  Esta clase continúa lo que trabajamos en «Tu política de inversión». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Un curso cuesta 600 dólares producirlo y 2 dólares atender cada venta. Con 100 ventas hipotéticas, el costo antes de marketing sería 800 dólares. Al terminar, podrás comprender costos fijos y variables, costo marginal de entrega, distribución, soporte, margen y límites de la idea de escala. Un producto digital transforma conocimiento, contenido o software en una entrega remota; su economía incluye adquisición, soporte y mantenimiento. Un producto digital entrega información, herramientas o acceso mediante tecnología; no significa que sea fácil de vender ni que no tenga costos. El valor surge cuando resuelve un problema concreto para personas identificables y puede entregarse de forma confiable.",
+   "board": "<div class='big' data-at='0'>Economía de los productos digitales</div><div class='insight' data-at='6'>Entrega digital no significa costo cero</div>"
   },
   {
    "title": "Costo de creación",
    "say": "Empecemos por el concepto. Cuenta tiempo, herramientas, diseño, pruebas, cumplimiento y mantenimiento inicial, aunque aún no sean pagos en efectivo.",
-   "board": "<div class='big'>Costo de creación</div><div class='insight'>Registra costo de creación y horas</div>"
+   "board": "<div class='big' data-at='0'>Costo de creación</div><div class='insight' data-at='1'>Registra costo de creación y horas</div>"
   },
   {
    "title": "Costo por cliente",
    "say": "Con esa base, observemos una distinción importante. Cada venta puede sumar cobro, almacenamiento, soporte, reembolso y licencias. Calcula costos variables por unidad. Una entrevista sirve para aprender de experiencias reales, no para presionar a alguien a elogiar tu idea. Pregunta por la última vez que ocurrió el problema, el costo de la solución actual y qué intentó la persona. Registra frases y patrones, protegiendo sus datos.",
-   "board": "<div class='big'>Costo por cliente</div><div class='insight'>Costo por venta además de creación</div>"
+   "board": "<div class='big' data-at='0'>Costo por cliente</div><div class='insight' data-at='4'>Costo por venta además de creación</div>"
   },
   {
    "title": "Margen ilustrativo",
    "say": "Ahora veamos cómo se calcula. Un curso cuesta 600 dólares producirlo y 2 por venta; con 100 ventas hipotéticas suma 800 de costo antes de marketing. Al sustituir los datos, el cálculo queda así: $600 + 100 × $2 = $800.",
-   "board": "<div class='big'>Margen ilustrativo</div><div class='formula' data-at='2'>$600 + 100 × $2 = $800</div>"
+   "board": "<div class='big' data-at='0'>Margen ilustrativo</div><div class='formula' data-at='2'>$600 + 100 × $2 = $800</div>"
   },
   {
    "title": "Escala con límites",
    "say": "Sigamos el proceso con los datos del caso. La misma descarga puede atender más personas, pero soporte, infraestructura y adquisición pueden crecer con el volumen. El producto mínimo viable es la versión más pequeña que permite comprobar una hipótesis importante. No significa entregar algo inseguro o incompleto sin advertirlo. Retira funciones que no ayudan a resolver el problema y conserva las necesarias para una experiencia útil.",
-   "board": "<div class='big'>Escala con límites</div><div class='insight'>Más ventas también pueden exigir más soporte</div>"
+   "board": "<div class='big' data-at='0'>Escala con límites</div><div class='insight' data-at='1'>Más ventas también pueden exigir más soporte</div>"
   },
   {
    "title": "Distribución y cobro",
    "say": "El resultado por sí solo no cuenta toda la historia. Plataformas y pasarelas cobran tarifas y pueden retener pagos. Incluye tiempos de liquidación y reglas de reembolso.",
-   "board": "<div class='big'>Distribución y cobro</div><div class='insight'>Incluye cobro y tiempo de liquidación</div>"
+   "board": "<div class='big' data-at='0'>Distribución y cobro</div><div class='insight' data-at='2'>Incluye cobro y tiempo de liquidación</div>"
   },
   {
    "title": "Valor y alternativa",
    "say": "Comparemos las opciones con el mismo criterio. El cliente compara tu producto con tiempo, dinero y soluciones existentes; explica qué mejora y qué no resuelve. Automatiza tareas repetidas después de entender el proceso manual. Un flujo de pago, acceso, bienvenida y soporte debe tener confirmaciones y una salida para excepciones. Si una integración falla, la persona necesita una manera clara de pedir ayuda y recuperar acceso.",
-   "board": "<div class='big'>Valor y alternativa</div><div class='concepts'><span data-at='4'>Propuesta clara</span><span data-at='4'>alternativas</span></div>"
+   "board": "<div class='big' data-at='0'>Valor y alternativa</div><div class='concepts'><span data-at='4'>Propuesta clara</span><span data-at='4'>alternativas</span></div>"
   },
   {
    "title": "Mantenimiento",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Actualiza contenido y seguridad; asigna recursos para reparar errores y atender cambios de plataforma.",
-   "board": "<div class='big'>Mantenimiento</div><div class='insight'>Presupuesta mantenimiento</div>"
+   "board": "<div class='big' data-at='0'>Mantenimiento</div><div class='insight' data-at='1'>Presupuesta mantenimiento</div>"
   },
   {
    "title": "Propiedad intelectual",
    "say": "Pongamos este razonamiento a prueba con un caso. Confirma licencias de imágenes, música, software y materiales de terceros. No reutilices contenido sin permiso. El soporte y las devoluciones son parte del producto. Define plazos de respuesta realistas, una forma de reportar problemas y un proceso de reembolso acorde con la ley local. Usa las dudas repetidas para mejorar instrucciones, pero no publiques datos de clientes.",
-   "board": "<div class='big'>Propiedad intelectual</div><div class='concepts'><span data-at='5'>Usa contenido propio</span><span data-at='5'>autorizado</span></div>"
+   "board": "<div class='big' data-at='0'>Propiedad intelectual</div><div class='concepts'><span data-at='5'>Usa contenido propio</span><span data-at='5'>autorizado</span></div>"
   },
   {
    "title": "Caso de economía",
    "say": "Hay una confusión frecuente que conviene despejar. 100 ventas de un producto de 20 dólares generan 2,000 brutos; resta cobro, devoluciones, adquisición, impuestos y soporte. Al sustituir los datos, el cálculo queda así: 100 × $20 = $2,000 brutos, no utilidad.",
-   "board": "<div class='big'>Caso de economía</div><div class='formula' data-at='2'>100 × $20 = $2,000 brutos, no utilidad</div>"
+   "board": "<div class='big' data-at='0'>Caso de economía</div><div class='formula' data-at='2'>100 × $20 = $2,000 brutos, no utilidad</div>"
   },
   {
    "title": "Probar una idea sin tocar la renta",
    "say": "El sueldo neto de Paula es dieciocho mil córdobas y su presupuesto deja mil córdobas para aprender o validar una idea, separado de la reserva. Antes de pagar una plataforma completa, identifica una tarea que la gente ya intenta resolver y qué alternativa usa hoy. Limita la prueba inicial a trescientos córdobas; el resto sigue disponible para gastos y metas mientras no haya evidencia de demanda. Un producto digital puede escalar, pero también cuesta soporte, cobro, impuestos y mejoras.",
-   "board": "<div class='big'>Probar una idea sin tocar la renta</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='insight' data-at='1'>Presupuesto de prueba C$300 ≤ excedente C$1,000</div><div class='concepts'><span data-at='2'>Problema comprobable</span><span data-at='2'>Prueba pequeña</span><span data-at='2'>Reserva intacta</span></div><div class='insight' data-at='3'>Escalar solo después de aprender</div>"
+   "board": "<div class='big' data-at='0'>Probar una idea sin tocar la renta</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='insight' data-at='1'>Presupuesto de prueba C$300 ≤ excedente C$1,000</div><div class='concepts'><span data-at='2'>Problema comprobable</span><span data-at='2'>Prueba pequeña</span><span data-at='2'>Reserva intacta</span></div><div class='insight' data-at='3'>Escalar solo después de aprender</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Evalúa si el ingreso neto puede sostener desarrollo, adquisición y soporte antes de llamar rentable a una idea.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='1'>Margen</span><span data-at='1'>volumen y servicio en conjunto</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Evalúa si el ingreso neto puede sostener desarrollo, adquisición y soporte antes de llamar rentable a una idea. En la siguiente clase conectaremos esta base con «Encontrar un problema global». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='concepts'><span data-at='1'>Margen</span><span data-at='1'>volumen y servicio en conjunto</span></div><div class='insight' data-at='3'>Siguiente: Encontrar un problema global</div>"
   }
  ],
  "questions": [

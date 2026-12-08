@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Demanda y capacidad",
-   "say": "¡Bienvenido a la clase 9 del módulo 5! Hoy veremos «Escalar sin perder calidad». Partimos de una situación concreta: Los pedidos pasan de 20 a 80 por semana, pero las respuestas de soporte se retrasan. Antes de duplicar publicidad, el equipo mejora el proceso de atención. Al terminar, podrás aumentar capacidad gradualmente mediante procesos, documentación y controles; vigilar caja, soporte, errores, privacidad y dependencia de proveedores. Antes de buscar más pedidos, estima cuántos puedes entregar manteniendo plazo y calidad.",
-   "board": "<div class='big'>Escalar sin perder calidad</div><div class='insight'>Capacidad disponible por semana</div>"
+   "say": "¡Bienvenido a la clase 9 del módulo 5! Hoy veremos «Escalar sin perder calidad».  Esta clase continúa lo que trabajamos en «Métricas clave». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Los pedidos pasan de 20 a 80 por semana, pero las respuestas de soporte se retrasan. Antes de duplicar publicidad, el equipo mejora el proceso de atención. Al terminar, podrás aumentar capacidad gradualmente mediante procesos, documentación y controles; vigilar caja, soporte, errores, privacidad y dependencia de proveedores. Antes de buscar más pedidos, estima cuántos puedes entregar manteniendo plazo y calidad.",
+   "board": "<div class='big' data-at='0'>Escalar sin perder calidad</div><div class='insight' data-at='4'>Capacidad disponible por semana</div>"
   },
   {
    "title": "Cambio de volumen",
    "say": "Empecemos por el concepto. El caso sube de 20 a 80 pedidos semanales: la demanda se multiplica por cuatro, no necesariamente la capacidad. Al sustituir los datos, el cálculo queda así: 80 ÷ 20 = 4×.",
-   "board": "<div class='big'>Cambio de volumen</div><div class='formula' data-at='2'>80 ÷ 20 = 4×</div>"
+   "board": "<div class='big' data-at='0'>Cambio de volumen</div><div class='formula' data-at='2'>80 ÷ 20 = 4×</div>"
   },
   {
    "title": "Encontrar el cuello",
    "say": "Con esa base, observemos una distinción importante. Mide dónde se acumula trabajo: producción, pagos, entrega o soporte. Capacidad no es solo número de pedidos: considera horas de producción, tiempos de proveedores, errores, cobros y soporte posterior. El cuello aparece donde crece la espera o se deteriora la entrega; mide esa etapa antes de sumar volumen.",
-   "board": "<div class='big'>Encontrar el cuello</div><div class='formula' data-at='3'>Cuello = etapa con espera creciente</div>"
+   "board": "<div class='big' data-at='0'>Encontrar el cuello</div><div class='formula' data-at='3'>Cuello = etapa con espera creciente</div>"
   },
   {
    "title": "Estandarizar el proceso",
    "say": "Ahora veamos cómo se calcula. Documenta pasos, criterios y excepciones para que una tarea repetible no dependa de memoria.",
-   "board": "<div class='big'>Estandarizar el proceso</div><div class='flow'><span data-at='1'>Entrada</span><span data-at='1'>proceso</span><span data-at='1'>control</span><span data-at='1'>salida</span></div>"
+   "board": "<div class='big' data-at='0'>Estandarizar el proceso</div><div class='flow'><span data-at='1'>Entrada</span><span data-at='1'>proceso</span><span data-at='1'>control</span><span data-at='1'>salida</span></div>"
   },
   {
    "title": "Proteger calidad",
    "say": "Sigamos el proceso con los datos del caso. Define una muestra de revisión y errores tolerables antes de elevar el volumen. Pasar de veinte a ochenta pedidos semanales multiplica por cuatro la demanda. Antes de aumentar publicidad, mide cuánto tarda producción, entrega y soporte; una cola creciente indica que el sistema no está absorbiendo el volumen previsto.",
-   "board": "<div class='big'>Proteger calidad</div><div class='formula' data-at='3'>Calidad = entregas correctas ÷ total</div>"
+   "board": "<div class='big' data-at='0'>Proteger calidad</div><div class='formula' data-at='3'>Calidad = entregas correctas ÷ total</div>"
   },
   {
    "title": "Caja para crecer",
    "say": "El resultado por sí solo no cuenta toda la historia. Proyecta pagos adelantados, inventario, nómina y tiempo hasta cobrar las ventas adicionales.",
-   "board": "<div class='big'>Caja para crecer</div><div class='formula' data-at='1'>Caja necesaria = salidas antes del cobro</div>"
+   "board": "<div class='big' data-at='0'>Caja para crecer</div><div class='formula' data-at='1'>Caja necesaria = salidas antes del cobro</div>"
   },
   {
    "title": "Soporte al cliente",
    "say": "Comparemos las opciones con el mismo criterio. Calcula casos por pedido y tiempo de respuesta; agrega personal o autoservicio solo si mantiene solución efectiva.",
-   "board": "<div class='big'>Soporte al cliente</div><div class='insight'>Pedidos × tasa de consultas</div>"
+   "board": "<div class='big' data-at='0'>Soporte al cliente</div><div class='insight' data-at='1'>Pedidos × tasa de consultas</div>"
   },
   {
    "title": "Proveedor y continuidad",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Comprueba capacidad del proveedor y alternativa ante retrasos antes de prometer fechas.",
-   "board": "<div class='big'>Proveedor y continuidad</div><div class='flow'><span data-at='1'>Proveedor principal</span><span data-at='1'>respaldo</span></div>"
+   "board": "<div class='big' data-at='0'>Proveedor y continuidad</div><div class='flow'><span data-at='1'>Proveedor principal</span><span data-at='1'>respaldo</span></div>"
   },
   {
    "title": "Experimento gradual",
    "say": "Pongamos este razonamiento a prueba con un caso. Aumenta un canal o volumen en pasos medibles y compara costo, calidad y devoluciones. Escala en incrementos pequeños y define límites de calidad, retrasos, caja y reembolsos. Si una señal rebasa el umbral, pausa la expansión y corrige el cuello de botella. Más pedidos solo crean valor cuando el negocio puede cumplir la promesa.",
-   "board": "<div class='big'>Experimento gradual</div><div class='flow'><span data-at='2'>escala</span><span data-at='4'>Lote pequeño</span><span data-at='4'>medición</span></div>"
+   "board": "<div class='big' data-at='0'>Experimento gradual</div><div class='flow'><span data-at='2'>escala</span><span data-at='4'>Lote pequeño</span><span data-at='4'>medición</span></div>"
   },
   {
    "title": "Señales de pausa",
    "say": "Hay una confusión frecuente que conviene despejar. Pausa si suben errores, retrasos, reembolsos o necesidad de deuda sin margen suficiente.",
-   "board": "<div class='big'>Señales de pausa</div><div class='insight'>Umbral de calidad y caja</div>"
+   "board": "<div class='big' data-at='0'>Señales de pausa</div><div class='insight' data-at='1'>Umbral de calidad y caja</div>"
   },
   {
    "title": "Escalar sin poner en riesgo el sueldo",
    "say": "Con dieciocho mil córdobas de empleo, Andrés limita su primera campaña a quinientos córdobas y registra el margen de cada venta. Si cada cliente deja doscientos cincuenta córdobas netos y llegan tres clientes, hay setecientos cincuenta córdobas para evaluar, no una garantía de repetición. Sube el presupuesto de quinientos córdobas a seiscientos córdobas solo si entrega, soporte y caja siguen bajo control; conserva el resto del sueldo para el hogar. Escala por pruebas pequeñas y detente cuando baje la calidad o el costo de conseguir clientes supere el margen.",
-   "board": "<div class='big'>Escalar sin poner en riesgo el sueldo</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='concepts'><span data-at='1'>Tres clientes</span><span data-at='1'>Margen cobrado</span></div><div class='formula' data-at='2'>C$500 prueba → medir margen → subir solo C$100</div><div class='concepts'><span data-at='2'>Calidad estable</span><span data-at='2'>Caja disponible</span><span data-at='2'>Señal de pausa</span></div><div class='insight' data-at='3'>No financiar crecimiento con deuda de consumo</div>"
+   "board": "<div class='big' data-at='0'>Escalar sin poner en riesgo el sueldo</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='concepts'><span data-at='1'>Tres clientes</span><span data-at='1'>Margen cobrado</span></div><div class='formula' data-at='2'>C$500 prueba → medir margen → subir solo C$100</div><div class='concepts'><span data-at='2'>Calidad estable</span><span data-at='2'>Caja disponible</span><span data-at='2'>Señal de pausa</span></div><div class='insight' data-at='3'>No financiar crecimiento con deuda de consumo</div>"
   },
   {
    "title": "Plan de mejora",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Elige un cuello de botella, asigna responsable y mide durante una semana el efecto del cambio.",
-   "board": "<div class='big'>Plan de mejora</div><div class='concepts'><span data-at='1'>Un cuello</span><span data-at='1'>una prueba</span><span data-at='1'>una semana</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Elige un cuello de botella, asigna responsable y mide durante una semana el efecto del cambio. En la siguiente clase conectaremos esta base con «Plan operativo». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Plan de mejora</div><div class='concepts'><span data-at='1'>Un cuello</span><span data-at='1'>una prueba</span><span data-at='1'>una semana</span></div><div class='insight' data-at='3'>Siguiente: Plan operativo (integrador)</div>"
   }
  ],
  "questions": [

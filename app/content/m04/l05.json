@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Hipótesis principal",
-   "say": "¡Bienvenido a la clase 5 del módulo 4! Hoy veremos «Crear tu producto mínimo viable». Partimos de una situación concreta: En vez de desarrollar 20 funciones, una primera versión permite completar una tarea principal en tres pasos y recoger comentarios consentidos. Al terminar, podrás reducir el alcance a la función principal, definir una experiencia segura y probar con usuarios antes de añadir características. El MVP debe probar una hipótesis de valor, no imitar un producto grande con menos funciones. El producto mínimo viable es la versión más pequeña que permite comprobar una hipótesis importante. No significa entregar algo inseguro o incompleto sin advertirlo. Retira funciones que no ayudan a resolver el problema y conserva las necesarias para una experiencia útil.",
-   "board": "<div class='big'>Crear tu producto mínimo viable</div><div class='insight'>Una hipótesis prioritaria</div>"
+   "say": "¡Bienvenido a la clase 5 del módulo 4! Hoy veremos «Crear tu producto mínimo viable».  Esta clase continúa lo que trabajamos en «Tipos de productos digitales». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: En vez de desarrollar 20 funciones, una primera versión permite completar una tarea principal en tres pasos y recoger comentarios consentidos. Al terminar, podrás reducir el alcance a la función principal, definir una experiencia segura y probar con usuarios antes de añadir características. El MVP debe probar una hipótesis de valor, no imitar un producto grande con menos funciones. El producto mínimo viable es la versión más pequeña que permite comprobar una hipótesis importante. No significa entregar algo inseguro o incompleto sin advertirlo. Retira funciones que no ayudan a resolver el problema y conserva las necesarias para una experiencia útil.",
+   "board": "<div class='big' data-at='0'>Crear tu producto mínimo viable</div><div class='insight' data-at='5'>Una hipótesis prioritaria</div>"
   },
   {
    "title": "Tarea central",
    "say": "Empecemos por el concepto. Define qué acción debe completar la persona para obtener valor. Retira pasos que no apoyan esa tarea.",
-   "board": "<div class='big'>Tarea central</div><div class='insight'>Una tarea que el usuario logra</div>"
+   "board": "<div class='big' data-at='0'>Tarea central</div><div class='insight' data-at='2'>Una tarea que el usuario logra</div>"
   },
   {
    "title": "Alcance mínimo",
    "say": "Con esa base, observemos una distinción importante. Separa imprescindible, útil y postergable. Protege seguridad, accesibilidad y cumplimiento; no recortes lo que evita daño. Automatiza tareas repetidas después de entender el proceso manual. Un flujo de pago, acceso, bienvenida y soporte debe tener confirmaciones y una salida para excepciones. Si una integración falla, la persona necesita una manera clara de pedir ayuda y recuperar acceso.",
-   "board": "<div class='big'>Alcance mínimo</div><div class='insight'>Mínimo no significa inseguro</div>"
+   "board": "<div class='big' data-at='0'>Alcance mínimo</div><div class='insight' data-at='5'>Mínimo no significa inseguro</div>"
   },
   {
    "title": "Prototipo",
    "say": "Ahora veamos cómo se calcula. Prueba la secuencia con usuarios antes de programar. Explica límites y recoge consentimiento para observar.",
-   "board": "<div class='big'>Prototipo</div><div class='insight'>Prototipo para aprender</div>"
+   "board": "<div class='big' data-at='0'>Prototipo</div><div class='insight' data-at='2'>Prototipo para aprender</div>"
   },
   {
    "title": "Caso de reducción",
    "say": "Sigamos el proceso con los datos del caso. En vez de 20 funciones, prueba una tarea principal en tres pasos con un grupo pequeño y mide finalización. El soporte y las devoluciones son parte del producto. Define plazos de respuesta realistas, una forma de reportar problemas y un proceso de reembolso acorde con la ley local. Usa las dudas repetidas para mejorar instrucciones, pero no publiques datos de clientes.",
-   "board": "<div class='big'>Caso de reducción</div><div class='flow'><span data-at='1'>20 funciones</span><span data-at='4'>1 tarea central</span></div>"
+   "board": "<div class='big' data-at='0'>Caso de reducción</div><div class='flow'><span data-at='1'>20 funciones</span><span data-at='4'>1 tarea central</span></div>"
   },
   {
    "title": "Pruebas",
    "say": "El resultado por sí solo no cuenta toda la historia. Incluye errores, móviles, accesibilidad, privacidad, pagos y recuperación antes de invitar clientes a usar el producto.",
-   "board": "<div class='big'>Pruebas</div><div class='insight'>Prueba los casos de error</div>"
+   "board": "<div class='big' data-at='0'>Pruebas</div><div class='insight' data-at='1'>Prueba los casos de error</div>"
   },
   {
    "title": "Calidad mínima",
    "say": "Comparemos las opciones con el mismo criterio. Un MVP debe comunicar con claridad, funcionar según lo prometido y ofrecer una vía de soporte. Mide pocos indicadores conectados con la hipótesis: activación, uso, pago, reembolso y recomendación voluntaria. Define su fórmula y periodo. Si una métrica sube pero también suben quejas o devoluciones, investiga antes de llamarlo éxito.",
-   "board": "<div class='big'>Calidad mínima</div><div class='insight'>Entrega honesta y usable</div>"
+   "board": "<div class='big' data-at='0'>Calidad mínima</div><div class='insight' data-at='4'>Entrega honesta y usable</div>"
   },
   {
    "title": "Aprendizaje",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Registra dónde las personas abandonan y qué les impide completar la tarea. No añadas funciones antes de entender la fricción.",
-   "board": "<div class='big'>Aprendizaje</div><div class='insight'>Observa el flujo completo</div>"
+   "board": "<div class='big' data-at='0'>Aprendizaje</div><div class='insight' data-at='2'>Observa el flujo completo</div>"
   },
   {
    "title": "Iterar",
    "say": "Pongamos este razonamiento a prueba con un caso. Cambia una parte a la vez y vuelve a probar. Conserva versiones y explica cambios relevantes a quienes participan. Un producto digital entrega información, herramientas o acceso mediante tecnología; no significa que sea fácil de vender ni que no tenga costos. El valor surge cuando resuelve un problema concreto para personas identificables y puede entregarse de forma confiable.",
-   "board": "<div class='big'>Iterar</div><div class='insight'>Una mejora verificable por ciclo</div>"
+   "board": "<div class='big' data-at='0'>Iterar</div><div class='insight' data-at='4'>Una mejora verificable por ciclo</div>"
   },
   {
    "title": "Privacidad",
    "say": "Hay una confusión frecuente que conviene despejar. Recolecta solo datos necesarios, limita acceso y establece retención. No uses información de prueba real sin autorización.",
-   "board": "<div class='big'>Privacidad</div><div class='insight'>Minimiza datos desde el inicio</div>"
+   "board": "<div class='big' data-at='0'>Privacidad</div><div class='insight' data-at='1'>Minimiza datos desde el inicio</div>"
   },
   {
    "title": "Producto mínimo con límite",
    "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, rosa reserva seiscientos córdobas de su excedente, no de la renta, para crear una versión simple de un material de estudio. La primera versión resuelve una sola tarea y se prueba con diez usuarios antes de pagar funciones adicionales. Si tres usuarios pagan cien cincuenta córdobas, entran cuatrocientos cincuenta córdobas brutos; resta costos de cobro, tiempo y devoluciones antes de juzgar la prueba. El objetivo inicial es aprender qué funciona; no convertir una venta pequeña en promesa de escala.",
-   "board": "<div class='big'>Producto mínimo con límite</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='concepts'><span data-at='1'>Diez usuarios</span><span data-at='1'>Una tarea principal</span></div><div class='formula' data-at='2'>3 × C$150 = C$450 brutos</div><div class='concepts'><span data-at='2'>Tope inicial C$600</span><span data-at='2'>Una tarea central</span><span data-at='2'>Medir costo y reembolso</span></div><div class='insight' data-at='3'>No sumar ventas brutas como ganancia</div>"
+   "board": "<div class='big' data-at='0'>Producto mínimo con límite</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='concepts'><span data-at='1'>Diez usuarios</span><span data-at='1'>Una tarea principal</span></div><div class='formula' data-at='2'>3 × C$150 = C$450 brutos</div><div class='concepts'><span data-at='2'>Tope inicial C$600</span><span data-at='2'>Una tarea central</span><span data-at='2'>Medir costo y reembolso</span></div><div class='insight' data-at='3'>No sumar ventas brutas como ganancia</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Un MVP reduce incertidumbre con un producto pequeño, seguro y medible. No es excusa para incumplir una promesa o abandonar soporte.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='1'>Pequeño</span><span data-at='1'>seguro y medible</span><span data-at='2'>útil</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Un MVP reduce incertidumbre con un producto pequeño, seguro y medible. No es excusa para incumplir una promesa o abandonar soporte. En la siguiente clase conectaremos esta base con «Precio y propuesta de valor». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='concepts'><span data-at='1'>Pequeño</span><span data-at='1'>seguro y medible</span><span data-at='2'>útil</span></div><div class='insight' data-at='4'>Siguiente: Precio y propuesta de valor</div>"
   }
  ],
  "questions": [

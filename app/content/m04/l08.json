@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Canal y público",
-   "say": "¡Bienvenido a la clase 8 del módulo 4! Hoy veremos «Atraer tráfico». Partimos de una situación concreta: Una página recibe 1,000 visitas y 20 compras: la conversión observada es 2 por ciento en ese periodo, no un resultado garantizado futuro. Al terminar, podrás elegir canales acordes con el público, crear información útil y medir visitas pertinentes, consentimiento, acciones y costo de adquisición. Elige canales donde tu público busca ayuda y donde puedas publicar con constancia. No todos los canales encajan con todos los productos. El tráfico es la llegada de personas; no es por sí mismo demanda ni ingreso. Mide fuentes, visitas relevantes, acciones y compras autorizadas. Respeta consentimiento, privacidad y reglas de cada canal. No compres listas ni prometas resultados que el producto no controla.",
-   "board": "<div class='big'>Atraer tráfico</div><div class='insight'>Canal acorde al público</div>"
+   "say": "¡Bienvenido a la clase 8 del módulo 4! Hoy veremos «Atraer tráfico».  Esta clase continúa lo que trabajamos en «Entrega y automatización». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Una página recibe 1,000 visitas y 20 compras: la conversión observada es 2 por ciento en ese periodo, no un resultado garantizado futuro. Al terminar, podrás elegir canales acordes con el público, crear información útil y medir visitas pertinentes, consentimiento, acciones y costo de adquisición. Elige canales donde tu público busca ayuda y donde puedas publicar con constancia. No todos los canales encajan con todos los productos. El tráfico es la llegada de personas; no es por sí mismo demanda ni ingreso. Mide fuentes, visitas relevantes, acciones y compras autorizadas. Respeta consentimiento, privacidad y reglas de cada canal. No compres listas ni prometas resultados que el producto no controla.",
+   "board": "<div class='big' data-at='0'>Atraer tráfico</div><div class='insight' data-at='8'>Canal acorde al público</div>"
   },
   {
    "title": "Contenido útil",
    "say": "Empecemos por el concepto. Responde una duda real y demuestra experiencia sin regalar afirmaciones engañosas. Incluye límites y fuentes cuando el tema lo requiera.",
-   "board": "<div class='big'>Contenido útil</div><div class='insight'>Ayuda antes de promocionar</div>"
+   "board": "<div class='big' data-at='0'>Contenido útil</div><div class='insight' data-at='2'>Ayuda antes de promocionar</div>"
   },
   {
    "title": "Tráfico pertinente",
    "say": "Con esa base, observemos una distinción importante. Mil visitas no equivalen a mil clientes. Mide cuántas personas pertenecen al segmento y completan una acción relevante. Un lanzamiento responsable tiene alcance, fecha, presupuesto, responsable y criterio de pausa. Explica a quién sirve, qué problema resuelve y qué evidencia respalda la propuesta. No uses testimonios inventados, escasez falsa ni contadores que presionen a comprar.",
-   "board": "<div class='big'>Tráfico pertinente</div><div class='insight'>Relevancia antes que volumen</div>"
+   "board": "<div class='big' data-at='0'>Tráfico pertinente</div><div class='insight' data-at='5'>Relevancia antes que volumen</div>"
   },
   {
    "title": "Caso de conversión",
    "say": "Ahora veamos cómo se calcula. 1,000 visitas y 20 compras dan 2 por ciento en ese periodo. La cifra no garantiza que el próximo mes se repita. Al sustituir los datos, el cálculo queda así: 20 ÷ 1,000 = 2% observado.",
-   "board": "<div class='big'>Caso de conversión</div><div class='formula' data-at='3'>20 ÷ 1,000 = 2% observado</div>"
+   "board": "<div class='big' data-at='0'>Caso de conversión</div><div class='formula' data-at='3'>20 ÷ 1,000 = 2% observado</div>"
   },
   {
    "title": "SEO y búsqueda",
    "say": "Sigamos el proceso con los datos del caso. Usa palabras que describen problemas reales, contenido original y títulos claros. No repitas palabras ni prometas posiciones. Un negocio digital debe poder sostener costos, soporte, seguridad y obligaciones fiscales y legales. El lanzamiento no termina al publicar una página. Revisa resultados reales, escucha a clientes y decide si mejorar, cambiar el enfoque o detener una propuesta que no resuelve el problema.",
-   "board": "<div class='big'>SEO y búsqueda</div><div class='insight'>Contenido útil y localizable</div>"
+   "board": "<div class='big' data-at='0'>SEO y búsqueda</div><div class='insight' data-at='1'>Contenido útil y localizable</div>"
   },
   {
    "title": "Redes y comunidad",
    "say": "El resultado por sí solo no cuenta toda la historia. Participa con transparencia, respeta reglas y no envíes mensajes no solicitados. Distingue cuenta personal de publicidad.",
-   "board": "<div class='big'>Redes y comunidad</div><div class='insight'>Consentimiento y normas de canal</div>"
+   "board": "<div class='big' data-at='0'>Redes y comunidad</div><div class='insight' data-at='2'>Consentimiento y normas de canal</div>"
   },
   {
    "title": "Correo",
    "say": "Comparemos las opciones con el mismo criterio. Solicita permiso, identifica remitente e incluye salida fácil. Protege la lista y no la compres. Empieza con personas y tareas, no con una idea que parece atractiva al creador. Observa quién tiene el problema, cuándo aparece, qué consecuencia produce y cómo lo resuelve hoy. No confundas una audiencia grande con compradores que necesitan tu propuesta.",
-   "board": "<div class='big'>Correo</div><div class='insight'>Lista con consentimiento</div>"
+   "board": "<div class='big' data-at='0'>Correo</div><div class='insight' data-at='2'>Lista con consentimiento</div>"
   },
   {
    "title": "Presupuesto de adquisición",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Define límite de gasto y calcula costo por cliente con ingresos netos y reembolsos incluidos.",
-   "board": "<div class='big'>Presupuesto de adquisición</div><div class='insight'>CAC comparado con margen neto</div>"
+   "board": "<div class='big' data-at='0'>Presupuesto de adquisición</div><div class='insight' data-at='1'>CAC comparado con margen neto</div>"
   },
   {
    "title": "Pruebas",
    "say": "Pongamos este razonamiento a prueba con un caso. Prueba una creatividad y un segmento por vez; documenta periodo, costo y resultado. Evita optimizar solo clics. Validar reduce incertidumbre, pero una encuesta o una lista de espera no garantiza ventas. Define qué señal observarás antes de empezar: una reserva legítima, una prueba completada o un pago autorizado. Explica condiciones, precio y reembolso con claridad.",
-   "board": "<div class='big'>Pruebas</div><div class='insight'>Una hipótesis por prueba</div>"
+   "board": "<div class='big' data-at='0'>Pruebas</div><div class='insight' data-at='4'>Una hipótesis por prueba</div>"
   },
   {
    "title": "Atribución",
    "say": "Hay una confusión frecuente que conviene despejar. La última interacción no siempre causó la compra. Combina datos de canal con preguntas voluntarias y reconoce la incertidumbre.",
-   "board": "<div class='big'>Atribución</div><div class='insight'>Atribución es estimación</div>"
+   "board": "<div class='big' data-at='0'>Atribución</div><div class='insight' data-at='2'>Atribución es estimación</div>"
   },
   {
    "title": "Anuncios con costo máximo",
    "say": "Del sueldo, Camila aparta quinientos córdobas para una prueba de anuncios y no aumenta ese monto hasta ver ventas cobradas. Si gasta quinientos córdobas y obtiene cinco clientes, el costo de adquisición observado es cien córdobas por cliente. Si cada venta deja solo ochenta córdobas antes de soporte, la campaña pierde veinte córdobas por cliente; más tráfico aumentaría la pérdida. Detén el anuncio, mejora la oferta o el canal orgánico y vuelve a medir con datos comparables.",
-   "board": "<div class='big'>Anuncios con costo máximo</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$500 ÷ 5 clientes = C$100 por cliente</div><div class='concepts'><span data-at='2'>Margen por venta C$80</span><span data-at='2'>Adquisición C$100</span><span data-at='2'>Pausar antes de escalar</span></div><div class='insight' data-at='3'>Visitas no son ventas ni ganancia</div>"
+   "board": "<div class='big' data-at='0'>Anuncios con costo máximo</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$500 ÷ 5 clientes = C$100 por cliente</div><div class='concepts'><span data-at='2'>Margen por venta C$80</span><span data-at='2'>Adquisición C$100</span><span data-at='2'>Pausar antes de escalar</span></div><div class='insight' data-at='3'>Visitas no son ventas ni ganancia</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Atraer tráfico requiere valor, confianza y medición. Mantén consentimiento y costos dentro del límite del negocio.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='1'>Tráfico útil</span><span data-at='2'>ético y medible</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Atraer tráfico requiere valor, confianza y medición. Mantén consentimiento y costos dentro del límite del negocio. En la siguiente clase conectaremos esta base con «Soporte, reseñas y mejora continua». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='concepts'><span data-at='1'>Tráfico útil</span><span data-at='2'>ético y medible</span></div><div class='insight' data-at='4'>Siguiente: Soporte, reseñas y mejora continua</div>"
   }
  ],
  "questions": [

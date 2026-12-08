@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Riesgo y variabilidad",
-   "say": "¡Bienvenido a la clase 2 del módulo 3! Hoy veremos «Riesgo y rendimiento». Partimos de una situación concreta: Dos opciones hipotéticas: una cuenta de 1,000 dólares con rendimiento estable bajo y un activo que puede subir o bajar 20 por ciento. La diferencia no es solo la tasa. Al terminar, podrás relacionar rendimiento esperado con incertidumbre, pérdida posible, variabilidad, liquidez y capacidad personal para soportar una caída. El riesgo incluye la posibilidad de perder capital, no alcanzar la meta o no poder retirar a tiempo. La variación diaria no representa todo el riesgo. Todo rendimiento esperado debe leerse junto al riesgo de pérdida, el plazo y la posibilidad de retirar. Compara alternativas con la misma moneda y horizonte; una tasa mayor no significa automáticamente una decisión mejor ni apropiada para cada persona.",
-   "board": "<div class='big'>Riesgo y rendimiento</div><div class='formula' data-at='7'>Riesgo = posibilidad de resultado distinto al esperado</div>"
+   "say": "¡Bienvenido a la clase 2 del módulo 3! Hoy veremos «Riesgo y rendimiento».  Esta clase continúa lo que trabajamos en «Qué es invertir y qué no es». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Dos opciones hipotéticas: una cuenta de 1,000 dólares con rendimiento estable bajo y un activo que puede subir o bajar 20 por ciento. La diferencia no es solo la tasa. Al terminar, podrás relacionar rendimiento esperado con incertidumbre, pérdida posible, variabilidad, liquidez y capacidad personal para soportar una caída. El riesgo incluye la posibilidad de perder capital, no alcanzar la meta o no poder retirar a tiempo. La variación diaria no representa todo el riesgo. Todo rendimiento esperado debe leerse junto al riesgo de pérdida, el plazo y la posibilidad de retirar. Compara alternativas con la misma moneda y horizonte; una tasa mayor no significa automáticamente una decisión mejor ni apropiada para cada persona.",
+   "board": "<div class='big' data-at='0'>Riesgo y rendimiento</div><div class='formula' data-at='7'>Riesgo = posibilidad de resultado distinto al esperado</div>"
   },
   {
    "title": "Rendimiento esperado",
    "say": "Empecemos por el concepto. Una estimación resume escenarios, no un pago prometido. Examina periodo, moneda, reinversión, comisiones y fuente de la tasa antes de compararla.",
-   "board": "<div class='big'>Rendimiento esperado</div><div class='insight'>Estimación no es garantía</div>"
+   "board": "<div class='big' data-at='0'>Rendimiento esperado</div><div class='insight' data-at='1'>Estimación no es garantía</div>"
   },
   {
    "title": "Relación riesgo y retorno",
    "say": "Con esa base, observemos una distinción importante. Una oferta de rendimiento mayor suele requerir asumir algún riesgo adicional o verificar una explicación distinta. No existe una compensación fija y segura para todos. Una cartera indexada intenta seguir una regla o índice; no elimina caídas ni garantiza que el índice sea adecuado. Lee metodología, concentración, moneda, domicilio, custodio y costo total. El nombre ETF describe un formato de negociación, no una garantía de seguridad.",
-   "board": "<div class='big'>Relación riesgo y retorno</div><div class='concepts'><span data-at='1'>Rendimiento esperado</span><span data-at='5'>Pérdida posible</span><span data-at='5'>Liquidez y plazo</span></div>"
+   "board": "<div class='big' data-at='0'>Relación riesgo y retorno</div><div class='concepts'><span data-at='1'>Rendimiento esperado</span><span data-at='5'>Pérdida posible</span><span data-at='5'>Liquidez y plazo</span></div>"
   },
   {
    "title": "Caso: $1,000 en dos opciones",
    "say": "Ahora veamos cómo se calcula. Con 1,000 dólares, una opción hipotética de bajo rendimiento y otra que puede fluctuar 20 por ciento exponen de manera distinta el capital. Al sustituir los datos, el cálculo queda así: $1,000 con −20% podría quedar en $800.",
-   "board": "<div class='big'>Caso: $1,000 en dos opciones</div><div class='formula' data-at='2'>$1,000 con −20% podría quedar en $800</div>"
+   "board": "<div class='big' data-at='0'>Caso: $1,000 en dos opciones</div><div class='formula' data-at='2'>$1,000 con −20% podría quedar en $800</div>"
   },
   {
    "title": "Capacidad y tolerancia",
    "say": "Sigamos el proceso con los datos del caso. La tolerancia es emocional; la capacidad depende de tus finanzas. Aunque toleres una caída, quizá no puedas soportarla si necesitas el dinero pronto. El horizonte debe corresponder al momento real en que usarás el dinero, no solo a una edad o etiqueta. Si la fecha es rígida, deja margen para retrasos y caídas. Evita depender de vender un activo volátil justo cuando vence la meta.",
-   "board": "<div class='big'>Capacidad y tolerancia</div><div class='insight'>Capacidad financiera ≠ comodidad emocional</div>"
+   "board": "<div class='big' data-at='0'>Capacidad y tolerancia</div><div class='insight' data-at='1'>Capacidad financiera ≠ comodidad emocional</div>"
   },
   {
    "title": "Volatilidad y pérdida",
    "say": "El resultado por sí solo no cuenta toda la historia. Una caída de 20 por ciento requiere un aumento de 25 por ciento para volver al punto inicial. Recuperarse exige una variación mayor que la caída. Al sustituir los datos, el cálculo queda así: −20% necesita +25% para recuperar.",
-   "board": "<div class='big'>Volatilidad y pérdida</div><div class='formula' data-at='3'>−20% necesita +25% para recuperar</div>"
+   "board": "<div class='big' data-at='0'>Volatilidad y pérdida</div><div class='formula' data-at='3'>−20% necesita +25% para recuperar</div>"
   },
   {
    "title": "Escenarios",
    "say": "Comparemos las opciones con el mismo criterio. Modela resultados adversos, intermedios y favorables con supuestos explícitos. No uses solo el escenario más atractivo para justificar una compra. El costo total incluye administración, transacción, custodia, cambio de moneda, impuestos y tiempo. Compara cifras netas y consulta obligaciones locales. Un cargo pequeño que se repite durante muchos años puede reducir el capital, aunque no aparezca destacado en la publicidad.",
-   "board": "<div class='big'>Escenarios</div><div class='concepts'><span data-at='5'>Prueba escenario bajo</span><span data-at='5'>central y alto</span></div>"
+   "board": "<div class='big' data-at='0'>Escenarios</div><div class='concepts'><span data-at='5'>Prueba escenario bajo</span><span data-at='5'>central y alto</span></div>"
   },
   {
    "title": "Riesgo de liquidez",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Un activo puede conservar valor teórico y aun así ser difícil de vender. Revisa plazos, ventanas de retiro y penalidades.",
-   "board": "<div class='big'>Riesgo de liquidez</div><div class='insight'>Valor publicado no equivale a efectivo disponible</div>"
+   "board": "<div class='big' data-at='0'>Riesgo de liquidez</div><div class='insight' data-at='1'>Valor publicado no equivale a efectivo disponible</div>"
   },
   {
    "title": "Riesgo de concentración",
    "say": "Pongamos este razonamiento a prueba con un caso. Si un solo activo, sector o empleador domina tu situación, un evento específico puede afectar a la vez ingresos y patrimonio. Una política escrita ayuda a seguir un proceso durante subidas y caídas. Define propósito, horizonte, liquidez, límites de riesgo, diversificación y frecuencia de revisión. No hace falta predecir cada noticia: establece con anticipación qué cambios justificarían una decisión.",
-   "board": "<div class='big'>Riesgo de concentración</div><div class='insight'>Mide la exposición conjunta</div>"
+   "board": "<div class='big' data-at='0'>Riesgo de concentración</div><div class='insight' data-at='4'>Mide la exposición conjunta</div>"
   },
   {
    "title": "Caso de caída",
    "say": "Hay una confusión frecuente que conviene despejar. Si una cartera de 1,000 cae 10 por ciento, queda en 900. Decide según objetivo y política, no por una emoción aislada. Al sustituir los datos, el cálculo queda así: $1,000 − 10% = $900.",
-   "board": "<div class='big'>Caso de caída</div><div class='formula' data-at='3'>$1,000 − 10% = $900</div>"
+   "board": "<div class='big' data-at='0'>Caso de caída</div><div class='formula' data-at='3'>$1,000 − 10% = $900</div>"
   },
   {
    "title": "Riesgo que cabe en el presupuesto",
    "say": "El salario neto de Isabel es dieciocho mil córdobas; mantiene su reserva aparte y evalúa invertir dos mil córdobas de una meta lejana. Si el activo cae quince por ciento, el saldo bajaría trescientos córdobas y quedarían mil setecientos córdobas antes de otros costos. Pregunta si podría mantener el plan sin endeudarse ni vender por necesidad, no solo si tolera ver una cifra roja. Rendimiento esperado no compensa un riesgo que el flujo personal no puede sostener.",
-   "board": "<div class='big'>Riesgo que cabe en el presupuesto</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$2,000 × 15% = C$300 de caída</div><div class='concepts'><span data-at='2'>Saldo tras caída C$1,700</span><span data-at='2'>Plazo largo</span><span data-at='2'>Capacidad de soportar pérdida</span></div><div class='insight' data-at='3'>Escenario ilustrativo, no probabilidad ni pronóstico</div>"
+   "board": "<div class='big' data-at='0'>Riesgo que cabe en el presupuesto</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$2,000 × 15% = C$300 de caída</div><div class='concepts'><span data-at='2'>Saldo tras caída C$1,700</span><span data-at='2'>Plazo largo</span><span data-at='2'>Capacidad de soportar pérdida</span></div><div class='insight' data-at='3'>Escenario ilustrativo, no probabilidad ni pronóstico</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Compara rendimiento con pérdida posible, plazo, acceso y capacidad personal. El riesgo no se elimina: se entiende, limita y asume conscientemente.",
-   "board": "<div class='big'>Cierre</div><div class='concepts'><span data-at='1'>plazo</span><span data-at='2'>Riesgo</span><span data-at='2'>liquidez y capacidad en conjunto</span></div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Compara rendimiento con pérdida posible, plazo, acceso y capacidad personal. El riesgo no se elimina: se entiende, limita y asume conscientemente. En la siguiente clase conectaremos esta base con «Clases de activos». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='concepts'><span data-at='1'>plazo</span><span data-at='2'>Riesgo</span><span data-at='2'>liquidez y capacidad en conjunto</span></div><div class='insight' data-at='4'>Siguiente: Clases de activos</div>"
   }
  ],
  "questions": [

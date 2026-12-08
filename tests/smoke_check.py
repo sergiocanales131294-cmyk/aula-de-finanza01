@@ -22,8 +22,8 @@ class LandingStructureCheck(HTMLParser):
                 self.stack = self.stack[:i]
                 break
 assert first_sentences("Una frase. Dos! Tres?", 2) == "Una frase. Dos!"
-assert lesson_sample(1, 1, 2).startswith("¡Bienvenido a la clase 1 del módulo 1! Hoy veremos «Cómo funciona tu dinero».")
-assert json.loads((ROOT / "app/content/m01/l01.json").read_text(encoding="utf-8"))["steps"][0]["board"].startswith("<div class='big'>Cómo funciona tu dinero</div>")
+assert lesson_sample(1, 1, 2).startswith("¡Bienvenido al capítulo 1 del módulo 1 de Aula de Finanzas!")
+assert json.loads((ROOT / "app/content/m01/l01.json").read_text(encoding="utf-8"))["steps"][0]["board"].startswith("<div class='big' data-at='0'>Cómo funciona tu dinero</div>")
 from tools.generate_lesson_audio import batches, clip_name, parse_steps, split_sentences, step_specs, token_budget
 assert split_sentences("Primera frase. Otra más, y sigue! ¿Una pregunta? Sí.") == ["Primera frase.", "Otra más, y sigue!", "¿Una pregunta?", "Sí."]
 assert split_sentences("El saldo subió 1.5 puntos. Luego bajó 0.25.") == ["El saldo subió 1.5 puntos.", "Luego bajó 0.25."]
@@ -74,7 +74,7 @@ with tempfile.TemporaryDirectory() as td:
     from fastapi.testclient import TestClient
     from app import main as main_module
     app = main_module.app
-    for module_no in range(1, 11):
+    for module_no in range(1, 6):
         for lesson_no in range(1, 11):
             published = main_module.lesson_data(module_no, lesson_no)
             assert published is not None, f"Falta M{module_no} clase {lesson_no}"
@@ -85,6 +85,9 @@ with tempfile.TemporaryDirectory() as td:
                 f"El encabezado de M{module_no}L{lesson_no} no usa el título oficial"
             )
             assert "..." not in published["steps"][0]["board"] and "…" not in published["steps"][0]["board"]
+    for module_no in range(6, 11):
+        for lesson_no in range(1, 11):
+            assert main_module.lesson_data(module_no, lesson_no) is None, f"M{module_no}L{lesson_no} debe estar sin publicar"
     # Las pizarras de ejemplo deben mostrar relaciones y opciones como diagramas, no frases duplicadas.
     investment_board = main_module.lesson_data(3, 1)["steps"][1]["board"]
     assert '<div class="concepts">' in investment_board
@@ -113,11 +116,6 @@ with tempfile.TemporaryDirectory() as td:
     assert main_module.lesson_data(3, 1)["title"] == "Qué es invertir y qué no es"
     assert main_module.lesson_data(4, 1)["title"] == "Economía de los productos digitales"
     assert main_module.lesson_data(5, 1)["title"] == "Modelo de negocio y flujo de caja"
-    assert main_module.lesson_data(6, 1)["title"] == "Por qué existen las estructuras legales"
-    assert main_module.lesson_data(7, 1)["title"] == "Principios de los impuestos"
-    assert main_module.lesson_data(8, 1)["title"] == "Qué es una holding"
-    assert main_module.lesson_data(9, 1)["title"] == "Conectar estructura internacional y operación local"
-    assert main_module.lesson_data(10, 1)["title"] == "Qué es patrimonio y cómo se mide"
     test_student = {"email": main_module.TEST_STUDENT_EMAIL, "test_access": 1,
                     "admin_suspended": 0, "sub_status": "none", "alumni_until": None,
                     "ends_at": None, "course_completed_at": None, "ref_window_until": None}
@@ -127,6 +125,15 @@ with tempfile.TemporaryDirectory() as td:
     assert not main_module.ref_eligible(test_student)
     assert not main_module.is_active({**test_student, "admin_suspended": 1})
     with TestClient(app) as client:
+        from unittest.mock import patch
+        with patch.object(main_module, "AUDIO_PIPELINE_TOKEN", ""):
+            assert client.post("/internal/audio-pipeline/reset-course").status_code == 404
+        with (patch.object(main_module, "AUDIO_PIPELINE_TOKEN", "smoke-test"),
+              patch.object(main_module, "_clear_lesson_audio") as clear_audio):
+            reset = client.post("/internal/audio-pipeline/reset-course",
+                                headers={"Authorization": "Bearer smoke-test"})
+            assert reset.status_code == 200 and reset.json()["audio_lessons_cleared"] == 100
+            assert reset.json()["overrides_cleared"] is True and clear_audio.call_count == 100
         assert client.get("/healthz").status_code == 200
         assert client.get("/terminos").status_code == 200
         assert client.get("/privacidad").status_code == 200
@@ -142,7 +149,7 @@ with tempfile.TemporaryDirectory() as td:
         assert "/static/instructor.png" in sample.text
         assert 'id="instructorImage"' in sample.text and 'id="instructorLabel"' in sample.text
         assert sample.status_code == 200 and "Clase de muestra gratuita" in sample.text
-        assert "Bienvenida y objetivos" in sample.text and "Gastos fijos, variables y discrecionales" not in sample.text
+        assert "Bienvenida: empieza a entender tu dinero" in sample.text and "Gastos fijos, variables y discrecionales" not in sample.text
         assert 'id="voiceSel"' not in sample.text
         assert 'class="voice-primary"' in sample.text and "Audio de clase" in sample.text
         assert "Respaldo automático del dispositivo" not in sample.text
@@ -205,7 +212,7 @@ with tempfile.TemporaryDirectory() as td:
         assert client.get("/internal/audio-pipeline/source/1/1").status_code == 404
         pipeline_headers = {"Authorization": "Bearer test-audio-pipeline-token"}
         source_response = client.get("/internal/audio-pipeline/source/1/1", headers=pipeline_headers)
-        assert source_response.status_code == 200 and source_response.json()["steps"][0]["say"].startswith("¡Bienvenido a la clase 1 del módulo 1! Hoy veremos «Cómo funciona tu dinero».")
+        assert source_response.status_code == 200 and source_response.json()["steps"][0]["say"].startswith("¡Bienvenido al capítulo 1 del módulo 1 de Aula de Finanzas!")
         assert source_response.json()["audio_storage_format"] == "phrase-sha256-v1"
         pipeline_upload = client.post("/internal/audio-pipeline/audio/1/1/1", headers={
             **pipeline_headers, "Content-Type": "audio/mpeg"}, content=fake_mp3)
@@ -328,9 +335,8 @@ with tempfile.TemporaryDirectory() as td:
             assert enabled.status_code == 303
             test_course = student.get("/curso")
             assert test_course.status_code == 200 and "Cuenta de prueba" in test_course.text
-            lesson_page = student.get("/leccion/10/10")
-            assert lesson_page.status_code == 200
-            assert 'data-title="Tu plan patrimonial (integrador)"' in lesson_page.text
-            assert 'data-objective="Crear un inventario seguro' in lesson_page.text
+            lesson_page = student.get("/leccion/10/10", follow_redirects=False)
+            assert lesson_page.status_code == 303 and lesson_page.headers["location"] == "/curso"
+            assert main_module.lesson_data(10, 10) is None
             assert student.get("/admin/panel", follow_redirects=False).headers["location"] == "/curso"
 print("OK: esquema, health check, landing, muestra pública limitada, aula privada, CSRF de origen, registro, CMS, subida de imagen, pagos bloqueados sin datos/configuración legal, webhook HMAC e idempotencia")

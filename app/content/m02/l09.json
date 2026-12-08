@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Dos herramientas distintas",
-   "say": "¡Bienvenido a la clase 9 del módulo 2! Hoy veremos «Diversificar y automatizar tu ahorro». Verás qué preguntas hacer antes de tomar una decisión. Diversificar significa repartir recursos entre alternativas que no dependen exactamente del mismo riesgo; automatizar significa programar una acción repetida. Ninguna garantiza ganancias ni evita pérdidas. Una transferencia mensual automática puede mejorar la constancia, mientras que repartir ahorros entre metas puede hacer visible su propósito. Primero decide qué quieres proteger o alcanzar. Después evalúa si la complejidad adicional vale la pena. No diversifiques solo para tener más cuentas, ni automatices una transferencia que pueda dejarte sin dinero para obligaciones.",
-   "board": "<div class='big'>Diversificar y automatizar tu ahorro</div><div class='concepts'><span data-at='1'>ahorro</span><span data-at='3'>Diversificar</span><span data-at='3'>automatizar</span></div>"
+   "say": "¡Bienvenido a la clase 9 del módulo 2! Hoy veremos «Diversificar y automatizar tu ahorro».  Esta clase continúa lo que trabajamos en «Riesgos del comercio P2P y cómo protegerte». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Verás qué preguntas hacer antes de tomar una decisión. Diversificar significa repartir recursos entre alternativas que no dependen exactamente del mismo riesgo; automatizar significa programar una acción repetida. Ninguna garantiza ganancias ni evita pérdidas. Una transferencia mensual automática puede mejorar la constancia, mientras que repartir ahorros entre metas puede hacer visible su propósito. Primero decide qué quieres proteger o alcanzar. Después evalúa si la complejidad adicional vale la pena. No diversifiques solo para tener más cuentas, ni automatices una transferencia que pueda dejarte sin dinero para obligaciones.",
+   "board": "<div class='big' data-at='0'>Diversificar y automatizar tu ahorro</div><div class='concepts'><span data-at='1'>ahorro</span><span data-at='3'>Diversificar</span><span data-at='3'>automatizar</span></div>"
   },
   {
    "title": "Metas con plazos diferentes",
    "say": "Una factura que vence en tres meses y una meta a cinco años tienen horizontes distintos. El dinero de corto plazo suele requerir disponibilidad y estabilidad; una meta lejana puede permitir considerar opciones diferentes solo si comprendes riesgo, costos y posibilidad de pérdida. Escribe fecha, monto y flexibilidad de cada propósito. No pongas todo en una misma estrategia. El plazo no elimina el riesgo; ayuda a determinar cuánto tiempo podrías esperar antes de usar el dinero.",
-   "board": "<div class='big'>Metas con plazos diferentes</div><div class='flow'><span data-at='1'>Meta</span><span data-at='4'>Aporte</span><span data-at='4'>Plazo</span></div>"
+   "board": "<div class='big' data-at='0'>Metas con plazos diferentes</div><div class='flow'><span data-at='1'>Meta</span><span data-at='4'>Aporte</span><span data-at='4'>Plazo</span></div>"
   },
   {
    "title": "Qué diversificar",
    "say": "Puedes diversificar entre instituciones, monedas o tipos de activos, pero cada dimensión introduce riesgos propios. Mantener dos cuentas del mismo proveedor no necesariamente diversifica la exposición a ese proveedor. Usar varias monedas puede añadir fluctuación cambiaria. Repartir activos no elimina una caída general ni una estafa. Identifica qué riesgo quieres reducir y verifica límites de protección aplicables. Si no puedes explicar cómo cada alternativa contribuye a la meta, la cartera quizá sea más compleja de lo necesario.",
-   "board": "<div class='big'>Qué diversificar</div><div class='concepts'><span data-at='0'>diversificar</span></div>"
+   "board": "<div class='big' data-at='0'>Qué diversificar</div><div class='concepts'><span data-at='0'>diversificar</span></div>"
   },
   {
    "title": "Automatización responsable",
    "say": "Programa aportes después de una fecha de cobro confiable y comienza con un monto bajo. Comprueba que la cuenta tenga saldo, que no haya cargo por transferencia fallida y que puedas pausar el mandato. Si tus ingresos cambian, usa un aporte base y una aportación extra opcional después de cubrir gastos. Revisa la primera transacción y las siguientes. Automatizar no significa dejar de conciliar; un error repetido también puede acumularse. Activa avisos y conserva registro de cada movimiento.",
-   "board": "<div class='big'>Automatización responsable</div><div class='concepts'><span data-at='5'>Automatización</span><span data-at='5'>responsable</span></div>"
+   "board": "<div class='big' data-at='0'>Automatización responsable</div><div class='concepts'><span data-at='5'>Automatización</span><span data-at='5'>responsable</span></div>"
   },
   {
    "title": "Separar cuentas o sobres",
    "say": "Puedes usar subcuentas, sobres digitales o una hoja de cálculo para asignar dinero a metas. Compara costos, facilidad de acceso, seguridad y titularidad. Si hay una comisión por cada subcuenta, una sola cuenta con registro separado puede ser más conveniente. No confundas una etiqueta visual con protección legal de fondos. Asegura acceso en caso de pérdida del teléfono y evita compartir claves. La estructura debe ayudarte a decidir sin crear una barrera para pagar necesidades urgentes.",
-   "board": "<div class='big'>Separar cuentas o sobres</div><div class='concepts'><span data-at='0'>sobres</span><span data-at='5'>cuentas</span></div>"
+   "board": "<div class='big' data-at='0'>Separar cuentas o sobres</div><div class='concepts'><span data-at='0'>sobres</span><span data-at='5'>cuentas</span></div>"
   },
   {
    "title": "Rebalancear con cuidado",
    "say": "Si tienes una combinación de inversiones, su distribución puede cambiar cuando unos activos suben o bajan. Rebalancear significa devolverla a una asignación objetivo, pero puede generar costos, impuestos o ventas en mal momento. No hace falta revisar a diario. Define una frecuencia o un umbral razonable y consulta las reglas del producto. Para ahorro de corto plazo, no conviertas una reserva en cartera de riesgo por perseguir una proporción sofisticada. La asignación depende de objetivo, plazo y capacidad de asumir pérdidas.",
-   "board": "<div class='big'>Rebalancear con cuidado</div><div class='concepts'><span data-at='1'>Rebalancear</span><span data-at='5'>cuidado</span></div>"
+   "board": "<div class='big' data-at='0'>Rebalancear con cuidado</div><div class='concepts'><span data-at='1'>Rebalancear</span><span data-at='5'>cuidado</span></div>"
   },
   {
    "title": "Automatizar no es olvidar",
    "say": "Revisa cada pocos meses si el monto sigue cabiendo, si la cuenta cobra cargos y si el objetivo aún existe. Actualiza cuando cambien trabajo, vivienda o responsabilidades. Asegúrate de que el destinatario de transferencias programadas sigue correcto y de que la cuenta no tiene restricciones. Si la automatización invierte, confirma el activo y el precio de cada operación. Un sistema sencillo con avisos y una revisión programada suele ser más seguro que una configuración compleja que nadie supervisa.",
-   "board": "<div class='big'>Automatizar no es olvidar</div><div class='concepts'><span data-at='4'>Automatizar</span><span data-at='4'>olvidar</span></div>"
+   "board": "<div class='big' data-at='0'>Automatizar no es olvidar</div><div class='concepts'><span data-at='4'>Automatizar</span><span data-at='4'>olvidar</span></div>"
   },
   {
    "title": "Protección frente a errores",
    "say": "Usa autenticación robusta, confirma los últimos dígitos de la cuenta y activa alertas de movimientos. Antes de cambiar una instrucción de pago, verifica la solicitud por un segundo canal conocido. Los correos pueden suplantarse. Si compartes finanzas con otra persona, acuerden quién puede modificar aportes y cómo se registran. Guarda comprobantes y evita enviar capturas con números completos. Estos controles no impiden todo fraude, pero hacen más probable detectar una transferencia equivocada antes de que se repita.",
-   "board": "<div class='big'>Protección frente a errores</div><div class='flow'><span data-at='5'>Riesgo</span><span data-at='5'>Impacto</span><span data-at='5'>Cobertura</span></div>"
+   "board": "<div class='big' data-at='0'>Protección frente a errores</div><div class='flow'><span data-at='5'>Riesgo</span><span data-at='5'>Impacto</span><span data-at='5'>Cobertura</span></div>"
   },
   {
    "title": "Caso de dos objetivos",
    "say": "Luis recibe ingresos mensuales y tiene dos metas: una reparación de cuatrocientos dólares en ocho meses y estudios de dos mil dólares en cuatro años. Puede calcular cincuenta al mes para la primera y una cantidad menor para empezar la segunda, revisando si caben juntas. Mantiene la reparación accesible y no asume que ambas metas deben usar el mismo producto. Programa el aporte después de cobrar y revisa el saldo antes de la siguiente transferencia. Si el presupuesto no alcanza, ajusta plazo o monto en vez de generar deuda.",
-   "board": "<div class='big'>Caso de dos objetivos</div><div class='case-value' data-at='0'>Dos metas · dos plazos</div><div class='concepts'><span data-at='0'>Estudios $2,000 / 4 años</span><span data-at='4'>Reparación $400 / 8 meses = $50/mes</span><span data-at='4'>Fondo próximo · acceso</span><span data-at='4'>Fondo lejano · revisar opciones</span></div>"
+   "board": "<div class='big' data-at='0'>Caso de dos objetivos</div><div class='case-value' data-at='0'>Dos metas · dos plazos</div><div class='concepts'><span data-at='0'>Estudios $2,000 / 4 años</span><span data-at='4'>Reparación $400 / 8 meses = $50/mes</span><span data-at='4'>Fondo próximo · acceso</span><span data-at='4'>Fondo lejano · revisar opciones</span></div>"
   },
   {
    "title": "Automatización con ingresos variables",
    "say": "Si cobras por proyectos, fija una transferencia pequeña solo cuando el ingreso se acredita y define un porcentaje adicional después de cubrir obligaciones próximas. Evita programar el mismo monto en una fecha en la que no siempre hay fondos. Usa recordatorios en lugar de débitos automáticos si necesitas revisar cada cobro. Comprueba que el porcentaje se calcula sobre dinero neto disponible, no sobre una factura pendiente. Ajusta las reglas con datos de varios meses y mantén una reserva operativa.",
-   "board": "<div class='big'>Automatización con ingresos variables</div><div class='flow'><span data-at='0'>Ingreso variable</span><span data-at='4'>Gastos esenciales</span><span data-at='4'>Reserva</span></div>"
+   "board": "<div class='big' data-at='0'>Automatización con ingresos variables</div><div class='flow'><span data-at='0'>Ingreso variable</span><span data-at='4'>Gastos esenciales</span><span data-at='4'>Reserva</span></div>"
   },
   {
    "title": "Diversificar el destino del excedente",
    "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, con tres mil quinientos córdobas de flujo libre, Ana no pone todo en una sola plataforma ni en una sola fecha de retiro. Aparta mil córdobas para la reserva, mil quinientos córdobas para una meta de seis meses y solo compara opciones de largo plazo con los mil córdobas restantes. La mezcla reduce el riesgo de necesitar vender todo durante una caída, aunque no elimina pérdidas ni protege contra todos los escenarios. Diversificar también significa separar cuentas, plazos y fuentes de ingreso; revisa costos y acceso antes de automatizar.",
-   "board": "<div class='big'>Diversificar el destino del excedente</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='insight' data-at='1'>C$3,500 = C$1,000 + C$1,500 + C$1,000</div><div class='concepts'><span data-at='2'>Emergencia · acceso</span><span data-at='2'>Meta · seis meses</span><span data-at='2'>Largo plazo · riesgo aceptado</span></div><div class='insight' data-at='3'>No mezclar capital de prueba con la reserva</div>"
+   "board": "<div class='big' data-at='0'>Diversificar el destino del excedente</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='insight' data-at='1'>C$3,500 = C$1,000 + C$1,500 + C$1,000</div><div class='concepts'><span data-at='2'>Emergencia · acceso</span><span data-at='2'>Meta · seis meses</span><span data-at='2'>Largo plazo · riesgo aceptado</span></div><div class='insight' data-at='3'>No mezclar capital de prueba con la reserva</div>"
   },
   {
    "title": "Plan de implementación",
    "say": "Elige una meta prioritaria, fija un monto pequeño y una fecha de revisión. Decide si usarás transferencia automática o recordatorio manual según la estabilidad de tus ingresos. Separa el dinero en un registro claro y comprueba costos y retiros. Para una meta de largo plazo, estudia opciones y riesgos antes de invertir. No necesitas configurar todo hoy. Un sistema bien entendido, supervisado y ajustable ofrece más control que una automatización opaca. Tu siguiente paso es revisar el primer aporte y confirmar que llegó correctamente.",
-   "board": "<div class='big'>Plan de implementación</div><div class='concepts'><span data-at='6'>Plan</span><span data-at='6'>implementación</span></div>"
+   "board": "<div class='big' data-at='0'>Plan de implementación</div><div class='concepts'><span data-at='6'>Plan</span><span data-at='6'>implementación</span></div><div class='insight' data-at='6'>Siguiente: Plan de capital y ahorro compuesto (integrador)</div>"
   }
  ],
  "questions": [

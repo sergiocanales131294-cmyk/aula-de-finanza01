@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Rotación y compuesto: no son lo mismo",
-   "say": "¡Bienvenido a la clase 7 del módulo 2! Hoy veremos «Plataformas P2P y rotación de capital». Si después del sueldo quedan fondos no comprometidos, una operación terminada podría dejar capital para otro ciclo, pero solo el neto cobrado se puede reinvertir. El interés compuesto modela crecimiento sobre una base que cambia; repetir órdenes no convierte el margen en rendimiento seguro. Comisiones, tipo de cambio, retrasos y pérdidas también se acumulan cuando aumenta la frecuencia.",
-   "board": "<div class='big'>Plataformas P2P y rotación de capital</div><div class='concepts'><span data-at='2'>Excedente disponible</span><span data-at='3'>Neto cobrado → nueva base</span><span data-at='4'>Pérdidas también se acumulan</span></div>"
+   "say": "¡Bienvenido a la clase 7 del módulo 2! Hoy veremos «Plataformas P2P y rotación de capital».  Esta clase continúa lo que trabajamos en «Comerciante P2P: cómo funciona el mercado». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Si después del sueldo quedan fondos no comprometidos, una operación terminada podría dejar capital para otro ciclo, pero solo el neto cobrado se puede reinvertir. El interés compuesto modela crecimiento sobre una base que cambia; repetir órdenes no convierte el margen en rendimiento seguro. Comisiones, tipo de cambio, retrasos y pérdidas también se acumulan cuando aumenta la frecuencia.",
+   "board": "<div class='big' data-at='0'>Plataformas P2P y rotación de capital</div><div class='concepts'><span data-at='2'>Excedente disponible</span><span data-at='3'>Neto cobrado → nueva base</span><span data-at='4'>Pérdidas también se acumulan</span></div>"
   },
   {
    "title": "Capital de trabajo no es ahorro",
    "say": "Una orden abierta puede dejar mil córdobas inmovilizados mientras el sueldo ya se destinó a otras obligaciones. Ese dinero es capital de trabajo en tránsito, no ganancia ni fondo disponible para la siguiente factura. Estima cuánto tardan pago, liberación y retiro, y mantén límite de órdenes que puedas comprobar personalmente. Si el plazo real supera tu margen de seguridad, reduce monto o no abras la operación.",
-   "board": "<div class='big'>Capital de trabajo no es ahorro</div><div class='concepts'><span data-at='0'>Orden abierta</span><span data-at='1'>Fondos inmovilizados</span><span data-at='3'>No contarlos dos veces</span></div>"
+   "board": "<div class='big' data-at='0'>Capital de trabajo no es ahorro</div><div class='concepts'><span data-at='0'>Orden abierta</span><span data-at='1'>Fondos inmovilizados</span><span data-at='3'>No contarlos dos veces</span></div>"
   },
   {
    "title": "Margen real después de cargos",
    "say": "Supongamos una compra de mil córdobas a treinta y seis córdobas con setenta centavos por dólar y una venta posterior a treinta y seis córdobas con noventa y cinco centavos; son precios inventados. El monto convertido produciría cerca de mil seis córdobas con ochenta y uno centavos antes de cargos: un margen bruto de seis córdobas con ochenta y uno centavos. Si transferencias y retiro cuestan cuatro córdobas, el neto queda en dos córdobas con ochenta y uno centavos, antes de impuestos, tiempo o una disputa. La siguiente orden debe empezar con el capital que vuelve y el resultado realmente conciliado, no con una captura.",
-   "board": "<div class='big'>Margen real después de cargos</div><div class='concepts'><span data-at='0'>Venta bruta C$1,006.81</span><span data-at='1'>Margen C$6.81</span><span data-at='2'>Después de C$4 → C$2.81</span></div>"
+   "board": "<div class='big' data-at='0'>Margen real después de cargos</div><div class='concepts'><span data-at='0'>Venta bruta C$1,006.81</span><span data-at='1'>Margen C$6.81</span><span data-at='2'>Después de C$4 → C$2.81</span></div>"
   },
   {
    "title": "Medir el tiempo del ciclo",
    "say": "Cuenta el tiempo desde que reservas fondos hasta que el banco confirma y puedes retirar legalmente el saldo. Una operación con dos córdobas con ochenta y uno centavos de neto que inmoviliza mil córdobas por varios días puede rendir menos que una alternativa líquida. Anota horas, interrupciones, revisión bancaria y tiempo dedicado; no apresures una confirmación para aumentar rotación. Un ciclo rápido no es mejor si aumenta errores o deja dinero sin verificar.",
-   "board": "<div class='big'>Medir el tiempo del ciclo</div><div class='concepts'><span data-at='0'>Reserva</span><span data-at='1'>Confirmación</span><span data-at='3'>Retiro disponible</span></div>"
+   "board": "<div class='big' data-at='0'>Medir el tiempo del ciclo</div><div class='concepts'><span data-at='0'>Reserva</span><span data-at='1'>Confirmación</span><span data-at='3'>Retiro disponible</span></div>"
   },
   {
    "title": "Riesgo de precio entre compra y venta",
    "say": "El tipo de cambio puede cambiar mientras esperas que el pago se liquide y la plataforma cierre la orden. Una variación adversa de uno por ciento sobre mil córdobas representa diez córdobas, más que el margen de dos córdobas con ochenta y uno centavos del ejemplo. Define cuánto movimiento soportas y cuándo pausar; no uses una operación repetida como cobertura automática. Nunca compres volumen que no podrías mantener si el precio cae o el retiro se demora.",
-   "board": "<div class='big'>Riesgo de precio entre compra y venta</div><div class='concepts'><span data-at='0'>Margen ejemplo C$2.81</span><span data-at='1'>Variación 1% = C$10</span><span data-at='3'>Pérdida potencial &gt; margen</span></div>"
+   "board": "<div class='big' data-at='0'>Riesgo de precio entre compra y venta</div><div class='concepts'><span data-at='0'>Margen ejemplo C$2.81</span><span data-at='1'>Variación 1% = C$10</span><span data-at='3'>Pérdida potencial &gt; margen</span></div>"
   },
   {
    "title": "Límites y controles de plataforma",
    "say": "Las plataformas y los bancos pueden solicitar identidad, limitar órdenes o revisar el origen de los fondos. Lee tarifas y términos antes de publicar; no dividas pagos para evadir controles ni uses cuentas prestadas. Si te piden documentación, responde por el canal oficial y pausa nuevas órdenes mientras se aclara el estado. Una actividad rentable en una hoja no es operable si no cumple las condiciones reales del servicio.",
-   "board": "<div class='big'>Límites y controles de plataforma</div><div class='concepts'><span data-at='0'>Identidad</span><span data-at='1'>Límites y tarifas</span><span data-at='3'>Cumplir antes de escalar</span></div>"
+   "board": "<div class='big' data-at='0'>Límites y controles de plataforma</div><div class='concepts'><span data-at='0'>Identidad</span><span data-at='1'>Límites y tarifas</span><span data-at='3'>Cumplir antes de escalar</span></div>"
   },
   {
    "title": "Separar capital, saldo y ganancia",
    "say": "Empiezas con mil córdobas, recibes mil seis córdobas con ochenta y uno centavos por venta y pagas cuatro córdobas en cargos; el neto teórico es mil dos córdobas con ochenta y uno centavos. No registres mil seis córdobas con ochenta y uno centavos como ganancia: mil córdobas siguen siendo capital y cuatro córdobas salieron en costos. Conciliar banco, plataforma y comprobantes detecta depósitos pendientes, devoluciones o movimientos duplicados. Solo una diferencia confirmada y libre de obligaciones puede tratarse como resultado realizado.",
-   "board": "<div class='big'>Separar capital, saldo y ganancia</div><div class='concepts'><span data-at='0'>Capital C$1,000</span><span data-at='1'>Cargos C$4</span><span data-at='3'>Neto estimado C$2.81</span></div>"
+   "board": "<div class='big' data-at='0'>Separar capital, saldo y ganancia</div><div class='concepts'><span data-at='0'>Capital C$1,000</span><span data-at='1'>Cargos C$4</span><span data-at='3'>Neto estimado C$2.81</span></div>"
   },
   {
    "title": "Una prueba con límite propio",
    "say": "Si decides probar, elige un monto que no afecte renta, deuda, reserva ni metas cercanas; por ejemplo, quinientos córdobas de excedente no comprometido. Registra un ciclo completo y confirma cada paso antes de repetir, sin aumentar por una primera operación exitosa. Establece una regla de pausa ante pago de tercero, abono no visible, cambio de condiciones o pérdida máxima. La prueba enseña el proceso; no certifica seguridad ni rentabilidad futura.",
-   "board": "<div class='big'>Una prueba con límite propio</div><div class='concepts'><span data-at='0'>Prueba C$500</span><span data-at='1'>Un ciclo primero</span><span data-at='3'>Pausa definida</span></div>"
+   "board": "<div class='big' data-at='0'>Una prueba con límite propio</div><div class='concepts'><span data-at='0'>Prueba C$500</span><span data-at='1'>Un ciclo primero</span><span data-at='3'>Pausa definida</span></div>"
   },
   {
    "title": "Reinvertir neto positivo, no promesas",
    "say": "Si un ciclo dejara dos córdobas con ochenta y uno centavos netos sobre mil córdobas, la tasa matemática sería cerca de cero coma veintiocho por ciento. Repitiendo ese mismo porcentaje cada mes y reinvirtiendo todo, mil córdobas llegarían aproximadamente a mil treinta y cuatro córdobas en doce meses. Ese cálculo supone precio, liquidez y cargos constantes; una pérdida, impuesto, bloqueo o cambio de tarifa lo modifica. La plataforma puede facilitar nuevas órdenes, pero no fabrica el interés compuesto ni elimina el riesgo.",
-   "board": "<div class='big'>Reinvertir neto positivo, no promesas</div><div class='concepts'><span data-at='0'>0.28% mensual supuesto</span><span data-at='1'>C$1,000 × 1.0028^12 ≈ C$1,034</span><span data-at='3'>Escenario matemático, no promesa</span></div>"
+   "board": "<div class='big' data-at='0'>Reinvertir neto positivo, no promesas</div><div class='concepts'><span data-at='0'>0.28% mensual supuesto</span><span data-at='1'>C$1,000 × 1.0028^12 ≈ C$1,034</span><span data-at='3'>Escenario matemático, no promesa</span></div>"
   },
   {
    "title": "Caso: un ciclo y una reinversión",
    "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, Javier usa mil córdobas separados del presupuesto y calcula seis córdobas con ochenta y uno centavos de margen bruto con la cotización ficticia. Después de cuatro córdobas de cargos quedan dos córdobas con ochenta y uno centavos antes de impuestos; no cuenta el total convertido como ingreso nuevo. Si el neto se reinvierte en ciclos mensuales idénticos, la fórmula aproxima mil treinta y cuatro córdobas al año, pero las condiciones pueden dejar saldo menor o pérdida. El tablero conserva compra, venta, cargos, fecha y fondos confirmados antes de abrir otra orden.",
-   "board": "<div class='big'>Caso: un ciclo y una reinversión</div><div class='concepts'><span data-at='0'>Compra/venta</span><span data-at='1'>− C$4 cargos</span><span data-at='2'>C$1,034 solo bajo el supuesto</span><span data-at='3'>Anotar y confirmar cada ciclo</span></div>"
+   "board": "<div class='big' data-at='0'>Caso: un ciclo y una reinversión</div><div class='concepts'><span data-at='0'>Compra/venta</span><span data-at='1'>− C$4 cargos</span><span data-at='2'>C$1,034 solo bajo el supuesto</span><span data-at='3'>Anotar y confirmar cada ciclo</span></div>"
   },
   {
    "title": "Indicadores útiles para tu bolsillo",
    "say": "Registra neto por operación, porcentaje de órdenes completadas, días con fondos inmovilizados, cargos y reclamaciones. Compara esos datos con el tiempo dedicado y con el rendimiento de una alternativa de riesgo menor. Si sube el volumen pero también crecen errores, bloqueos o costo por hora, el negocio empeoró aunque el saldo nominal crezca. Usa los indicadores para decidir cuándo detenerte además de cuándo continuar.",
-   "board": "<div class='big'>Indicadores útiles para tu bolsillo</div><div class='concepts'><span data-at='0'>Neto por ciclo</span><span data-at='1'>Tiempo inmovilizado</span><span data-at='3'>Incidencias y costo horario</span></div>"
+   "board": "<div class='big' data-at='0'>Indicadores útiles para tu bolsillo</div><div class='concepts'><span data-at='0'>Neto por ciclo</span><span data-at='1'>Tiempo inmovilizado</span><span data-at='3'>Incidencias y costo horario</span></div>"
   },
   {
    "title": "Decidir si continuar o parar",
-   "say": "Antes de repetir, revisa legalidad local, términos, margen después de todos los cargos y dinero que puedes perder. Escribe un límite de capital, un límite de tiempo y una señal concreta de cierre, como una disputa sin resolver. Si el resultado depende de que nunca haya fallos o de conseguir una tasa fija, no es un plan robusto. Puedes redirigir el excedente a una reserva, una habilidad o una cartera diversificada con condiciones más claras.",
-   "board": "<div class='big'>Decidir si continuar o parar</div><div class='concepts'><span data-at='0'>Capital limitado</span><span data-at='1'>Condición de pausa</span><span data-at='3'>Alternativas personales</span></div>"
+   "say": "Antes de repetir, revisa legalidad local, términos, margen después de todos los cargos y dinero que puedes perder. Escribe un límite de capital, un límite de tiempo y una señal concreta de cierre, como una disputa sin resolver. Si el resultado depende de que nunca haya fallos o de conseguir una tasa fija, no es un plan robusto. Puedes redirigir el excedente a una reserva, una habilidad o una cartera diversificada con condiciones más claras. En la siguiente clase conectaremos esta base con «Riesgos del comercio P2P y cómo protegerte». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Decidir si continuar o parar</div><div class='concepts'><span data-at='0'>Capital limitado</span><span data-at='1'>Condición de pausa</span><span data-at='3'>Alternativas personales</span></div><div class='insight' data-at='5'>Siguiente: Riesgos del comercio P2P y cómo protegerte</div>"
   }
  ],
  "questions": [

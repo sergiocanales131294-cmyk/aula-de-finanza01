@@ -32,6 +32,11 @@ on:
         required: false
         default: false
         type: boolean
+      reset_course_audio:
+        description: Borrar una sola vez el audio de las 100 clases antes del rediseño
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -63,7 +68,7 @@ jobs:
         run: python -m pip install -r requirements.txt
       - name: Compile and run regression tests
         run: |
-          python -m py_compile app/main.py tools/generate_lesson_audio.py tools/sincronizar_pizarras.py tools/crear_modulo2.py tools/crear_modulos34.py tools/crear_modulos57.py tools/crear_modulos810.py tools/verificar_lecciones.py
+          python -m py_compile app/main.py tools/generate_lesson_audio.py tools/sincronizar_pizarras.py tools/crear_modulo2.py tools/crear_modulos34.py tools/crear_modulos57.py tools/crear_modulos810.py tools/verificar_lecciones.py tools/preparar_reinicio_curso.py
           python tools/verificar_lecciones.py
           python tests/smoke_check.py
           python tests/verify_flujos.py
@@ -71,8 +76,50 @@ jobs:
           python tests/verify_alumni.py
           python tests/verify_stripe_renovacion.py
 
+  reset-course-audio:
+    if: github.event_name == 'workflow_dispatch' && inputs.reset_course_audio == true
+    name: Clear all old lesson audio
+    runs-on: ubuntu-latest
+    env:
+      RENDER_APP_URL: ${{ vars.RENDER_APP_URL }}
+      AUDIO_PIPELINE_TOKEN: ${{ secrets.AUDIO_PIPELINE_TOKEN }}
+    steps:
+      - name: Remove audio clips for all 100 lessons and reset database overrides
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "${AUDIO_PIPELINE_TOKEN:-}" ] || [ -z "${RENDER_APP_URL:-}" ]; then
+            echo "::error::Configura AUDIO_PIPELINE_TOKEN y RENDER_APP_URL antes de limpiar audio."
+            exit 1
+          fi
+          base="${RENDER_APP_URL%/}"
+          for attempt in $(seq 1 60); do
+            code="$(curl --silent --show-error --max-time 60 -X POST \
+              -H "Authorization: Bearer $AUDIO_PIPELINE_TOKEN" \
+              "$base/internal/audio-pipeline/reset-course" \
+              -o "$RUNNER_TEMP/reset.json" -w '%{http_code}' || true)"
+            if [ "$code" = "200" ]; then
+              python - "$RUNNER_TEMP/reset.json" <<'PY'
+          import json, sys
+          result = json.load(open(sys.argv[1], encoding="utf-8"))
+          if result.get("ok") is not True or result.get("audio_lessons_cleared") != 100 or result.get("overrides_cleared") is not True:
+              raise SystemExit(f"El borrado total no se confirmó: {result}")
+          print("Audios antiguos retirados de 100/100 clases; overrides reiniciados.")
+          PY
+              exit 0
+            elif [ "$code" = "404" ]; then
+              echo "Esperando al despliegue del endpoint de reinicio ($attempt/60)."
+              sleep 10
+            else
+              echo "::error::El servicio respondió HTTP $code al intentar limpiar los audios."
+              exit 1
+            fi
+          done
+          echo "::error::El endpoint de reinicio no estuvo disponible dentro del plazo."
+          exit 1
+
   generate:
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && inputs.reset_course_audio != true
     name: Generate clips (shard ${{ matrix.shard }}/${{ strategy.job-total }})
     runs-on: ubuntu-latest
     timeout-minutes: 120
@@ -231,7 +278,7 @@ jobs:
           PY
 
   finalize:
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && inputs.reset_course_audio != true
     name: Verify and publish the lesson audio
     needs: generate
     runs-on: ubuntu-latest

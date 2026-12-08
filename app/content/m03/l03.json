@@ -5,63 +5,63 @@
  "steps": [
   {
    "title": "Qué representa una clase de activo",
-   "say": "¡Bienvenido a la clase 3 del módulo 3! Hoy veremos «Clases de activos». Partimos de una situación concreta: Con 1,000 dólares, una participación accionaria, un bono y efectivo no conceden los mismos derechos ni reaccionan igual ante inflación o tasas. Al terminar, podrás reconocer efectivo, bonos, acciones, bienes raíces y otros activos; comprender derechos, fuentes de retorno, liquidez y riesgos distintos. Un activo concede derechos económicos distintos. Lee qué posees, qué flujo podría producirlo y qué obligaciones tiene quien lo emite. Los nombres de los activos no describen por sí solos su riesgo. Mira qué derechos recibes, quién custodia, cómo se valora y qué mercado permite vender. La liquidez mostrada en una pantalla puede desaparecer, especialmente durante tensión o baja negociación.",
-   "board": "<div class='big'>Clases de activos</div><div class='insight'>Propiedad y derechos determinan qué activo tienes</div>"
+   "say": "¡Bienvenido a la clase 3 del módulo 3! Hoy veremos «Clases de activos».  Esta clase continúa lo que trabajamos en «Riesgo y rendimiento». Usaremos esa base para dar el siguiente paso, con ejemplos que puedas adaptar a tu sueldo y tus decisiones.Partimos de una situación concreta: Con 1,000 dólares, una participación accionaria, un bono y efectivo no conceden los mismos derechos ni reaccionan igual ante inflación o tasas. Al terminar, podrás reconocer efectivo, bonos, acciones, bienes raíces y otros activos; comprender derechos, fuentes de retorno, liquidez y riesgos distintos. Un activo concede derechos económicos distintos. Lee qué posees, qué flujo podría producirlo y qué obligaciones tiene quien lo emite. Los nombres de los activos no describen por sí solos su riesgo. Mira qué derechos recibes, quién custodia, cómo se valora y qué mercado permite vender. La liquidez mostrada en una pantalla puede desaparecer, especialmente durante tensión o baja negociación.",
+   "board": "<div class='big' data-at='0'>Clases de activos</div><div class='insight' data-at='4'>Propiedad y derechos determinan qué activo tienes</div>"
   },
   {
    "title": "Efectivo y depósitos",
    "say": "Empecemos por el concepto. El efectivo facilita pagos y un depósito puede pagar intereses bajo contrato; considera inflación, entidad, protección aplicable y costos de retiro.",
-   "board": "<div class='big'>Efectivo y depósitos</div><div class='insight'>Liquidez alta no implica poder adquisitivo constante</div>"
+   "board": "<div class='big' data-at='0'>Efectivo y depósitos</div><div class='insight' data-at='1'>Liquidez alta no implica poder adquisitivo constante</div>"
   },
   {
    "title": "Bonos",
    "say": "Con esa base, observemos una distinción importante. Un bono representa una obligación de deuda con condiciones de pago. Precio, tasa, plazo, solvencia del emisor y moneda afectan su riesgo. La diversificación reduce el peso de un evento específico, pero no impide que varios activos caigan al mismo tiempo. No cuentes posiciones parecidas como diversificación suficiente. Revisa fuentes de riesgo, sectores, países y monedas con una medida coherente.",
-   "board": "<div class='big'>Bonos</div><div class='concepts'><span data-at='2'>vencimiento y tasa</span><span data-at='5'>Revisa emisor</span></div>"
+   "board": "<div class='big' data-at='0'>Bonos</div><div class='concepts'><span data-at='2'>vencimiento y tasa</span><span data-at='5'>Revisa emisor</span></div>"
   },
   {
    "title": "Acciones",
    "say": "Ahora veamos cómo se calcula. Una acción representa participación en una empresa, no un pago fijo. El precio puede caer y los dividendos no están garantizados.",
-   "board": "<div class='big'>Acciones</div><div class='insight'>Participación empresarial con valor variable</div>"
+   "board": "<div class='big' data-at='0'>Acciones</div><div class='insight' data-at='1'>Participación empresarial con valor variable</div>"
   },
   {
    "title": "Bienes raíces",
    "say": "Sigamos el proceso con los datos del caso. Una propiedad puede producir renta, pero requiere mantenimiento, seguros, impuestos, gestión y tiempo para vender. Valora costos y concentración. Una caída temporal puede sentirse como una pérdida definitiva y una subida reciente puede parecer permanente. Antes de actuar, vuelve a tu objetivo y a las razones registradas. No tomes decisiones por presión, publicaciones virales o temor a quedarte fuera.",
-   "board": "<div class='big'>Bienes raíces</div><div class='formula' data-at='5'>Renta bruta − costos = flujo más realista</div>"
+   "board": "<div class='big' data-at='0'>Bienes raíces</div><div class='formula' data-at='5'>Renta bruta − costos = flujo más realista</div>"
   },
   {
    "title": "Activos alternativos",
    "say": "El resultado por sí solo no cuenta toda la historia. Materias primas, criptoactivos y otros instrumentos tienen reglas, custodia y riesgos propios. No los agrupes como una categoría uniforme.",
-   "board": "<div class='big'>Activos alternativos</div><div class='concepts'><span data-at='1'>Entiende custodia</span><span data-at='2'>mercado y contraparte</span></div>"
+   "board": "<div class='big' data-at='0'>Activos alternativos</div><div class='concepts'><span data-at='1'>Entiende custodia</span><span data-at='2'>mercado y contraparte</span></div>"
   },
   {
    "title": "Caso de comparación",
    "say": "Comparemos las opciones con el mismo criterio. Con 1,000 dólares en efectivo, un bono y una acción compras derechos y riesgos distintos. No son equivalentes por estar expresados en la misma moneda. La promesa de retorno alto, fijo y sin riesgo no es evidencia. Verifica la licencia en el registro oficial, la identidad legal, la custodia y las reglas de retiro. No envíes fondos a una billetera indicada por un desconocido ni pagues para desbloquear una supuesta ganancia.",
-   "board": "<div class='big'>Caso de comparación</div><div class='concepts'><span data-at='1'>Efectivo · disponibilidad</span><span data-at='1'>Acción · participación</span><span data-at='5'>Bono · deuda del emisor</span></div>"
+   "board": "<div class='big' data-at='0'>Caso de comparación</div><div class='concepts'><span data-at='1'>Efectivo · disponibilidad</span><span data-at='1'>Acción · participación</span><span data-at='5'>Bono · deuda del emisor</span></div>"
   },
   {
    "title": "Moneda",
    "say": "Cambiemos un supuesto y observemos qué se modifica. Un activo en otra moneda incorpora variación cambiaria. Alinea la moneda con tus gastos y reconoce que el tipo futuro es incierto.",
-   "board": "<div class='big'>Moneda</div><div class='insight'>Rendimiento local incluye tipo de cambio</div>"
+   "board": "<div class='big' data-at='0'>Moneda</div><div class='insight' data-at='2'>Rendimiento local incluye tipo de cambio</div>"
   },
   {
    "title": "Liquidez y precio",
    "say": "Pongamos este razonamiento a prueba con un caso. Consulta volumen, diferenciales y restricciones. Poder vender durante el horario habitual no garantiza una salida razonable en una crisis. Cuando compares una alternativa, conserva el cálculo, la fuente y la fecha. Separa dato observado de hipótesis y vuelve a comprobar los cargos antes de ejecutar. Si no puedes responder una pregunta importante, deja la decisión pendiente en vez de improvisar.",
-   "board": "<div class='big'>Liquidez y precio</div><div class='insight'>Posibilidad de venta no fija el precio</div>"
+   "board": "<div class='big' data-at='0'>Liquidez y precio</div><div class='insight' data-at='5'>Posibilidad de venta no fija el precio</div>"
   },
   {
    "title": "Comparar fuentes de retorno",
    "say": "Hay una confusión frecuente que conviene despejar. Separa intereses contractuales, dividendos posibles, rentas y apreciación. Cada uno depende de eventos distintos y requiere análisis diferente.",
-   "board": "<div class='big'>Comparar fuentes de retorno</div><div class='insight'>Identifica el origen y la condición del retorno</div>"
+   "board": "<div class='big' data-at='0'>Comparar fuentes de retorno</div><div class='insight' data-at='2'>Identifica el origen y la condición del retorno</div>"
   },
   {
    "title": "Activos con funciones distintas",
    "say": "Con un sueldo neto ilustrativo de dieciocho mil córdobas, a Luis le sobran dos mil córdobas después de separar la renta; no todos los activos cumplen el mismo propósito. Efectivo ofrece acceso, un bono depende del emisor y una acción representa participación cuyo precio puede fluctuar. Combina cada instrumento con el plazo y la pérdida que podría asumir, en lugar de elegir solo por el nombre o una rentabilidad anunciada. La primera pregunta es qué necesidad financiera cubriría ese activo dentro de su plan.",
-   "board": "<div class='big'>Activos con funciones distintas</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$2,000 → acceso | deuda | participación</div><div class='concepts'><span data-at='2'>Liquidez</span><span data-at='2'>Crédito del emisor</span><span data-at='2'>Propiedad y volatilidad</span></div><div class='insight' data-at='3'>Función distinta, riesgo distinto</div>"
+   "board": "<div class='big' data-at='0'>Activos con funciones distintas</div><div class='case-value' data-at='0'>Sueldo neto · ejemplo ilustrativo</div><div class='formula' data-at='1'>C$2,000 → acceso | deuda | participación</div><div class='concepts'><span data-at='2'>Liquidez</span><span data-at='2'>Crédito del emisor</span><span data-at='2'>Propiedad y volatilidad</span></div><div class='insight' data-at='3'>Función distinta, riesgo distinto</div>"
   },
   {
    "title": "Cierre",
-   "say": "Para cerrar, resumamos qué cambia en la práctica. Clasifica lo que compras por derecho, flujo, riesgo, liquidez y custodia. Si no puedes describirlo, estudia el instrumento antes de invertir.",
-   "board": "<div class='big'>Cierre</div><div class='insight'>Describe el activo antes de elegirlo</div>"
+   "say": "Para cerrar, resumamos qué cambia en la práctica. Clasifica lo que compras por derecho, flujo, riesgo, liquidez y custodia. Si no puedes describirlo, estudia el instrumento antes de invertir. En la siguiente clase conectaremos esta base con «Fondos indexados y ETF». Así podrás avanzar paso a paso, sin perder de vista cómo afecta cada decisión a tus finanzas personales.",
+   "board": "<div class='big' data-at='0'>Cierre</div><div class='insight' data-at='2'>Describe el activo antes de elegirlo</div><div class='insight' data-at='4'>Siguiente: Fondos indexados y ETF</div>"
   }
  ],
  "questions": [
