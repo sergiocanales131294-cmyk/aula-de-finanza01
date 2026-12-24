@@ -1,0 +1,17 @@
+# Artefactos de Python
+__pycache__/
+*.pyc
+
+# Bases de datos locales
+aula.db
+aula.db-wal
+aula.db-shm
+
+# Subidas generadas en pruebas (en producción UPLOAD_DIR=/data/uploads)
+app/support_private/
+app/uploads/
+
+# Entornos y editores
+.venv/
+venv/
+.DS_Store

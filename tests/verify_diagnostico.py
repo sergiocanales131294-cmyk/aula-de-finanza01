@@ -2,8 +2,8 @@
 
 Simula la configuración rota típica: STRIPE_PRICE_ID="29" (monto en vez de
 ID), sin datos legales y APP_URL con otro dominio. La app debe decir
-exactamente qué está mal en el panel admin y usar el dominio real de la
-petición para los enlaces.
+exactamente qué está mal en el panel admin y nunca construir enlaces con
+un Host de petición que no coincida con APP_URL.
 
 Ejecutar: python tests/verify_diagnostico.py
 """
@@ -46,8 +46,14 @@ with tempfile.TemporaryDirectory() as td:
     bad = [t for ok, t in diag if not ok]
     assert len(bad) >= 4, bad
 
-    # 2. public_base usa el dominio real de la petición aunque APP_URL esté mal
-    assert public_base(FakeReq()) == "http://testserver", public_base(FakeReq())
+    # 2. public_base NO construye enlaces con un Host ajeno (anti host-header
+    #    poisoning): respeta APP_URL salvo que el Host coincida con ella.
+    assert public_base(FakeReq()) == "https://otro-dominio-equivocado.example.com", public_base(FakeReq())
+    class FakeReqOk:
+        headers = {"host": "otro-dominio-equivocado.example.com", "x-forwarded-proto": "https"}
+        url = FakeURL()
+    assert public_base(FakeReqOk()) == "https://otro-dominio-equivocado.example.com", public_base(FakeReqOk())
+    assert public_base(None) == "https://otro-dominio-equivocado.example.com"
 
     with TestClient(app) as client:
         client.post("/registro", headers=ORIGIN, data={
@@ -69,4 +75,4 @@ with tempfile.TemporaryDirectory() as td:
         sub2 = client.get("/suscribirse")
         assert sub2.status_code == 200 and "no parece un ID de precio válido" not in sub2.text
 
-print("OK: diagnóstico detecta precios inválidos, datos legales faltantes y APP_URL incorrecta; public_base usa el dominio real; el diagnóstico solo lo ve el admin")
+print("OK: diagnóstico detecta precios inválidos, datos legales faltantes y APP_URL incorrecta; public_base ignora Host ajeno y usa APP_URL; el diagnóstico solo lo ve el admin")

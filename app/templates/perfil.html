@@ -23,4 +23,32 @@
     <p><button class="btn" type="submit">Actualizar contraseña</button></p>
   </form>
 </div>
+
+<div class="card" style="max-width:520px">
+  <b>Verificación en dos pasos (2FA)</b>
+  {% if totp_enabled %}
+    <p class="note">✅ Activa. Al iniciar sesión te pediremos un código de 6 dígitos de tu app de autenticación, además de la contraseña.</p>
+    <form class="f" method="post" action="/perfil/2fa/desactivar" style="max-width:none">
+      <label for="offpw">Contraseña actual (para desactivar)</label>
+      <input id="offpw" name="current" type="password" required autocomplete="current-password">
+      <p><button class="btn ghost" type="submit">Desactivar 2FA</button></p>
+    </form>
+    <p class="note">Si perdiste tu teléfono, un administrador puede desactivarla desde tu ficha.</p>
+  {% elif totp_pending %}
+    <p class="note"><b>Paso 1:</b> abre tu app de autenticación y agrega una cuenta manualmente con esta clave de 32 caracteres:</p>
+    <p style="word-break:break-all;font-family:monospace;background:var(--panel);padding:.6rem;border-radius:8px">{{ totp_pending }}</p>
+    <p class="note"><b>Paso 2:</b> escribe el código de 6 dígitos que muestre la app para confirmar:</p>
+    <form class="f" method="post" action="/perfil/2fa/confirmar" style="max-width:none">
+      <label for="tcode">Código de verificación</label>
+      <input id="tcode" name="code" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required autocomplete="one-time-code">
+      <p><button class="btn" type="submit">Activar verificación en dos pasos</button></p>
+    </form>
+    <p class="note">Ajusta la hora de tu teléfono a automática para que los códigos coincidan.</p>
+  {% else %}
+    <p class="note">Añade una capa extra de seguridad: además de la contraseña, deberás escribir un código de 6 dígitos de tu teléfono. Muy recomendable para cuentas con pagos o administración.</p>
+    <form class="f" method="post" action="/perfil/2fa/iniciar" style="max-width:none">
+      <p><button class="btn" type="submit">Activar verificación en dos pasos</button></p>
+    </form>
+  {% endif %}
+</div>
 {% endblock %}

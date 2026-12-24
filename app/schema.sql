@@ -22,7 +22,12 @@ CREATE TABLE IF NOT EXISTS users (
     alumni_until TEXT,
     ref_window_until TEXT,
     admin_suspended INTEGER NOT NULL DEFAULT 0,
-    test_access INTEGER NOT NULL DEFAULT 0
+    test_access INTEGER NOT NULL DEFAULT 0,
+    -- Segundo factor (TOTP) y epoch de sesión para invalidar cookies al
+    -- cambiar la contraseña (agregados en v10)
+    totp_secret TEXT,
+    totp_enabled INTEGER NOT NULL DEFAULT 0,
+    session_epoch INTEGER NOT NULL DEFAULT 0
 );
 
 -- Progreso de exámenes

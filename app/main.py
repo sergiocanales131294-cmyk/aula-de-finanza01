@@ -1,7 +1,7 @@
 """Aula de Finanzas: registro, pago por suscripcion, curso por niveles con examen,
 certificado verificable, programa de referidos con ventana de 30 dias, estado alumni
 (renovacion $10/mes) y panel de administracion."""
-import csv, hashlib, hmac, io, json, os, random, secrets, sqlite3, sys, re
+import base64, csv, hashlib, hmac, io, json, os, random, secrets, sqlite3, struct, sys, re, time
 # Import robusto: funciona tanto si se lanza como `uvicorn app.main:app`
 # (desde la raíz del proyecto) como `uvicorn main:app` (desde app/).
 try:
@@ -50,7 +50,8 @@ REF_WINDOW_DAYS = int(os.getenv("REFERRAL_WINDOW_DAYS", "30"))  # dias gratis pa
 CONTACT = os.getenv("CONTACT_EMAIL", "")
 # Único correo elegible para una cuenta de pruebas de estudiante; el acceso
 # se concede manualmente desde administración después de que la persona se registre.
-TEST_STUDENT_EMAIL = (os.getenv("TEST_STUDENT_EMAIL") or "serch6069@gmail.com").strip().lower()
+# Vacío por defecto: cada despliegue lo define en su variable de entorno.
+TEST_STUDENT_EMAIL = (os.getenv("TEST_STUDENT_EMAIL") or "").strip().lower()
 BUSINESS_NAME = os.getenv("BUSINESS_NAME", "")
 BUSINESS_COUNTRY = os.getenv("BUSINESS_COUNTRY", "")
 BUSINESS_ADDRESS = os.getenv("BUSINESS_ADDRESS", "")
@@ -58,6 +59,17 @@ GOVERNING_LAW = os.getenv("GOVERNING_LAW", "")
 REFUND_POLICY = os.getenv("REFUND_POLICY", "")
 LEGAL_READY = all((CONTACT, BUSINESS_NAME, BUSINESS_COUNTRY, BUSINESS_ADDRESS, GOVERNING_LAW, REFUND_POLICY))
 ADMINS = {e.strip().lower() for e in os.getenv("ADMIN_EMAILS", "").split(",") if e.strip()}
+# Cabecera CSP: bloquea la carga de scripts/estilos desde dominios ajenos y el
+# clickjacking. Se puede personalizar con CONTENT_SECURITY_POLICY o desactivar
+# con CONTENT_SECURITY_POLICY=off (los inline scripts actuales requieren
+# 'unsafe-inline'; pasar a nonce/hash es una mejora futura).
+CSP_VALUE = os.getenv("CONTENT_SECURITY_POLICY",
+    "default-src 'self'; script-src 'self' 'unsafe-inline'; "
+    "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
+    "font-src 'self' https://fonts.gstatic.com; "
+    "img-src 'self' data: https:; media-src 'self' https:; "
+    "connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; "
+    "form-action 'self'; object-src 'none'").strip()
 # Notificaciones por correo al responsable (retiros de comisiones, avisos).
 # SMTP opcional: sin estas variables el aviso queda en audit_log y stdout,
 # nunca rompe el flujo del estudiante.
@@ -99,6 +111,7 @@ async def _lifespan(_app: FastAPI):
     _migrate_columns()    # agrega columnas nuevas a users si faltan (DBs viejas)
     init_db()              # crea tablas y indices que falten (idempotente)
     _migrate_support_threads()  # permite varios asuntos/hilos por estudiante
+    _migrate_wording()     # "instructor virtual" -> "animación virtual" en contenido guardado
     yield
 
 SECRET_KEY = os.getenv("SECRET_KEY", "")
@@ -125,6 +138,10 @@ async def security_headers_and_csrf(request: Request, call_next):
     response.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
     response.headers.setdefault("Permissions-Policy", "camera=(), microphone=(), geolocation=()")
     response.headers.setdefault("Cross-Origin-Opener-Policy", "same-origin")
+    if CSP_VALUE and CSP_VALUE.lower() != "off":
+        response.headers.setdefault("Content-Security-Policy", CSP_VALUE)
+    if os.getenv("HTTPS_ONLY", "1") == "1":
+        response.headers.setdefault("Strict-Transport-Security", "max-age=31536000; includeSubDomains")
     return response
 app.mount("/static", StaticFiles(directory=BASE / "static"), name="static")
 app.mount("/media", StaticFiles(directory=MEDIA_DIR), name="media")
@@ -143,7 +160,9 @@ def db():
 # Migraciones de columnas (idempotentes). Se ejecutan en lifespan al arranque.
 _MIGRATION_COLS = ("ref_code TEXT", "referred_by TEXT", "course_completed_at TEXT",
                    "alumni_until TEXT", "ref_window_until TEXT", "admin_suspended INTEGER NOT NULL DEFAULT 0",
-                   "alumni_sub_id TEXT", "test_access INTEGER NOT NULL DEFAULT 0")
+                   "alumni_sub_id TEXT", "test_access INTEGER NOT NULL DEFAULT 0",
+                   "totp_secret TEXT", "totp_enabled INTEGER NOT NULL DEFAULT 0",
+                   "session_epoch INTEGER NOT NULL DEFAULT 0")
 _MIGRATION_COMMISSION_COLS = ("paid_at TEXT", "updated_at TEXT")
 _MIGRATION_PAYOUT_COLS = ("account TEXT", "network TEXT")
 
@@ -200,19 +219,59 @@ def _migrate_support_threads():
         c.execute("DROP TABLE support_threads_legacy")
         c.execute("CREATE INDEX IF NOT EXISTS idx_support_threads_updated ON support_threads(updated_at)")
 
+_WORDING_FIXES = (
+    ("un instructor virtual", "una animación virtual"),
+    ("Un instructor virtual", "Una animación virtual"),
+    ("instructor virtual", "animación virtual"),
+    ("Instructor virtual", "Animación virtual"),
+)
+
+def _migrate_wording():
+    """Reemplaza 'instructor virtual' por 'animación virtual' en el contenido
+    guardado en la base de datos (FAQ del CMS y lecciones con override).
+    Idempotente: si la frase ya no existe, no hace nada."""
+    def fix(text):
+        for old, new in _WORDING_FIXES:
+            text = text.replace(old, new)
+        return text
+    try:
+        with get_db() as c:
+            row = c.execute("SELECT draft_json,published_json FROM site_content WHERE id=1").fetchone()
+            if row:
+                draft, published = row["draft_json"] or "", row["published_json"] or ""
+                fixed_draft, fixed_published = fix(draft), fix(published)
+                if (fixed_draft, fixed_published) != (draft, published):
+                    c.execute("UPDATE site_content SET draft_json=?, published_json=? WHERE id=1",
+                              (fixed_draft, fixed_published))
+            overrides = c.execute("""SELECT key,data_json FROM lesson_overrides
+                                     WHERE data_json LIKE '%instructor virtual%'
+                                        OR data_json LIKE '%Instructor virtual%'""").fetchall()
+            for ov in overrides:
+                c.execute("UPDATE lesson_overrides SET data_json=? WHERE key=?",
+                          (fix(ov["data_json"]), ov["key"]))
+    except sqlite3.OperationalError:
+        pass  # tablas aún inexistentes en el primer arranque
+
 def public_base(request=None):
     """URL pública base para enlaces (referidos, certificados, retornos de pago).
 
-    Si la petición llega desde un dominio real, se usa ese dominio: así los
-    enlaces y los retornos de pago siempre salen con el dominio que el
-    visitante está usando, aunque APP_URL esté mal configurada. APP_URL solo
-    se usa como respaldo cuando no hay petición (correos en segundo plano)."""
-    if request is not None:
-        host = request.headers.get("host")
-        if host and "localhost" not in host and "127.0.0.1" not in host:
-            scheme = request.headers.get("x-forwarded-proto") or request.url.scheme
-            return f"{scheme}://{host}"
+    Seguridad contra host-header poisoning: el Host de la petición solo se usa
+    si coincide con APP_URL (o con un dominio extra de APP_ALLOWED_HOSTS,
+    separados por coma). Si alguien envía un Host manipulado, los enlaces de
+    pago/referidos se construyen con APP_URL en lugar del dominio del atacante.
+    APP_URL se usa además como respaldo cuando no hay petición (correos)."""
     cfg = (APP_URL or "").strip().rstrip("/")
+    if request is not None:
+        host = (request.headers.get("host") or "").strip().lower()
+        if host and "localhost" not in host and "127.0.0.1" not in host:
+            allowed = set()
+            if cfg:
+                allowed.add(urlsplit(cfg).netloc.lower())
+            allowed |= {h.strip().lower() for h in os.getenv("APP_ALLOWED_HOSTS", "").split(",") if h.strip()}
+            if host in allowed:
+                scheme = request.headers.get("x-forwarded-proto") or request.url.scheme
+                return f"{scheme}://{host}"
+            # Host no reconocido: se ignora (no se construyen enlaces a dominios ajenos).
     return cfg or "http://localhost:8000"
 
 def config_diagnostics(request=None):
@@ -244,6 +303,9 @@ def config_diagnostics(request=None):
         if cfg and host and "localhost" not in cfg and "127.0.0.1" not in cfg and host not in cfg:
             items.append((False, f"APP_URL ({cfg}) no coincide con el dominio actual ({host}): "
                                   "corrígela en Render para que los enlaces salgan bien"))
+    if not (APP_URL or "").strip():
+        items.append((False, "APP_URL vacía: los enlaces de pago, referidos y certificados "
+                             "se construirán con http://localhost:8000"))
     return items
 
 def now(): return datetime.now(timezone.utc).isoformat(timespec="seconds")
@@ -263,8 +325,15 @@ def asset_v():
     return int(max(f.stat().st_mtime for f in (BASE / "static").iterdir() if f.is_file()))
 
 def auth_attempt_key(request):
-    host = request.client.host if request.client else "unknown"
-    return hashlib.sha256(host.encode("utf-8", "ignore")).hexdigest()
+    """Clave de rate-limit por IP real del cliente.
+
+    Detrás del proxy de la plataforma, la última entrada de X-Forwarded-For es
+    la que agregó el proxy (las anteriores las controla el cliente): usarla
+    evita tanto el bloqueo global (todos compartiendo la IP del proxy) como la
+    evasión rotando la cabecera. Sin cabecera, se usa la conexión directa."""
+    xff = (request.headers.get("x-forwarded-for") or "").strip()
+    ip = xff.split(",")[-1].strip() if xff else (request.client.host if request.client else "unknown")
+    return hashlib.sha256(ip.encode("utf-8", "ignore")).hexdigest()
 
 def auth_is_limited(request, record=False):
     key = auth_attempt_key(request)
@@ -287,16 +356,46 @@ def check_pw(pw, stored):
     except (ValueError, TypeError, AttributeError):
         return False
 
+# ---------- segundo factor (TOTP RFC 6238, sin dependencias extra) ----------
+def totp_new_secret():
+    """Secreto base32 de 160 bits para Google Authenticator / Authy / etc."""
+    return base64.b32encode(secrets.token_bytes(20)).decode("ascii")
+
+def totp_code(secret, at=None):
+    key = base64.b32decode(secret + "=" * (-len(secret) % 8), casefold=True)
+    counter = int((time.time() if at is None else at) // 30)
+    digest = hmac.new(key, struct.pack(">Q", counter), hashlib.sha1).digest()
+    offset = digest[-1] & 0x0F
+    number = (struct.unpack(">I", digest[offset:offset + 4])[0] & 0x7FFFFFFF) % 1_000_000
+    return f"{number:06d}"
+
+def totp_verify(secret, code):
+    """Acepta el código vigente y los de ±1 ventana (30 s) por desfase de reloj."""
+    code = (code or "").strip()
+    if not secret or not re.fullmatch(r"\d{6}", code):
+        return False
+    now = time.time()
+    return any(hmac.compare_digest(totp_code(secret, now + 30 * k), code) for k in (-1, 0, 1))
+
 def current_user(request):
     uid = request.session.get("uid")
     if not uid: return None
     with get_db() as c:
-        return c.execute("SELECT * FROM users WHERE id=?", (uid,)).fetchone()
+        u = c.execute("SELECT * FROM users WHERE id=?", (uid,)).fetchone()
+    if not u:
+        return None
+    # Sesión invalidada si la contraseña cambió desde otro dispositivo:
+    # session_epoch invalida todas las cookies antiguas de golpe.
+    epoch = u["session_epoch"] if "session_epoch" in u.keys() else 0
+    if int(request.session.get("epoch", 0) or 0) != int(epoch or 0):
+        request.session.clear()
+        return None
+    return u
 
 def is_admin(u): return bool(u) and u["email"] in ADMINS
 
 def is_test_student(u):
-    return bool(u) and (u["email"] or "").strip().lower() == TEST_STUDENT_EMAIL and bool(u["test_access"])
+    return bool(u) and bool(TEST_STUDENT_EMAIL) and (u["email"] or "").strip().lower() == TEST_STUDENT_EMAIL and bool(u["test_access"])
 
 def can_open(u, done, m, l): return is_admin(u) or is_test_student(u) or lesson_open(done, m, l)
 
@@ -449,7 +548,7 @@ DEFAULT_FAQS = [
     {"q": "¿En qué se diferencia de ver videos sueltos?", "a": "En la secuencia, la evaluación y la práctica: cada tema se apoya en el anterior, se comprueba con un examen y termina en un entregable aplicable."},
     {"q": "¿Qué pasa si no apruebo un examen?", "a": "Repites la clase y haces el examen otra vez con preguntas distintas. No hay límite de intentos."},
     {"q": "¿Sirve en mi país?", "a": "Los principios son universales. En los temas legales y fiscales cada clase indica qué verificar según tu país, porque las normas cambian."},
-    {"q": "¿Las clases las da una persona?", "a": "Las imparte un instructor virtual. El contenido se elabora con apoyo de herramientas digitales, incluida la inteligencia artificial, y puede contener errores: por eso es educativo y debes verificar tu caso con un profesional."},
+    {"q": "¿Las clases las da una persona?", "a": "Las imparte una animación virtual. El contenido se elabora con apoyo de herramientas digitales, incluida la inteligencia artificial, y puede contener errores: por eso es educativo y debes verificar tu caso con un profesional."},
     {"q": "¿Los certificados tienen validez oficial?", "a": "No. Acreditan que completaste el curso y se verifican con un código, pero no son un título."},
     {"q": "¿Me garantizan ganancias?", "a": "No. Es un curso educativo. Los resultados dependen de tus decisiones y de tu situación."},
     {"q": "¿Cuánto dura mi acceso?", "a": "Tu acceso se activa al confirmar el pago y se mantiene activo mientras la suscripción esté vigente. La renovación es mensual."},
@@ -680,6 +779,7 @@ def register(request: Request, name: str = Form(...), email: str = Form(...), co
             c.commit()
             request.session.clear()
             request.session["uid"] = cur.lastrowid
+            request.session["epoch"] = 0
     except sqlite3.IntegrityError:
         return render(request, "registro.html", error="Ese correo ya está registrado. Inicia sesión.")
     return RedirectResponse("/suscribirse", 303)
@@ -697,11 +797,46 @@ def login(request: Request, email: str = Form(...), password: str = Form(...)):
         return render(request, "login.html", error="Correo o contraseña incorrectos.")
     if u["admin_suspended"] and not is_admin(u):
         return render(request, "login.html", error="La cuenta está temporalmente suspendida. Contacta con soporte.")
+    # Verificación en dos pasos: la contraseña sola no abre la sesión todavía.
+    if u["totp_enabled"] and u["totp_secret"]:
+        request.session.clear()
+        request.session["pending_uid"] = u["id"]
+        return render(request, "login_2fa.html", error=None)
     with get_db() as c:
         c.execute("DELETE FROM auth_attempts WHERE ip_hash=?", (auth_attempt_key(request),))
-    request.session.clear(); request.session["uid"] = u["id"]
+    request.session.clear()
+    request.session["uid"] = u["id"]
+    request.session["epoch"] = int(u["session_epoch"] or 0)
     # La administración aterriza en su centro de control; los estudiantes
     # entran al curso o completan la compra según su acceso.
+    if is_admin(u): return RedirectResponse("/admin/panel", 303)
+    return RedirectResponse("/curso" if is_active(u) else "/suscribirse", 303)
+
+@app.get("/login/2fa")
+def login_2fa_form(request: Request):
+    if not request.session.get("pending_uid"):
+        return RedirectResponse("/login", 303)
+    return render(request, "login_2fa.html", error=None)
+
+@app.post("/login/2fa")
+def login_2fa_verify(request: Request, code: str = Form("")):
+    if auth_is_limited(request):
+        raise HTTPException(429, "Demasiados intentos. Espera 15 minutos e inténtalo de nuevo.")
+    uid = request.session.get("pending_uid")
+    if not uid:
+        return RedirectResponse("/login", 303)
+    with get_db() as c:
+        u = c.execute("SELECT * FROM users WHERE id=?", (uid,)).fetchone()
+    if not u or not (u["totp_enabled"] and u["totp_secret"]) or not totp_verify(u["totp_secret"], code):
+        auth_is_limited(request, record=True)
+        return render(request, "login_2fa.html", error="Código incorrecto o caducado. Revisa la hora de tu dispositivo e inténtalo de nuevo.")
+    if u["admin_suspended"] and not is_admin(u):
+        return render(request, "login_2fa.html", error="La cuenta está temporalmente suspendida. Contacta con soporte.")
+    with get_db() as c:
+        c.execute("DELETE FROM auth_attempts WHERE ip_hash=?", (auth_attempt_key(request),))
+    request.session.clear()
+    request.session["uid"] = u["id"]
+    request.session["epoch"] = int(u["session_epoch"] or 0)
     if is_admin(u): return RedirectResponse("/admin/panel", 303)
     return RedirectResponse("/curso" if is_active(u) else "/suscribirse", 303)
 
@@ -1255,18 +1390,25 @@ def student_panel(request: Request):
                   pend=sums.get("pendiente", 0), solic=sums.get("solicitada", 0),
                   paid=sums.get("pagada", 0), ref_min_cents=int(float(REF_MIN) * 100), ref_min=REF_MIN)
 
+def _profile_page(request, error=None, ok=False):
+    """Renderiza /perfil con el estado real de la verificación en dos pasos."""
+    u = current_user(request)
+    return render(request, "perfil.html", error=error, ok=ok,
+                  totp_enabled=bool(u and u["totp_enabled"]),
+                  totp_pending=request.session.get("totp_pending", ""))
+
 @app.get("/perfil")
 def profile_form(request: Request):
     u = current_user(request)
     if not u: return RedirectResponse("/login", 303)
-    return render(request, "perfil.html", error=None, ok=bool(request.query_params.get("ok")))
+    return _profile_page(request, ok=bool(request.query_params.get("ok")))
 
 @app.post("/perfil")
 def profile_update(request: Request, name: str = Form(...), country: str = Form("")):
     u = current_user(request)
     if not u: return RedirectResponse("/login", 303)
     if len(name.strip()) < 3:
-        return render(request, "perfil.html", error="Escribe tu nombre completo.", ok=False)
+        return _profile_page(request, error="Escribe tu nombre completo.")
     with get_db() as c:
         c.execute("UPDATE users SET name=?, country=? WHERE id=?", (name.strip()[:120], country.strip()[:80], u["id"]))
     return RedirectResponse("/perfil?ok=1", 303)
@@ -1276,12 +1418,54 @@ def profile_password(request: Request, current: str = Form(...), new: str = Form
     u = current_user(request)
     if not u: return RedirectResponse("/login", 303)
     if len(new) < 10 or len(new) > 128 or new != new2:
-        return render(request, "perfil.html", error="La contraseña nueva debe tener entre 10 y 128 caracteres y coincidir.", ok=False)
+        return _profile_page(request, error="La contraseña nueva debe tener entre 10 y 128 caracteres y coincidir.")
     if not check_pw(current, u["pw"]):
-        return render(request, "perfil.html", error="La contraseña actual no es correcta.", ok=False)
+        return _profile_page(request, error="La contraseña actual no es correcta.")
     with get_db() as c:
-        c.execute("UPDATE users SET pw=? WHERE id=?", (hash_pw(new), u["id"]))
+        # session_epoch+1 invalida todas las cookies de sesión antiguas
+        # (incluida una posible sesión robada), manteniendo viva esta.
+        c.execute("UPDATE users SET pw=?, session_epoch=COALESCE(session_epoch,0)+1 WHERE id=?",
+                  (hash_pw(new), u["id"]))
+        row = c.execute("SELECT session_epoch FROM users WHERE id=?", (u["id"],)).fetchone()
+    request.session["epoch"] = int(row["session_epoch"] or 0)
     return RedirectResponse("/perfil?ok=1", 303)
+
+@app.post("/perfil/2fa/iniciar")
+def profile_2fa_start(request: Request):
+    u = current_user(request)
+    if not u: return RedirectResponse("/login", 303)
+    if u["totp_enabled"]:
+        return RedirectResponse("/perfil", 303)
+    request.session["totp_pending"] = totp_new_secret()
+    return _profile_page(request)
+
+@app.post("/perfil/2fa/confirmar")
+def profile_2fa_confirm(request: Request, code: str = Form("")):
+    u = current_user(request)
+    if not u: return RedirectResponse("/login", 303)
+    secret = request.session.get("totp_pending") or ""
+    if not secret or u["totp_enabled"]:
+        return RedirectResponse("/perfil", 303)
+    if not totp_verify(secret, code):
+        return _profile_page(request, error="El código no coincide. Revisa la hora de tu teléfono e inténtalo de nuevo.")
+    with get_db() as c:
+        c.execute("UPDATE users SET totp_secret=?, totp_enabled=1 WHERE id=?", (secret, u["id"]))
+    request.session.pop("totp_pending", None)
+    audit(u["email"], "activar_2fa", u["id"])
+    return _profile_page(request, ok=True)
+
+@app.post("/perfil/2fa/desactivar")
+def profile_2fa_off(request: Request, current: str = Form("")):
+    u = current_user(request)
+    if not u: return RedirectResponse("/login", 303)
+    if not u["totp_enabled"]:
+        return RedirectResponse("/perfil", 303)
+    if not check_pw(current, u["pw"]):
+        return _profile_page(request, error="La contraseña actual no es correcta para desactivar la verificación en dos pasos.")
+    with get_db() as c:
+        c.execute("UPDATE users SET totp_enabled=0, totp_secret=NULL WHERE id=?", (u["id"],))
+    audit(u["email"], "desactivar_2fa", u["id"])
+    return _profile_page(request, ok=True)
 
 @app.get("/leccion/{m}/{l}")
 def lesson(request: Request, m: int, l: int):
@@ -1761,6 +1945,9 @@ def request_payout(request: Request, amount: str = Form(...), method: str = Form
         raise HTTPException(400, "Monto no válido.")
     min_cents = int(float(REF_MIN) * 100)
     with get_db() as c:
+        # BEGIN IMMEDIATE: dos solicitudes simultáneas no pueden gastar el
+        # mismo saldo dos veces (la segunda espera o falla la transacción).
+        c.execute("BEGIN IMMEDIATE")
         pending = c.execute("SELECT COALESCE(SUM(amount),0) FROM commissions WHERE referrer_id=? AND status='pendiente'", (u["id"],)).fetchone()[0]
         if cents < min_cents or cents <= 0:
             raise HTTPException(400, f"El retiro mínimo es {REF_MIN} USD.")
@@ -2083,17 +2270,26 @@ def admin_user_detail(request: Request, uid: int):
         payouts = c.execute("SELECT * FROM payout_requests WHERE user_id=? ORDER BY id DESC", (uid,)).fetchall()
     total = len(CURSO) * LESSONS_PER_MODULE
     mods = [{**m, "count": sum(1 for i in range(1, LESSONS_PER_MODULE + 1) if f"{m['n']}-{i}" in done)} for m in CURSO]
-    test_access_allowed = (target["email"].strip().lower() == TEST_STUDENT_EMAIL and not is_admin(target))
+    test_access_allowed = (bool(TEST_STUDENT_EMAIL) and target["email"].strip().lower() == TEST_STUDENT_EMAIL
+                           and not is_admin(target))
+    has_2fa = bool(target["totp_enabled"])
     return render(request, "admin_usuario.html", target=target, mods=mods, approved=len(done), total=total,
-                  test_access_allowed=test_access_allowed, n=LESSONS_PER_MODULE,
+                  test_access_allowed=test_access_allowed, has_2fa=has_2fa, n=LESSONS_PER_MODULE,
                   attempts=attempts, certs=certs, payments=payments, comms_ref=comms_ref,
                   comms_referred=comms_referred, payouts=payouts)
+
+def _csv_cell(v):
+    """Neutraliza inyección de fórmulas al abrir el CSV en Excel/Sheets
+    (celdas que empiezan con = + - @ o tabuladores se guardan como texto)."""
+    if isinstance(v, str) and v[:1] in ("=", "+", "-", "@", "\t", "\r"):
+        return "'" + v
+    return v
 
 def _csv_response(filename, rows):
     buf = io.StringIO()
     w = csv.writer(buf)
     for r in rows:
-        w.writerow(r)
+        w.writerow([_csv_cell(x) for x in r])
     return Response(content=buf.getvalue().encode("utf-8-sig"), media_type="text/csv",
                     headers={"Content-Disposition": f'attachment; filename="{filename}"'})
 
@@ -2128,6 +2324,7 @@ def admin_pay_payout(request: Request, pid: int, note: str = Form("")):
     u = current_user(request)
     if not admin_only(u): raise HTTPException(403)
     with get_db() as c:
+        c.execute("BEGIN IMMEDIATE")
         p = c.execute("SELECT * FROM payout_requests WHERE id=?", (pid,)).fetchone()
         if not p or p["status"] != "pendiente": raise HTTPException(400, "Solicitud no disponible.")
         remaining = p["amount"]
@@ -2145,6 +2342,7 @@ def admin_reject_payout(request: Request, pid: int, note: str = Form("")):
     u = current_user(request)
     if not admin_only(u): raise HTTPException(403)
     with get_db() as c:
+        c.execute("BEGIN IMMEDIATE")
         p = c.execute("SELECT * FROM payout_requests WHERE id=?", (pid,)).fetchone()
         if not p or p["status"] != "pendiente": raise HTTPException(400, "Solicitud no disponible.")
         c.execute("UPDATE commissions SET status='pendiente', updated_at=? WHERE referrer_id=? AND status='solicitada'", (now(), p["user_id"]))
@@ -2183,12 +2381,26 @@ def admin_set_test_student_access(request: Request, uid: int, enabled: str = For
     with get_db() as c:
         target = c.execute("SELECT id,email,admin_suspended FROM users WHERE id=?", (uid,)).fetchone()
         if not target: raise HTTPException(404, "Usuario no encontrado.")
-        if target["email"].strip().lower() != TEST_STUDENT_EMAIL or is_admin(target):
+        if not TEST_STUDENT_EMAIL or target["email"].strip().lower() != TEST_STUDENT_EMAIL or is_admin(target):
             raise HTTPException(403, "Solo se puede administrar la cuenta de estudiante de pruebas configurada.")
         if enabled == "1" and target["admin_suspended"]:
             raise HTTPException(400, "Reactiva la cuenta antes de dar acceso de prueba.")
         c.execute("UPDATE users SET test_access=? WHERE id=?", (int(enabled), uid))
     audit(admin["email"], "habilitar_acceso_estudiante_prueba" if enabled == "1" else "revocar_acceso_estudiante_prueba", uid, TEST_STUDENT_EMAIL)
+    return RedirectResponse(f"/admin/usuario/{uid}", 303)
+
+@app.post("/admin/usuario/{uid}/2fa-quitar")
+def admin_clear_2fa(request: Request, uid: int):
+    """Desactiva la verificación en dos pasos de una cuenta (recuperación
+    cuando la persona perdió su dispositivo autenticador)."""
+    admin = current_user(request)
+    if not is_admin(admin): raise HTTPException(403)
+    if admin["id"] == uid: raise HTTPException(400, "Usa la opción de tu perfil para desactivar tu propia 2FA.")
+    with get_db() as c:
+        row = c.execute("SELECT id FROM users WHERE id=? AND totp_enabled=1", (uid,)).fetchone()
+        if not row: raise HTTPException(400, "Esa cuenta no tiene la verificación en dos pasos activa.")
+        c.execute("UPDATE users SET totp_enabled=0, totp_secret=NULL WHERE id=?", (uid,))
+    audit(admin["email"], "deshabilitar_2fa_admin", uid)
     return RedirectResponse(f"/admin/usuario/{uid}", 303)
 
 
