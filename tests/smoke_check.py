@@ -58,6 +58,7 @@ with tempfile.TemporaryDirectory() as td:
     os.environ["GITHUB_TTS_DISPATCH_TOKEN"] = ""
     os.environ["SECRET_KEY"] = "smoke-test-secret-key-which-is-long-enough-123456"
     os.environ["ADMIN_EMAILS"] = "admin@example.com"
+    os.environ["TEST_STUDENT_EMAIL"] = "prueba-estudiante@example.com"
     os.environ["APP_URL"] = "http://testserver"
     os.environ["HTTPS_ONLY"] = "0"
     os.environ["ENVIRONMENT"] = "development"

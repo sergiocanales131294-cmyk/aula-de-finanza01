@@ -45,6 +45,13 @@ services:
         generateValue: true
       - key: ADMIN_EMAILS
         value: sergiocanales131294@gmail.com
+      # Correo único habilitado como estudiante de pruebas (acceso total
+      # concedido desde administración). Defínelo aquí o en el panel de Render.
+      - key: TEST_STUDENT_EMAIL
+        sync: false
+      # Dominios extra aceptados para construir enlaces (opcional, coma-separado)
+      - key: APP_ALLOWED_HOSTS
+        sync: false
       - key: APP_URL
         sync: false
       - key: PRICE_LABEL

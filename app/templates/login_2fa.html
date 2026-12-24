@@ -1,0 +1,13 @@
+{% extends "base.html" %}{% block title %}Verificación en dos pasos{% endblock %}{% block body %}
+<div class="authbox">
+  <h1>Verificación en dos pasos</h1>
+  <p class="note">Escribe el código de 6 dígitos que muestra tu app de autenticación (Google Authenticator, Authy, etc.).</p>
+  {% if error %}<div class="err">{{ error }}</div>{% endif %}
+  <form class="f" method="post" action="/login/2fa" style="max-width:none">
+    <label for="code">Código de verificación</label>
+    <input id="code" name="code" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required autocomplete="one-time-code" autofocus>
+    <p><button class="btn lg paybtn" type="submit">Entrar</button></p>
+  </form>
+  <p class="note"><a href="/login">Volver a iniciar sesión</a></p>
+</div>
+{% endblock %}

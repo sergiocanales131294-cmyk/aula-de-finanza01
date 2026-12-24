@@ -29,4 +29,7 @@ ENV PORT=8000 \
 EXPOSE 8000
 
 # proxy-headers: para que FastAPI respete el X-Forwarded-* de Fly.io
-CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT} --proxy-headers"]
+# proxy-headers + forwarded-allow-ips: confiar en X-Forwarded-* del proxy de
+# la plataforma (Render/Fly) para obtener la IP real del cliente y el esquema
+# https; la app solo es accesible a través de ese proxy.
+CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT} --proxy-headers --forwarded-allow-ips='*'"]

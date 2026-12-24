@@ -19,7 +19,7 @@ MODEL = os.getenv("MODEL", "claude-sonnet-5-5")
 SENSITIVE = {6, 7, 8, 9, 10}
 
 PROMPT = """Eres un profesor de finanzas, claro y riguroso. Escribe UNA clase de 15 minutos para un curso en línea
-donde un instructor virtual la explica en voz alta frente a una pizarra. No menciones inteligencia artificial: habla como instructor del curso.
+donde una animación virtual la explica en voz alta frente a una pizarra. No menciones inteligencia artificial: habla como instructor del curso.
 
 Curso: Finanzas profundas. Módulo {mn}: {mt}. Clase {ln} de 10: «{lt}».
 Todas las clases del módulo (para no repetir contenido ni adelantar temas): {todas}.

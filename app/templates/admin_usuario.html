@@ -7,8 +7,10 @@
   </div>
   <div style="display:flex;gap:.5rem;flex-wrap:wrap">
     <span class="badge {{ 'ok' if not target.admin_suspended else 'bad' }}">{{ 'Suspendido' if target.admin_suspended else 'Acceso normal' }}</span>
+    {% if has_2fa %}<span class="badge ok">2FA activa</span>{% endif %}
     {% if test_access_allowed %}<span class="badge {{ 'ok' if target.test_access else 'bad' }}">{{ 'Estudiante de prueba: acceso completo' if target.test_access else 'Estudiante de prueba: sin acceso' }}</span>{% endif %}
     <form method="post" action="/admin/usuario/{{ target.id }}/suspender" style="display:inline"><button class="btn ghost" type="submit" onclick="return confirm('¿Cambiar el estado de acceso de este usuario?')">{{ 'Reactivar' if target.admin_suspended else 'Suspender' }}</button></form>
+    {% if has_2fa %}<form method="post" action="/admin/usuario/{{ target.id }}/2fa-quitar" style="display:inline"><button class="btn ghost" type="submit" onclick="return confirm('¿Desactivar la verificación en dos pasos de esta cuenta? Solo hazlo si la persona perdió su dispositivo.')">Quitar 2FA</button></form>{% endif %}
   </div>
 </div>
 
